@@ -1,0 +1,2703 @@
+1
+00:00:00,171 --> 00:00:06,417
+[SPEAKER_13]: Miño y Welks, que es el que le acabo de señalar que desistió la querella.
+
+2
+00:00:07,077 --> 00:00:15,866
+[Sabrina Namer]: De lo mismo modo que la querella planteó el interés en desistir de dos, les pregunto a las partes si mantienen el interés porque esto es una audiencia un poco de transición para acomodarnos a la
+
+3
+00:00:17,585 --> 00:00:30,300
+[Sabrina Namer]: nueva situación con la presencia del doctor Chitaro que llegamos a dar la bienvenida formalmente pero la pregunta antes de tener más tiempo a los testigos es si a todos les interesan los testigos que he convocado para hoy o alguno más quiere desistirlos
+
+4
+00:00:38,815 --> 00:00:40,576
+[Sabrina Namer]: Bueno, vamos a escucharlos entonces.
+
+5
+00:00:41,036 --> 00:00:44,197
+[Sabrina Namer]: Bien, voy a hacer algunas aclaraciones, algunas cuestiones.
+
+6
+00:00:44,517 --> 00:00:45,478
+[Sabrina Namer]: Perdón, ¿quién me...?
+
+7
+00:00:45,658 --> 00:00:55,661
+[Doctor Chítaro]: No, señora Presidenta, yo necesito hacer una manifestación, pero después de sus... Bueno, ahora déjeme un segundo.
+
+8
+00:00:55,722 --> 00:01:04,705
+[Sabrina Namer]: Entonces, bueno, en primer lugar le iba a dar formalmente la bienvenida al doctor Chítaro para el ejercicio de la defensa de la imputada Brenda Elizabeth Uliarte.
+
+9
+00:01:05,943 --> 00:01:21,309
+[Sabrina Namer]: justamente de acuerdo a lo resuelto y que todos conocen, el día 3 de febrero del corriente año, hemos reprogramado el cronograma de audiencias para el día de hoy y se han convocado testigos que en principio no estaban vinculados directamente con la imputada o con esa defensa.
+
+10
+00:01:24,150 --> 00:01:28,832
+[Sabrina Namer]: También se informa, que ya lo conocen, pero para que esto quede también expuesto en la audiencia,
+
+11
+00:01:29,897 --> 00:01:43,922
+[Sabrina Namer]: que para el día en lo que sigue tenemos una audiencia el próximo miércoles y luego pasaremos a un cuarto intermedio por cuestiones de agenda y también para permitir la compulsa del expediente hasta el día 12 de marzo.
+
+12
+00:01:43,982 --> 00:01:46,923
+[Sabrina Namer]: Esto entiendo que ya lo conocen, pero quiero dejarlo plasmado en esta oportunidad.
+
+13
+00:01:48,530 --> 00:02:16,652
+[Sabrina Namer]: Por otro lado, en cuanto a las novedades, les informo que con respecto al peritaje de teléfono celular identificado como teléfono 01, se informa nuevamente a las partes que el día 4 de febrero del 2025, a las 8 horas, fue entregado el dispositivo al perito de Gendarmería Nacional Argentina, que el peritaje, cuyo inicio estaba previsto para las 10 de ese día, no se pudo realizar debido a un corte en el suministro eléctrico ocurrido en la zona donde se encuentra la sede de la DATIC.
+
+14
+00:02:17,527 --> 00:02:26,656
+[Sabrina Namer]: Finalmente, en el día de ayer se informó al tribunal que el peritaje se efectuará, se llevará a cabo el día 13 de marzo del 2025 a las 10 horas.
+
+15
+00:02:26,676 --> 00:02:32,722
+[Sabrina Namer]: Esto entiendo que ya había sido informado, pero también lo dejamos plasmado en esta audiencia.
+
+16
+00:02:34,381 --> 00:02:50,078
+[Sabrina Namer]: respecto del peritaje que estaba establecido en el artículo 77 del Código Procesal Penal de la Nación a realizarse sobre la imputada Brenda Uliarte, se informa nuevamente a las partes que se realizará la evaluación de la encausada el día 24 de febrero del 2025 en la sede del Cuerpo Médico Forense.
+
+17
+00:02:50,979 --> 00:02:53,702
+[Sabrina Namer]: Asimismo, se recuerda particularmente a la querella
+
+18
+00:02:54,605 --> 00:03:14,369
+[Sabrina Namer]: que tal como se dispuso el día lunes 10 de febrero del 2025, dado que la evaluación sobre la causada comprender aspectos psiquiátricos y psicológicos, como así también que el Cuerpo Médico Forense ha designado para intervenir a una médica psiquiátrica y a un licenciado en psicología, podrá designar, si así lo desea, un perito de parte respecto a la especialidad que no hubiera todavía propuesto.
+
+19
+00:03:15,109 --> 00:03:21,911
+[Sabrina Namer]: En tal sentido, la Fiscalía y la Defensa de Uliarte nos hicieron saber por escrito esta semana que ya intervendrá un especialista por cada parte.
+
+20
+00:03:23,565 --> 00:03:24,626
+[Sabrina Namer]: un psiquiatra y un psicólogo.
+
+21
+00:03:25,687 --> 00:03:45,762
+[Sabrina Namer]: Bien, continuando con las informaciones y para ordenar lo que sigue, testigos, les hago saber entonces, y esto para que también plasmado, que el día 26 de diciembre de 2024 se tuvieron por desistidos un total de 106 testigos que habían quedado presentes a las resultas del debate.
+
+22
+00:03:46,062 --> 00:03:49,704
+[Sabrina Namer]: Esto entiendo que ya están todos en conocimiento, es algo que ya fue superado.
+
+23
+00:03:50,654 --> 00:04:03,683
+[Sabrina Namer]: Por otro lado, por decreto del 27 de diciembre del 24 se tuvieron por desistidos otro grupo de testigos que en este caso fueron 62 testigos que oportunamente habían sido admitidos para el juicio.
+
+24
+00:04:06,145 --> 00:04:19,595
+[Sabrina Namer]: Ahora, en el decreto del 26 de diciembre se corrió a vista a todas las partes a fin de que se pronunciaran con relación a la incorporación por lectura de las declaraciones brindadas por 28 testigos que fueron solicitados por el Ministerio Público Fiscal.
+
+25
+00:04:20,752 --> 00:04:33,142
+[Sabrina Namer]: En cuanto a este punto, tanto la CRE ya como la defensa de Sabán Montiel ya acercaron su propuesta prestando conformidad, pero aún resta la respuesta del doctor Marano por la defensa de Carrizo y del doctor Chítaro por la defensa de Uliarte.
+
+26
+00:04:34,123 --> 00:04:45,953
+[Sabrina Namer]: En ambos casos necesitamos la respuesta para programar lo que sigue del debate, sobre todo porque estamos entrando a los dos últimos bloques que nos quedarían, o por lo menos los bloques grandes, como está organizado el juicio.
+
+27
+00:04:47,947 --> 00:04:57,155
+[Sabrina Namer]: Bien, por otro lado, lo que nos queda pendiente son las respuestas por estos 28 testigos recién mencionados.
+
+28
+00:04:57,956 --> 00:05:08,445
+[Sabrina Namer]: Por otro lado, se recuerda a las partes que la respuesta a las vistas resulta importante, como dije antes, a efectos de conocer concretamente cuántas testimoniales restan para coordinar el debate y los bloques temáticos que faltan.
+
+29
+00:05:09,517 --> 00:05:36,591
+[Sabrina Namer]: Y que tal como la cuenta que efectuamos, y también para que se ordenen y vean si podemos todavía afinar un poco más este número, nos quedarían un total de 90 testigos de los cuales fueron admitidos para el debate, más allá de los que quedaron a resulta, así que concretamente les interesen con las debidas justificaciones porque ya el tribunal hizo una evaluación de no admisibilidad directa, salvo que haya una instrucción concreta de lo que resulte del debate que motive un cambio de posición.
+
+30
+00:05:37,912 --> 00:05:38,092
+[Sabrina Namer]: Bien.
+
+31
+00:05:40,129 --> 00:06:00,781
+[Sabrina Namer]: Asimismo, por decreto del 10 de febrero de este año, corrimos vista las partes por la incorporación por lectura de las declaraciones brindadas por ocho testigos que fueron solicitados por el Ministerio Público Fiscal y se corrió vista la querella a efectos de conocer si aún mantenía el interés con relación a cuatro testigos, por lo que se requiere también, por favor, que se responda a la brevedad de este punto.
+
+32
+00:06:02,548 --> 00:06:20,904
+[Sabrina Namer]: En cuanto a la oposición general efectuada por el doctor Chítaro respecto a la incorporación por lectura de las ocho testimoniales mencionadas precedentemente, y toda vez que informó que en un futuro podría modificar su opinión, vamos a requerir a esa parte que vuelva a efectuar un análisis y remita una respuesta final en la audiencia del 12 de marzo.
+
+33
+00:06:22,405 --> 00:06:25,047
+[Sabrina Namer]: No, la que sigue, perdón, en el 19.
+
+34
+00:06:25,167 --> 00:06:26,589
+[Sabrina Namer]: ¿12 de marzo?
+
+35
+00:06:27,349 --> 00:06:30,432
+[Sabrina Namer]: Bueno, o sea, bueno, perfecto, 12 de marzo.
+
+36
+00:06:32,133 --> 00:06:47,203
+[Sabrina Namer]: Bueno, bien, continuando con las cuestiones que tengo establecidas por secretaría, también, toda vez que luego de la próxima audiencia, celebrar el 19 de febrero, se reanudarán las audiencias el día miércoles 12 de marzo,
+
+37
+00:06:48,230 --> 00:07:08,155
+[Sabrina Namer]: tal como se informó en el decreto del día 3 de febrero, se requiere a todas las partes que, como ya lo adelanté, que evalúen nuevamente el listado de testigos propuestos por cada una, tanto los admitidos como los que se tuvieron presentes a las resultas del debate, y hagan saber al respecto de aquellos que podrían desistir o solicitar la incorporación por lectura de sus declaraciones testimoniales.
+
+38
+00:07:09,219 --> 00:07:37,872
+[Sabrina Namer]: Por otra parte, se requiere a la defensa de Carrizo que dé cumplimiento a lo resuelto por el tribunal el día 21 de noviembre en los puntos tercero A y tercero B y, consecuentemente, remita a través del sistema de gestión judicial o por los medios que estime convenientes, los datos necesarios para convocar al testigo Alejandra Daya, así como también el informe confeccionado oportunamente por el licenciado de la Mora con relación a la entrevista que éste realizara a su asistido.
+
+39
+00:07:38,905 --> 00:08:02,807
+[Sabrina Namer]: Y finalmente, luego de efectuar una evaluación en el tribunal en pleno de cómo se sigue la próxima audiencia, les hacemos saber que el próximo encuentro, o sea, la próxima audiencia del 19 de febrero, vamos a concluir con el bloque que habíamos iniciado con los testigos Acevedo, Costa Riglos, Volpintesta y los que se reprogramaron de esta audiencia por ausencias o
+
+40
+00:08:04,028 --> 00:08:05,409
+[Sabrina Namer]: inconvenientes para concurrir.
+
+41
+00:08:05,769 --> 00:08:13,693
+[Sabrina Namer]: Esto va a ser la próxima audiencia, con lo cual vamos a terminar el bloque que ya teníamos iniciado antes del receso que tuvimos.
+
+42
+00:08:13,994 --> 00:08:14,574
+[Sabrina Namer]: Doctor Chitaro.
+
+43
+00:08:14,614 --> 00:08:22,638
+[Doctor Chítaro]: Sí, señora Presidenta, gracias.
+
+44
+00:08:22,698 --> 00:08:31,383
+[Doctor Chítaro]: Antes de hacer la manifestación que voy a hacer, necesito hacer una consulta respecto de lo que nos acaba de decir
+
+45
+00:08:33,853 --> 00:08:38,316
+[Doctor Chítaro]: Si entendí bien, yo en la audiencia del 12 de marzo tengo que responder con relación a estos ocho testigos.
+
+46
+00:08:38,336 --> 00:08:39,637
+[Doctor Chítaro]: Sí, sí.
+
+47
+00:08:39,997 --> 00:08:43,980
+[Doctor Chítaro]: Y los nombres de los testigos de la próxima audiencia, señora Presidenta.
+
+48
+00:08:44,080 --> 00:08:46,421
+[Doctor Chítaro]: Todo está vinculado con la manifestación que voy a hacer, ¿no?
+
+49
+00:08:47,082 --> 00:08:47,422
+[Sabrina Namer]: Muy bien.
+
+50
+00:08:50,204 --> 00:08:50,644
+[Doctor Chítaro]: Sí, sí.
+
+51
+00:08:51,024 --> 00:08:55,207
+[Doctor Chítaro]: Me los puedo repetir más pausadamente porque son nombres que a mí no están incluidos.
+
+52
+00:08:55,968 --> 00:08:56,568
+[Sabrina Namer]: Acevedo.
+
+53
+00:08:56,788 --> 00:08:57,068
+[Doctor Chítaro]: Sí.
+
+54
+00:08:57,429 --> 00:08:58,189
+[Sabrina Namer]: Castro Riglos.
+
+55
+00:08:58,209 --> 00:08:59,890
+[SPEAKER_05]: Sí.
+
+56
+00:09:00,170 --> 00:09:00,891
+[Sabrina Namer]: Volpintesta.
+
+57
+00:09:00,931 --> 00:09:01,051
+[Sabrina Namer]: Sí.
+
+58
+00:09:02,673 --> 00:09:12,736
+[Sabrina Namer]: Y los reprogramados que no tengo en este momento el nombre, pero por secretaría se los acercamos inmediatamente, los tenemos disponibles.
+
+59
+00:09:13,016 --> 00:09:19,659
+[Sabrina Namer]: Ah, bueno, los que estaban para hoy, así que con esos no habría ningún... ¿Cuál?
+
+60
+00:09:19,679 --> 00:09:21,279
+[Sabrina Namer]: Perdón.
+
+61
+00:09:21,319 --> 00:09:23,340
+[Sabrina Namer]: Sí, así doctor, ya tiene la lista...
+
+62
+00:09:24,567 --> 00:09:30,072
+[SPEAKER_13]: que leí que está de licencia, que trabaja en un juzgado y va a ser reprogramado para el diecinueve de febrero.
+
+63
+00:09:30,272 --> 00:09:38,538
+[SPEAKER_13]: Y después hay una testigo que es la señora Sol Valentina Ocar, que es la que referí, que es la que ella eh desiste.
+
+64
+00:09:42,201 --> 00:09:44,063
+[SPEAKER_13]: Ya que ese hay que ver qué qué se define.
+
+65
+00:09:44,083 --> 00:09:50,688
+[Doctor Chítaro]: Bien, gracias señora presidenta.
+
+66
+00:09:51,409 --> 00:09:51,609
+[Doctor Chítaro]: Eh
+
+67
+00:09:53,118 --> 00:09:55,020
+[Doctor Chítaro]: Yo simplemente quiero decir lo siguiente.
+
+68
+00:09:58,782 --> 00:10:01,905
+[Doctor Chítaro]: Vuestras excelencias saben de mi presentación del día 3 de febrero.
+
+69
+00:10:01,925 --> 00:10:05,668
+[Doctor Chítaro]: Este señor presidente acaba de hacer referencia a eso.
+
+70
+00:10:05,728 --> 00:10:16,056
+[Doctor Chítaro]: Donde yo pedí, bueno, una prórroga, una suspensión del debate de 40 días hábiles judiciales para poder afrontar la tarea que se me encomendó.
+
+71
+00:10:16,076 --> 00:10:18,698
+[Doctor Chítaro]: Y en esta presentación, ¿sí?,
+
+72
+00:10:19,971 --> 00:10:25,973
+[Doctor Chítaro]: explico, aclaro en qué circunstancias yo debo hacerme cargo de la defensa de la señorita Gugliardi.
+
+73
+00:10:27,734 --> 00:10:42,399
+[Doctor Chítaro]: También es cierto que hice un planteo subsidiario, esta cuestión de que se convoque a testigos en futuras audiencias que no tuvieran nada que ver directa ni indirectamente con la situación de mi defendida.
+
+74
+00:10:44,081 --> 00:11:06,061
+[Doctor Chítaro]: Claro, en ese punto se dictó una providencia que yo, bueno, evidentemente consentí, que no repuse, donde no se hizo lugar a mi pedido de prórroga y sí se dijo que en las próximas audiencias, bueno, se convocarían los testigos de los que usted, señora presidenta, estuvo hablando recién y a los que van a ser convocados hoy.
+
+75
+00:11:07,173 --> 00:11:10,374
+[Doctor Chítaro]: Pero yo la primera aclaración que tengo que hacer es la siguiente.
+
+76
+00:11:10,394 --> 00:11:33,061
+[Doctor Chítaro]: Yo quiero decir que mi presencia hoy en esta sala no significa convalidar nada de lo que haya ocurrido durante la etapa instructoria y durante la etapa de juicio y que por supuesto una vez que transcurra el término que me da el tribunal un plazo que bueno yo considero exiguo pero por ahí vuestras excelencias consideran que es un plazo prudencial yo
+
+77
+00:11:36,070 --> 00:11:48,495
+[Doctor Chítaro]: con conocimiento de lo que pasó en este debate y de algunas cuestiones de la instrucción, poder efectuar en definitiva los planteos que considere necesarios en pos del derecho de defensa de la señorita Uliarte.
+
+78
+00:11:49,395 --> 00:12:00,840
+[Doctor Chítaro]: Y en función de esos planteos poder hacer además, si lo considero pertinente, si lo considero que corresponde, la o las recusaciones que se deriven de mi planteo.
+
+79
+00:12:01,300 --> 00:12:05,522
+[Doctor Chítaro]: Y esto tiene que ver, señora Presidenta, esta cuestión de los planteos que pueda yo formular
+
+80
+00:12:06,876 --> 00:12:22,248
+[Doctor Chítaro]: Bueno, con esto que usted me acaba de informar, 106 testigos desistidos el día 26 de diciembre del 2024.
+
+81
+00:12:22,608 --> 00:12:34,037
+[Doctor Chítaro]: Sí, yo entiendo que esto ya está resuelto, probablemente esté definitivamente resuelto, pero yo tengo que hacer un análisis de esta cuestión de estos desistimientos y cómo se llega a estos desistimientos.
+
+82
+00:12:35,281 --> 00:12:41,086
+[Doctor Chítaro]: ¿Y qué intervención o no tuvo la defensa de mi actual defendida en esta cuestión de estos desistimientos?
+
+83
+00:12:45,910 --> 00:12:48,672
+[Doctor Chítaro]: Otro paquete de 62 testigos también desistidos.
+
+84
+00:12:49,793 --> 00:12:52,996
+[Doctor Chítaro]: Usted comprenderá, señora Presidenta, que son todos análisis que tengo que hacer.
+
+85
+00:12:53,316 --> 00:12:59,601
+[Doctor Chítaro]: Son análisis muy complejos porque yo, para arribar a conclusiones en este sentido, tengo que analizar la totalidad de la prueba.
+
+86
+00:13:00,842 --> 00:13:02,504
+[Doctor Chítaro]: Por eso hago la reserva que hago.
+
+87
+00:13:03,702 --> 00:13:05,223
+[Doctor Chítaro]: Esa es la manifestación que quería hacer.
+
+88
+00:13:06,683 --> 00:13:07,643
+[Doctor Chítaro]: Y hay una cuestión más.
+
+89
+00:13:08,524 --> 00:13:27,310
+[Doctor Chítaro]: Entiendo de la providencia firmada por uno de los vocales, y así yo lo pedí en mi presentación del 3 de febrero, que no se convoque a ningún testigo, ni que directa ni indirectamente tenga que ver con la situación de mi defendida.
+
+90
+00:13:27,390 --> 00:13:31,652
+[Doctor Chítaro]: Entonces espero lo mismo para la audiencia el próximo miércoles, señora Presidenta.
+
+91
+00:13:32,969 --> 00:13:41,518
+[Doctor Chítaro]: estas personas Acevedo, estas personas Volpintesta, yo no sé si están estrictamente en esta situación.
+
+92
+00:13:44,621 --> 00:13:56,512
+[Doctor Chítaro]: Con lo cual, si en la próxima audiencia se verifica esto de que alguno de los testigos se ha interrogado o diga algo o tenga alguna vinculación, por más mínima que sea,
+
+93
+00:13:57,398 --> 00:14:08,107
+[Doctor Chítaro]: con mi defendida, yo voy a tener que solicitar que se deje sin efecto la testimonial, que ese testigo no declare, y que, bueno, sea reprogramada su audiencia para el futuro, con posterioridad al 13 de marzo.
+
+94
+00:14:08,147 --> 00:14:14,272
+[Doctor Chítaro]: Eso es lo que yo quiero que quede claro, señor presidente, yo acá, hoy acá, no estoy convalidando todo lo que pasa.
+
+95
+00:14:14,852 --> 00:14:15,833
+[Doctor Chítaro]: Nada más.
+
+96
+00:14:15,853 --> 00:14:26,642
+[Sabrina Namer]: Muy bien, doctor, tenemos presentes sus manifestaciones, sin perjuicio de lo cual, le aclaro que este juicio ha sido desarrollado de manera regular, con asistencia de todas las defensas, de todas las partes, del Ministerio Público Fiscal,
+
+97
+00:14:27,230 --> 00:14:41,982
+[Sabrina Namer]: Y las decisiones que ha tomado el tribunal en pleno de asistimiento de testigos fueron en base a los planteos que hicieron también las partes de manera regular y eventualmente convalidó la defensa que asistía a la señora Brenda Uliarte.
+
+98
+00:14:42,542 --> 00:14:55,052
+[Sabrina Namer]: Sin perjuicio de esto, doctor, eventualmente, llegado el caso en que usted tenga que hacer algún planteo específico o alguna cuestión que sea atendible, el tribunal sabe que tiene una posición amplia con respecto al ejercicio regular de
+
+99
+00:14:55,738 --> 00:15:00,700
+[Sabrina Namer]: tanto del derecho de las defensas como de la acusación, así que obviamente serán escuchados.
+
+100
+00:15:00,760 --> 00:15:11,205
+[Sabrina Namer]: No puedo más en esta oportunidad que decirle que tengo presente como mera manifestación lo que acaba de decirnos y que eventualmente en un caso concreto el tribunal resolverá justamente el caso concreto.
+
+101
+00:15:11,884 --> 00:15:35,837
+[Sabrina Namer]: Y con respecto a lo que aclaró de los testigos que están convocados para la próxima audiencia, tal como lo manifesté o lo adelanté previamente, el tribunal también ha tenido en cuenta, obviamente lo resuelto por el colega Fornari en la providencia oportunamente dictada, y también la evolución de juicio, la altura de juicio y las particularidades de los testigos, sobre todo que corresponden a un bloque que ya venía
+
+102
+00:15:36,337 --> 00:16:01,588
+[Sabrina Namer]: muy avanzado en su desarrollo, que puede ser previsible en términos de las preguntas o las problemáticas abordadas, y entendemos que no genera o no está contemplado, más allá de que obviamente todos los testigos pueden tener alguna cuestión vinculada o la defensa puede plantear alguna vinculación con esto, pero el tribunal ya ha efectuado esa evaluación a la luz del planteo oportunamente efectuado por usted, doctor, y resuelto
+
+103
+00:16:02,988 --> 00:16:05,009
+[Sabrina Namer]: oportunamente también por el colega Fornari.
+
+104
+00:16:05,509 --> 00:16:13,871
+[Sabrina Namer]: Esto ha sido ya abordado, evaluado, y por eso también se decidió que la próxima audiencia se va a concluir con este bloque.
+
+105
+00:16:13,891 --> 00:16:22,133
+[Sabrina Namer]: Eventualmente, doctor, si va a ser algún planteo o algo, obviamente lo escucharemos y se resolverá, pero entiendo que es una decisión de pleno ya adoptada.
+
+106
+00:16:24,273 --> 00:16:30,095
+[Sabrina Namer]: Bien, vamos a avanzar con las testimoniales para el día de hoy.
+
+107
+00:16:30,555 --> 00:16:31,515
+[Sabrina Namer]: Doctora, perdón, ¿verdad?
+
+108
+00:16:34,579 --> 00:16:52,976
+[Doctor Chítaro]: Perdón, señora Presidenta, no quiero interrumpirla, pero yo que estoy viendo y escuchando todas las grabaciones de este juicio me encuentro con ese inconveniente, que a veces no se escucha alguna de las partes.
+
+109
+00:16:52,996 --> 00:16:57,760
+[Doctor Chítaro]: Es un problema serio ese, porque no hablan al micrófono, me comprende.
+
+110
+00:17:01,000 --> 00:17:04,041
+[Sabrina Namer]: No es un problema de vista a las partes, sino un problema de micrófono.
+
+111
+00:17:04,081 --> 00:17:08,622
+[Doctor Chítaro]: Claro, ahora sí, porque si no lo que dice la señora fiscal no queda grabado y es fundamental.
+
+112
+00:17:08,842 --> 00:17:10,562
+[Doctor Chítaro]: Descubrí que eso es importantísimo.
+
+113
+00:17:10,642 --> 00:17:10,922
+[Doctor Chítaro]: Gracias.
+
+114
+00:17:10,982 --> 00:17:11,542
+[SPEAKER_11]: Gracias, doctor.
+
+115
+00:17:14,823 --> 00:17:26,225
+[SPEAKER_11]: Bueno, la ley del Ministerio Público me manda a actuar con un criterio objetivo y por dicha razón debo señalar a vuestras excelencias que
+
+116
+00:17:27,822 --> 00:17:50,879
+[SPEAKER_11]: sin perjuicio de que ustedes hayan resuelto los tres por unanimidad, los testigos que están programados por ustedes para el miércoles que viene, inciden, no sé si de forma directa o no, respecto de la imputada Brenda Uriarte.
+
+117
+00:17:53,421 --> 00:17:56,844
+[SPEAKER_11]: No hace falta recordar
+
+118
+00:17:57,492 --> 00:18:05,294
+[SPEAKER_11]: Quienes son, son los copitos y seguramente vayan a hacerse varias preguntas respecto de Brenda Uriarte.
+
+119
+00:18:05,894 --> 00:18:26,319
+[SPEAKER_11]: Por lo tanto, respetuosamente me permito sugerir para que no exista una demora innecesaria que se cambien los testigos del miércoles que viene porque van a ser todos testigos
+
+120
+00:18:28,674 --> 00:18:51,892
+[SPEAKER_11]: tildados de relacionados con Brenda Uriarte por el doctor Chítaro entonces existen otros testigos que no lo son y con los cuales yo sugiero que se comience el miércoles que viene para no agraviar a la defensa del doctor Chítaro porque se va a ver agraviado necesariamente
+
+121
+00:18:53,574 --> 00:18:55,875
+[Sabrina Namer]: Bueno, doctora, el tribunal efectuó otra consideración.
+
+122
+00:18:56,096 --> 00:19:11,565
+[Sabrina Namer]: Ahora, si la Fiscalía está haciendo más allá de lo que interpretó el tribunal y hay conformidad en esto en cuanto al avance del desarrollo del debate y entiende que podría haberse afectado el derecho de defensa, no vamos a ir obviamente más allá.
+
+123
+00:19:11,585 --> 00:19:15,888
+[Sabrina Namer]: Entiendo que ninguno de mis colegas pretende ir más allá del planteo de la Fiscalía.
+
+124
+00:19:15,928 --> 00:19:17,849
+[Sabrina Namer]: No tenemos un interés más que en el avance del
+
+125
+00:19:19,324 --> 00:19:34,874
+[Sabrina Namer]: Y hemos efectuado un análisis, no es que tomamos una decisión sin considerar, muy por el contrario, pero bueno, si la Fiscalía plantea esto, entiendo que ya podrá programar o proponer los testigos para la próxima audiencia, de modo tal que podamos programarla.
+
+126
+00:19:35,522 --> 00:19:37,283
+[Sabrina Namer]: y tener una audiencia efectiva.
+
+127
+00:19:37,403 --> 00:20:03,295
+[Sabrina Namer]: Hoy teníamos cuatro o cinco testigos que, en principio, no parecen muy sustanciales para el desarrollo del debate, pero si esta es la postura de la Fiscalía y entiende que se afecta, no vamos a ir, por supuesto, más allá de lo que está planteando el doctor Chitori, mucho menos del Ministerio Público Fiscal, que es el que tiene el interés en el avance del debate, más allá de que el control de legalidad y de respeto a las garantías, al interés de las partes, ya lo ha efectuado el tribunal cuando tomó la decisión.
+
+128
+00:20:03,788 --> 00:20:09,710
+[Sabrina Namer]: Pero ante estas manifestaciones, la verdad, bueno, no tenemos problema en reprogramarlo y vamos a dejar sin efecto.
+
+129
+00:20:10,170 --> 00:20:23,995
+[SPEAKER_11]: Yo había sugerido en su momento, a través del secretario de Vanessa, no me acuerdo, de varios testigos propuestos por la querella y ratificados por esta parte, cuya...
+
+130
+00:20:27,562 --> 00:20:30,183
+[SPEAKER_11]: citación aún no fuera proveída.
+
+131
+00:20:30,403 --> 00:20:35,045
+[Sabrina Namer]: No, pero doctora, la idea del tribunal es avanzar con los testigos que están programados y que están admitidos.
+
+132
+00:20:35,485 --> 00:20:50,910
+[Sabrina Namer]: Entonces, si la oportunidad se utiliza para convocar a testigos que están a las resultas sin que se haya modificado nada, sin que haya una fundamentación de por qué esos testigos deben ser admitidos, la decisión del tribunal hasta ahora con esos testigos es que no están admitidos a la explicación y quedan a resultas del debate.
+
+133
+00:20:50,990 --> 00:20:51,370
+[Sabrina Namer]: Entonces,
+
+134
+00:20:52,070 --> 00:21:06,440
+[Sabrina Namer]: Creo que fuimos claros en que estas audiencias, y por eso se convocó a los testigos que sí estaban admitidos, no van a ser utilizadas para testigos que están eventualmente a las resultas del debate sin que haya una argumentación concreta.
+
+135
+00:21:07,060 --> 00:21:16,667
+[Sabrina Namer]: Lo que estamos tratando de hacer es avanzar de una manera equilibrada y protegiendo los intereses también del derecho a defensa y los intereses del avance del juicio.
+
+136
+00:21:17,728 --> 00:21:18,088
+[Sabrina Namer]: Pero bueno...
+
+137
+00:21:19,685 --> 00:21:22,226
+[SPEAKER_11]: Y el tribunal no considera que es conveniente.
+
+138
+00:21:22,246 --> 00:21:33,171
+[SPEAKER_11]: Yo simplemente para evitar un dispendio jurisdiccional, la convocatoria de todo el tribunal y los eventuales planteos del doctor Chítaro.
+
+139
+00:21:33,751 --> 00:21:37,713
+[SPEAKER_11]: Pero si no podemos empezar con los peritos psiquiátricos,
+
+140
+00:21:38,316 --> 00:21:39,997
+[Sabrina Namer]: No, no, doctora.
+
+141
+00:21:40,578 --> 00:21:45,341
+[Sabrina Namer]: El bloque de salud mental está programado porque es un bloque muy importante para este debate.
+
+142
+00:21:45,941 --> 00:21:48,803
+[Sabrina Namer]: Tenemos pendiente un peritaje que se va a llevar adelante el día 24 y más allá de que
+
+143
+00:21:50,708 --> 00:21:57,873
+[Sabrina Namer]: y tenga alguna incidencia o no sobre uno u otro imputado, es un bloque general muy amplio para este debate.
+
+144
+00:22:00,235 --> 00:22:13,544
+[Sabrina Namer]: Doctora, el tribunal ya ha tomado una decisión, usted manifestó en ejercicio de control de legalidad, no vamos a ir más allá de la postura de las partes en este debate,
+
+145
+00:22:13,944 --> 00:22:18,068
+[Sabrina Namer]: No sé, salvo la querella, si tiene alguna posición o algo que agregar.
+
+146
+00:22:18,228 --> 00:22:18,508
+[Sabrina Namer]: Nada.
+
+147
+00:22:20,030 --> 00:22:23,392
+[Sabrina Namer]: Vamos a modificar el cronograma porque usted ya adelantó su posición y.
+
+148
+00:22:24,532 --> 00:22:31,099
+[Sabrina Namer]: Entiendo que todas las partes tienen derecho a cuestionar lo que sea eventualmente a la hora de llegar adelante los interrogatorios.
+
+149
+00:22:32,120 --> 00:22:34,983
+[Sabrina Namer]: Pero bueno, esperamos el cronograma.
+
+150
+00:22:35,964 --> 00:22:43,051
+[Sabrina Namer]: Doctora, el dispendio es algo que eventualmente el tribunal tuvo en cuenta y resolverá al momento de ocurrir.
+
+151
+00:22:43,071 --> 00:22:44,593
+[Sabrina Namer]: ¿Ya planteó usted su postura?
+
+152
+00:22:45,613 --> 00:23:01,360
+[Sabrina Namer]: ya fue muy clara con su postura en contra de lo que valoró el tribunal por eso le pido en todo caso que nos haga llegar los testigos que quiere escuchar la próxima audiencia los testigos admitidos y que puedan ser escuchados de acuerdo al cronograma del debate vamos a pasar a escuchar al próximo doctor Chitaro
+
+153
+00:23:03,815 --> 00:23:09,957
+[Doctor Chítaro]: Sí, señora Presidenta, una cuestión más en atención a lo que dijo la colega de la Fiscalía.
+
+154
+00:23:09,977 --> 00:23:25,102
+[Doctor Chítaro]: Yo voy a solicitar que en cuanto se decidan quiénes van a ser estos testigos, se me notifique para tomar conocimiento de quiénes son, porque considero que a partir de eso, los términos de la providencia del 3 de febrero del 2025 son otros, o sea, el tribunal...
+
+155
+00:23:28,653 --> 00:23:46,940
+[Doctor Chítaro]: si no hace lugar al pedido de la Fiscalía, e insisto con la convocatoria de estas personas Acevedo, Olpintesta y demás, y bueno, está modificando su providencia del 3 de febrero del 2005, entonces a partir de que me confirmen quiénes son los testigos que van a convocar para la próxima audiencia,
+
+156
+00:23:48,540 --> 00:23:58,765
+[Doctor Chítaro]: yo sabré de la existencia de esa nueva providencia y en su caso, si me agravia, por supuesto, tendré que interponer los recursos que me concede el Código Procesal Penal.
+
+157
+00:23:58,785 --> 00:24:00,326
+[Sabrina Namer]: Muy bien, doctor, lo tenemos presente.
+
+158
+00:24:00,846 --> 00:24:17,033
+[Sabrina Namer]: Eventualmente, no solamente por su interés y planteado, sino también por interés del debate y conocer con anterioridad, tal como lo vimos pidiendo a la Fiscalía de las Partes, los testigos para poder organizar las audiencias con el debido tiempo para que cada parte pueda llevar adelante su función.
+
+159
+00:24:18,396 --> 00:24:33,084
+[Sabrina Namer]: Bien, entonces esperamos a la Fiscalía que nos propongan o la querella o eventualmente las defensas que se pongan de acuerdo en qué testigos se pueden escuchar para no perder una audiencia antes del proceso que vamos a tener.
+
+160
+00:24:34,425 --> 00:24:38,527
+[Sabrina Namer]: Bien, ¿qué testigo tenemos para hacer pasar ahora?
+
+161
+00:24:44,070 --> 00:24:46,051
+[SPEAKER_13]: Sí, Francisco Manuel Fernández Sosa.
+
+162
+00:25:07,075 --> 00:25:21,999
+[Sabrina Namer]: Sí, igualmente acá me aclaran por secretaría, doctor Chitaro, no recuerdo los términos textuales de la providencia, pero lo que me aclaran es que se reprogramó concretamente y el compromiso fue asumido para reprogramar los testigos de esta audiencia, no del 19 también.
+
+163
+00:25:22,779 --> 00:25:32,502
+[Sabrina Namer]: Pero bueno, esto es una aclaración que me hacen por secretaría, lo vamos a evaluar, pero más allá de esto tomo en cuenta lo manifestado por la señora Fiscal.
+
+164
+00:25:57,357 --> 00:25:57,537
+[SPEAKER_05]: Habló.
+
+165
+00:26:26,944 --> 00:26:29,906
+[Sabrina Namer]: Bueno, buenos días, señor Sosa.
+
+166
+00:26:29,926 --> 00:26:41,073
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal Número 6, que está llevando adelante este juicio al público al que usted ha sido convocado en calidad de testigo.
+
+167
+00:26:41,873 --> 00:26:48,878
+[Sabrina Namer]: Le hago saber, antes de comenzar con su declaración, que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio,
+
+168
+00:26:49,658 --> 00:26:56,962
+[Sabrina Namer]: que es un delito que se comete cuando un testigo miente o es reticente, no dice todo lo que conoce sobre el hecho por el cual es interrogado.
+
+169
+00:26:58,262 --> 00:27:01,944
+[Sabrina Namer]: Asimismo, la ley establece que le tomemos juramento, decir verdad.
+
+170
+00:27:02,504 --> 00:27:08,087
+[Sabrina Namer]: Le pregunto entonces si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+171
+00:27:08,727 --> 00:27:09,227
+[Francisco Manuel Fernández Sosa]: Sí, lo juro.
+
+172
+00:27:09,647 --> 00:27:09,808
+[Sabrina Namer]: Bien.
+
+173
+00:27:10,368 --> 00:27:12,329
+[Sabrina Namer]: Dígame, por favor, su nombre y apellido completos.
+
+174
+00:27:12,729 --> 00:27:14,690
+[Francisco Manuel Fernández Sosa]: Francisco Manuel Fernández Sosa.
+
+175
+00:27:15,890 --> 00:27:16,071
+[Sabrina Namer]: Bien.
+
+176
+00:27:17,571 --> 00:27:18,212
+[Sabrina Namer]: ¿Qué edad tiene?
+
+177
+00:27:18,692 --> 00:27:19,092
+[Francisco Manuel Fernández Sosa]: Veintitrés.
+
+178
+00:27:19,933 --> 00:27:20,734
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+179
+00:27:23,256 --> 00:27:25,357
+[Francisco Manuel Fernández Sosa]: Universitario incompleto, en curso.
+
+180
+00:27:28,059 --> 00:27:28,800
+[Sabrina Namer]: ¿Universitario completo?
+
+181
+00:27:29,240 --> 00:27:29,961
+[Francisco Manuel Fernández Sosa]: Incompleto, en curso.
+
+182
+00:27:30,001 --> 00:27:30,721
+[Sabrina Namer]: Incompleto, bien.
+
+183
+00:27:34,164 --> 00:27:39,288
+[Sabrina Namer]: Señor Sosa, cuando usted llegó al tribunal, el personal le informó quiénes son las partes en este debate.
+
+184
+00:27:39,848 --> 00:27:48,494
+[Sabrina Namer]: Le pregunto si conoce a alguna de ellas, tiene alguna relación de amistad, enemistad, o alguna situación que comprometa esta obligación que yo le referí de decir la verdad.
+
+185
+00:27:48,514 --> 00:27:49,115
+[Francisco Manuel Fernández Sosa]: No, no, no.
+
+186
+00:27:49,905 --> 00:27:54,168
+[Sabrina Namer]: Bueno, su testimonio ha sido requerido por la señora fiscal.
+
+187
+00:27:54,769 --> 00:27:56,810
+[Sabrina Namer]: Le va a hacer ella las preguntas de manera directa.
+
+188
+00:27:56,850 --> 00:27:59,972
+[Sabrina Namer]: Usted contesta y si es necesaria una intervención mía, se hará.
+
+189
+00:28:00,192 --> 00:28:00,853
+[Sabrina Namer]: Adelante, doctora.
+
+190
+00:28:01,954 --> 00:28:02,994
+[SPEAKER_11]: Yo.
+
+191
+00:28:03,014 --> 00:28:04,015
+[SPEAKER_11]: ¿Qué tal, Francisco?
+
+192
+00:28:04,335 --> 00:28:04,715
+[SPEAKER_11]: Buen día.
+
+193
+00:28:04,755 --> 00:28:05,596
+[SPEAKER_11]: ¿Estás nervioso?
+
+194
+00:28:05,836 --> 00:28:06,557
+[SPEAKER_11]: No, no.
+
+195
+00:28:06,597 --> 00:28:07,117
+[SPEAKER_11]: ¿Para nada?
+
+196
+00:28:08,138 --> 00:28:13,081
+[SPEAKER_11]: Bueno, ¿podés decirle al tribunal, por favor, en qué juzgado y cuándo te designaron?
+
+197
+00:28:17,753 --> 00:28:20,874
+[SPEAKER_11]: Habrás empezado como pinche, como auxiliar, supongo.
+
+198
+00:28:21,494 --> 00:28:21,714
+[SPEAKER_11]: Bueno.
+
+199
+00:28:22,474 --> 00:28:25,615
+[Francisco Manuel Fernández Sosa]: Sí, trabajo en el Juzgado Criminal y Correccional Federal 11.
+
+200
+00:28:25,655 --> 00:28:28,095
+[Francisco Manuel Fernández Sosa]: Me designaron el 15 de noviembre del 2021.
+
+201
+00:28:30,736 --> 00:28:31,596
+[SPEAKER_11]: 15 de noviembre del 2021.
+
+202
+00:28:31,936 --> 00:28:32,957
+[SPEAKER_11]: Exactamente.
+
+203
+00:28:34,417 --> 00:28:38,718
+[SPEAKER_11]: Bueno, las tareas que realizaste.
+
+204
+00:28:39,898 --> 00:28:47,400
+[Francisco Manuel Fernández Sosa]: Realizo tareas administrativas de mesa de entradas y así como también proyectar en expedientes y llevar causas adelante, sí.
+
+205
+00:28:48,722 --> 00:28:50,423
+[Francisco Manuel Fernández Sosa]: me reparto el día en esas dos cosas generalmente.
+
+206
+00:28:52,364 --> 00:28:54,305
+[SPEAKER_11]: ¿Vos sabés por qué fuiste convocado acá?
+
+207
+00:28:55,105 --> 00:29:02,988
+[Francisco Manuel Fernández Sosa]: Sí, entiendo que es para testificar sobre lo que ocurrió en primera instancia, que fue cuando me citaron como testigo.
+
+208
+00:29:03,949 --> 00:29:16,334
+[SPEAKER_11]: Bueno, antes de preguntarte sobre eso, quiero saber si en ese momento que te convocaron para que actúes como testigo, vos trabajabas en las causas o tenías un conocimiento...
+
+209
+00:29:17,872 --> 00:29:22,075
+[SPEAKER_11]: Llevabas causas, ya tomabas... Sí, era mi primer año.
+
+210
+00:29:22,135 --> 00:29:24,577
+[Francisco Manuel Fernández Sosa]: No había cumplido un año todavía de estar trabajando.
+
+211
+00:29:24,617 --> 00:29:26,238
+[Francisco Manuel Fernández Sosa]: Sí, ya llevaba algunas causas menores.
+
+212
+00:29:28,239 --> 00:29:28,760
+[SPEAKER_11]: Perfecto.
+
+213
+00:29:32,822 --> 00:29:37,005
+[SPEAKER_11]: ¿Quién te pidió que fueras testigo?
+
+214
+00:29:37,025 --> 00:29:39,927
+[SPEAKER_11]: Decinos la forma, quién, qué persona.
+
+215
+00:29:42,209 --> 00:29:44,510
+[Francisco Manuel Fernández Sosa]: Bueno, de ese día eran más o menos dos y media de la tarde...
+
+216
+00:29:47,015 --> 00:29:53,239
+[Francisco Manuel Fernández Sosa]: Nos toca la puerta dos personas del Juzgado Federal 5, no recuerdo los nombres.
+
+217
+00:29:54,560 --> 00:29:57,001
+[Francisco Manuel Fernández Sosa]: Una chica, bueno, y un chico también.
+
+218
+00:29:58,962 --> 00:30:03,365
+[Francisco Manuel Fernández Sosa]: Bueno, y nos comunican que iba a ocurrir esto y nos... ¿Qué iba a ocurrir?
+
+219
+00:30:03,465 --> 00:30:04,506
+[SPEAKER_11]: ¿Qué decirle al tribunal?
+
+220
+00:30:04,566 --> 00:30:09,789
+[SPEAKER_11]: Porque el tribunal no vio ninguna de las piezas escritas que existen en el expediente.
+
+221
+00:30:10,129 --> 00:30:10,509
+[Francisco Manuel Fernández Sosa]: Correcto.
+
+222
+00:30:10,549 --> 00:30:14,151
+[Francisco Manuel Fernández Sosa]: Nos dijeron que iba a haber una entrega voluntaria de un teléfono...
+
+223
+00:30:16,867 --> 00:30:29,381
+[Francisco Manuel Fernández Sosa]: No nos habían mencionado mucho la causa, nosotros nos imaginamos por todo el ruido mediático de la causa, nos imaginamos que era por ese tema, después nos profundizaron, nos explicaron mejor.
+
+224
+00:30:32,084 --> 00:30:33,285
+[Francisco Manuel Fernández Sosa]: Bueno, accedimos en el momento, sí.
+
+225
+00:30:33,705 --> 00:30:37,790
+[SPEAKER_11]: ¿A qué causa te referís con esto del ruido mediático para esa época?
+
+226
+00:30:38,392 --> 00:30:47,634
+[Francisco Manuel Fernández Sosa]: Bueno, la causa en la que se había intentado asesinar a la ex vicepresidente Cristina Fernández Kirchner.
+
+227
+00:30:48,394 --> 00:30:48,654
+[SPEAKER_11]: Bueno.
+
+228
+00:30:52,335 --> 00:30:57,096
+[SPEAKER_11]: ¿Aceptaste ir en calidad de testigo?
+
+229
+00:30:57,556 --> 00:30:57,736
+[Francisco Manuel Fernández Sosa]: Sí.
+
+230
+00:30:58,436 --> 00:30:59,176
+[SPEAKER_11]: ¿Fuiste solo?
+
+231
+00:30:59,737 --> 00:31:02,937
+[Francisco Manuel Fernández Sosa]: Fui con un compañero del juzgado que hoy no está.
+
+232
+00:31:04,137 --> 00:31:05,198
+[Francisco Manuel Fernández Sosa]: Sí, Mateo Maduri se llamó.
+
+233
+00:31:06,058 --> 00:31:06,478
+[SPEAKER_11]: Perfecto.
+
+234
+00:31:07,917 --> 00:31:09,538
+[SPEAKER_11]: ¿A dónde fuiste concretamente?
+
+235
+00:31:11,299 --> 00:31:13,179
+[SPEAKER_11]: ¿Fuiste al juzgado o a la fiscalía?
+
+236
+00:31:13,199 --> 00:31:14,260
+[Francisco Manuel Fernández Sosa]: A la sede del juzgado, sí.
+
+237
+00:31:14,280 --> 00:31:19,582
+[Francisco Manuel Fernández Sosa]: Está en el tercer piso, bueno, acá en el edificio Comodropi 2002, del lado de Retiro.
+
+238
+00:31:21,383 --> 00:31:24,944
+[SPEAKER_11]: Y contame, ¿fuiste a algún lugar expreso, determinado?
+
+239
+00:31:25,944 --> 00:31:35,148
+[Francisco Manuel Fernández Sosa]: Sí, bueno, primero ingresamos por la puerta del juzgado más cercana a Retiro.
+
+240
+00:31:36,640 --> 00:31:47,826
+[Francisco Manuel Fernández Sosa]: Aguardamos unos instantes ahí en el primer salón y después, en cuanto llegaron las partes, entramos a un salón que estaba más próximo a Comodoro Pi.
+
+241
+00:31:48,947 --> 00:31:50,467
+[Francisco Manuel Fernández Sosa]: A metros, dos metros, tres metros.
+
+242
+00:31:51,128 --> 00:31:55,790
+[SPEAKER_11]: Cuando hablas de salón, hablas de despacho, de lo que conocemos normalmente como despacho.
+
+243
+00:31:56,110 --> 00:31:56,871
+[SPEAKER_11]: Exactamente, sí.
+
+244
+00:31:57,271 --> 00:32:00,352
+[SPEAKER_11]: Y cuando te referís a las partes, ¿a quién te referís?
+
+245
+00:32:00,993 --> 00:32:04,655
+[Francisco Manuel Fernández Sosa]: En ese momento estaba personal de juzgado,
+
+246
+00:32:06,142 --> 00:32:18,787
+[Francisco Manuel Fernández Sosa]: Estaba el doctor Rívolo, otro empleado de la fiscalía del doctor Rívolo, el defensor oficial, entiendo que era Armida en ese momento.
+
+247
+00:32:22,528 --> 00:32:24,449
+[Francisco Manuel Fernández Sosa]: Creo que nadie más.
+
+248
+00:32:25,289 --> 00:32:30,251
+[SPEAKER_11]: ¿Recordás las características o el nombre de la persona
+
+249
+00:32:31,171 --> 00:32:32,812
+[SPEAKER_11]: ¿Qué era lo que ibas a...?
+
+250
+00:32:33,332 --> 00:32:36,614
+[SPEAKER_11]: Ya dijiste que era una entrega voluntaria de celular.
+
+251
+00:32:37,034 --> 00:32:37,274
+[Francisco Manuel Fernández Sosa]: Sí.
+
+252
+00:32:38,595 --> 00:32:43,317
+[SPEAKER_11]: ¿Pero recordás el nombre de la persona que iba a entregarlo?
+
+253
+00:32:43,337 --> 00:32:43,377
+[SPEAKER_11]: Sí.
+
+254
+00:32:43,397 --> 00:32:46,198
+[SPEAKER_11]: O sus características personales.
+
+255
+00:32:46,579 --> 00:32:48,439
+[Francisco Manuel Fernández Sosa]: Sí, la persona que se encuentra ahí.
+
+256
+00:32:49,380 --> 00:32:50,440
+[Francisco Manuel Fernández Sosa]: Entiendo que el apellido es Carrizo.
+
+257
+00:32:51,521 --> 00:32:53,222
+[SPEAKER_11]: Bueno, entonces recordás que era él.
+
+258
+00:32:53,262 --> 00:32:53,802
+[SPEAKER_11]: Sí.
+
+259
+00:32:53,842 --> 00:32:54,442
+[SPEAKER_11]: Perfecto.
+
+260
+00:32:58,504 --> 00:32:59,565
+[SPEAKER_11]: Recordás que...
+
+261
+00:33:00,729 --> 00:33:02,274
+[Francisco Manuel Fernández Sosa]: ¿Celular entregó?
+
+262
+00:33:03,337 --> 00:33:06,388
+[Francisco Manuel Fernández Sosa]: Puntualmente qué celular, marca, modelo, no recuerdo.
+
+263
+00:33:09,589 --> 00:33:14,052
+[SPEAKER_11]: ¿Recordás si dio alguna contraseña de acceso?
+
+264
+00:33:14,513 --> 00:33:16,274
+[SPEAKER_11]: Sí, sí, sí, sí, la proporcionó él.
+
+265
+00:33:16,854 --> 00:33:17,795
+[SPEAKER_11]: La proporcionó él.
+
+266
+00:33:18,195 --> 00:33:26,261
+[SPEAKER_11]: ¿En algún momento a alguno de los funcionarios del juzgado o el doctor Rivo lo presionaron de alguna forma para que la entregue?
+
+267
+00:33:26,721 --> 00:33:33,946
+[Francisco Manuel Fernández Sosa]: No, no, no, fue muy, digamos, fue voluntario, fue completamente voluntario, no vi ningún tipo de presión.
+
+268
+00:33:36,544 --> 00:33:41,125
+[SPEAKER_11]: ¿Y lo viste entregar o ya estaba el celular?
+
+269
+00:33:41,565 --> 00:33:58,348
+[Francisco Manuel Fernández Sosa]: No, no, lo vi entregar, aportó la clave y seguidamente estaba el personal, me olvidé de mencionar, estaba el personal de la Policía de Seguridad Aeroportuaria, bueno, que cumplieron con el protocolo, diciendo que lo apagaron, lo pusieron en modo avión.
+
+270
+00:33:58,368 --> 00:34:01,729
+[SPEAKER_11]: Eso se lo vamos a preguntar al personal.
+
+271
+00:34:02,732 --> 00:34:03,293
+[SPEAKER_11]: No te preocupes.
+
+272
+00:34:03,813 --> 00:34:15,286
+[SPEAKER_11]: ¿Pudiste percibir algún ánimo especial por parte de Castillo, del testigo Castillo?
+
+273
+00:34:17,127 --> 00:34:24,195
+[Francisco Manuel Fernández Sosa]: No, lo veía, digamos, cansado, entiendo, porque había estado bastante tiempo ahí, eso lo recuerdo, estaba cansado, muy cansado.
+
+274
+00:34:24,215 --> 00:34:25,917
+[Francisco Manuel Fernández Sosa]: Sí.
+
+275
+00:34:27,949 --> 00:34:31,930
+[Francisco Manuel Fernández Sosa]: No, no, no lo veía, ¿cómo decirlo?
+
+276
+00:34:31,970 --> 00:34:33,730
+[Francisco Manuel Fernández Sosa]: Quiero tratar de usar las palabras correctas.
+
+277
+00:34:35,351 --> 00:34:39,572
+[Francisco Manuel Fernández Sosa]: Lo veía tranquilo, sí, esa es mi forma de verlo, estaba tranquilo.
+
+278
+00:34:41,292 --> 00:34:46,413
+[Francisco Manuel Fernández Sosa]: De hecho, en algún momento algún chiste hizo, yo no recuerdo qué dijo, pero sí, lo veía como tranquilo.
+
+279
+00:34:50,154 --> 00:34:54,335
+[SPEAKER_11]: Voy a pedir al tribunal que te exhiba la declaración testimonial
+
+280
+00:34:56,300 --> 00:35:03,648
+[SPEAKER_11]: te carrizo en esa oportunidad y que me digas si reconoces tu firma en la misma.
+
+281
+00:35:04,769 --> 00:35:06,972
+[SPEAKER_11]: ¿La tienen a mano o la mostramos de acá?
+
+282
+00:35:23,783 --> 00:35:30,126
+[SPEAKER_10]: Y es la declaración obrante a fojas tres mil cincuenta, tres mil cincuenta y tres.
+
+283
+00:35:31,247 --> 00:35:32,107
+[SPEAKER_10]: ¿Alguna su firma?
+
+284
+00:35:33,188 --> 00:35:33,908
+[Francisco Manuel Fernández Sosa]: Esta acá es mi firma.
+
+285
+00:35:35,669 --> 00:35:37,310
+[SPEAKER_11]: Reconoce su firma entonces.
+
+286
+00:35:39,131 --> 00:35:41,172
+[SPEAKER_11]: Bueno, yo no tengo más preguntas, señora presidenta.
+
+287
+00:35:46,515 --> 00:35:47,936
+[Sabrina Namer]: El resto de las partes tienen alguna pregunta.
+
+288
+00:35:48,656 --> 00:35:50,157
+[Sabrina Namer]: La querella, doctor Marano, adelante.
+
+289
+00:35:51,210 --> 00:35:53,011
+[Dr. Marano]: Ahí me escucha?
+
+290
+00:35:53,432 --> 00:35:54,353
+[Dr. Marano]: Sí, lo escucho bien.
+
+291
+00:35:56,154 --> 00:36:01,358
+[Dr. Marano]: Una sola pregunta, necesito corroborar una información a ver si la entendí bien o la entendí mal.
+
+292
+00:36:01,418 --> 00:36:09,544
+[Dr. Marano]: Usted nos contó que llegó y nos reescribió quienes estaban, personal del juzgado, doctor Rívol, otro empleado de la fiscalía, el defensor oficial Armida.
+
+293
+00:36:09,564 --> 00:36:16,730
+[Dr. Marano]: ¿Recuerda si había otros testigos presentes también o personas que no fueran del ámbito tribunalicio?
+
+294
+00:36:16,770 --> 00:36:16,810
+[Dr. Marano]: No.
+
+295
+00:36:18,666 --> 00:36:23,910
+[Francisco Manuel Fernández Sosa]: No, no, estaba mi compañero como testigo, como decía anteriormente, y nadie más.
+
+296
+00:36:23,930 --> 00:36:27,814
+[Dr. Marano]: No me refiero a otros en condición de testigo, no como ustedes, sino como Carrizo, si había otros...
+
+297
+00:36:28,605 --> 00:36:43,214
+[Francisco Manuel Fernández Sosa]: Sí, en la puerta del tribunal había otro, una persona al menos recuerdo, recuerdo que estaban durmiendo en el pasillo, sentados en sillas como la que están sentados ustedes.
+
+298
+00:36:43,694 --> 00:36:54,921
+[Dr. Marano]: Y para entender la secuencia, más allá de que trabaja en tribunales, y seguramente esto responda un poco a lo que le pregunto, pero ¿cómo identificó que ese otro que estaba durmiendo afuera era un testigo de la causa?
+
+299
+00:36:54,961 --> 00:36:55,842
+[Dr. Marano]: ¿Se lo dijeron?
+
+300
+00:36:57,472 --> 00:36:58,433
+[Dr. Marano]: ¿Lo percibió solo?
+
+301
+00:36:58,693 --> 00:37:03,014
+[Francisco Manuel Fernández Sosa]: No, la verdad que no lo recuerdo.
+
+302
+00:37:05,675 --> 00:37:14,978
+[Francisco Manuel Fernández Sosa]: No recuerdo, yo me imagino, entiendo que lo debo haber deducido porque estaban justo al lado del juzgado.
+
+303
+00:37:17,038 --> 00:37:25,361
+[Dr. Marano]: Y también nos contó a preguntas de la fiscal que dos personas tocaron la puerta del juzgado federal 11, que serían del juzgado federal 5.
+
+304
+00:37:25,877 --> 00:37:26,778
+[Dr. Marano]: Exactamente, sí.
+
+305
+00:37:27,038 --> 00:37:28,719
+[Dr. Marano]: Que no recuerda los nombres, esto es así.
+
+306
+00:37:28,739 --> 00:37:29,319
+[Francisco Manuel Fernández Sosa]: No, los nombres no.
+
+307
+00:37:29,699 --> 00:37:36,383
+[Dr. Marano]: Quiero verificar un dato que dio para ver si es contemporáneo a lo que estaba ocurriendo o simplemente apareció ahí.
+
+308
+00:37:36,823 --> 00:37:43,627
+[Dr. Marano]: Usted dijo que ya desde ese momento alguna de estas personas le dijo que era una entrega voluntaria de celular en esos términos.
+
+309
+00:37:43,647 --> 00:37:44,448
+[Francisco Manuel Fernández Sosa]: Sí, sí, exactamente.
+
+310
+00:37:44,668 --> 00:37:49,671
+[Francisco Manuel Fernández Sosa]: En todo momento nos comentaron eso y después cuando llegamos al juzgado nos comentaron qué causa era.
+
+311
+00:37:50,551 --> 00:37:53,553
+[Francisco Manuel Fernández Sosa]: Bueno, todos los pormenores que como testigos digamos tenemos que saber
+
+312
+00:37:54,194 --> 00:37:57,677
+[Dr. Marano]: Pero esta palabra, voluntaria, salió de esas dos personas, ¿lo recuerdas?
+
+313
+00:37:57,717 --> 00:37:58,638
+[Dr. Marano]: Sí, exactamente.
+
+314
+00:37:58,798 --> 00:37:59,038
+[Dr. Marano]: Muy bien.
+
+315
+00:37:59,159 --> 00:38:00,560
+[Dr. Marano]: No tengo más preguntas, señora Presidenta.
+
+316
+00:38:05,925 --> 00:38:07,506
+[SPEAKER_11]: Otra preguntita, ¿puede ser?
+
+317
+00:38:10,809 --> 00:38:15,293
+[SPEAKER_11]: Estando ahí y viendo a Carrizo, que lo reconociste...
+
+318
+00:38:16,308 --> 00:38:27,391
+[SPEAKER_11]: ¿Viste alguna actitud de Carrizo o algún comportamiento que te hiciera deducir que esa entrega no era voluntaria, sino que había resistencia o algo por parte de él?
+
+319
+00:38:27,411 --> 00:38:34,913
+[Dr. Marano]: Perdón, señora presidenta, se le preguntó antes si pudo percibir algún ánimo especial en Carrizo y no detecto la diferencia entre esa pregunta y esta.
+
+320
+00:38:35,393 --> 00:38:36,914
+[Dr. Marano]: Tal vez si lo puede precisar más la fiscal.
+
+321
+00:38:38,372 --> 00:38:42,334
+[Sabrina Namer]: Está bien, igual doctor entiendo que no hay objeción para que la fiscal haga esa pregunta en esos términos.
+
+322
+00:38:43,015 --> 00:38:44,296
+[Sabrina Namer]: Adelante doctora.
+
+323
+00:38:45,156 --> 00:38:47,417
+[Sabrina Namer]: Bueno, conteste por favor lo que le preguntó la doctora.
+
+324
+00:38:47,938 --> 00:38:52,721
+[Francisco Manuel Fernández Sosa]: No, no recuerdo ninguna cuestión vinculada a presión, todo lo contrario.
+
+325
+00:38:53,881 --> 00:38:56,923
+[Francisco Manuel Fernández Sosa]: Fue totalmente voluntario, eso es lo que vi y fue así.
+
+326
+00:38:58,764 --> 00:39:00,105
+[SPEAKER_11]: Es todo señor presidente.
+
+327
+00:39:13,858 --> 00:39:15,719
+[Sabrina Namer]: y le agradecemos su presencia en este debate.
+
+328
+00:39:15,739 --> 00:39:16,619
+[Sabrina Namer]: Que le vaya muy bien.
+
+329
+00:39:17,480 --> 00:39:27,785
+[Sabrina Namer]: Hacemos pasar al próximo testigo.
+
+330
+00:39:27,925 --> 00:39:29,465
+[SPEAKER_11]: ¿Puede ser la mujer primero?
+
+331
+00:39:29,485 --> 00:39:30,606
+[SPEAKER_11]: Ah, es ella.
+
+332
+00:39:30,846 --> 00:39:32,987
+[SPEAKER_13]: Es la mujer.
+
+333
+00:39:34,968 --> 00:39:35,028
+[SPEAKER_13]: Sí.
+
+334
+00:40:14,517 --> 00:40:42,362
+[Sabrina Namer]: Bueno, buen día señora Guaglianone, ¿no es cierto?
+
+335
+00:40:44,776 --> 00:40:56,019
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Oral Federal Número 6, que está llevando adelante este juicio oral y público al que usted ha sido convocada en calidad de testigo.
+
+336
+00:40:57,019 --> 00:41:11,383
+[Sabrina Namer]: Antes de comenzar con su declaración, le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio que se comete cuando un testigo miente o no dice todo lo que conozca sobre el hecho por el cual está siendo interrogado.
+
+337
+00:41:12,263 --> 00:41:17,247
+[Sabrina Namer]: Asimismo, el código establece que le tomemos un juramento de decir verdad.
+
+338
+00:41:17,868 --> 00:41:23,312
+[Sabrina Namer]: Le pregunto entonces si jura o promete, acuerdo sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+339
+00:41:23,533 --> 00:41:23,993
+[Sabrina Namer]: Sí, juro.
+
+340
+00:41:24,674 --> 00:41:26,455
+[Sabrina Namer]: Dígame, por favor, su nombre, apellido completo.
+
+341
+00:41:26,815 --> 00:41:29,638
+[Patricia Verónica Huaglianone]: Mi nombre es Patricia Verónica Huaglianone.
+
+342
+00:41:30,959 --> 00:41:32,140
+[Patricia Verónica Huaglianone]: ¿Qué edad tiene?
+
+343
+00:41:32,200 --> 00:41:32,560
+[Patricia Verónica Huaglianone]: 41 años.
+
+344
+00:41:35,203 --> 00:41:36,043
+[Patricia Verónica Huaglianone]: ¿Qué estudios tiene?
+
+345
+00:41:36,724 --> 00:41:38,025
+[Patricia Verónica Huaglianone]: Soy licenciada en criminalística.
+
+346
+00:41:41,701 --> 00:41:43,183
+[Patricia Verónica Huaglianone]: ¿Prestas funciones en alguna dependencia?
+
+347
+00:41:43,364 --> 00:41:51,376
+[Patricia Verónica Huaglianone]: Sí, pertenezco a la Policía de Seguridad Aeroportuaria y trabajo en la Oficina de Criminalística en el área de Informática Forense.
+
+348
+00:41:51,957 --> 00:41:52,678
+[Patricia Verónica Huaglianone]: ¿Criminalía, perdón?
+
+349
+00:41:52,898 --> 00:41:53,800
+[Patricia Verónica Huaglianone]: De Informática Forense.
+
+350
+00:42:01,827 --> 00:42:06,628
+[Sabrina Namer]: Cuando usted ingresó al tribunal, cuando fue admitida, se le hizo saber quiénes son las partes en este debate.
+
+351
+00:42:06,988 --> 00:42:14,950
+[Sabrina Namer]: Les pregunto si las conoce, si tiene con ellas alguna relación de amistad, enemistad, es deudora, creedora o alguna situación que le impida decir la verdad.
+
+352
+00:42:15,250 --> 00:42:17,150
+[Sabrina Namer]: No, señora.
+
+353
+00:42:17,190 --> 00:42:19,591
+[Sabrina Namer]: Su testimonio fue requerido por la señora fiscal.
+
+354
+00:42:20,171 --> 00:42:22,271
+[Sabrina Namer]: Doctora, le cedo la palabra para que haga las preguntas.
+
+355
+00:42:22,311 --> 00:42:23,652
+[Patricia Verónica Huaglianone]: ¿Qué tal?
+
+356
+00:42:23,692 --> 00:42:24,372
+[Patricia Verónica Huaglianone]: Buen día, señora.
+
+357
+00:42:27,472 --> 00:42:30,413
+[SPEAKER_11]: ¿Sabe en el ámbito de qué causa está siendo citada?
+
+358
+00:42:31,092 --> 00:42:33,733
+[Patricia Verónica Huaglianone]: Sí, sí, sí, por el atentado.
+
+359
+00:42:34,853 --> 00:42:35,434
+[SPEAKER_11]: Exacto.
+
+360
+00:42:36,194 --> 00:42:39,755
+[SPEAKER_11]: En el momento en que se produce el atentado, ¿usted dónde trabajaba?
+
+361
+00:42:40,836 --> 00:42:46,318
+[Patricia Verónica Huaglianone]: Yo estaba cumpliendo funciones, como yo le digo, en el área de criminalística en la PCA.
+
+362
+00:42:47,058 --> 00:42:47,638
+[SPEAKER_11]: ¿En la PCA?
+
+363
+00:42:47,678 --> 00:42:49,359
+[Patricia Verónica Huaglianone]: Sí, en la oficina nuestra.
+
+364
+00:42:50,119 --> 00:42:56,982
+[SPEAKER_11]: Bueno, recuerda haber sido convocada por el juzgado o por alguien...
+
+365
+00:42:57,767 --> 00:43:07,232
+[SPEAKER_11]: para que concurriera a la sede del juzgado para secuestrar, o para algo, para no... Sí, recuerdo.
+
+366
+00:43:07,572 --> 00:43:16,837
+[Patricia Verónica Huaglianone]: Sí, fui designada por mi jefe, que se encontraba a cargo en ese momento, para brindar una asistencia técnica al juzgado para el resguardo de dispositivos.
+
+367
+00:43:17,818 --> 00:43:21,980
+[SPEAKER_11]: Entonces, concretamente, su jefe le dijo...
+
+368
+00:43:22,860 --> 00:43:25,181
+[SPEAKER_11]: Dígalo usted así, no lo digo yo.
+
+369
+00:43:25,301 --> 00:43:41,344
+[Patricia Verónica Huaglianone]: Sí, que fuimos designados con mi compañero para trasladarnos a los estados del juzgado para realizar una asistencia técnica, valga la redundancia del juzgado, para realizar el resguardo técnico de dispositivos móviles.
+
+370
+00:43:41,364 --> 00:43:43,105
+[Patricia Verónica Huaglianone]: Hasta el momento no sabíamos de qué era.
+
+371
+00:43:43,625 --> 00:43:44,925
+[SPEAKER_11]: No sabían de qué se trataba.
+
+372
+00:43:45,545 --> 00:43:47,266
+[SPEAKER_11]: Bueno, díganos a qué hora llegó.
+
+373
+00:43:48,686 --> 00:43:48,766
+[Patricia Verónica Huaglianone]: Sí.
+
+374
+00:43:49,458 --> 00:44:03,127
+[Patricia Verónica Huaglianone]: Mire, precisamente la hora exacta no sé, pero yo sé que fue... Nosotros llegamos a la oficina, estuvimos un rato trabajando en nuestras labores cotidianas y habrá sido que llegamos a razón del mediodía, casi mediodía.
+
+375
+00:44:04,188 --> 00:44:07,731
+[Patricia Verónica Huaglianone]: Exactamente no sé el horario, pero más o menos fue por ahí.
+
+376
+00:44:08,471 --> 00:44:10,012
+[SPEAKER_11]: ¿Y se fueron a qué hora?
+
+377
+00:44:11,733 --> 00:44:14,495
+[Patricia Verónica Huaglianone]: A la tarde, a la tardecita nos fuimos.
+
+378
+00:44:15,396 --> 00:44:15,736
+[Patricia Verónica Huaglianone]: Sí, sí.
+
+379
+00:44:17,557 --> 00:44:18,618
+[Patricia Verónica Huaglianone]: No era de noche, fuimos...
+
+380
+00:44:19,193 --> 00:44:20,113
+[Patricia Verónica Huaglianone]: Sí, a la tardecita.
+
+381
+00:44:20,654 --> 00:44:23,335
+[SPEAKER_11]: ¿Se secuestraron celulares ese día en el juzgado?
+
+382
+00:44:23,975 --> 00:44:29,357
+[Patricia Verónica Huaglianone]: Sí, se resguardaron celulares, sí, varios celulares, no recuerdo la cantidad, pero sí.
+
+383
+00:44:29,377 --> 00:44:30,418
+[SPEAKER_11]: ¿No recuerda la cantidad?
+
+384
+00:44:30,438 --> 00:44:33,299
+[Patricia Verónica Huaglianone]: No, creo que eran cinco o seis, que eran los aportantes.
+
+385
+00:44:34,399 --> 00:44:35,800
+[SPEAKER_11]: ¿Sabe a quién pertenecían?
+
+386
+00:44:36,160 --> 00:44:39,321
+[Patricia Verónica Huaglianone]: No, no, no, no, no sé.
+
+387
+00:44:39,361 --> 00:44:48,365
+[SPEAKER_11]: ¿No le dijeron a usted cómo era la maniobra dentro del juzgado, cómo se le entregaba, de dónde o de dónde lo tomaba usted al celular?
+
+388
+00:44:49,173 --> 00:45:15,737
+[Patricia Verónica Huaglianone]: No, nosotros cuando llegamos fuimos pasando por las diferentes salas, el juzgado nos iba indicando por donde teníamos que ir, y bueno, nos habían solicitado lo mismo, todo lo que era teniente al resguardo técnico de los dispositivos para poder, bueno, todo lo que hacemos nosotros, lo que es aislarlo de las redes de comunicación, retirarle la tarjeta de memoria,
+
+389
+00:45:16,267 --> 00:45:22,012
+[Patricia Verónica Huaglianone]: confeccionar las correspondientes planillas cadena de custodia, y bueno, resguardarlos en los sobres correspondientes.
+
+390
+00:45:22,032 --> 00:45:30,038
+[SPEAKER_11]: Bueno, cuando se refirió a los espacios, a distintos espacios que fue usted, ¿se refiere a los despachos?
+
+391
+00:45:30,298 --> 00:45:32,380
+[Patricia Verónica Huaglianone]: Sí, a los despachos, sí, sí, sí.
+
+392
+00:45:32,420 --> 00:45:41,967
+[Patricia Verónica Huaglianone]: Si bien es chiquito, las salas, habían algunos que estaban en los escritorios, otros estaban en despachos, todos con los testigos, y bueno, nosotros fuimos pasando.
+
+393
+00:45:42,407 --> 00:45:45,750
+[Patricia Verónica Huaglianone]: No es que estábamos todos juntos, o no estaban todos juntos, digamos, ¿no?
+
+394
+00:45:46,368 --> 00:45:52,611
+[Patricia Verónica Huaglianone]: sino que hicimos este resguardo, después nos indicaron y fuimos a hacer el otro y así.
+
+395
+00:45:52,651 --> 00:45:55,612
+[Patricia Verónica Huaglianone]: ¿Vio varios testigos ese día?
+
+396
+00:45:56,392 --> 00:45:58,393
+[Patricia Verónica Huaglianone]: Sí, había varias personas.
+
+397
+00:45:58,513 --> 00:46:00,714
+[Patricia Verónica Huaglianone]: No sé identificar quién era testigo y quién no.
+
+398
+00:46:00,754 --> 00:46:11,318
+[Patricia Verónica Huaglianone]: O sea, cuando nosotros estábamos haciendo el resguardo, obviamente en ese momento estaba la persona portante del dispositivo, quien escribía, entiendo personal del juzgado y los testigos convocándonos.
+
+399
+00:46:11,925 --> 00:46:30,669
+[Patricia Verónica Huaglianone]: Pero bueno, después dentro de lo que es el juzgado sí había más personas, en ese momento no recuerdo las caras de cada uno, pero sí, en cada vez que pasábamos firmábamos los testigos, le dábamos el sobre para que vayan firmando, de hecho le fuimos contando cómo es el pertinente resguardo de los dispositivos.
+
+400
+00:46:30,689 --> 00:46:37,111
+[SPEAKER_11]: ¿Quiere decir que declarantes en ese momento, no vamos a decir qué calidad de declarantes, cuántos habría?
+
+401
+00:46:38,195 --> 00:46:46,221
+[Patricia Verónica Huaglianone]: Mire, le digo la verdad, no recuerdo este momento, pero yo sé que eran cinco o seis, no sé el dato eficiente, pero eran, sí.
+
+402
+00:46:46,281 --> 00:46:46,681
+[SPEAKER_11]: Perfecto.
+
+403
+00:46:46,761 --> 00:46:48,803
+[SPEAKER_11]: ¿Qué hicieron ustedes con ese celular?
+
+404
+00:46:49,967 --> 00:46:54,370
+[Patricia Verónica Huaglianone]: Bueno, nosotros llegamos y nos pidieron que resguardemos el teléfono.
+
+405
+00:46:54,390 --> 00:46:59,132
+[Patricia Verónica Huaglianone]: El teléfono estaba apoyado sobre la mesa, la persona nos aporta el dispositivo.
+
+406
+00:47:01,193 --> 00:47:06,776
+[Patricia Verónica Huaglianone]: Si mal no recuerdo, no sé si todos o algunos de ellos estaban bloqueados, pero habían aportado la clave.
+
+407
+00:47:07,977 --> 00:47:16,302
+[Patricia Verónica Huaglianone]: Así que, en este sentido, nosotros lo que hicimos, primariamente, como íbamos en concordancia llenando la planilla de cadena de custodia,
+
+408
+00:47:16,942 --> 00:47:33,659
+[Patricia Verónica Huaglianone]: Es recabar los datos del dispositivo, corroborar la clave aportada para poder rubricarla en la cadena y bueno, después de eso le extrajimos la tarjeta SIM, se lo coloca al modo avión, se lo apaga, se lo envuelve en papel aluminio y bueno,
+
+409
+00:47:34,386 --> 00:47:48,377
+[Patricia Verónica Huaglianone]: se los resguarda dentro del sobre, el sobre se lo identifica, no sé qué le pusimos en ese momento, lo cerramos, firmaron todos los testigos, el personal interviniente, y bueno, ahí hicimos el resguardo correspondiente de los equipos.
+
+410
+00:47:49,637 --> 00:47:50,758
+[Patricia Verónica Huaglianone]: Permiso, ¿puedo tomar un poquito de agua?
+
+411
+00:47:51,139 --> 00:47:51,839
+[SPEAKER_11]: Sí, claro.
+
+412
+00:47:56,503 --> 00:47:58,284
+[SPEAKER_11]: ¿Usted conoce a la doctora Capuchetti?
+
+413
+00:47:58,404 --> 00:47:58,444
+[SPEAKER_11]: Sí.
+
+414
+00:48:00,134 --> 00:48:03,615
+[Patricia Verónica Huaglianone]: Sé que es la titular del juzgado, pero conocerla no la conozco.
+
+415
+00:48:03,635 --> 00:48:08,777
+[Patricia Verónica Huaglianone]: O sea, he visto una imagen de ella en un medio digital, pero no la conozco.
+
+416
+00:48:08,897 --> 00:48:11,918
+[SPEAKER_11]: ¿Y al doctor Rívolo?
+
+417
+00:48:11,958 --> 00:48:12,438
+[SPEAKER_11]: No, tampoco.
+
+418
+00:48:12,478 --> 00:48:16,159
+[SPEAKER_11]: ¿Quiere decir que si no los conoce no me puede decir si estaban o no?
+
+419
+00:48:16,799 --> 00:48:25,161
+[Patricia Verónica Huaglianone]: No, la verdad que en ese momento no, porque si bien yo sabía, porque ahora trabajamos con muchos juzgados, quiénes son los titulares, pero no puedo identificarlos.
+
+420
+00:48:25,401 --> 00:48:27,142
+[Patricia Verónica Huaglianone]: Sí a la doctora, porque como ya le digo,
+
+421
+00:48:27,687 --> 00:48:31,773
+[Patricia Verónica Huaglianone]: la he visto en una foto de un medio digital y entonces puedo ponerle cara al nombre, ¿no?
+
+422
+00:48:31,854 --> 00:48:33,115
+[Patricia Verónica Huaglianone]: Pero no los conozco.
+
+423
+00:48:34,157 --> 00:48:40,867
+[SPEAKER_11]: Bueno, yo les voy a exhibir con la anuencia del tribunal la planilla de la cadena que Ustodia es, ¿no?
+
+424
+00:49:03,435 --> 00:49:09,596
+[SPEAKER_10]: Son varias planillas de cadena de custodia obrantes en la caja 2 que obra en la caja fuerte.
+
+425
+00:49:10,217 --> 00:49:26,340
+[SPEAKER_10]: Respecto del teléfono identificado como TEL 07, hay otro formulario de cadena de custodia respecto del TEL 08, del TEL 04 y TEL 05.
+
+426
+00:49:30,501 --> 00:49:31,582
+[SPEAKER_11]: ¿Reconoce su firma?
+
+427
+00:49:32,622 --> 00:49:33,262
+[Patricia Verónica Huaglianone]: Sí, en la primera.
+
+428
+00:49:34,555 --> 00:49:35,215
+[Patricia Verónica Huaglianone]: ¿Quiere que se lo exiga?
+
+429
+00:49:36,055 --> 00:49:36,576
+[SPEAKER_11]: No, no, no.
+
+430
+00:49:36,716 --> 00:49:37,796
+[Patricia Verónica Huaglianone]: Ok, sí, en la primera.
+
+431
+00:49:37,996 --> 00:49:42,117
+[Patricia Verónica Huaglianone]: En las demás no, porque en estas yo no participé.
+
+432
+00:49:42,417 --> 00:49:42,817
+[Patricia Verónica Huaglianone]: Permiso.
+
+433
+00:49:43,377 --> 00:49:46,518
+[Patricia Verónica Huaglianone]: A ver, en este no, que eso es un rótulo.
+
+434
+00:49:47,038 --> 00:49:49,178
+[Patricia Verónica Huaglianone]: ¿Y quién participó?
+
+435
+00:49:49,478 --> 00:49:57,100
+[Patricia Verónica Huaglianone]: Esto debe ser parte de la pericia, una vez que estos rótulos y esta nueva planilla de cadena custodia que se adiciona,
+
+436
+00:49:58,385 --> 00:50:04,008
+[Patricia Verónica Huaglianone]: A la primera entiendo que es después de la apertura e inicio de la pericia.
+
+437
+00:50:04,028 --> 00:50:07,270
+[SPEAKER_11]: Bueno, pero le pregunto una cosa.
+
+438
+00:50:07,330 --> 00:50:10,311
+[SPEAKER_11]: Usted me dijo que fueron varios los celulares que se secuestraron.
+
+439
+00:50:10,411 --> 00:50:11,172
+[Patricia Verónica Huaglianone]: Sí, son varios.
+
+440
+00:50:11,412 --> 00:50:17,055
+[Patricia Verónica Huaglianone]: Pero bueno, acá, por ejemplo, el teléfono 8 se lo identificó ya en el laboratorio.
+
+441
+00:50:17,635 --> 00:50:23,438
+[Patricia Verónica Huaglianone]: Si usted observa, a ver... En un lado está la planilla cadena de custodia que se le hizo...
+
+442
+00:50:24,027 --> 00:50:53,392
+[Patricia Verónica Huaglianone]: en el juzgado que está escrita a mano alzada que se llama formulario de cadena de custodia el número 1 que se hizo el 5 del 9 del 2022 y el formulario que se encuentra atrás que se hizo el 7 del 9 del 2022 este formulario planilla cadena de custodia entiendo se realizó ya una vez iniciada la pericia entonces empieza a ver por acá
+
+443
+00:50:53,683 --> 00:50:54,624
+[SPEAKER_11]: Perdón.
+
+444
+00:50:54,724 --> 00:51:07,793
+[Patricia Verónica Huaglianone]: Sí, la del dispositivo es un Samsung.
+
+445
+00:51:08,294 --> 00:51:19,482
+[SPEAKER_11]: Sí, pero la de la cadena de custodia el día del secuestro, que se produce el día 5 del 9 del 22, ¿ahí reconoce su firma?
+
+446
+00:51:20,423 --> 00:51:20,523
+[SPEAKER_11]: Sí.
+
+447
+00:51:22,874 --> 00:51:23,534
+[SPEAKER_11]: ¿La reconoce?
+
+448
+00:51:27,595 --> 00:51:27,935
+[Patricia Verónica Huaglianone]: Sí.
+
+449
+00:51:27,955 --> 00:51:28,416
+[Patricia Verónica Huaglianone]: Perfecto.
+
+450
+00:51:28,476 --> 00:51:31,336
+[Patricia Verónica Huaglianone]: Muchas gracias.
+
+451
+00:51:31,356 --> 00:51:31,696
+[Dr. Marano]: No, de nada, señora.
+
+452
+00:51:31,716 --> 00:51:33,197
+[Dr. Marano]: Perdona, ¿qué teléfono era ese?
+
+453
+00:51:33,697 --> 00:51:34,617
+[Dr. Marano]: Solo para dejar nota.
+
+454
+00:51:35,197 --> 00:51:36,138
+[Dr. Marano]: La que reconoce la firma.
+
+455
+00:51:36,158 --> 00:51:38,298
+[Dr. Marano]: ¿De qué número de teléfono?
+
+456
+00:51:38,358 --> 00:51:38,558
+[SPEAKER_10]: Del 07.
+
+457
+00:51:39,098 --> 00:51:39,859
+[Dr. Marano]: Del de Carrizos.
+
+458
+00:51:40,699 --> 00:51:41,279
+[Dr. Marano]: Correcto, gracias.
+
+459
+00:51:43,200 --> 00:51:44,200
+[Sabrina Namer]: ¿Alguna otra pregunta?
+
+460
+00:51:44,220 --> 00:51:44,800
+[Sabrina Namer]: ¿A las partes?
+
+461
+00:51:44,840 --> 00:51:44,920
+[Sabrina Namer]: ¿No?
+
+462
+00:51:44,980 --> 00:51:45,320
+[Sabrina Namer]: Ya ninguna.
+
+463
+00:51:50,061 --> 00:51:51,622
+[SPEAKER_11]: Bueno.
+
+464
+00:51:52,398 --> 00:51:53,799
+[Sabrina Namer]: Entonces, su testimonio ha concluido.
+
+465
+00:51:53,959 --> 00:51:54,820
+[Sabrina Namer]: Muchas gracias por su atención.
+
+466
+00:51:54,840 --> 00:51:56,020
+[Patricia Verónica Huaglianone]: No, gracias a usted y buen día.
+
+467
+00:51:56,220 --> 00:51:57,861
+[SPEAKER_11]: Si me permite, doctora.
+
+468
+00:51:58,222 --> 00:52:00,603
+[Sabrina Namer]: ¿Necesita alguna constancia para su trabajo?
+
+469
+00:52:01,203 --> 00:52:01,704
+[Patricia Verónica Huaglianone]: No, está bien.
+
+470
+00:52:02,024 --> 00:52:02,684
+[Patricia Verónica Huaglianone]: Se lo agradezco.
+
+471
+00:52:02,844 --> 00:52:03,985
+[Patricia Verónica Huaglianone]: Adelante.
+
+472
+00:52:04,005 --> 00:52:04,746
+[Sabrina Namer]: ¿Me puedo retirar o...?
+
+473
+00:52:05,426 --> 00:52:06,106
+[Sabrina Namer]: Sí, retírese.
+
+474
+00:52:06,186 --> 00:52:06,847
+[Sabrina Namer]: Ok.
+
+475
+00:52:06,927 --> 00:52:08,308
+[SPEAKER_11]: Muchas gracias por haber venido.
+
+476
+00:52:08,488 --> 00:52:08,908
+[Sabrina Namer]: Doctora.
+
+477
+00:52:09,528 --> 00:52:13,211
+[SPEAKER_11]: Sí, voy a desistir de Miño, que es el que viene ahora.
+
+478
+00:52:13,231 --> 00:52:15,512
+[SPEAKER_11]: Es testigo mío, nada más.
+
+479
+00:52:15,532 --> 00:52:19,635
+[SPEAKER_13]: Solo de ella.
+
+480
+00:52:19,655 --> 00:52:19,935
+[SPEAKER_13]: Solo de ella.
+
+481
+00:52:22,971 --> 00:52:25,792
+[SPEAKER_13]: Sí, doctora, solo ofrecido por la Fiscalía.
+
+482
+00:52:25,892 --> 00:52:33,016
+[SPEAKER_11]: Y voy a desistir también del otro muchacho que trabaja en el juzgado, Amadubi.
+
+483
+00:52:33,656 --> 00:52:35,377
+[SPEAKER_13]: También ofrecido solo por la Fiscalía.
+
+484
+00:52:35,717 --> 00:52:36,257
+[Sabrina Namer]: Perfecto.
+
+485
+00:52:37,298 --> 00:52:39,719
+[Sabrina Namer]: Muy bien, entonces, se tienen por asistidos.
+
+486
+00:52:39,739 --> 00:52:43,721
+[Sabrina Namer]: Entonces, concluiría la...
+
+487
+00:52:45,253 --> 00:52:46,454
+[Sabrina Namer]: La lista de testigos del día de hoy.
+
+488
+00:52:46,474 --> 00:52:54,100
+[SPEAKER_13]: Claro, en base a qué quedarían por desistidos, entonces también solo Valentín Oscar y Ariana Melina Welts de la querella que había desistido.
+
+489
+00:52:55,341 --> 00:53:00,286
+[Sabrina Namer]: Bueno, vamos a ver si podemos aprovechar el tiempo que tenemos como para resolverlo en la audiencia que viene.
+
+490
+00:53:00,806 --> 00:53:04,669
+[Sabrina Namer]: Señora Fiscal, usted dijo que la querella tenía interés en algunos testigos.
+
+491
+00:53:05,910 --> 00:53:11,074
+[Sabrina Namer]: ¿Ustedes tenían algún testigo pedido de los que quedaron a resultas que les pueda interesar
+
+492
+00:53:12,097 --> 00:53:22,141
+[Sabrina Namer]: escuchar la audiencia que viene o mismo la Fiscalía o el resto de las partes que no está vinculado a la situación de la señora Brenda Uriarte?
+
+493
+00:53:23,561 --> 00:53:24,902
+[SPEAKER_01]: Sí, nosotros tenemos...
+
+494
+00:53:26,698 --> 00:53:33,444
+[SPEAKER_01]: Bueno, pasa que en algún sentido todos los testigos no tienen alguna vinculación con los imputados.
+
+495
+00:53:34,044 --> 00:53:44,573
+[SPEAKER_01]: Nosotros habíamos manifestado nuestro interés respecto del testigo Niamandú, una persona que estaba a cargo del operativo el 1 de septiembre.
+
+496
+00:53:46,214 --> 00:53:56,719
+[SPEAKER_01]: y el plazo nuestro para contestar la vista que se nos corrió respecto de cuatro testigos también que hizo mención señora Presidenta antes.
+
+497
+00:53:57,619 --> 00:54:10,665
+[SPEAKER_01]: Sobre eso podemos decir nosotros que la única que nos interesa y que quizás se podría escuchar es Nadia Ayelen Mir, o Ayelen Mir se llama,
+
+498
+00:54:12,188 --> 00:54:30,042
+[SPEAKER_01]: Nadia Jalen Mir, que presentó una denuncia que también fue acompañada, en la que refirió que podía tener algún conocimiento de circunstancias que rodearon al atentado y de personas que podrían haber sabido o incluso participado.
+
+499
+00:54:31,804 --> 00:54:38,689
+[SPEAKER_01]: Y ese testigo para nosotros es importante, y ya lo adelanto entonces por esta vía, y si se la pudiera escuchar,
+
+500
+00:54:39,971 --> 00:54:49,338
+[SPEAKER_01]: También podría estar bien, como digo, lógicamente alguna vinculación con la imputada Uliarte tiene, pero así lo tienen creo que casi todos los testigos.
+
+501
+00:54:49,378 --> 00:54:55,042
+[SPEAKER_01]: Pero esos dos, nosotros entendemos que podríamos escucharlos la audiencia que viene.
+
+502
+00:54:55,062 --> 00:54:58,585
+[SPEAKER_01]: Y sobre Niamandú me parece que quizás es más fácil porque ahí es.
+
+503
+00:54:58,605 --> 00:55:02,828
+[Sabrina Namer]: Bien, entonces Niamandú y Nuria e Nadia Yerenmir.
+
+504
+00:55:02,848 --> 00:55:05,530
+[Sabrina Namer]: Gracias.
+
+505
+00:55:05,968 --> 00:55:11,271
+[SPEAKER_09]: El testigo que fue pedido solamente por la querella se tuvo presente en la resulta del debate, no es un testigo admisible.
+
+506
+00:55:11,471 --> 00:55:19,915
+[SPEAKER_09]: Mi amando fue un testigo solamente pedido por la fiscalía que se estuvo prescindido en ninguno de estos dos decretos.
+
+507
+00:55:20,996 --> 00:55:24,437
+[SPEAKER_09]: Fue desistido porque solamente ha sido solicitado por la fiscalía.
+
+508
+00:55:24,737 --> 00:55:25,078
+[Sabrina Namer]: Siempre.
+
+509
+00:55:25,118 --> 00:55:25,898
+[SPEAKER_09]: Se puede revelar.
+
+510
+00:55:26,802 --> 00:55:27,482
+[Sabrina Namer]: Sí, doctor.
+
+511
+00:55:27,542 --> 00:55:36,428
+[Sabrina Namer]: Acá me informan por secretaría que en verdad el testigo Nyamandú fue desistido por la Fiscalía y había sido la única parte que lo requirió.
+
+512
+00:55:38,569 --> 00:55:43,292
+[Sabrina Namer]: Así que esto ya ha sido resuelto por el tribunal, siendo como una cuestión precluida.
+
+513
+00:55:43,312 --> 00:55:50,817
+[Sabrina Namer]: Si no hay ningún error en lo que me están informando, esto ya es un testigo que habría quedado fuera de la lista de los convocables.
+
+514
+00:55:50,837 --> 00:55:54,079
+[Sabrina Namer]: Y Mir, me dicen que...
+
+515
+00:55:56,895 --> 00:56:00,276
+[Sabrina Namer]: Bueno, que es pedido por la querella, pero están las resultas del debate.
+
+516
+00:56:00,296 --> 00:56:14,780
+[Sabrina Namer]: Si a usted le parece, o si también, aprovechando la oportunidad, si hay otros testigos que estén en las resultas, que entiendan que el tribunal tiene que evaluar su procedencia o la necesidad de convocarlos para la próxima audiencia, bueno, los escucho.
+
+517
+00:56:15,081 --> 00:56:19,062
+[SPEAKER_01]: Sí, primero, respecto de Niemandú, es cierto que lo ofreció la Fiscalía, pero nosotros...
+
+518
+00:56:20,220 --> 00:56:35,961
+[SPEAKER_01]: No se nos corrió vista de ese testigo en particular, quizá por esa circunstancia, pero entendemos que en general cuando se corre vista de todos los testigos presentados por cualquiera de las partes, como es prueba del debate, también todas las demás partes opinan sobre esos testigos, así como hoy se le preguntó a...
+
+519
+00:56:36,842 --> 00:56:43,444
+[SPEAKER_01]: al resto de las partes si tenían algún interés en los testigos que solamente habíamos propuesto nosotros.
+
+520
+00:56:43,465 --> 00:56:59,590
+[SPEAKER_01]: Entonces, por tratarse de una situación a mi criterio análoga, simplemente manifestamos esto respecto de Niamandú, que incluso lo habíamos manifestado también en un escrito que habíamos presentado, si no recuerdo mal, pero lo puedo buscar ahora mismo.
+
+521
+00:56:59,610 --> 00:57:02,952
+[SPEAKER_01]: Entonces, esa primera cuestión, simplemente para que se tenga en consideración,
+
+522
+00:57:04,428 --> 00:57:14,536
+[SPEAKER_01]: Después de los testigos que están a resultados del debate, sí, hay otros testimonios que a nosotros también nos interesan y que también lo hemos hecho saber por escrito.
+
+523
+00:57:17,585 --> 00:57:41,588
+[SPEAKER_01]: Nuevamente, como me parece que el debate se estaba ordenando, en mi criterio correctamente, también en bloques temáticos, muchos de esos testigos quizás pertenecen a lo que nosotros también identificamos como ciertos bloques, lógicamente podríamos estar de acuerdo en que se los escuche ahora o cuando sea, pero también por esa situación yo no los había mencionado recién.
+
+524
+00:57:42,068 --> 00:57:42,428
+[SPEAKER_01]: Si me dan...
+
+525
+00:57:43,470 --> 00:57:50,864
+[SPEAKER_01]: Dos minutos, miro nuevamente esa lista y explicamos cómo para nosotros podrían ordenarse o cuáles podrían declarar.
+
+526
+00:57:51,961 --> 00:57:53,663
+[SPEAKER_01]: pero quiero un segundito solo para buscar la lista.
+
+527
+00:57:53,683 --> 00:58:03,091
+[Sabrina Namer]: Sí, sí, por supuesto, estamos tratando de aprovechar el tiempo y también contestar o dejarla ya cerrado en esta audiencia, cuáles serían los testigos de la próxima.
+
+528
+00:58:03,711 --> 00:58:18,925
+[Sabrina Namer]: De la misma manera que se despidió la Fiscalía de la Querella, le pregunto al resto de las partes si tienen algún testigo que les interese, de los que quedó pendiente, bloques temáticos que ya hayan pasado, o testigos que quieran convocar de los que quedaron en los resultados del debate.
+
+529
+00:58:46,822 --> 00:58:55,295
+[SPEAKER_09]: Doctora, mayor abundamiento con respecto al testigo Yamandú.
+
+530
+00:59:01,896 --> 00:59:16,727
+[Doctor Ubeira]: Me parece que hace, independientemente de la resolución del tribunal, y si es que de alguna manera, formalmente, omitimos estar o no dentro de la categoría de incorporar al testigo, es personal absolutamente relevante para la decisión de este asunto.
+
+531
+00:59:17,347 --> 00:59:20,430
+[Doctor Ubeira]: Porque era el funcionario de la Policía Federal que estaba a cargo del operativo.
+
+532
+00:59:22,002 --> 00:59:30,365
+[Doctor Ubeira]: Entonces, no escucharlo, en cualquier caso, por lo menos por lo que pueda llegar a decir sobre cómo se operó en el momento del atentado, me parece decisivo.
+
+533
+00:59:30,425 --> 00:59:35,166
+[Doctor Ubeira]: Hemos convocado a otros testigos de menor categoría e importancia.
+
+534
+00:59:35,186 --> 00:59:39,108
+[Doctor Ubeira]: En cualquier caso, todavía ha sido en el viejo código de procedimiento que los testigos son comunes.
+
+535
+00:59:39,900 --> 00:59:50,169
+[Doctor Ubeira]: Entonces, si la fiscalía no desiste hasta que nosotros hagamos un desistimiento expreso, me parece que podría entrar dentro del bolillero de los testigos parecidos dentro del proceso.
+
+536
+00:59:50,209 --> 00:59:58,016
+[Sabrina Namer]: Bien, ¿alguna de las partes le genera algún agravio a la convocatoria del testigo desistido, pero es un testigo a cargo del operativo?
+
+537
+00:59:58,036 --> 01:00:05,022
+[Sabrina Namer]: ¿No les presenta algún agravio a su convocatoria, más allá de la posición, para no tener que también definir
+
+538
+01:00:05,891 --> 01:00:14,099
+[Sabrina Namer]: O cerrar la posición con respecto a si los testigos son del tribunal o del juicio de las partes, que es algo que también tenemos discutido entre los integrantes del tribunal.
+
+539
+01:00:14,660 --> 01:00:21,566
+[Sabrina Namer]: Vamos por el lado, si genera algún perjuicio, la convocatoria de Ñamandú, que es un bloque que ya se ha superado, entiendo que no.
+
+540
+01:00:21,586 --> 01:00:23,728
+[Sabrina Namer]: Pero bueno, en la defensa, doctor.
+
+541
+01:00:24,089 --> 01:00:28,753
+[SPEAKER_00]: No, señora presidenta, no tenemos objeciones y no nos oponemos a que se hiciera el testigo.
+
+542
+01:00:28,773 --> 01:00:29,614
+[Sabrina Namer]: Bien, doctor Marano.
+
+543
+01:00:30,042 --> 01:00:35,704
+[Dr. Marano]: No, no me opongo y coincido con el distinguido doctor Ubeira, que es un testigo importante.
+
+544
+01:00:36,024 --> 01:00:37,545
+[Sabrina Namer]: Muy bien, doctor Chítaro.
+
+545
+01:00:37,685 --> 01:00:45,327
+[Doctor Chítaro]: No, señora presidenta, en la medida que el testigo no diga nada directo, indirectamente vinculado con mi defendida.
+
+546
+01:00:45,688 --> 01:00:45,828
+[Sabrina Namer]: Bien.
+
+547
+01:00:45,848 --> 01:00:46,968
+[Doctor Chítaro]: Por supuesto que venga, claro.
+
+548
+01:00:47,248 --> 01:00:52,390
+[Sabrina Namer]: La Fiscalía lo desistió, pero entiendo que... Desde ya que no tengo agravio alguno en que se lo cite.
+
+549
+01:00:52,832 --> 01:00:56,873
+[Sabrina Namer]: Bien, vamos entonces a uno de los testigos que vamos a tener para la próxima semana, es el testigo Añamandú.
+
+550
+01:00:58,634 --> 01:01:02,215
+[Sabrina Namer]: Lo vamos a convocar, que estuvo a cargo del operativo del 1 de septiembre.
+
+551
+01:01:02,835 --> 01:01:11,698
+[Sabrina Namer]: Con respecto al testigo Nadia Ayelen Mir, ¿estaba resulta del debate o ya estaba aceptada?
+
+552
+01:01:11,738 --> 01:01:12,498
+[Sabrina Namer]: ¿Estaba resulta?
+
+553
+01:01:14,838 --> 01:01:20,100
+[Sabrina Namer]: Doctor, si me recuerda, por favor, el testigo, ¿a qué efecto estaba convocada?
+
+554
+01:01:23,191 --> 01:01:51,148
+[SPEAKER_01]: Sí, ese testigo presentó una denuncia en otra jurisdicción en la que refirió que la actitud de su expareja luego del atentado, esta persona vivía en San Miguel, que era donde también vivía Brenda Uliarte, bueno, está todo plasmado en el escrito que presentamos, pero ella, por lo que contaba...
+
+555
+01:01:53,992 --> 01:02:19,717
+[SPEAKER_01]: Le había parecido que su expareja de ese momento tenía algún interés por irse de ese lugar, dada la cercanía con el domicilio de Brenda Uliarte, y que además ciertas manifestaciones que se habían hecho en su grupo familiar, al cual también pertenecía, no hubo una relación de sanguinidad, pero creo que era la concuniada, una de las asesoras de Gerardo Milman, también había hecho algunas manifestaciones que a ella le habían llamado la atención,
+
+556
+01:02:20,737 --> 01:02:27,503
+[SPEAKER_01]: en el sentido de que revelaban quizás un posible conocimiento del atentado y de las circunstancias en las que se había dado.
+
+557
+01:02:27,543 --> 01:02:40,433
+[SPEAKER_01]: Esta testigo, nosotros la pedimos en reiteradas ocasiones en la instrucción, no fue convocada, si acompañamos la denuncia que esta persona presentó, lo ofrecimos desde el principio, nos parece importante
+
+558
+01:02:41,174 --> 01:02:51,718
+[SPEAKER_01]: para saber tanto lo que ella sabía respecto del barrio San Miguel y de las circunstancias que da a entender en esa presentación, como del contexto más general del atentado a la denuncia.
+
+559
+01:02:52,339 --> 01:02:59,322
+[SPEAKER_01]: Por lo que recuerdo, ella la presentó no por esto en particular, sino por una situación de violencia que ella vivía, pero...
+
+560
+01:03:00,262 --> 01:03:16,200
+[SPEAKER_01]: Allá, ahí en ese escrito se plasmaban estas circunstancias y nos parece importante que se ahonde y además nos parece que tiene, lógicamente, vinculación directa con esta causa, con lo que se investiga y con el contexto en el que sucedieron los hechos.
+
+561
+01:03:16,220 --> 01:03:19,244
+[SPEAKER_01]: No sé si ahí ya puedo también...
+
+562
+01:03:20,625 --> 01:03:25,169
+[SPEAKER_01]: Busqué un poco los testigos que estaban a resultar del debate que nos interesan, no sé si quieren que lo diga ahora.
+
+563
+01:03:25,189 --> 01:03:26,771
+[Sabrina Namer]: Sí, doctor, vamos a avanzar.
+
+564
+01:03:26,911 --> 01:03:41,083
+[Sabrina Namer]: Con respecto a la última testigo, y como claramente tiene una cercanía con el domicilio del empleado vial, se lo voy a dejar en suspenso para que el doctor Chitano también pueda evaluar un poco más la procedencia o no, sobre todo teniendo en cuenta que es un testigo a resultas del debate.
+
+565
+01:03:41,964 --> 01:03:47,469
+[Sabrina Namer]: Si le parece y tiene otros testigos que pudieran conformar la próxima audiencia, lo escucho.
+
+566
+01:03:47,904 --> 01:03:48,424
+[SPEAKER_01]: Sí, perfecto.
+
+567
+01:03:48,504 --> 01:03:55,828
+[SPEAKER_01]: Sí, sí, solamente respecto a este testigo lo había mencionado porque se nos había corrido a vista, pero me pareció que podía parecer esa circunstancia, por eso lo había anticipado.
+
+568
+01:03:56,629 --> 01:04:08,195
+[SPEAKER_01]: Luego nosotros, esto de todas maneras también lo hemos manifestado recientemente por escrito, pero nosotros hay diferentes grupos de personas cuya declaración nos parece...
+
+569
+01:04:09,135 --> 01:04:21,947
+[SPEAKER_01]: Importante entre esas personas están algunos de los miembros de la agrupación que se denominaba Revolución Federal, en concreto Jonathan Ezequiel Morel, Leonardo Franco Sosa, Gastón Guerra y Facundo Ambrosino.
+
+570
+01:04:22,168 --> 01:04:27,473
+[SPEAKER_01]: Estas personas, esto nos parece relevante por una serie de motivos, es decir, por un lado...
+
+571
+01:04:28,333 --> 01:04:48,342
+[SPEAKER_01]: creemos que, y esto lo hemos manifestado desde siempre, pero algo muy importante para dilucidar en este juicio es el contexto en el que se dio el atentado, quizás ese contexto, es decir, haya habido una causalidad en términos penales o no, es evidente que hubo una, o puede haber habido una causalidad en términos sociológicos y es importante conocer
+
+572
+01:04:49,082 --> 01:04:54,425
+[SPEAKER_01]: el motivo por el que actuaron los imputados o distintas cosas que puedan haber influido en su conducta.
+
+573
+01:04:55,946 --> 01:04:59,567
+[SPEAKER_01]: Algunas de las consignas de este grupo, bueno, evidentemente se reprodujeron en los hechos.
+
+574
+01:04:59,647 --> 01:05:10,393
+[SPEAKER_01]: Sabemos que algunas de las personas imputadas asistieron incluso a marchas convocadas por estas personas que tenían un poco la consigna de matar a Cristina Kirchner.
+
+575
+01:05:10,913 --> 01:05:17,617
+[SPEAKER_01]: Además, tres de estas personas estuvieron en las inmediaciones de Juncal y Uruguay los días previos
+
+576
+01:05:18,553 --> 01:05:31,686
+[SPEAKER_01]: por lo cual también creemos que pueden aportar información sobre el contexto en el lugar en el que finalmente tuvo lugar el atentado.
+
+577
+01:05:31,766 --> 01:05:40,615
+[SPEAKER_01]: De hecho, dos de estas personas incluso estuvieron adentro del edificio en el que vive Cristina Fernández de Kirchner dos días antes o tres días antes del atentado.
+
+578
+01:05:42,742 --> 01:05:58,759
+[SPEAKER_01]: Estuvieron, si no recuerdo mal, pero estas personas estuvieron el 23 de agosto, después estuvieron el 28 de agosto dentro del departamento de una de las vecinas de Cristina Fernández, de Jimena Tesanos Pinto, que también nos parece relevante...
+
+579
+01:06:00,319 --> 01:06:21,176
+[SPEAKER_01]: convocar, dado también, por un lado, su cercanía geográfica con el lugar, y por otro lado, la relación personal que tenía con algunas de estas personas, que también nos parece relevante conocer por los motivos que recién mencionaba.
+
+580
+01:06:24,902 --> 01:06:47,392
+[SPEAKER_01]: Luego, en cuanto al contexto en el que se dio también el atentado, nos parece importante la citación como testigo de Delfina Mesa, que es una periodista o influencer que tenía vinculaciones tanto con Revolución Federal, con Jimena Tesanos Pinto, con las personas que prestaron testimonial también acá.
+
+581
+01:06:48,192 --> 01:06:55,876
+[SPEAKER_01]: Carol y Almeida, y que incluso habló también por mensaje con Brenda Uliarte antes del atentado.
+
+582
+01:06:57,476 --> 01:07:09,742
+[SPEAKER_01]: Al ser una persona que frecuentaba a estos diversos grupos simultáneamente, nos parece que puede brindar también información interesante justamente para dilucidar el contexto
+
+583
+01:07:10,822 --> 01:07:34,670
+[SPEAKER_01]: en el que sucedió esto que nos parece muy importante también para la determinación de lo sucedido en un caso de esta magnitud en el que más allá o también está estrictamente vinculado con deslindar las responsabilidades penales pero también con que la sociedad sepa qué pasó para poder en ese sentido tener conciencia también en el futuro de lo que llevan ciertas situaciones.
+
+584
+01:07:36,871 --> 01:07:38,412
+[SPEAKER_01]: Luego nos parece importante
+
+585
+01:07:40,825 --> 01:07:50,112
+[SPEAKER_01]: Insistimos en este sentido en la convocatoria de Ivana Wojciechowicz y Carolina Gómez Mónaco, que son asesoras de Gerardo Milman.
+
+586
+01:07:50,552 --> 01:07:56,397
+[SPEAKER_01]: Su testimonio, bueno, ya se sabe que han declarado en la instrucción una tres veces, la otra cuatro.
+
+587
+01:07:57,774 --> 01:08:18,551
+[SPEAKER_01]: Dos veces, y más allá de lo que se investigue en ese tramo de la causa respecto a la posible participación de Gerardo Milman, o de si él tuvo algún vínculo que entendemos que efectivamente corre en ese tramo, nos parece que es importante convocarlas porque también...
+
+588
+01:08:21,113 --> 01:08:35,024
+[SPEAKER_01]: Porque también ese diputado nacional había presentado una serie de proyectos y pedidos de informes en el Congreso Nacional, en la Cámara de Diputados más específicamente, en la que alertaba sobre la posibilidad de...
+
+589
+01:08:37,025 --> 01:09:02,564
+[SPEAKER_01]: de un atentado, incluso pedía información sobre la custodia de Cristina Fernández de Kirchner, entonces también para entender el contexto en el que todo esto pasó, o sea, antes hablamos de este contexto desde la perspectiva, desde lo que hacía organizaciones que se manifestaban en la calle y ahora nos parece también importante entenderlo desde un marco más institucional como es el Congreso de la Nación,
+
+590
+01:09:03,485 --> 01:09:18,658
+[SPEAKER_01]: o a qué se debía esto que este diputado estaba haciendo para de vuelta poder entender cómo fue que fue creciendo la situación social y política para después derivar en el atentado contra Cristina Kirchner.
+
+591
+01:09:20,620 --> 01:09:30,048
+[SPEAKER_01]: Tenemos algunos otros testigos a resultados del debate, pero como decía, por el momento nos parece que estos dos grupos
+
+592
+01:09:32,165 --> 01:09:51,638
+[SPEAKER_01]: tres, porque Delfina Mesa y Jimena Pesanos Pinto quizás quedan medio en el medio, pero que estas personas nos parece que ya estarían en condiciones de ser citadas y no nos parece tampoco que ninguna tenga un vínculo quizás tan directo con la situación de Brenda Uliarte en particular, como quizás
+
+593
+01:09:52,238 --> 01:10:09,632
+[SPEAKER_01]: Si lo tenía, tal como lo dijeron ustedes, para la causa Nadia Yalen Mir, entonces tal vez, dadas las circunstancias de la reciente designación del doctor Chítero, podrían ser testigos que a nuestro criterio están en condiciones de declarar ahora.
+
+594
+01:10:09,672 --> 01:10:10,773
+[SPEAKER_01]: No sé si, mi colega.
+
+595
+01:10:11,373 --> 01:10:13,815
+[Sabrina Namer]: Bien, déjeme hacer una consulta por secretaría.
+
+596
+01:10:14,135 --> 01:10:17,518
+[Doctor Ubeira]: Solamente saludo a la secretaria y la bienvenida al doctor Chítero.
+
+597
+01:10:18,762 --> 01:10:30,666
+[Sabrina Namer]: El doctor Chitaro ayer habló de toda la gente de la sala AMIA que conoce, que pasó por esta sala en distintos juicios y usted miró y no estaba presente ayer, pero creo que lo quiso saludar también.
+
+598
+01:10:31,846 --> 01:10:33,967
+[Sabrina Namer]: Déjeme hacer una consulta por secretaria, por favor.
+
+599
+01:11:22,109 --> 01:11:27,302
+[Sabrina Namer]: cinco minutos de cuarto intermedio para resolverlo ahora, así que nos despido, que nos esperen un ratito.
+
+600
+01:11:51,663 --> 01:12:10,758
+[Sabrina Namer]: Bueno, muy bien, hemos evaluado las distintas situaciones de los testigos propuestos, y en primer lugar, con respecto al testigo Ñamandú, vamos a hacerle lugar a su convocatoria, pero no va a ser la próxima audiencia, sino cuando retomemos, porque también el procedimiento general puede ser una cuestión de interés.
+
+601
+01:12:12,501 --> 01:12:24,985
+[Sabrina Namer]: Con respecto a los testigos del bloque o del grupo conocidos como Revolución Federal, oportunamente fueron solicitados por las querellas y fueron solicitados por distintas por la acusación.
+
+602
+01:12:25,946 --> 01:12:34,128
+[Sabrina Namer]: El tribunal entiende que efectivamente el desarrollo del debate surgió en elementos que hacen que sea pertinente su convocatoria.
+
+603
+01:12:34,989 --> 01:12:41,471
+[Sabrina Namer]: Tanto es así que algunos de esos testigos se presentaron en la mesa de entradas pidiendo que se les reciba declaración testimonial
+
+604
+01:12:42,268 --> 01:13:04,511
+[Sabrina Namer]: por las menciones que se hicieron de sus nombres en el debate, y bueno, entonces como fueron mencionados, hubo elementos y se interrogó a los testigos, vamos a convocar solamente para la próxima audiencia a los testigos Morel, Sosa, Guerra y Ambrosino, porque entendemos que la testigo Delfina Mesa...
+
+605
+01:13:05,251 --> 01:13:26,248
+[Sabrina Namer]: eventualmente podría tener alguna situación que interese al doctor Chítaro más directamente por lo tanto lo vamos a dejar para cuando retomemos en marzo de este modo quedan entonces convocados para la próxima audiencia estos cuatro testigos nada más
+
+606
+01:13:28,123 --> 01:13:31,428
+[Dr. Marano]: Señor presidente, sí.
+
+607
+01:13:31,748 --> 01:13:35,273
+[Dr. Marano]: Dos situaciones ante el cierre de la jornada de hoy.
+
+608
+01:13:35,854 --> 01:13:43,544
+[Dr. Marano]: La primera tenía que ver con una situación que nos había pedido incluso la presidencia, que la recordemos, que era con la actualización de esa otra causa que tiene que ver con lo que está...
+
+609
+01:13:44,465 --> 01:13:46,147
+[Dr. Marano]: siendo tramitado en el federal 1.
+
+610
+01:13:47,027 --> 01:13:51,491
+[Dr. Marano]: No sé si la actualizaron, pero yo en el sistema por lo menos no lo identifique.
+
+611
+01:13:51,591 --> 01:13:53,693
+[Dr. Marano]: Si así no fuera, pediría que lo actualicen.
+
+612
+01:13:53,853 --> 01:13:56,195
+[Dr. Marano]: Perfecto.
+
+613
+01:13:56,215 --> 01:13:56,775
+[SPEAKER_13]: Perdón.
+
+614
+01:13:56,795 --> 01:13:57,256
+[Dr. Marano]: Está actualizado.
+
+615
+01:13:57,276 --> 01:13:58,016
+[SPEAKER_13]: Cualquier cosa me avisa.
+
+616
+01:13:58,057 --> 01:14:00,358
+[SPEAKER_13]: Está en el legajo del 47.
+
+617
+01:14:02,982 --> 01:14:04,863
+[SPEAKER_13]: Cualquier cosa me avisa y se lo mostramos.
+
+618
+01:14:04,903 --> 01:14:06,804
+[Dr. Marano]: Gracias, disculpa, no fue una omisión nuestra.
+
+619
+01:14:07,004 --> 01:14:17,908
+[Dr. Marano]: La segunda situación, doctora, tiene que ver con la admisión de estos cuatro testigos que acaban de ser mencionados y garantizar el derecho de defensa, en lo que a mí toca, de Carrizo.
+
+620
+01:14:18,108 --> 01:14:21,389
+[Dr. Marano]: Hay dos situaciones a considerar.
+
+621
+01:14:21,429 --> 01:14:30,193
+[Dr. Marano]: En primer lugar, son testigos que tienen una vinculación con una causa que tramitó en el juzgado federal 8, de la cual yo no tengo conocimiento, más allá de lo que hay en los medios.
+
+622
+01:14:31,446 --> 01:14:35,409
+[Dr. Marano]: causa a la que quisiera tener acceso justamente para interrogar a esos testigos.
+
+623
+01:14:35,429 --> 01:14:42,554
+[Dr. Marano]: En caso de que alguno haya declarado antes en esa causa o haya sido imputado, la desconozco más allá de los trascendidos.
+
+624
+01:14:43,095 --> 01:14:48,699
+[Dr. Marano]: La segunda cuestión, y esto es algo de lo que me ha agraviado en la primera instancia sin ningún éxito, es que
+
+625
+01:14:49,240 --> 01:14:55,990
+[Dr. Marano]: en el trámite de la investigación de esta causa han existido una serie de legajos reservados, reservados para las defensas.
+
+626
+01:14:56,010 --> 01:15:02,240
+[Dr. Marano]: A la mayoría de ellos, a todos, tenía acceso el Ministerio Público Fiscal y entiendo que también la querella.
+
+627
+01:15:03,528 --> 01:15:15,113
+[Dr. Marano]: Eso me impide saber si en alguno de esos legajos reservados la situación de Morel y sus congéneres está descrita de algún modo, lo cual podría enriquecer o darme elementos para eventualmente interrogarlos.
+
+628
+01:15:15,173 --> 01:15:28,959
+[Dr. Marano]: Entonces, casi a tientas y en la oscuridad, lo que pediría es que se nos informe si en alguno de esos legajos reservados estos sujetos están mencionados, fueron investigados, ocurrió algo a fin de que los pueda compulsar.
+
+629
+01:15:29,220 --> 01:15:32,301
+[Dr. Marano]: No lo he podido hacer hasta ahora, me han negado siempre el acceso.
+
+630
+01:15:32,941 --> 01:15:35,262
+[Dr. Marano]: Y en todo caso, determinar la línea de mi interrogatorio.
+
+631
+01:15:35,322 --> 01:15:39,324
+[Dr. Marano]: Cuando digo negado el acceso no me refiero a este tribunal, me refiero al juzgado de primera instancia.
+
+632
+01:15:39,944 --> 01:15:40,784
+[Dr. Marano]: Quisiera que quede claro.
+
+633
+01:15:40,824 --> 01:15:52,228
+[Dr. Marano]: Bueno, esas son las preocupaciones que me surgen a partir de la convocatoria de esos cuatro testigos y los remedios que le propongo al tribunal, si tiene a bien compartir mi criterio para que podamos subsanarlo.
+
+634
+01:15:52,248 --> 01:15:52,748
+[Dr. Marano]: Muchas gracias.
+
+635
+01:15:52,768 --> 01:15:54,909
+[Sabrina Namer]: Muy bien, doctor, se tiene presente.
+
+636
+01:15:56,490 --> 01:16:02,052
+[Sabrina Namer]: Aclaro que en principio los testigos habían sido pedidos por las partes hace bastante tiempo.
+
+637
+01:16:02,760 --> 01:16:07,102
+[Sabrina Namer]: Vamos a evaluar, por supuesto, en qué situación estamos con las causas a las que se refiere.
+
+638
+01:16:08,103 --> 01:16:16,627
+[Sabrina Namer]: Pero bueno, esto en su momento ya se había quedado las resultas del debate, pero todas las partes conocían las convocatorias de los testigos eventualmente.
+
+639
+01:16:16,787 --> 01:16:24,451
+[Sabrina Namer]: Pero tengo presentes sus manifestaciones y vamos a compulsar por secretaría el estado de esas actuaciones.
+
+640
+01:16:24,491 --> 01:16:26,553
+[SPEAKER_11]: No, perdón, doctora, si me permite.
+
+641
+01:16:26,613 --> 01:16:30,835
+[SPEAKER_11]: De hecho, la causa a la que se refiere el doctor está corriendo por cuerda con nuestra causa.
+
+642
+01:16:33,044 --> 01:16:36,867
+[SPEAKER_11]: Fue pedida de efecto un vidente probando y por la fiscalía oportunamente.
+
+643
+01:16:36,967 --> 01:16:40,169
+[SPEAKER_11]: Está agregada al legajo de prueba.
+
+644
+01:17:14,227 --> 01:17:34,353
+[Sabrina Namer]: Sí, efectivamente me informan que está en el legajo de prueba la causa del esposo del doctor Martínez de Giorgi y con respecto a los legajos reservados vamos a evaluarlos para informarle, doctor, si en algún caso hay alguna situación vinculada a los testigos porque vienen ya reservados y se ventilan cuestiones que han sido reservadas ya durante toda la tramitación del debate.
+
+645
+01:17:35,150 --> 01:17:45,135
+[Sabrina Namer]: Pero en este punto, si ahí vemos que hay algo de interés vinculado a tus testigos, lo avisaremos por secretaría o se lo haremos conocer y veremos qué solución o qué postura adopta el tribunal al respecto.
+
+646
+01:17:45,175 --> 01:17:49,137
+[Dr. Marano]: Bien, solo para saberlo, la que corre por cuerda está actualizada también, está la fecha.
+
+647
+01:17:49,417 --> 01:17:51,258
+[Sabrina Namer]: En realidad tratamos de actualizar todas, no sé si hay algo...
+
+648
+01:17:52,859 --> 01:17:57,082
+[SPEAKER_13]: La del juzgado 1 está actualizada, creo que fue antes de... En diciembre fue la última.
+
+649
+01:17:57,502 --> 01:17:59,183
+[SPEAKER_13]: Ese estaríamos bien, bueno, más allá de alguna.
+
+650
+01:17:59,963 --> 01:18:07,948
+[SPEAKER_13]: La de la Revolución Federal, podemos librar un oficio que quiera actualizando, pero está en el legajo también de prueba en el mismo.
+
+651
+01:18:08,008 --> 01:18:09,629
+[SPEAKER_13]: Cualquier cosa, doctor, me dice y le muestro.
+
+652
+01:18:10,329 --> 01:18:11,950
+[SPEAKER_13]: Está en el legajo.
+
+653
+01:18:12,210 --> 01:18:13,111
+[Dr. Marano]: La podemos actualizar.
+
+654
+01:18:13,451 --> 01:18:17,734
+[Dr. Marano]: Solo para saber si molestarlos con eso, ¿no recordás cuál fue la última fecha en que actualizaron?
+
+655
+01:18:19,255 --> 01:18:20,475
+[SPEAKER_13]: Eso habrá sido en...
+
+656
+01:18:21,676 --> 01:18:24,318
+[SPEAKER_13]: Sí, ya habrán pasado más de seis meses.
+
+657
+01:18:24,338 --> 01:18:26,660
+[Sabrina Namer]: Igual es un pase que les pedimos al juzgado.
+
+658
+01:18:26,960 --> 01:18:32,565
+[Sabrina Namer]: Hoy mismo está librando oficio y vamos a hacer lugar a la actualización, que es de interés para todas las partes de este debate.
+
+659
+01:18:32,865 --> 01:18:34,026
+[Sabrina Namer]: Doctora, la escucho.
+
+660
+01:18:34,886 --> 01:18:44,214
+[SPEAKER_11]: Si en el marco de las declaraciones que fueron solicitadas por la querella y por la fiscalía en ese entonces, ustedes ya han proveído de conformidad...
+
+661
+01:18:44,712 --> 01:18:58,118
+[SPEAKER_11]: llegaran a citar a la señora Tesanos Pintos, tengo que hacer saber al tribunal que yo no podré participar del interrogatorio porque fui denunciada por la nombrada por el delito de prevaricato.
+
+662
+01:18:59,558 --> 01:19:13,624
+[SPEAKER_11]: Denuncia que fue erradicada hace seis o siete meses por ante la fiscalía que subroga el doctor Taiano y que hasta la fecha
+
+663
+01:19:16,052 --> 01:19:17,692
+[Sabrina Namer]: Bueno, doctora, lo tenemos presente.
+
+664
+01:19:17,732 --> 01:19:22,033
+[Sabrina Namer]: En principio no hemos tomado o admitido ese testimonio.
+
+665
+01:19:22,633 --> 01:19:32,255
+[Sabrina Namer]: Vamos a tener presente la decisión que planteó, sobre todo para ver si es un testimonio necesario a la luz de los que se recibirán en la próxima audiencia.
+
+666
+01:19:32,915 --> 01:19:42,356
+[Sabrina Namer]: Esto entonces, con su aclaración, se va a tener la mayor prudencia posible para no afectar ninguna situación, ningún interés al respecto.
+
+667
+01:19:42,737 --> 01:19:45,057
+[Sabrina Namer]: Si no es una testigo estrictamente necesaria,
+
+668
+01:19:46,836 --> 01:19:52,660
+[Sabrina Namer]: en cuyo caso escucharemos los argumentos de las partes que tengan interés en que venga al debate.
+
+669
+01:19:54,061 --> 01:19:58,864
+[Sabrina Namer]: Bien, entonces, la creencia también, doctor Ubeira, ¿usted había levantado la mano para algo o me pareció?
+
+670
+01:19:58,884 --> 01:20:03,167
+[Doctor Ubeira]: La levanté, pero sí solucionó.
+
+671
+01:20:03,882 --> 01:20:14,011
+[Sabrina Namer]: Bueno, entonces, repasando, vamos a evaluar y informar en todo caso los expedientes que están reservados o los legajos reservados.
+
+672
+01:20:14,771 --> 01:20:20,016
+[Sabrina Namer]: Vamos a actualizar los testimonios y quedan citados para la próxima audiencia estos cuatro testigos.
+
+673
+01:20:20,756 --> 01:20:30,765
+[Sabrina Namer]: Tenemos presente lo de la denuncia como para eventualmente también ver si se procede a la convocatoria o si es interés de las partes esa convocatoria.
+
+674
+01:20:31,623 --> 01:20:33,974
+[Sabrina Namer]: Que estén muy bien, nos vemos el próximo miércoles.
+
+675
+01:20:34,094 --> 01:20:34,938
+[Sabrina Namer]: Chao, hasta luego.
+
+676
+01:20:35,280 --> 01:20:35,661
+[SPEAKER_11]: Gracias.

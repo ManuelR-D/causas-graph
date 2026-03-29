@@ -1,0 +1,2343 @@
+1
+00:00:00,933 --> 00:00:09,246
+[Sabrina Namer]: están presentes todas las partes y se cuenta convocada para el día de la fecha la doctora Cristina Fernández de Kirchner, siendo la única testigo para el día de hoy.
+
+2
+00:00:10,128 --> 00:00:12,933
+[Sabrina Namer]: Bien, sabemos si la doctora ya arribó al edificio o no.
+
+3
+00:00:15,355 --> 00:00:19,317
+[Sabrina Namer]: Ahí vamos a ver, porque nos dijeron que estaría entrando.
+
+4
+00:00:20,617 --> 00:00:39,064
+[Sabrina Namer]: También para aclarar, yo si bien lo expliqué en la audiencia pasada, lo que se va a hacer hoy, dado el pedido efectuado sobre todo por la prensa, es antes de dar comienzo a la declaración, luego de esta apertura y de la presentación de la doctora Fernández de Kirchner,
+
+5
+00:00:40,444 --> 00:00:58,596
+[Sabrina Namer]: Vamos a hacer una rueda de fotos y una vez que termine esta rueda le voy a pedir por favor a todo el público que no saque ningún tipo de foto y que no se utilicen los celulares dentro de la sala de audiencias como ocurre en todas las audiencias que llevamos adelante, pero particularmente por favor no sacar fotografías o no estar caminando por la sala de audiencias.
+
+6
+00:03:25,023 --> 00:03:25,223
+[Cristina Fernández de Kirchner]: Bueno.
+
+7
+00:03:44,449 --> 00:04:07,420
+[Sabrina Namer]: Bueno, por favor, ahora sí, vamos a dar comienzo formalmente a la audiencia, como les adelanté antes de comenzar y abrir, doctora Cristina Fernández de Kirchner, buen día, mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Federal Número 6, que está llevando adelante este juicio oral y público.
+
+8
+00:04:08,220 --> 00:04:29,045
+[Sabrina Namer]: Dada las características o las particularidades de su declaración, sobre todo la convocatoria que ha tenido, vamos a hacer una excepción en cuanto a la rutina que suelen tener estas declaraciones, y vamos a permitir que en primer lugar pase la prensa a tomar fotos para poder después desarrollar la audiencia del modo más tranquilo y normal posible,
+
+9
+00:04:29,745 --> 00:04:43,636
+[Sabrina Namer]: que es lo que pedí encarecidamente a todo el público presente, que por ahora no habría cumplido, pero por favor cuando empecemos, empecemos y es muy importante que mantengamos la normalidad del desarrollo de esta audiencia.
+
+10
+00:04:44,336 --> 00:04:54,464
+[Sabrina Namer]: Hacemos pasar a la gente de prensa para que saque las fotos, van a poder todos sacar las fotos, pero por favor con rapidez para poder continuar.
+
+11
+00:07:43,985 --> 00:07:44,249
+[Cristina Fernández de Kirchner]: Gracias.
+
+12
+00:08:14,504 --> 00:08:20,146
+[Sabrina Namer]: Bueno, muy bien, por favor apaguen sus celulares que vamos a dar comienzo entonces, ahora sí.
+
+13
+00:08:21,266 --> 00:08:24,767
+[Sabrina Namer]: Doctora, ya nos presentamos, ya presentamos a los integrantes del tribunal.
+
+14
+00:08:26,168 --> 00:08:30,389
+[Sabrina Namer]: Como usted sabe, ha sido convocada a este debate en calidad de testigo.
+
+15
+00:08:30,409 --> 00:08:42,633
+[Sabrina Namer]: Le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se comete cuando el testigo miente o no dice todo lo que conoce sobre el hecho por el cual está siendo interrogado.
+
+16
+00:08:44,242 --> 00:09:11,615
+[Sabrina Namer]: asimismo le hago saber que la ley establece también que le tomemos juramento decir verdad le pregunto si jura o promete de acuerdo a sus creencias decir la verdad sobre aquello que supiere le fuera preguntado bien dígame ya es por todo conocido pero por una formalidad su nombre y apellido completo por favor no no no no hasta ahí llegamos no hace falta todo lo demás queda reservado
+
+17
+00:09:12,221 --> 00:09:18,484
+[Sabrina Namer]: No, doctora, ningún otro dato, todo el más ya está anotado, consta en secretaría.
+
+18
+00:09:19,204 --> 00:09:37,092
+[Sabrina Namer]: Bien, el señor secretario del tribunal, doctora, antes de su ingreso, le ha leído, le ha hecho saber quiénes son las partes en este debate, sin perjuicio de su condición de víctima, le pregunto si tiene con ellas alguna relación de amistad, enemistad, desdeudora, acreedora, o alguna situación que le impida decir la verdad.
+
+19
+00:09:37,392 --> 00:09:38,553
+[Sabrina Namer]: No, ninguna.
+
+20
+00:09:38,573 --> 00:09:38,713
+[Sabrina Namer]: Bien.
+
+21
+00:09:39,333 --> 00:09:42,696
+[Sabrina Namer]: Su testimonio ha sido requerido por varias partes de este debate.
+
+22
+00:09:43,236 --> 00:09:49,181
+[Sabrina Namer]: Va a empezar haciéndoles preguntas los abogados de la querella, el doctor Ubeira y el doctor Aldazábal.
+
+23
+00:09:49,221 --> 00:09:50,502
+[Sabrina Namer]: No sé si tienen algún orden.
+
+24
+00:09:51,463 --> 00:09:51,863
+[Sabrina Namer]: Adelante.
+
+25
+00:09:53,624 --> 00:09:54,345
+[SPEAKER_00]: Hola, doctora.
+
+26
+00:09:54,825 --> 00:09:55,226
+[SPEAKER_00]: ¿Cómo está?
+
+27
+00:09:55,886 --> 00:09:56,326
+[Sabrina Namer]: Buen día.
+
+28
+00:09:56,767 --> 00:10:04,853
+[SPEAKER_00]: Bueno, primero, como sabe, usted está declarando en calidad de víctima, con lo cual cualquier cosa que necesite nos lo puede pedir tanto a nosotros como...
+
+29
+00:10:06,089 --> 00:10:10,713
+[SPEAKER_00]: como el tribunal, es importante que este sea un espacio también de contención.
+
+30
+00:10:11,394 --> 00:10:20,402
+[SPEAKER_00]: Nosotros vamos a hacerle una serie de preguntas, tanto el doctor Ubeira como yo, y la idea es empezar de atrás para adelante en el tiempo.
+
+31
+00:10:20,422 --> 00:10:28,989
+[SPEAKER_00]: Entonces la primera pregunta que le voy a hacer es si en los meses previos al atentado percibió una exacerbación de la violencia política.
+
+32
+00:10:29,150 --> 00:10:31,932
+[Cristina Fernández de Kirchner]: Bueno, sí, es de público y notario.
+
+33
+00:10:33,668 --> 00:10:52,206
+[Cristina Fernández de Kirchner]: Inclusive después de la pandemia Los episodios fueron increchando Recuerdo, por decir algunos Guillotinas en la Plaza de Mayo Bolsas mortuorias
+
+34
+00:10:54,708 --> 00:10:58,292
+[Cristina Fernández de Kirchner]: en la Casa Rosada, a mi casa en Juncal, Uruguay.
+
+35
+00:11:00,314 --> 00:11:15,349
+[Cristina Fernández de Kirchner]: Periódicamente, cada semana o 15 días, venía una tráfic, una combi, de la cual bajaban señoras y señores un poco más grandes, ponían marchas militares e insultaban durante un buen rato, después se iban.
+
+36
+00:11:16,730 --> 00:11:24,939
+[Cristina Fernández de Kirchner]: Bueno, imposible no recordar la destrucción de mi despacho como vicepresidenta, ¿no?
+
+37
+00:11:25,340 --> 00:11:28,923
+[Cristina Fernández de Kirchner]: El día que se discutía el acuerdo con el FMI.
+
+38
+00:11:28,963 --> 00:11:29,644
+[Cristina Fernández de Kirchner]: Lo curioso de ese día...
+
+39
+00:11:33,905 --> 00:11:46,757
+[Cristina Fernández de Kirchner]: es que había una gran manifestación que estaba obviamente en contra de la firma del acuerdo, que se estaba discutiendo en diputados en ese momento, ese día se discutía en diputados, no se discutía en el Senado.
+
+40
+00:11:47,638 --> 00:11:54,464
+[Cristina Fernández de Kirchner]: Y era de público y notorio además la postura nuestra respecto de ratificar ese acuerdo,
+
+41
+00:11:55,674 --> 00:12:25,107
+[Cristina Fernández de Kirchner]: punto tal de que el presidente del bloque había renunciado para no tener que votar afirmativamente con lo cual era clara nuestra postura en contra sin embargo los que fueron a manifestar en contra también apedrearon mi despacho que además fue marcado está probado que previamente se lanzaron bombas de pintura para identificar claramente porque fue exactamente las tres ventanas que corresponden al despacho del vicepresidente de la nación lo curioso
+
+42
+00:12:27,021 --> 00:12:43,148
+[Cristina Fernández de Kirchner]: si es que se le puede dar ese adjetivo, es que durante 30 minutos apedrearon, destruyeron el despacho y ni la policía de la Ciudad de Buenos Aires ni la Policía Federal intervinieron.
+
+43
+00:12:43,168 --> 00:12:53,272
+[Cristina Fernández de Kirchner]: Es más, había un pelotón de policía de la ciudad colocado sobre las calles laterales al Congreso y en ningún momento
+
+44
+00:12:54,787 --> 00:12:59,569
+[Cristina Fernández de Kirchner]: recibieron la orden o tomaron la decisión de evitar eso.
+
+45
+00:13:00,169 --> 00:13:09,992
+[Cristina Fernández de Kirchner]: Paralelamente también se había provocado una suerte de pegatina en la ciudad, unos carteles que decían
+
+46
+00:13:10,711 --> 00:13:17,078
+[Cristina Fernández de Kirchner]: con mi rostro, que yo era responsable de 35.000 muertes de la pandemia.
+
+47
+00:13:17,438 --> 00:13:21,643
+[Cristina Fernández de Kirchner]: Curiosamente eran 5.000 más que los 30.000 detenidos desaparecidos.
+
+48
+00:13:23,085 --> 00:13:28,150
+[Cristina Fernández de Kirchner]: No es casualidad el tema de los números, la numerología en este país.
+
+49
+00:13:30,612 --> 00:13:57,922
+[Cristina Fernández de Kirchner]: si bien se descubrió el lugar donde esos afiches habían sido impresos sin embargo todavía no tenemos por parte de la justicia ninguna novedad, lo mismo con respecto a la destrucción del apartado o sea, sí, en realidad había mucha violencia que curiosamente todos esos grupos, inclusive los que iban a mi casa e insultaban, a partir del atentado desaparecieron
+
+50
+00:13:58,984 --> 00:14:12,016
+[Cristina Fernández de Kirchner]: A partir del atentado ese primero de septiembre, no fueron nunca más esas personas que, debo decir, eran muy cuidados por la policía de la ciudad de Buenos Aires.
+
+51
+00:14:13,997 --> 00:14:19,802
+[Cristina Fernández de Kirchner]: Se había producido el episodio de las vallas, donde además también ese episodio me había olvidado.
+
+52
+00:14:20,563 --> 00:14:21,104
+[Cristina Fernández de Kirchner]: Una mañana...
+
+53
+00:14:22,281 --> 00:14:49,595
+[Cristina Fernández de Kirchner]: después de aquel histrionismo del fiscal Luciani, que también contribuyó al clima de violencia de una manera, me parece indubitable, porque no fue un alegato en los términos de que prevé los códigos, las costumbres y cómo debe alegar a alguien, fue directamente una actuación plagada de mentiras, de adjetivaciones,
+
+54
+00:14:50,115 --> 00:14:55,638
+[Cristina Fernández de Kirchner]: ante la falta de pruebas, mentiras, difamaciones, contribuyendo todo a un clima.
+
+55
+00:14:55,658 --> 00:15:14,228
+[Cristina Fernández de Kirchner]: Me acuerdo que eso fue entre el 22 de agosto y el, no, perdón, del primero de agosto hasta el 22 de agosto, que fue esa diatriba, ni siquiera puede llamarse alegato, la diatriba del primero al 22 de agosto.
+
+56
+00:15:14,348 --> 00:15:15,809
+[Cristina Fernández de Kirchner]: Había sido una diatriba parecida,
+
+57
+00:15:16,825 --> 00:15:25,052
+[Cristina Fernández de Kirchner]: a la que me tocó presenciar en esta misma sala, creo que era, entre el 21 de mayo del 2019...
+
+58
+00:15:27,088 --> 00:15:41,477
+[Cristina Fernández de Kirchner]: Y el 24 de junio de ese mismo año, de esa diatriba no se acuerda nadie, porque claro, había sido preparada pensando que yo iba a ser la candidata a presidenta de la República Argentina y que me iban a tener sentada ahí acusándome de corrupción.
+
+59
+00:15:41,517 --> 00:15:42,917
+[Cristina Fernández de Kirchner]: No a mí, al peronismo además.
+
+60
+00:15:43,518 --> 00:15:54,985
+[Cristina Fernández de Kirchner]: Y por lo tanto, cuando desbaraté ese escenario, nadie se acuerda del Luciani del 19, que fue exactamente igual al Luciani que sí tuvo prime time,
+
+61
+00:15:56,200 --> 00:16:08,393
+[Cristina Fernández de Kirchner]: Durante 22 días, que además lo hacía con pantalla partida, de manera tal que él hablaba y estaba a la puerta de mi casa, insólito, pero a la puerta de mi casa.
+
+62
+00:16:08,453 --> 00:16:14,340
+[Cristina Fernández de Kirchner]: Esto motivó que cuando finalizara fuera gente, de la gente que siempre iba...
+
+63
+00:16:15,996 --> 00:16:21,240
+[Cristina Fernández de Kirchner]: y que era cuidada por la policía de la Ciudad de Buenos Aires, a insultar y agraviar.
+
+64
+00:16:21,401 --> 00:16:38,534
+[Cristina Fernández de Kirchner]: Esto motivó también la diatriba del fiscal, que las personas que son militantes, simpatizantes, ciudadanos y ciudadanas que no estaban de acuerdo con lo que había pasado, también se convocaran, y con mucha mayor cantidad de gente, multitudes, que día a día crecían.
+
+65
+00:16:39,775 --> 00:16:44,439
+[Cristina Fernández de Kirchner]: Un día me levanto, yo sentía ruidos a la mañana, un sábado, creo que fue, si mal no recuerdo.
+
+66
+00:16:45,092 --> 00:16:59,756
+[Cristina Fernández de Kirchner]: un sábado, sentía como que arrastraban cosas y me levanto y bueno, y estaba acercada por la policía de la ciudad en las famosas vallas, también un acto de violencia que bueno, que sucedió.
+
+67
+00:16:59,896 --> 00:17:01,737
+[Cristina Fernández de Kirchner]: Sí, claro, ese era el clima.
+
+68
+00:17:02,557 --> 00:17:17,802
+[Cristina Fernández de Kirchner]: Ese era el clima que se vivía antes del atentado, con mucha gente, además que después apoyaron, pero que bueno, finalmente concluyó con el intento fallido, con el tiro que nos salió.
+
+69
+00:17:17,822 --> 00:17:20,783
+[SPEAKER_00]: Muchas gracias.
+
+70
+00:17:20,823 --> 00:17:26,465
+[SPEAKER_00]: La siguiente pregunta se extiende más todavía en el tiempo y es a lo largo de su...
+
+71
+00:17:26,838 --> 00:17:36,841
+[SPEAKER_00]: de su carrera, ¿qué instancias de violencia, ya sea verbal o física, material o simbólica, vivió a lo largo de su trayectoria?
+
+72
+00:17:36,961 --> 00:17:39,762
+[SPEAKER_00]: ¿Vivió otras instancias de violencia que usted haya percibido?
+
+73
+00:17:39,802 --> 00:17:42,043
+[Cristina Fernández de Kirchner]: Cuando era presidenta, sí, claramente.
+
+74
+00:17:42,943 --> 00:17:50,165
+[Cristina Fernández de Kirchner]: Cuando era presidenta, durante los dos periodos, violencia simbólica, no tan simbólica.
+
+75
+00:17:50,225 --> 00:17:54,587
+[Cristina Fernández de Kirchner]: Mira, traje algunas cosas porque es bueno recordar, mucha gente se olvida de las cosas.
+
+76
+00:17:55,740 --> 00:18:00,241
+[Cristina Fernández de Kirchner]: pero algunas tapas nada más, no todas porque sería largo.
+
+77
+00:18:01,581 --> 00:18:18,065
+[Cristina Fernández de Kirchner]: Desde cuestiones que tenían que ver con mi condición de mujer, porque obviamente nadie puede sentirse mal de que lo critiquen cuando hace política, son las reglas de juego, y además hace a la democracia que un gobernante, a quien no comparte lo que está haciendo, alguien pueda criticarlo.
+
+78
+00:18:18,725 --> 00:18:24,726
+[Cristina Fernández de Kirchner]: Pero tapas como esta, por ejemplo, el goce de Cristina, poco tiene que ver
+
+79
+00:18:25,526 --> 00:18:40,272
+[Cristina Fernández de Kirchner]: con mi condición de presidenta o de política, sino fundamentalmente de mujer, vía crucis, acá crucificada, crucificada, salvo que quieran decir, bueno, la quisimos comparar con Cristo.
+
+80
+00:18:40,432 --> 00:18:43,053
+[Cristina Fernández de Kirchner]: No me suena, no me suena.
+
+81
+00:18:43,073 --> 00:18:45,714
+[Cristina Fernández de Kirchner]: Si quieren tomar esa argumentación, por favor, olvídenla.
+
+82
+00:18:47,035 --> 00:18:50,956
+[Cristina Fernández de Kirchner]: Y también el negocio de pegarle a Cristina, hasta con un ojo negro.
+
+83
+00:18:51,756 --> 00:18:52,917
+[Cristina Fernández de Kirchner]: Miren qué contexto actual.
+
+84
+00:18:54,972 --> 00:19:22,968
+[Cristina Fernández de Kirchner]: hasta con un ojo negro me sacaron y una curita el negocio crisis del despoderca el negocio de pegarle a Cristina tiene actualidad también como verán todo siempre se repite hasta llegar por ejemplo esto en la crisis que tuvimos con las patronales rurales en 2008 el principal caricaturista, un gran caricaturista argentino de Clarín
+
+85
+00:19:24,017 --> 00:19:26,738
+[Cristina Fernández de Kirchner]: me caricaturizó con un ojo negro.
+
+86
+00:19:27,598 --> 00:19:28,739
+[Cristina Fernández de Kirchner]: Un ojo negro.
+
+87
+00:19:30,879 --> 00:19:45,164
+[Cristina Fernández de Kirchner]: Me acuerdo que tuve una crítica por eso, porque es curioso, pero en ese momento, todos saben que yo no soy feminista, pero las feministas ninguna creyó que me estaban agrediendo por mi condición de mujer.
+
+88
+00:19:45,544 --> 00:19:49,886
+[Cristina Fernández de Kirchner]: Nunca, nunca, nunca nadie dijo nada sobre esto.
+
+89
+00:19:49,946 --> 00:19:52,767
+[Cristina Fernández de Kirchner]: Era la primera presidenta electa mujer
+
+90
+00:19:54,257 --> 00:19:57,581
+[Cristina Fernández de Kirchner]: sigo siendo la única mujer electa presidenta.
+
+91
+00:19:58,202 --> 00:20:05,712
+[Cristina Fernández de Kirchner]: Sufría estas agresiones en mi condición de mujer, sin embargo, y no es que reclame nada, simplemente marcar.
+
+92
+00:20:05,952 --> 00:20:09,437
+[Cristina Fernández de Kirchner]: Me acuerdo que cuando sucedió esa caricatura de Clarín,
+
+93
+00:20:11,198 --> 00:20:14,801
+[Cristina Fernández de Kirchner]: Y esto es extensivo también al periodismo.
+
+94
+00:20:15,742 --> 00:20:23,308
+[Cristina Fernández de Kirchner]: Ninguna de las mujeres periodistas que, si bien no comparten nuestra mirada política, dicen que yo me quiero hacer la víctima.
+
+95
+00:20:23,628 --> 00:20:24,769
+[Cristina Fernández de Kirchner]: No, no, no.
+
+96
+00:20:24,789 --> 00:20:27,512
+[Cristina Fernández de Kirchner]: No, no es una cuestión de querer hacerse la víctima.
+
+97
+00:20:27,912 --> 00:20:30,554
+[Cristina Fernández de Kirchner]: Son datos duros y objetivos.
+
+98
+00:20:30,574 --> 00:20:34,137
+[Cristina Fernández de Kirchner]: Y me acuerdo que en aquella oportunidad, cuando...
+
+99
+00:20:35,786 --> 00:20:45,508
+[Cristina Fernández de Kirchner]: Se produjo esa caricatura, yo tuve una crítica muy fuerte, y hasta periodistas, que podemos decir que tienen nuestra misma mirada política, lo defendieron a Zabat.
+
+100
+00:20:46,648 --> 00:20:52,909
+[Cristina Fernández de Kirchner]: Que la deconstrucción del machismo en la Argentina y la misoginia no es una cuestión menor, se los puedo asegurar.
+
+101
+00:20:53,730 --> 00:20:59,891
+[Cristina Fernández de Kirchner]: Por lo tanto, sí, siempre estoy absolutamente, a ningún hombre presidente que lo subo,
+
+102
+00:21:01,709 --> 00:21:10,018
+[Cristina Fernández de Kirchner]: Y con algunas cosas más para decirles, lo caricatucinaron de esta manera o nunca, jamás, nunca.
+
+103
+00:21:10,359 --> 00:21:17,567
+[Cristina Fernández de Kirchner]: Nunca escuché decirle a un presidente tardado de machista o misógino, cuando en realidad muchos lo han sido y lo son.
+
+104
+00:21:18,699 --> 00:21:19,240
+[Cristina Fernández de Kirchner]: Y lo son.
+
+105
+00:21:20,000 --> 00:21:22,162
+[Cristina Fernández de Kirchner]: Sin embargo, nunca he visto eso.
+
+106
+00:21:22,322 --> 00:21:27,386
+[Cristina Fernández de Kirchner]: Y reitero, por historia, por edad, bueno, no soy feminista.
+
+107
+00:21:28,007 --> 00:21:43,200
+[Cristina Fernández de Kirchner]: Pero sí, sí, fue una violencia simbólica, no tan simbólica, porque claro, cuando a la presidenta la ponen con un ojo negro, bueno, a algunos cuantos por ahí les gustaría pegarle, no pueden pegarle por una cuestión de que es la presidenta.
+
+108
+00:21:44,181 --> 00:21:51,231
+[Cristina Fernández de Kirchner]: Pero sí, mucha violencia, siempre.
+
+109
+00:21:51,251 --> 00:21:59,663
+[SPEAKER_00]: Bueno, en algún sentido algo ya sugirió, pero la siguiente pregunta es, ¿a qué atribuye esa violencia y si piensa que esa violencia...
+
+110
+00:22:01,475 --> 00:22:03,496
+[SPEAKER_00]: tuvo que ver también con sus posicionamientos políticos.
+
+111
+00:22:03,516 --> 00:22:06,057
+[Cristina Fernández de Kirchner]: Sí, pero claro, mujeres que hacen política, hay muchas.
+
+112
+00:22:06,077 --> 00:22:16,620
+[Cristina Fernández de Kirchner]: Ahora, mujeres que toman la decisión de recuperar YPF, mujeres que toman la decisión de recuperar la administración de los recursos de los trabajadores...
+
+113
+00:22:17,740 --> 00:22:25,426
+[Cristina Fernández de Kirchner]: Mujeres que toman la decisión de crear una asignación universal por hijo, una política universal para disminuir la pobreza y disminuirla.
+
+114
+00:22:27,148 --> 00:22:33,313
+[Cristina Fernández de Kirchner]: A ver, el Banco Mundial en el año 2012 dice que en la última década duplicamos la clase media.
+
+115
+00:22:33,353 --> 00:22:42,160
+[Cristina Fernández de Kirchner]: Sí, claro, desendeudamos al país, le pagamos al fondo... Sí, claro, hay una...
+
+116
+00:22:42,640 --> 00:22:51,665
+[Cristina Fernández de Kirchner]: innumerable cantidad de políticas que tienen que ver con esa crispación que produce muchas veces a los poderes concentrados de la economía.
+
+117
+00:22:52,105 --> 00:22:53,606
+[Cristina Fernández de Kirchner]: Sí, sin lugar a dudas.
+
+118
+00:22:53,626 --> 00:22:58,789
+[SPEAKER_06]: ¿Qué tal doctora?
+
+119
+00:22:58,809 --> 00:22:59,009
+[Cristina Fernández de Kirchner]: Buen día.
+
+120
+00:22:59,049 --> 00:23:09,555
+[SPEAKER_06]: En lo previo a lo que usted acaba de señalar, porque estamos en la etapa previa,
+
+121
+00:23:11,789 --> 00:23:19,211
+[SPEAKER_06]: Digamos, ¿qué actores considera que fueron centrales en esta exacerbación de violencia política?
+
+122
+00:23:19,231 --> 00:23:30,574
+[SPEAKER_06]: Y de allí que esta crítica al Poder Judicial en cuanto al alegato de Luciani, que es públicamente conocido por todos.
+
+123
+00:23:31,514 --> 00:23:34,034
+[SPEAKER_06]: ¿Usted lo considera como un desencadenante del atentado?
+
+124
+00:23:34,615 --> 00:23:36,355
+[Dr. Chipola]: Señora Presidenta, me voy a...
+
+125
+00:23:37,172 --> 00:23:44,540
+[Dr. Chipola]: Me voy a oponer a la pregunta porque no hace al hecho en cuestión que se está ventilando aquí.
+
+126
+00:23:44,600 --> 00:23:52,608
+[Sabrina Namer]: No voy a hacer lugar a la oposición, doctor, en cuanto a que la caricia está preguntando por una situación de contexto con respecto a la cual se ha preguntado en todas las audiencias.
+
+127
+00:23:52,648 --> 00:23:57,793
+[Sabrina Namer]: Hasta ahora no advierto nada que amerite mi intervención o impedir que se continúe con la pregunta.
+
+128
+00:23:58,203 --> 00:24:01,146
+[Dr. Chipola]: dejo reserva de recurrir a casación.
+
+129
+00:24:01,326 --> 00:24:10,876
+[Sabrina Namer]: La pregunta era, perdón, doctora, doctora, perdón, le estoy contestando al doctor, vamos a mencionar el orden de la audiencia, tengo presente, doctor, su reserva de casación.
+
+130
+00:24:11,156 --> 00:24:12,457
+[Sabrina Namer]: Adelante, doctor Ubeira, por favor.
+
+131
+00:24:12,818 --> 00:24:14,279
+[SPEAKER_06]: Bueno, eso, este...
+
+132
+00:24:16,789 --> 00:24:36,660
+[SPEAKER_06]: Sí, digamos, en el marco de las atribuciones de ese contexto, de esa observación privada del atentado, este tema de lo judicial, de la acusación concreta de Luciani en las vísperas de todo esto, ¿se considera que es determinante?
+
+133
+00:24:37,040 --> 00:24:53,838
+[Cristina Fernández de Kirchner]: Y sí, sin lugar a dudas, tengo entendido que además uno de los acusados también planteó que quería que lo defendiera el doctor Luciani, me parece que las propias actitudes de quienes participaron en el atentado, los autores materiales también quiero decirlo, ¿no?
+
+134
+00:24:56,443 --> 00:25:01,865
+[Cristina Fernández de Kirchner]: Sería muy ingenuo de parte mía considerar que las tres personas que están sentadas ahí fueron las que idearon esto.
+
+135
+00:25:02,206 --> 00:25:04,687
+[Cristina Fernández de Kirchner]: Sin lugar a dudas, son solamente los materiales.
+
+136
+00:25:04,807 --> 00:25:20,474
+[Cristina Fernández de Kirchner]: Y si no tengo ninguna duda que fue el desencadenante que culminó... Bueno, de hecho, después me entero que también uno de los acusados había pedido a un dirigente de extrema derecha
+
+137
+00:25:21,484 --> 00:25:35,690
+[Cristina Fernández de Kirchner]: que había participado en las marchas de la pandemia junto a otros dirigentes políticos de la derecha que actualmente forman parte del gobierno, desde la presidencia, pasando por la ministra de Seguridad, habían pedido que él les designara un abogado.
+
+138
+00:25:35,710 --> 00:25:39,812
+[Cristina Fernández de Kirchner]: Y después esa persona, Carlos, voy a decir con nombre y apellido,
+
+139
+00:25:40,785 --> 00:25:54,849
+[Cristina Fernández de Kirchner]: fue identificada viajando a Perú con el jefe de gabinete de Gerardo Milman, el diputado Gerardo Milman, cuando era secretario de Seguridad de la entonces ministra primera etapa Macrista Seguridad, segunda etapa ahora.
+
+140
+00:25:55,629 --> 00:25:57,409
+[Cristina Fernández de Kirchner]: Sí, claro, todo tiene que ver con todo.
+
+141
+00:25:57,930 --> 00:25:58,990
+[Cristina Fernández de Kirchner]: Imagínense la inversa.
+
+142
+00:25:59,950 --> 00:26:27,960
+[Cristina Fernández de Kirchner]: imagínense que el atentado hubiera sido contra Mauricio Macri o contra algún sector de la derecha y resulta que aparece un diputado de la Cámpora diciendo lo vamos a matar aparece un dirigente que estaba manifestando con él luego también pidiendo los acusados que sean sus abogados pero solamente en la hipérbole argentina como digo yo puede suceder lo que está sucediendo que cuando
+
+143
+00:26:29,323 --> 00:26:42,276
+[Cristina Fernández de Kirchner]: Entra mi persona a un rol de acusada o de víctima, se le queman a todos los códigos penales, todos los códigos de procedimiento y hasta la Constitución, y van por todo.
+
+144
+00:26:42,336 --> 00:26:45,880
+[Cristina Fernández de Kirchner]: No tengo ninguna duda, pero ninguna, ninguna, ninguna duda.
+
+145
+00:26:46,972 --> 00:26:50,213
+[SPEAKER_06]: Mire, lo llevo un poquito antes del episodio, ¿no?
+
+146
+00:26:51,834 --> 00:26:56,835
+[SPEAKER_06]: Usted recuerda que se instalaron vallas alrededor del domicilio de la Cáceres Bucal.
+
+147
+00:26:57,015 --> 00:26:57,175
+[SPEAKER_06]: Sí.
+
+148
+00:26:57,855 --> 00:27:06,078
+[SPEAKER_06]: La pregunta es porque usted hizo referencia al pasar a un poco de la posición decorativa de la Policía de la Ciudad de Buenos Aires en la...
+
+149
+00:27:08,090 --> 00:27:12,312
+[Cristina Fernández de Kirchner]: decorativa en cuanto se trataba de controlar a los que me agredían.
+
+150
+00:27:12,912 --> 00:27:16,834
+[Cristina Fernández de Kirchner]: Muy agresivos con respecto a los que venían a apoyarme.
+
+151
+00:27:17,074 --> 00:27:17,874
+[Cristina Fernández de Kirchner]: Continúe, por favor.
+
+152
+00:27:18,554 --> 00:27:21,395
+[SPEAKER_06]: Era eso lo que le iba a preguntar.
+
+153
+00:27:21,736 --> 00:27:29,919
+[SPEAKER_06]: La segunda cuestión es, en esa previa, ¿algún familiar suyo o gente de su conocimiento vinculada a la política fue agredida por la policía?
+
+154
+00:27:30,079 --> 00:27:30,639
+[Cristina Fernández de Kirchner]: Sí, claro.
+
+155
+00:27:31,199 --> 00:27:31,639
+[Cristina Fernández de Kirchner]: Mi hijo.
+
+156
+00:27:32,400 --> 00:27:36,301
+[Cristina Fernández de Kirchner]: Máximo que no le permitían llegar
+
+157
+00:27:40,080 --> 00:27:58,048
+[Cristina Fernández de Kirchner]: a casa además de ser insultado fue agredido llegó a casa yo le saqué una foto cuando llegó a casa me impidió y la quería difundir todavía la tengo me impidió él me pidió me prohibió que la difundiera porque bueno una foto de él si él me dice no la difunda no la difunda pero llegó
+
+158
+00:27:58,985 --> 00:28:05,292
+[Cristina Fernández de Kirchner]: con toda la cara, producto de los gases, colorada, como... Tremendo, tremendo.
+
+159
+00:28:05,633 --> 00:28:18,407
+[Cristina Fernández de Kirchner]: Más allá de los insultos que después tomaron Estado Público porque alguien los grabó o se tomó conocimiento público sobre la comunicación que tiene la policía entre sí, pero sí la policía con...
+
+160
+00:28:19,388 --> 00:28:30,910
+[Cristina Fernández de Kirchner]: Los peronistas, kirchneristas, o como quieran llamarlo, de la ciudad, muy agresivos y muy permisivos, casi cuidadosos y protegiendo a los que venían a insultar o agraviar a la puerta de casa.
+
+161
+00:28:31,531 --> 00:28:38,012
+[Cristina Fernández de Kirchner]: Esto es así, aparte hay testimonios, pruebas gráficas, no solamente eso, sino que me hicieron tareas de inteligencia también.
+
+162
+00:28:39,212 --> 00:28:48,294
+[Cristina Fernández de Kirchner]: Cuando estaban los manifestantes, que después de ese 22 de agosto la gente no dejaba de venir a casa y cada vez venían más, cada vez venían más,
+
+163
+00:28:49,191 --> 00:28:53,152
+[Cristina Fernández de Kirchner]: hacían tareas de inteligencia, la policía de la Ciudad de Buenos Aires también está comprobado.
+
+164
+00:28:53,693 --> 00:28:53,873
+[Cristina Fernández de Kirchner]: ¿Sí?
+
+165
+00:28:54,673 --> 00:28:56,394
+[SPEAKER_06]: ¿Sí?
+
+166
+00:28:56,914 --> 00:28:59,695
+[SPEAKER_06]: Una observación con respecto al tema.
+
+167
+00:28:59,735 --> 00:29:05,157
+[SPEAKER_06]: Bueno, usted tiene una amplia trayectoria como legisladora, ¿no?
+
+168
+00:29:05,777 --> 00:29:06,657
+[SPEAKER_06]: Después como presidente.
+
+169
+00:29:06,697 --> 00:29:08,898
+[SPEAKER_06]: Bueno, a Figueroa del Corto le falta ser juez.
+
+170
+00:29:09,638 --> 00:29:10,198
+[SPEAKER_06]: Los de Libre.
+
+171
+00:29:10,679 --> 00:29:14,260
+[SPEAKER_06]: Tampoco es tan grave, doctora.
+
+172
+00:29:15,912 --> 00:29:25,627
+[Cristina Fernández de Kirchner]: perdone doctora, tiene razón, no puedo generalizar, tiene razón, discúlpeme, discúlpeme, pero convengamos que los que me han tocado, Dios mío,
+
+173
+00:29:27,049 --> 00:29:28,430
+[SPEAKER_06]: Dios mío.
+
+174
+00:29:29,411 --> 00:29:46,687
+[SPEAKER_06]: Vinculado a eso, sobre todo al rol de legisladora, ¿en alguna oportunidad, siendo diputada o senadora, usted recuerda algún proyecto o algún intento de averiguación de qué cantidad de custodia tenía el vicepresidente de la República, sea de la bancada de ustedes o de la oposición?
+
+175
+00:29:47,467 --> 00:29:49,008
+[Cristina Fernández de Kirchner]: Sí, claro, sí, sí, sí.
+
+176
+00:29:49,648 --> 00:29:52,630
+[Cristina Fernández de Kirchner]: Fue el diputado Gerardo Milman.
+
+177
+00:29:52,670 --> 00:30:07,259
+[Cristina Fernández de Kirchner]: Gerardo Milman, casi como un Nostradamus contemporáneo, presenta, sí, deben ser las fuerzas del cielo, lo mejor, presenta un proyecto, si mal no recuerdo, 17 o 15 de agosto,
+
+178
+00:30:12,674 --> 00:30:28,795
+[Cristina Fernández de Kirchner]: pidiendo o criticando la custodia y dice en una parte esto es documento público así que es absolutamente comprobable porque es un proyecto que creo que después lo retiró
+
+179
+00:30:29,556 --> 00:30:56,912
+[Cristina Fernández de Kirchner]: pero queda constancia dice no sea cosa que alguien intente matarla y después la quieran presentarla como una víctima algo así y termina con una apela a una frasiología que le decía algo así como sin Cristina hay peronismo y sin peronismo hay Argentina creo que era así terminaba el proyecto
+
+180
+00:30:57,912 --> 00:31:12,004
+[Cristina Fernández de Kirchner]: Y después, bueno, después nos enteramos lo que había pasado con esta persona que en el bar Casa Blanca, en forma totalmente accidental y comprobada posteriormente todo lo que había dicho, lo escucha decir en la mesa de al lado cuando...
+
+181
+00:31:13,005 --> 00:31:17,047
+[Cristina Fernández de Kirchner]: la maten, voy a estar en la conta.
+
+182
+00:31:17,507 --> 00:31:30,633
+[Cristina Fernández de Kirchner]: Bueno, es recordar también que las secretarias, las secretarias de ese diputado que después fueron a testificar, sus celulares le fueron borrados por el actual director de tecnología
+
+183
+00:31:31,313 --> 00:31:41,362
+[Cristina Fernández de Kirchner]: del Ministerio de Seguridad, en lo que fue en ese momento el estudio de la entonces ministra Patricia Bullrich, y actual también.
+
+184
+00:31:41,402 --> 00:31:52,733
+[Cristina Fernández de Kirchner]: Bueno, ese perito que una de las secretarias dice que le borraron los celulares, precisamente es actualmente director de tecnología informativa, creo, en el Ministerio de Seguridad.
+
+185
+00:31:52,773 --> 00:31:55,636
+[Cristina Fernández de Kirchner]: Como se ve, todo hace juego con todo.
+
+186
+00:32:08,127 --> 00:32:12,810
+[Sabrina Namer]: Aprovecho la pausa para pedirle a la gente de arriba, acá se escucha todo potenciado.
+
+187
+00:32:13,070 --> 00:32:21,297
+[Sabrina Namer]: Les pido por favor silencio en el momento de acomodar a la gente porque no sabemos qué está pasando cuando hay ruidos y entorpece mucho la escucha.
+
+188
+00:32:22,298 --> 00:32:22,658
+[Sabrina Namer]: Adelante.
+
+189
+00:32:24,319 --> 00:32:30,865
+[SPEAKER_06]: Digamos, esta investigación que se practicó que deriva en el juicio oral de las personas que están aquí imputadas,
+
+190
+00:32:33,372 --> 00:32:43,328
+[SPEAKER_06]: a usted le generó algún grado de satisfacción la forma que fue llevada la investigación ¿se siente contenida como víctima o tiene alguna crítica para formular públicamente?
+
+191
+00:32:44,357 --> 00:32:50,942
+[Cristina Fernández de Kirchner]: Bueno, si se refiere a la instrucción de la doctora Capuchetti, fundamentalmente, ni me acuerdo quién era el fiscal que estuvieron en casa.
+
+192
+00:32:50,962 --> 00:32:52,383
+[SPEAKER_06]: Doctor Rívolo.
+
+193
+00:32:53,063 --> 00:33:04,752
+[Cristina Fernández de Kirchner]: No, no, un desastre, un desastre total y absoluto, únicamente con los autores materiales, nunca intentaron en general el poder, porque no solamente la doctora Capuchetti,
+
+194
+00:33:05,373 --> 00:33:25,811
+[Cristina Fernández de Kirchner]: sino sería muy injusto que solamente fuera, puede haber un mal juez de instrucción, puede haber un mal juez de primera instancia, el problema es cuando ese juez es ratificado en las cosas que hace mal por las instancias superiores, es ahí donde el poder está cuestionado, más allá de las excepciones que las hay en todas partes y que no se puede generalizar
+
+195
+00:33:26,672 --> 00:33:49,574
+[Cristina Fernández de Kirchner]: Lo cierto es que la unificación que se quiso hacer de la causa de Revolución Federal con la causa de metentado fue rechazada, pese a que se la pedía el magistrado que la llevaba en instrucción, fue rechazada por la doctora Capuchetti y la decisión de la doctora Capuchetti fue ratificada por la Cámara Penal, con lo cual no es solamente la doctora Capuchetti, es el participante.
+
+196
+00:33:51,186 --> 00:34:01,271
+[Cristina Fernández de Kirchner]: Es el partido judicial, sí, vamos a decirlo, porque creo que este es el principal, y creo que es uno de los principales problemas también que hoy tiene la sociedad en cuanto...
+
+197
+00:34:03,854 --> 00:34:14,444
+[Cristina Fernández de Kirchner]: a un poder que claramente nadie, absolutamente nadie, ve que cumpla el rol que tiene que cumplir, que es el de administrar justicia en forma imparcial.
+
+198
+00:34:14,584 --> 00:34:22,431
+[Cristina Fernández de Kirchner]: Eso es lo que pasó, y de hecho estamos frente a los autores materiales nada más.
+
+199
+00:34:23,392 --> 00:34:25,134
+[Cristina Fernández de Kirchner]: Siempre el niño se corta por lo más delirado, ¿no?
+
+200
+00:34:26,924 --> 00:34:27,364
+[SPEAKER_06]: Así es.
+
+201
+00:34:28,105 --> 00:34:32,969
+[SPEAKER_06]: Dígame, la última pregunta que le quiero hacer yo, no soy acá mi colega, pero la última que le hago yo.
+
+202
+00:34:33,029 --> 00:34:36,151
+[SPEAKER_06]: ¿Usted cómo tomó conciencia concretamente que le habían querido matar?
+
+203
+00:34:37,893 --> 00:34:47,421
+[Cristina Fernández de Kirchner]: Cuando subí, porque ese día llegamos, más o menos, habíamos llegado a nueve menos diez aproximadamente del Senado,
+
+204
+00:34:48,963 --> 00:34:58,467
+[Cristina Fernández de Kirchner]: Y bueno, cada vez hay más gente, bajo y empiezo a recorrer para saludar a gente que me llevaba libros para que les firmara y demás.
+
+205
+00:34:58,487 --> 00:35:16,734
+[Cristina Fernández de Kirchner]: Y en un momento dado es como que un libro, me revolean un libro, cosa que me llama la atención porque en general la gente siempre me acerca el libro, se ve que tuvo algún problema y yo me agacho a recogerlo, lo agarro y se lo devuelvo.
+
+206
+00:35:17,950 --> 00:35:26,155
+[Cristina Fernández de Kirchner]: Y ahí veo como un tumulto sobre Juncal, en la esquina.
+
+207
+00:35:26,535 --> 00:35:38,803
+[Cristina Fernández de Kirchner]: Pero como había habido el día anterior un problema con un chico de Rapi que se había peleado con la custodia, no sé qué había pasado, pensé que era un tumulto de alguno, bueno, alguno que dijo algo, se pelearon, discutieron, qué sé yo.
+
+208
+00:35:39,223 --> 00:35:42,025
+[Cristina Fernández de Kirchner]: No le presté atención a punto tal que seguí
+
+209
+00:35:42,865 --> 00:35:54,735
+[Cristina Fernández de Kirchner]: Dice que me querían llevar y llevar para adentro, yo seguí la recorrida porque había gente que venía, inclusive me acuerdo ese día antes de entrar, uno que venía de Mendoza para que le firmara el libro.
+
+210
+00:35:55,416 --> 00:36:05,164
+[Cristina Fernández de Kirchner]: Bueno, saludé como todas las noches y cuando subo al ascensor con Diego Bermúdez, Diego me dice, ¿escuchaste?
+
+211
+00:36:05,184 --> 00:36:05,825
+[Cristina Fernández de Kirchner]: ¿Quién es Diego Bermúdez?
+
+212
+00:36:05,845 --> 00:36:07,066
+[SPEAKER_06]: ¿Qué?
+
+213
+00:36:07,086 --> 00:36:09,348
+[SPEAKER_06]: ¿Quién es Diego Bermúdez?
+
+214
+00:36:11,126 --> 00:36:13,369
+[Cristina Fernández de Kirchner]: Sí, es uno de mis secretarios y que está siempre conmigo.
+
+215
+00:36:16,413 --> 00:36:18,716
+[Cristina Fernández de Kirchner]: Me dice, ¿escuchaste un click?
+
+216
+00:36:19,377 --> 00:36:20,338
+[Cristina Fernández de Kirchner]: No, nada, yo no escuché nada.
+
+217
+00:36:20,358 --> 00:36:22,541
+[Cristina Fernández de Kirchner]: A mí me pareció como un click de un arma.
+
+218
+00:36:23,101 --> 00:36:24,243
+[Cristina Fernández de Kirchner]: No, le digo, un arma.
+
+219
+00:36:25,873 --> 00:36:41,627
+[Cristina Fernández de Kirchner]: Bueno, subimos, él se puso enseguida por teléfono y me confirma que sí, que había sido un arma y que el arma estaba abajo, que la tenían pisada y que lo habían capturado a la persona que la empuñaba.
+
+220
+00:36:43,635 --> 00:37:11,083
+[Cristina Fernández de Kirchner]: ahí me senté a mirar televisión y no habrán pasado más de 20 minutos cuando vi la imagen esa que la toman, la imagen que recorrió el mundo, la imagen del arma empuñada, gatillando, que coincide en ese momento cuando me doy cuenta, cuando yo me agacho, con lo cual es más impactante porque parece como que yo lo hubiera visto y me hubiera agachado, y la verdad que no, que no la vi, afortunadamente no la vi.
+
+221
+00:37:12,140 --> 00:37:27,429
+[Cristina Fernández de Kirchner]: Dicen los psiquiatras y los psicólogos que han tenido que tratar con pacientes que han sido sometidos a experiencias de haber sido encañonados o gatillados en un episodio de inseguridad o de violencia.
+
+222
+00:37:27,449 --> 00:37:33,813
+[Cristina Fernández de Kirchner]: Dicen que es una experiencia traumática, que genera estrés postraumático.
+
+223
+00:37:34,473 --> 00:37:37,655
+[Cristina Fernández de Kirchner]: Bueno, afortunadamente Dios también me custodió ahí.
+
+224
+00:37:40,758 --> 00:37:44,200
+[SPEAKER_00]: Sí, doctora, una última pregunta de parte de la querella.
+
+225
+00:37:44,940 --> 00:37:54,385
+[SPEAKER_00]: Usted refirió ante la pregunta de mi colega que consideraba que un factor central en la exacerbación de la violencia había sido la actuación del Poder Judicial.
+
+226
+00:37:54,465 --> 00:38:01,689
+[Cristina Fernández de Kirchner]: Pero le quiero para preguntar... No, perdón, me faltó decir en todo caso también en articulación con los medios hegemónicos de comunicación.
+
+227
+00:38:01,809 --> 00:38:06,632
+[Cristina Fernández de Kirchner]: O sea, a ver, el Partido Judicial solito no hace nada, porque es más...
+
+228
+00:38:07,658 --> 00:38:20,226
+[Cristina Fernández de Kirchner]: es como que en los medios de comunicación se realiza el juicio, los periodistas son los que dicen que tienen las pruebas, y después esto es convalidado...
+
+229
+00:38:21,945 --> 00:38:27,948
+[Cristina Fernández de Kirchner]: forma total y absolutamente disparatada e inexistente en el Poder Judicial, en el Partido Judicial.
+
+230
+00:38:28,289 --> 00:38:31,110
+[Cristina Fernández de Kirchner]: Así funciona la articulación del Partido Judicial.
+
+231
+00:38:31,150 --> 00:38:34,332
+[Cristina Fernández de Kirchner]: No es un partido judicial de gente porque tiene una ideología.
+
+232
+00:38:34,432 --> 00:38:34,872
+[Cristina Fernández de Kirchner]: No, no, no.
+
+233
+00:38:35,533 --> 00:38:42,497
+[Cristina Fernández de Kirchner]: Es una metodología que se ha dado en el siglo XX, como en el siglo XXI, como se dio en el siglo XX el Partido Militar.
+
+234
+00:38:42,597 --> 00:38:47,740
+[Cristina Fernández de Kirchner]: Pero hoy sería imposible hacer un golpe militar a la vieja usanza.
+
+235
+00:38:48,580 --> 00:38:51,962
+[Cristina Fernández de Kirchner]: Sería imposible, los medios de comunicación, los celulares, sería imposible.
+
+236
+00:38:52,643 --> 00:39:11,735
+[Cristina Fernández de Kirchner]: Se cambió la metodología y se pasó a un exterminio ya no es necesario, en épocas de odio, en épocas de redes, en épocas de absoluta hegemonía de la comunicación, ya no es necesario desaparecer ni matar físicamente a nadie, aunque bueno, en algún caso parece que sí, que...
+
+237
+00:39:12,972 --> 00:39:21,001
+[Cristina Fernández de Kirchner]: que ni siquiera como han intentado matarme de mil veces y no lo han logrado, bueno, la intentaron de una forma más efectiva.
+
+238
+00:39:21,482 --> 00:39:34,736
+[Cristina Fernández de Kirchner]: Pero es cierto que si no hay una articulación con los medios hegemónicos de comunicación, que son la otra gran pata, y por supuesto lo que digita esto, medios de comunicación, no nos sacamos los tontos, medios de comunicación y Poder Judicial,
+
+239
+00:39:35,076 --> 00:40:00,906
+[Cristina Fernández de Kirchner]: es arriba el poder económico concentrado si uno mira quienes van a ser los beneficiarios del RIGI hoy en la Argentina son los mismos pero los mismos con nombre de apellido o sus hijos porque ellos se murieron en los que van a ser lo que se llevaron de capital fijo en los 90 se lo van a llevar de recursos no renovables ahora todo eso requiere un andamiaje donde los que nos oponemos a esa entrega no se eliminen
+
+240
+00:40:01,761 --> 00:40:23,806
+[Cristina Fernández de Kirchner]: de la manera a que dé lugar, con un tiro, con una sentencia, no quiero recordar aquel famoso título de Clarín, que es ejemplificativo y lo estoy diciendo, el tiro no salió, pero la sentencia o el fallo sí va a salir, pero es increíble la claridad,
+
+241
+00:40:24,987 --> 00:40:30,311
+[Cristina Fernández de Kirchner]: la claridad, la transparencia con la cual expresan lo que hacen.
+
+242
+00:40:30,971 --> 00:40:38,676
+[Cristina Fernández de Kirchner]: Y por supuesto, una sociedad que tiene demasiados problemas, adormecidas, bastante más complejo.
+
+243
+00:40:39,857 --> 00:40:47,502
+[Cristina Fernández de Kirchner]: La pandemia tuvo que ver bastante en alterar psiquis y mentes, no fue poca cosa.
+
+244
+00:40:48,603 --> 00:40:51,325
+[Cristina Fernández de Kirchner]: Todo esto ha dado un cóctel explosivo.
+
+245
+00:40:52,322 --> 00:41:08,367
+[Cristina Fernández de Kirchner]: que se ve en los discursos de odio, cuando uno escucha hablar de dirigentes que dicen representar al argentino, que han sido votados para representar a la Argentina, diciendo las cosas que dicen en medios, evidentemente algo no funciona, porque en definitiva...
+
+246
+00:41:09,416 --> 00:41:16,724
+[Cristina Fernández de Kirchner]: Los dirigentes, más allá de que quieran criticar a la política, los dirigentes se parecen a las sociedades de las cuales emergen.
+
+247
+00:41:17,485 --> 00:41:28,037
+[Cristina Fernández de Kirchner]: Esto de creer que los dirigentes bajan de plazos de labores y que tenemos una sociedad maravillosa, divina, solidaria, comprensiva y da malos dirigentes.
+
+248
+00:41:29,058 --> 00:41:30,479
+[Cristina Fernández de Kirchner]: Me permito dudar de estas cosas.
+
+249
+00:41:31,220 --> 00:41:47,163
+[Cristina Fernández de Kirchner]: me permito dudar de estas cosas creo que en definitiva quienes gobiernan se parecen en un determinado estadio a quienes son gobernados si no estaríamos frente bueno a una anomalía demasiado estudiante ¿no?
+
+250
+00:41:48,703 --> 00:41:58,685
+[SPEAKER_00]: Sí bueno se anticipó mi pregunta porque era justamente que otros grupos además del Poder Judicial consideraba que habían sido centrales en la exacerbación de esta de esta violencia política eh
+
+251
+00:42:02,319 --> 00:42:03,000
+[Cristina Fernández de Kirchner]: ¿La contesté?
+
+252
+00:42:03,060 --> 00:42:08,104
+[SPEAKER_00]: Sí, sí, sí, entiendo que la contestó, obviamente, si quiere agregar algo más.
+
+253
+00:42:08,664 --> 00:42:10,766
+[SPEAKER_00]: Era por eso digo que se anticipó a mi pregunta.
+
+254
+00:42:10,866 --> 00:42:15,149
+[SPEAKER_00]: Pero, entonces, desde esta querella creo que no tenemos más preguntas por el momento.
+
+255
+00:42:16,330 --> 00:42:17,791
+[SPEAKER_00]: Muchas gracias, señora Presidenta.
+
+256
+00:42:17,811 --> 00:42:25,817
+[SPEAKER_02]: Muy bien, muy bien.
+
+257
+00:42:25,857 --> 00:42:25,917
+[SPEAKER_02]: ¿Qué?
+
+258
+00:42:25,937 --> 00:42:26,278
+[SPEAKER_02]: ¿Doctora Baigún?
+
+259
+00:42:26,298 --> 00:42:26,838
+[SPEAKER_02]: Buen día, doctora Kirchner.
+
+260
+00:42:26,858 --> 00:42:28,079
+[SPEAKER_02]: Yo soy Gabriela Baigún, la Fiscal General Antest.
+
+261
+00:42:31,275 --> 00:42:32,536
+[SPEAKER_02]: Soy, ¿se escucha?
+
+262
+00:42:32,936 --> 00:42:35,377
+[SPEAKER_02]: Sí, yo lo escucho, yo lo escucho perfectamente, quédese tranquila.
+
+263
+00:42:35,417 --> 00:42:37,097
+[SPEAKER_02]: La doctora no me escuchaba, por eso.
+
+264
+00:42:39,578 --> 00:43:00,326
+[SPEAKER_02]: Presento, está acá conmigo, los colaboradores de mi fiscalía, de mi confianza, algunos de ellos designados fiscales, mujeres, personal de la UFEM, acompañada por su titular, Mariela Lavazeta, para que sepa quiénes somos nosotros.
+
+265
+00:43:02,312 --> 00:43:19,817
+[SPEAKER_02]: primera pregunta, me voy a lo que le contestó a la querella en relación al proyecto de ley presentado por Milman respecto de su seguridad, al que también hizo referencia su secretario Bermúdez cuando estuvo acá declarando.
+
+266
+00:43:20,617 --> 00:43:26,679
+[SPEAKER_02]: Y le pregunto, ¿usted a Milman lo conoce personalmente, tuvo trato con él?
+
+267
+00:43:27,751 --> 00:43:35,056
+[Cristina Fernández de Kirchner]: No, lo conozco de mentas como conozco a muchos dirigentes de los distintos partidos políticos.
+
+268
+00:43:35,076 --> 00:43:51,086
+[Cristina Fernández de Kirchner]: Sé que en un momento fue dirigente del radicalismo, fue dirigente de la juventud radical, pero sé que después se fue a otro partido, cambió de partido, pero a él personalmente no lo conozco.
+
+269
+00:43:53,168 --> 00:43:56,190
+[SPEAKER_02]: Y sin perjuicio de ser adversarios políticos,
+
+270
+00:43:58,302 --> 00:44:04,789
+[SPEAKER_02]: conoce que él tuviera alguna razón para ser enemigo suyo, para querer atentar contra su vida?
+
+271
+00:44:05,890 --> 00:44:13,839
+[Cristina Fernández de Kirchner]: Bueno, si uno ve las declaraciones que hacen, es un poco lo que le contestaba al
+
+272
+00:44:15,500 --> 00:44:21,303
+[Cristina Fernández de Kirchner]: la sábana de la querella, respecto al clima de violencia que se va generando.
+
+273
+00:44:22,544 --> 00:44:43,857
+[Cristina Fernández de Kirchner]: Su jefe de gabinete hizo un viaje al Perú con el dirigente de ultraderecha Carrol, que se comprobó hace muy poco una información que se debió haber pedido a Migraciones desde el primer momento porque fue solicitada por nuestra querella y a la que la instrucción
+
+274
+00:44:44,457 --> 00:44:46,740
+[Cristina Fernández de Kirchner]: nos hizo lugar y recibe ese lugar ahora.
+
+275
+00:44:48,902 --> 00:45:04,221
+[Cristina Fernández de Kirchner]: Claramente, sí, claro, pero si se juntan con los que dicen que hay que exterminar, los que somos lo peor lacra de este mundo y demás, me parece que va de suyo que esa violencia verbal... Mire, doctora, cuando pasó lo del atentado, me acuerdo que al otro día me llamó Francisco el Papa.
+
+276
+00:45:04,261 --> 00:45:04,401
+[Cristina Fernández de Kirchner]: Sí.
+
+277
+00:45:06,638 --> 00:45:15,001
+[Cristina Fernández de Kirchner]: y me dijo una cosa muy clara, toda violencia física siempre es precedida de violencia verbal.
+
+278
+00:45:15,481 --> 00:45:28,346
+[Cristina Fernández de Kirchner]: O sea, la estigmatización, el insulto, el agravio, el querer exterminar al otro, no ganarle las elecciones, exterminarlo prácticamente que desaparezca.
+
+279
+00:45:28,646 --> 00:45:32,207
+[Cristina Fernández de Kirchner]: ¿Cómo alguien puede decir y firmar un diputado de la nación
+
+280
+00:45:33,614 --> 00:45:37,076
+[Cristina Fernández de Kirchner]: Sin Cristina hay peronismo y sin peronismo hay Argentina.
+
+281
+00:45:37,116 --> 00:45:43,360
+[Cristina Fernández de Kirchner]: Me parece que en esa frase no hace falta ser psicólogo ni psiquiatra para darse cuenta de lo que está significando.
+
+282
+00:45:43,641 --> 00:45:47,203
+[Cristina Fernández de Kirchner]: Es la eliminación del adversario.
+
+283
+00:45:47,683 --> 00:45:54,208
+[Cristina Fernández de Kirchner]: Sin convertirme en... Todo el mundo sabe que soy peronista, he sido militante peronista toda mi vida.
+
+284
+00:45:55,008 --> 00:46:00,490
+[Cristina Fernández de Kirchner]: Pero es una cosa que siempre ha sufrido el campo nacional y popular, el que lo quieren exterminar.
+
+285
+00:46:01,331 --> 00:46:07,013
+[Cristina Fernández de Kirchner]: No solamente quieren ganarle las elecciones, cuando no se las pueden ganar lo quieren exterminar, sí, sin lugar a dudas.
+
+286
+00:46:08,194 --> 00:46:20,719
+[SPEAKER_02]: A Jorge Avello, usted sabe el rol que tuvo, ya le debe haber dicho la querella, el rol que tuvo Jorge Avello en la causa respecto de la noticia que dio, se presentó espontáneamente.
+
+287
+00:46:22,028 --> 00:46:22,769
+[SPEAKER_02]: ¿Lo conoce?
+
+288
+00:46:23,269 --> 00:46:26,172
+[SPEAKER_02]: No, lo conocí después de eso.
+
+289
+00:46:26,432 --> 00:46:28,414
+[Cristina Fernández de Kirchner]: No, no, no lo conocía.
+
+290
+00:46:29,495 --> 00:46:34,239
+[SPEAKER_02]: ¿Quiere decir que él cuando escuchó eso en ningún momento le fue a contar?
+
+291
+00:46:34,259 --> 00:46:42,826
+[Cristina Fernández de Kirchner]: No, pero además creo que están los registros en los teléfonos de cuando fue que le dijo al diputado Marcos Clery, del cual era asesor,
+
+292
+00:46:44,307 --> 00:46:47,949
+[Cristina Fernández de Kirchner]: En la misma pantalla es imposible modificar fechas.
+
+293
+00:46:48,190 --> 00:47:07,020
+[Cristina Fernández de Kirchner]: No, no, yo me entero después, y la verdad que me causó muchísima impresión, porque no imaginaba por ese lado, pero realmente fue muy fuerte, y después se comienzan a atar todos los hilos,
+
+294
+00:47:08,120 --> 00:47:10,602
+[Cristina Fernández de Kirchner]: Los catamos nosotros, el Poder Judicial.
+
+295
+00:47:10,622 --> 00:47:14,305
+[Cristina Fernández de Kirchner]: ¿Y qué es lo que estoy describiendo yo?
+
+296
+00:47:14,345 --> 00:47:29,658
+[Cristina Fernández de Kirchner]: Porque él dice el día que fue y efectivamente están las cámaras que registran la presencia del diputado con las dos secretarias el día... Es imposible construir esa escena si realmente no ocurrió.
+
+297
+00:47:30,038 --> 00:47:34,302
+[SPEAKER_02]: ¿Recuerda a su vecina...
+
+298
+00:47:35,984 --> 00:48:01,761
+[Sabrina Namer]: la señora Tesano Pintos sí, es inolvidable esa mujer no lo digo amorosamente pero lo digo es un personaje perdóname cuando haga pregunta no le indique la respuesta sabe que es la vecina pero que nos explica a todos de dónde la conoce eventualmente pregúntele el nombre la conozco de cuando recién llegó al edificio nosotros vivimos en ese edificio
+
+299
+00:48:03,553 --> 00:48:15,224
+[Cristina Fernández de Kirchner]: Desde el año 99 Si mal no recuerdo que lo compramos Vivíamos en otro piso Enfrente También sobre Juncal Lo vendimos y compramos este Fue en el 99 Y ella creo que llegó Con su familia
+
+300
+00:48:20,228 --> 00:48:47,171
+[Cristina Fernández de Kirchner]: después se separó y bueno, después tiene problemas con todo el consorcio es una persona que además tuvo entrecruces o algún tipo de problema con usted mientras usted vivía no, jamás es más, le voy a contar una anécdota que sirve para pintar un poco y para despojarlo de todo tipo de encono personal ni bien llegó
+
+301
+00:48:48,412 --> 00:49:10,411
+[Cristina Fernández de Kirchner]: reformó todo el departamento con su entonces marido el cual después se separó y quería como es el último piso el sexto quería utilizar parte de la terraza para hacer una pileta y hubo un lío bárbaro con el consorcio que no se lo querían dejar construir bueno y me vino a pedir a mí si le podía apoyar para que lo construyeran yo le dije sí dale que me importa construir la pileta dale no no nada que ver
+
+302
+00:49:11,107 --> 00:49:12,687
+[Cristina Fernández de Kirchner]: Nada que ver.
+
+303
+00:49:13,268 --> 00:49:18,949
+[Cristina Fernández de Kirchner]: Mi impresión personal, bueno, no tengo por qué dar impresiones personales.
+
+304
+00:49:19,009 --> 00:49:19,449
+[SPEAKER_02]: Perfecto.
+
+305
+00:49:19,789 --> 00:49:32,253
+[SPEAKER_02]: ¿Tomó conocimiento de que la vecina se haya juntado después o haya realizado reuniones con gente de Revolución Federal o bien le haya hecho encargos de trabajo?
+
+306
+00:49:32,885 --> 00:49:36,167
+[Cristina Fernández de Kirchner]: No, eso me enteré después de que sucedió el atentado.
+
+307
+00:49:36,968 --> 00:49:49,116
+[Cristina Fernández de Kirchner]: En realidad era muy conflictivo, ella era muy conflictiva porque primero se fue del departamento y lo modificó varias veces y contrataba con Airbnb
+
+308
+00:49:51,057 --> 00:50:08,609
+[Cristina Fernández de Kirchner]: Y también contrataba, creo, con gente que venía, hubo denuncias policiales de otros vecinos, mía nunca, ninguna, hubo denuncias policiales de otros vecinos, no solamente del edificio, sino de enfrente, de fiestas que se realizaban, ella alquilaba a gente, bueno, vaya fiesta, me parece medias.
+
+309
+00:50:09,609 --> 00:50:13,532
+[SPEAKER_02]: Pero concretamente le estoy hablando de gente de Revolución Federal.
+
+310
+00:50:13,552 --> 00:50:14,553
+[SPEAKER_02]: No, no, no.
+
+311
+00:50:15,755 --> 00:50:17,976
+[Cristina Fernández de Kirchner]: No, yo me enteré de todo eso después del atentado.
+
+312
+00:50:18,376 --> 00:50:24,338
+[Cristina Fernández de Kirchner]: Después del atentado comenzó a surgir los de las fotos, quienes entraban y salían, sí.
+
+313
+00:50:25,599 --> 00:50:31,581
+[SPEAKER_02]: Sí sabrá a través de la querella que se constató que Tesano Pintos pertenece a Revolución Federal.
+
+314
+00:50:32,681 --> 00:50:34,462
+[Cristina Fernández de Kirchner]: Sí, me enteré después, sí.
+
+315
+00:50:35,798 --> 00:50:45,720
+[Sabrina Namer]: y que dormía en su casa le prestaba ¿Quién dormía en su casa?
+
+316
+00:50:46,480 --> 00:50:58,062
+[Cristina Fernández de Kirchner]: No, ni idea No me preocupo de quién duerme en la casa de los demás Ni a uno de los que no me caen simpáticos No, no, para nada Bueno
+
+317
+00:51:02,420 --> 00:51:12,762
+[SPEAKER_02]: Vamos a pasar a lo del comité, porque tengo entendido que usted conversó con el comité que vino a la Argentina para controlar... Sí, lo de las mujeres.
+
+318
+00:51:12,782 --> 00:51:13,622
+[SPEAKER_02]: Lo de las mujeres.
+
+319
+00:51:13,662 --> 00:51:14,142
+[SPEAKER_02]: Belén Dopará.
+
+320
+00:51:14,582 --> 00:51:20,363
+[SPEAKER_02]: Sí, el cumplimiento del convenio de Belén Dopará.
+
+321
+00:51:20,503 --> 00:51:21,283
+[SPEAKER_02]: Del protocolo, sí.
+
+322
+00:51:21,403 --> 00:51:22,063
+[SPEAKER_02]: Del protocolo.
+
+323
+00:51:22,944 --> 00:51:26,524
+[SPEAKER_02]: ¿Usted tuvo una reunión con las expertas?
+
+324
+00:51:26,904 --> 00:51:30,865
+[Cristina Fernández de Kirchner]: Sí, fueron a mi despacho del Senado, tuve una reunión con ellas, sí.
+
+325
+00:51:34,065 --> 00:51:47,009
+[SPEAKER_02]: Hace falta que le muestre el informe sobre la visita y sobre las conclusiones de las expertas, que por otro lado fue presentado en secretaría, ya ha iniciado el juicio.
+
+326
+00:51:49,790 --> 00:51:51,430
+[SPEAKER_02]: ¿Hace falta que se muestre?
+
+327
+00:51:51,450 --> 00:51:52,850
+[Cristina Fernández de Kirchner]: No, no, para nada.
+
+328
+00:51:53,431 --> 00:51:54,671
+[SPEAKER_02]: Lo conoce, perfecto.
+
+329
+00:52:14,017 --> 00:52:21,844
+[SPEAKER_02]: Respecto de las conclusiones del comité, ¿usted está de acuerdo con esas conclusiones?
+
+330
+00:52:22,685 --> 00:52:30,552
+[Cristina Fernández de Kirchner]: No las recuerdo con exactitud, pero sí, cuando las leí me parecieron muy acertadas.
+
+331
+00:52:31,781 --> 00:52:34,063
+[Sabrina Namer]: ¿Escuché mal o había una objeción?
+
+332
+00:52:34,103 --> 00:52:45,613
+[Dr. Chipola]: Yo iba a hacer una oposición porque la prueba que está haciendo mención la señora fiscal todavía no se decidió si se incorpora o no se corrió vista a las partes pero todavía el tribunal no decidió la incorporación o no
+
+333
+00:52:46,495 --> 00:53:15,781
+[Sabrina Namer]: Bueno, para ordenar esto, antes de resolver su objeción, y para que sea autosuficiente, doctora Fernández, la pregunta y la respuesta, para aquellos que desconocemos el contenido de ese informe, le voy a pedir, por favor, que ya que conoce las conclusiones y antes de tomar conocimiento de ellas en base a la prueba que quiere incorporar la señora fiscal, si nos puede contar cuáles eran las conclusiones con las que usted estaba de acuerdo, las que hace referencia la señora fiscal.
+
+334
+00:53:16,283 --> 00:53:24,529
+[Cristina Fernández de Kirchner]: No las recuerdo exactamente porque fue un documento que leí hace mucho tiempo, pero sí estaba de acuerdo con las conclusiones que habían, no las memoricé.
+
+335
+00:53:25,830 --> 00:53:29,053
+[Cristina Fernández de Kirchner]: Eran conclusiones que tenían que ver con la cuestión de género, obviamente.
+
+336
+00:53:30,394 --> 00:53:34,196
+[SPEAKER_02]: Creo que... Y en su condición de política.
+
+337
+00:53:35,578 --> 00:53:38,260
+[Cristina Fernández de Kirchner]: En mi condición de política, sí, claro.
+
+338
+00:53:38,780 --> 00:53:42,122
+[Cristina Fernández de Kirchner]: Cuando una mujer ejerce el poder,
+
+339
+00:53:43,883 --> 00:53:54,528
+[Cristina Fernández de Kirchner]: y no lo hace en la orientación que quieren los sectores de poder en la Argentina, genera mucha más resistencia y mucha más violencia que los hombres.
+
+340
+00:53:54,588 --> 00:54:03,071
+[Cristina Fernández de Kirchner]: No se bancan que una mujer pueda tener razón o por lo menos no la puedan rebatir en los argumentos.
+
+341
+00:54:03,091 --> 00:54:05,592
+[Cristina Fernández de Kirchner]: Y creo que sí, sí, claro.
+
+342
+00:54:06,073 --> 00:54:11,275
+[Cristina Fernández de Kirchner]: Pero creo que nadie puede dudar de eso, salvo que seas una mujer que hace lo que ellos quieren.
+
+343
+00:54:12,555 --> 00:54:15,436
+[Cristina Fernández de Kirchner]: que es ser una mascota del poder, como alguna vez lo definí.
+
+344
+00:54:15,816 --> 00:54:21,418
+[Cristina Fernández de Kirchner]: Y la verdad que para mascota del poder no sirvo, no serviré ni serviré nunca.
+
+345
+00:54:21,938 --> 00:54:22,738
+[Cristina Fernández de Kirchner]: Y eso les molesta.
+
+346
+00:54:23,198 --> 00:54:29,220
+[Cristina Fernández de Kirchner]: Y los irrita más que si un hombre se opusiera a eso no les molestaría tanto como una mujer.
+
+347
+00:54:29,520 --> 00:54:30,821
+[Cristina Fernández de Kirchner]: Sí, es así.
+
+348
+00:54:31,161 --> 00:54:33,742
+[Cristina Fernández de Kirchner]: No tengo la menor duda que es así.
+
+349
+00:54:35,422 --> 00:54:38,083
+[Cristina Fernández de Kirchner]: Y vuelvo a reiterar, no soy feminista, pero tampoco soy estúpida.
+
+350
+00:54:41,624 --> 00:54:59,868
+[SPEAKER_02]: Doctora, todo lo que usted relató sobre los ataques, ya sea usted en persona o en su entorno, ¿nunca le hicieron sentir miedo de sufrir un atentado como el que sufrió ahora y que es objeto de juicio?
+
+351
+00:55:01,348 --> 00:55:03,108
+[SPEAKER_02]: La verdad que no.
+
+352
+00:55:03,548 --> 00:55:04,068
+[Cristina Fernández de Kirchner]: ¿Y por qué no?
+
+353
+00:55:04,208 --> 00:55:04,448
+[Cristina Fernández de Kirchner]: Porque...
+
+354
+00:55:07,902 --> 00:55:20,216
+[Cristina Fernández de Kirchner]: Yo soy una militante que lo hizo desde muy joven, que atravesó como tantos millones de argentinos la experiencia de lo que fue la dictadura militar.
+
+355
+00:55:21,407 --> 00:55:36,248
+[Cristina Fernández de Kirchner]: Y realmente creía que el pacto democrático del 83 era eso, un pacto democrático donde la vida estaba del otro, del que pensaba diferente, estaba fuera de toda discusión.
+
+356
+00:55:36,748 --> 00:55:37,009
+[Cristina Fernández de Kirchner]: Cuando
+
+357
+00:55:38,367 --> 00:55:40,529
+[Cristina Fernández de Kirchner]: Gana el partido que gana, el funcinismo.
+
+358
+00:55:40,589 --> 00:55:47,654
+[Cristina Fernández de Kirchner]: Cuando el funcinismo gana las elecciones en el año 83, las gana con una consigna.
+
+359
+00:55:48,335 --> 00:55:50,276
+[Cristina Fernández de Kirchner]: Somos la vida, somos la paz.
+
+360
+00:55:50,717 --> 00:55:55,741
+[Cristina Fernández de Kirchner]: Lo recuerdo como si fuera hoy, porque yo era militante, obviamente por el peronismo.
+
+361
+00:55:57,762 --> 00:56:10,470
+[Cristina Fernández de Kirchner]: Probablemente el valor de la vida, no solamente a partir de la experiencia de los detenidos desaparecidos, sino también a partir de la experiencia de la guerra de Malvinas, fue algo que marcó muy fuerte a la sociedad argentina.
+
+362
+00:56:10,490 --> 00:56:24,860
+[Cristina Fernández de Kirchner]: Y el pacto democrático, nunca explicitado ni firmado en ninguna parte, pero que subyace en todos los partidos políticos, en todos los acuerdos, en todas las discusiones, era que con la vida no, o sea,
+
+363
+00:56:26,381 --> 00:56:36,287
+[Cristina Fernández de Kirchner]: se ganan o se pierden elecciones, pero la vida del adversario no es un juez que pueda ser puesto en juicio por dictancia.
+
+364
+00:56:36,367 --> 00:56:41,891
+[Cristina Fernández de Kirchner]: Nunca se me ocurrió que en la Argentina democrática podría haber un atentado.
+
+365
+00:56:41,971 --> 00:56:43,692
+[Cristina Fernández de Kirchner]: Bastante ingenuidad la mía, ¿no?
+
+366
+00:56:44,333 --> 00:56:49,716
+[Cristina Fernández de Kirchner]: Porque debería haber advertido los cambios de época, ¿no?
+
+367
+00:56:49,857 --> 00:56:51,818
+[Cristina Fernández de Kirchner]: Hubo cambios también de época, ¿no?
+
+368
+00:56:53,247 --> 00:57:10,858
+[Cristina Fernández de Kirchner]: fundamentalmente a partir de los discursos del odio, de las teorías de la conspiración que se dan en todo el mundo, no solamente aquí en Argentina, del impacto de las redes, o sea, un cúmulo de factores que aparecen con posterioridad
+
+369
+00:57:12,242 --> 00:57:18,767
+[Cristina Fernández de Kirchner]: al surgimiento de la democracia y que es una característica fundamentalmente del siglo XXI.
+
+370
+00:57:18,787 --> 00:57:23,571
+[Cristina Fernández de Kirchner]: En ese sentido, creo que sigo siendo una militante de la modernidad, ¿no?
+
+371
+00:57:24,772 --> 00:57:26,573
+[Cristina Fernández de Kirchner]: Y no una militante de la postmodernidad.
+
+372
+00:57:27,113 --> 00:57:31,096
+[Cristina Fernández de Kirchner]: Me faltó tal vez, y allí sí fue ingenuo, en desastrar, en decodificar
+
+373
+00:57:33,059 --> 00:57:45,779
+[Cristina Fernández de Kirchner]: lo que se estaba viviendo y lo que se está viviendo también discursos de odio gente que solamente que además se exacerban porque a partir de los medios de comunicación lo dije en una conferencia que di en México
+
+374
+00:57:47,914 --> 00:57:59,179
+[Cristina Fernández de Kirchner]: son personas muy grises, muy grises, que solamente existen a partir de los posteos en las redes y de que los repliquen y de los cuantos likes le ponen.
+
+375
+00:57:59,719 --> 00:58:03,381
+[Cristina Fernández de Kirchner]: Pero si le sacan el celular y le cierran la red, no existen.
+
+376
+00:58:03,861 --> 00:58:05,222
+[Cristina Fernández de Kirchner]: Y nadie se va a acordar de ellos.
+
+377
+00:58:05,682 --> 00:58:07,583
+[Cristina Fernández de Kirchner]: Son seres absolutamente intrascendentes.
+
+378
+00:58:07,603 --> 00:58:14,387
+[Cristina Fernández de Kirchner]: Y cuanto más intrascendentes son, más violentos se ponen porque a partir de la violencia creen que pueden...
+
+379
+00:58:16,089 --> 00:58:16,971
+[Cristina Fernández de Kirchner]: ser protagonistas.
+
+380
+00:58:17,352 --> 00:58:18,516
+[Cristina Fernández de Kirchner]: Esta es mi interpretación.
+
+381
+00:58:18,857 --> 00:58:19,919
+[Cristina Fernández de Kirchner]: Bueno, esto no lo vi yo.
+
+382
+00:58:20,461 --> 00:58:21,383
+[Cristina Fernández de Kirchner]: Debí haberlo visto.
+
+383
+00:58:21,664 --> 00:58:22,868
+[Cristina Fernández de Kirchner]: Lo están cumpliendo además, ¿no?
+
+384
+00:58:25,987 --> 00:58:50,753
+[SPEAKER_02]: no, se lo pregunto porque usted al igual que el doctor Néstor Kirchner cuando saludaban en público o salían al público tenían más bien una actitud muy de poco cuidado de dejarse tocar de tocar a la gente por eso eso fue siempre lo que me pregunté respecto del tema de su seguridad
+
+385
+00:58:54,637 --> 00:59:16,196
+[Cristina Fernández de Kirchner]: Es más, le digo más, me molestaba cuando la gente de la custodia se metía en el medio, me acuerdo en esos días había un chico nuevo, me parece, que se me metía en medio, o sea que entre la gente que estaba ahí, que se ponía en el medio cumpliendo su función y su rol, era nuevo, cumpliendo su rol y su función,
+
+386
+00:59:17,178 --> 00:59:24,903
+[Cristina Fernández de Kirchner]: Y yo me enojé y le dije, correte, porque no podía firmar ni podía tocar a la gente que venía a verme, ¿no?
+
+387
+00:59:25,003 --> 00:59:29,886
+[Cristina Fernández de Kirchner]: O sea, dar una mano, tocar en el rostro, proximidad, ¿no?
+
+388
+00:59:30,407 --> 00:59:41,074
+[Cristina Fernández de Kirchner]: Que eso es lo que más me parece que me quitaron un poco, ¿no?
+
+389
+00:59:42,034 --> 00:59:44,016
+[Cristina Fernández de Kirchner]: Esa proximidad que uno tenía...
+
+390
+00:59:45,370 --> 00:59:48,432
+[Cristina Fernández de Kirchner]: con toda la gente sin pensar que te podían pegar un tiro, ¿no?
+
+391
+00:59:49,473 --> 00:59:50,054
+[Cristina Fernández de Kirchner]: ¿Te afecta?
+
+392
+00:59:50,674 --> 00:59:51,195
+[Cristina Fernández de Kirchner]: ¿Te afecta?
+
+393
+00:59:51,635 --> 00:59:52,075
+[Cristina Fernández de Kirchner]: Sí, claro.
+
+394
+00:59:53,056 --> 00:59:53,436
+[SPEAKER_02]: Sí, claro.
+
+395
+00:59:56,519 --> 01:00:08,608
+[SPEAKER_02]: La última pregunta que le quiero hacer me... Podría...
+
+396
+01:00:09,957 --> 01:00:28,872
+[SPEAKER_02]: como usted quiere, o hacer una pequeña sintaxis o desarrollar qué consecuencias le trajo a usted en lo personal, como mujer política, como madre, como ciudadana, este atentado.
+
+397
+01:00:30,433 --> 01:00:30,733
+[Cristina Fernández de Kirchner]: Varios.
+
+398
+01:00:34,354 --> 01:00:43,884
+[Cristina Fernández de Kirchner]: La primera, el cuidado, primero me fui de mi casa y me fui a la casa que vivía mi hija
+
+399
+01:00:46,139 --> 01:00:48,341
+[Cristina Fernández de Kirchner]: un barrio un poco más amigable, Recoleta.
+
+400
+01:00:48,761 --> 01:00:51,623
+[Cristina Fernández de Kirchner]: Había algunos que me querían, pero la mayoría no me querían, ni me quieren.
+
+401
+01:00:52,584 --> 01:00:55,266
+[Cristina Fernández de Kirchner]: Es natural, es natural, es natural.
+
+402
+01:00:55,907 --> 01:01:01,972
+[Cristina Fernández de Kirchner]: Se imagina que en algún momento llegaron a pintar Viva el Cáncer, así que imagínense lo que pueden ser.
+
+403
+01:01:02,513 --> 01:01:03,854
+[Cristina Fernández de Kirchner]: Eso no me preocupa, es lo mínimo.
+
+404
+01:01:04,374 --> 01:01:13,162
+[Cristina Fernández de Kirchner]: Y esto de los cuidados que hay que tener y que antes no los tenía, producto de esto, la seguridad...
+
+405
+01:01:14,797 --> 01:01:20,444
+[Cristina Fernández de Kirchner]: Y también el temor de mis hijos, por mis hijos, ¿no?
+
+406
+01:01:22,987 --> 01:01:24,949
+[Cristina Fernández de Kirchner]: Mi hija y por mi hijo también.
+
+407
+01:01:26,331 --> 01:01:27,452
+[Cristina Fernández de Kirchner]: ¿Cómo fue afectada la familia?
+
+408
+01:01:27,472 --> 01:01:28,994
+[Cristina Fernández de Kirchner]: Sí, claro que fue afectada la familia.
+
+409
+01:01:30,035 --> 01:01:36,062
+[Cristina Fernández de Kirchner]: le cuento algo que pasó esa misma noche y que yo me enteré después de un tiempo que me contó Máximo.
+
+410
+01:01:36,923 --> 01:01:50,217
+[Cristina Fernández de Kirchner]: Cuando pasó lo del padre, yo lo llamé por teléfono, él estaba en Calafate con el padre y él estaba en Gallegos, y yo lo llamé para que viniera rápido porque su papá se había enfermado de vuelta, no le dije si había muerto.
+
+411
+01:01:52,407 --> 01:02:16,612
+[Cristina Fernández de Kirchner]: le dije que viniera rápido y cuando bajó en el aeropuerto de Calafate uno de los empleados del aeropuerto le dijo yo lo quería mucho tu viejo ahí se enteró que su padre había muerto y cuando pasó el episodio de atentado él estaba con un amigo en Parque Leloar que suele comer los jueves
+
+412
+01:02:17,825 --> 01:02:23,592
+[Cristina Fernández de Kirchner]: Y lo llamaron también para decirle que había habido un problema y él pensó desde que salió de para que le lo hagan.
+
+413
+01:02:24,773 --> 01:02:27,997
+[Cristina Fernández de Kirchner]: Hasta que llegó a Honcal, que la habían mentido y la habían matado.
+
+414
+01:02:28,017 --> 01:02:30,820
+[Cristina Fernández de Kirchner]: Y le había quedado reflejado en el padre.
+
+415
+01:02:31,982 --> 01:02:35,946
+[Cristina Fernández de Kirchner]: Bueno, los temores de mi hija, mi nieta, Elenita...
+
+416
+01:02:37,608 --> 01:02:51,219
+[Cristina Fernández de Kirchner]: también con tratamiento porque tenía miedo de salir de su cuarto, o sea, había que acompañarla cuando salía de su cuarto hasta el cuarto de juegos o hasta la cocina o hasta el living, porque tenía miedo.
+
+417
+01:02:51,919 --> 01:02:59,345
+[Cristina Fernández de Kirchner]: Obviamente le dimos tratamiento a un psicólogo de niños y tenía miedo a que la mataran.
+
+418
+01:03:01,627 --> 01:03:06,911
+[Cristina Fernández de Kirchner]: Sí, claro, una familia que sufre eso no tiene consecuencias, sí, claro.
+
+419
+01:03:22,922 --> 01:03:30,866
+[Cristina Fernández de Kirchner]: Ah, tengo acá, perdón, no me había dado cuenta, disculpame.
+
+420
+01:03:31,706 --> 01:03:32,487
+[Cristina Fernández de Kirchner]: No voy a rechazarlo.
+
+421
+01:03:42,409 --> 01:04:07,287
+[SPEAKER_02]: voy a utilizar un caso que actualmente es mediático como ninguno que es la denuncia de Fabiola Cháñez donde se hace no voy a hablar ni le voy a pedir que hable pero se hace referencia a la revictimización que pueden sufrir algunas víctimas frente a hechos ah
+
+422
+01:04:11,574 --> 01:04:32,784
+[SPEAKER_02]: usted en algún momento siente que le hicieron le hicieron sentir que usted a través del atentado lograba revictimizarse si no me entendió no se entiende la pregunta no la entiendo no la entiendo
+
+423
+01:04:33,248 --> 01:04:49,702
+[Cristina Fernández de Kirchner]: si escucho que alguien o algún medio algún ah sí que me quiero hacer la víctima por el atentado ah claro es parte ah pero es parte es lo que dije al principio la hipérbole argentina respecto de de mi persona sí claro o sea es increíble
+
+424
+01:04:52,078 --> 01:04:58,941
+[Cristina Fernández de Kirchner]: Lo leí el otro día, lo escuché varias veces, cuando dicen, no, ahora se quiere hacer la víctima.
+
+425
+01:04:59,441 --> 01:05:06,965
+[Cristina Fernández de Kirchner]: Sí, claro, es increíble que me quiero hacer la víctima porque sufrí un atentado contra mi vida.
+
+426
+01:05:07,825 --> 01:05:09,346
+[Cristina Fernández de Kirchner]: Bueno, pero es parte de la hipérbole, ¿no?
+
+427
+01:05:10,348 --> 01:05:27,935
+[Cristina Fernández de Kirchner]: es algo patológico, ya que hay en muchos y en muchas, porque ojo, que la misoginia o el machismo no solamente anida en los hombres, conozco compañeras de género que, bueno...
+
+428
+01:05:29,358 --> 01:05:35,544
+[Cristina Fernández de Kirchner]: que también tienen una profunda misoginia o machismo, no sé cómo llamarlo, pero bueno, pero sí.
+
+429
+01:05:37,365 --> 01:05:49,096
+[Sabrina Namer]: Igual, doctora, me parece, si me permite por ahí una mayor precisión, creo que usted le respondió a la doctora Baigún en función del tratamiento que se dio, de los comentarios.
+
+430
+01:05:49,116 --> 01:05:52,719
+[Sabrina Namer]: Desde su perspectiva, este tratamiento...
+
+431
+01:05:53,560 --> 01:05:59,064
+[Sabrina Namer]: o el modo en que se abordó la situación, el atentado.
+
+432
+01:05:59,784 --> 01:06:03,106
+[Sabrina Namer]: ¿Usted considera que usted fue revictimizado?
+
+433
+01:06:03,126 --> 01:06:05,908
+[Sabrina Namer]: ¿Si sintió que esto generó nuevos efectos?
+
+434
+01:06:07,629 --> 01:06:12,232
+[Cristina Fernández de Kirchner]: La revictimización es claro porque en realidad hubo y hay efectos.
+
+435
+01:06:13,588 --> 01:06:19,093
+[Cristina Fernández de Kirchner]: una invisibilización de este proceso judicial.
+
+436
+01:06:19,893 --> 01:06:30,842
+[Cristina Fernández de Kirchner]: Salvo cuando sientan a los miembros de la Constitución o algunos para hacerles decir que la culpa fue de ellos, que no me cuidaron o que yo no me cuidé bien.
+
+437
+01:06:31,263 --> 01:06:34,385
+[Cristina Fernández de Kirchner]: Sí, claro, hay una doble reactivación.
+
+438
+01:06:36,367 --> 01:07:02,905
+[Cristina Fernández de Kirchner]: tengo que demostrar que yo no tuve la culpa de que quisieran matarme ridículo, pero esto está sucediendo dos, la invisibilización de todo este procedimiento la invisibilización de que solamente estamos ante los autores materiales hoy sentados acá pero no están los autores intelectuales ni los financiadores más allá de todas las pruebas que se adjuntaron por supuesto, sí, claro
+
+439
+01:07:03,941 --> 01:07:12,526
+[Cristina Fernández de Kirchner]: Sin lugar a dudas, nadie con honestidad intelectual puede tener dudas de que esto es así porque es absolutamente objetivo.
+
+440
+01:07:14,828 --> 01:07:15,888
+[Cristina Fernández de Kirchner]: Doctora, le agradezco.
+
+441
+01:07:15,908 --> 01:07:19,210
+[Sabrina Namer]: No tengo más preguntas para formular.
+
+442
+01:07:20,151 --> 01:07:20,371
+[Sabrina Namer]: Gracias.
+
+443
+01:07:20,711 --> 01:07:21,512
+[Sabrina Namer]: ¿Alguna pregunta?
+
+444
+01:07:23,613 --> 01:07:23,753
+[Sabrina Namer]: ¿No?
+
+445
+01:07:24,614 --> 01:07:25,934
+[Sabrina Namer]: Yo sí.
+
+446
+01:07:25,994 --> 01:07:26,795
+[Sabrina Namer]: Adelante, doctor Chipola.
+
+447
+01:07:27,854 --> 01:07:33,742
+[Dr. Chipola]: Doctora Fernández, hago mención o me retrotraigo al accionar del personal policial.
+
+448
+01:07:35,805 --> 01:07:40,112
+[Dr. Chipola]: ¿Los custodios que estaban en ese momento del atentado son los mismos que posee ahora?
+
+449
+01:07:41,416 --> 01:07:53,646
+[Cristina Fernández de Kirchner]: Ay, no me acuerdo, es una custodia, yo no manejo la custodia, estoy tomándole lista cuando los veo, no tomo lista cuando están, hay gente que está, hay gente que veo con mayor frecuencia con otros, pero no reparo, no reparo en eso.
+
+450
+01:07:54,166 --> 01:07:57,388
+[Dr. Chipola]: ¿El jefe de su custodia es el mismo o va variando?
+
+451
+01:07:57,829 --> 01:07:59,290
+[Cristina Fernández de Kirchner]: El jefe de mi custodia es el mismo, sí.
+
+452
+01:08:03,753 --> 01:08:09,558
+[Dr. Chipola]: ¿Cómo considera usted que actuaron conforme a la situación o lo que sucedió en el atentado?
+
+453
+01:08:11,137 --> 01:08:27,828
+[Cristina Fernández de Kirchner]: Actuaron de la manera que actuaron siempre cuidándome, siempre había uno cerca mío o atrás o cerca, pero yo le digo, con las instrucciones de que no se me pusieran entre la gente y yo para poder tomar contacto con la gente.
+
+454
+01:08:28,088 --> 01:08:35,393
+[Cristina Fernández de Kirchner]: Realmente no tiene nada que ver con lo que pasó, no habría forma de impedirlo.
+
+455
+01:08:38,342 --> 01:09:02,978
+[Dr. Chipola]: no sé si se enteró a través de su querella o si sigue el juicio de la decisión del personal policial de borrar los videos de una de las personas que había filmado este episodio no, sí doctor el personal policial en todo caso no decidió borrar los videos la decisión fue otra sea preciso en lo que se derivó esta audiencia por favor bueno
+
+456
+01:09:03,793 --> 01:09:13,798
+[Dr. Chipola]: Respecto al que personal policial le solicitó a una de las testigos borrar un video en el cual se veía la imagen que se está mentirando aquí, ¿no es cierto?
+
+457
+01:09:14,579 --> 01:09:22,203
+[SPEAKER_02]: Perdón, voy a ponerme la pregunta del defensor porque no tiene ninguna vinculación con el hecho del que la doctora fue víctima.
+
+458
+01:09:22,363 --> 01:09:24,164
+[Sabrina Namer]: No le voy a hacer lugar, doctora, a la oposición.
+
+459
+01:09:24,184 --> 01:09:28,646
+[Sabrina Namer]: Es un tema que se abordó en este debate y entiendo que la testigo está en condiciones de responder.
+
+460
+01:09:29,046 --> 01:09:29,947
+[Sabrina Namer]: Adelante, doctora.
+
+461
+01:09:30,679 --> 01:09:32,801
+[Cristina Fernández de Kirchner]: No es lo que leí en los medios de comunicación.
+
+462
+01:09:34,522 --> 01:09:38,665
+[Cristina Fernández de Kirchner]: Además, el resultado es que el video está.
+
+463
+01:09:41,207 --> 01:09:41,968
+[Dr. Chipola]: Última pregunta.
+
+464
+01:09:43,188 --> 01:09:47,872
+[Dr. Chipola]: ¿Cuál es la función de su secretario respecto a la seguridad?
+
+465
+01:09:48,452 --> 01:09:48,973
+[Cristina Fernández de Kirchner]: Ninguna.
+
+466
+01:09:50,294 --> 01:09:50,594
+[Cristina Fernández de Kirchner]: Ninguna.
+
+467
+01:09:50,634 --> 01:09:52,235
+[Cristina Fernández de Kirchner]: La seguridad la cubre la Policía Federal.
+
+468
+01:09:52,255 --> 01:09:54,737
+[Cristina Fernández de Kirchner]: Soy expresidenta de la nación.
+
+469
+01:09:54,757 --> 01:09:58,800
+[Cristina Fernández de Kirchner]: La cubre la Policía Federal como todos los expresidentes.
+
+470
+01:09:59,630 --> 01:10:04,308
+[Dr. Chipola]: ¿El mismo no da órdenes ni absolutamente infiere en nada?
+
+471
+01:10:04,951 --> 01:10:05,051
+[Cristina Fernández de Kirchner]: No.
+
+472
+01:10:08,057 --> 01:10:08,998
+[Cristina Fernández de Kirchner]: ¿Órdenes a la policía?
+
+473
+01:10:10,038 --> 01:10:11,699
+[Cristina Fernández de Kirchner]: ¿Las órdenes a la policía te las da la policía?
+
+474
+01:10:11,999 --> 01:10:36,452
+[Cristina Fernández de Kirchner]: Es una cuestión jerárquica, me parece que la fuerza es una jerarquía y recibe órdenes, obviamente si yo le digo, Diego, las instrucciones que puede recibir es que yo le diga, decirle que hoy sería tal hora, que hagan tal cosa, pero no es una instrucción tampoco de él en todo caso, es una instrucción mía que la traduce o la transmite mi secretario, como la persona que está conmigo al lado, ¿no?
+
+475
+01:10:40,874 --> 01:10:42,994
+[SPEAKER_05]: No tengo más preguntas.
+
+476
+01:10:43,014 --> 01:10:43,554
+[SPEAKER_05]: Doctor Marano.
+
+477
+01:10:43,574 --> 01:10:43,954
+[SPEAKER_05]: Sí, señor presidente.
+
+478
+01:10:43,974 --> 01:10:45,495
+[SPEAKER_05]: Doctora Fernández, ¿qué tal?
+
+479
+01:10:45,515 --> 01:10:47,855
+[SPEAKER_05]: Le habla Gastón Marano, yo soy defensor de Gabriel Carrizo.
+
+480
+01:10:48,176 --> 01:10:58,378
+[SPEAKER_05]: Le quería preguntar concretamente, no con un ánimo crítico a la custodia, pero desde la ocurrencia del atentado del primero de septiembre, ¿cambió cuantitativamente la custodia?
+
+481
+01:10:58,418 --> 01:11:05,300
+[SPEAKER_05]: Quiero decir, ¿tiene más custodia asignada, sigue siendo la misma y cambiaron la modalidad, como usted explicó, que ya obviamente no se puede acercar
+
+482
+01:11:05,960 --> 01:11:13,163
+[SPEAKER_05]: a los militantes y demás, ¿ha cambiado el número de personas abocadas a su custodio o sigue siendo el mismo y solo cambió la conducta?
+
+483
+01:11:13,203 --> 01:11:17,164
+[SPEAKER_06]: Me voy a poner a la pregunta.
+
+484
+01:11:19,205 --> 01:11:28,269
+[SPEAKER_06]: Justamente una de las cosas que no se pueden revelar en esta audiencia es la cantidad de custodia que tiene, cómo funciona y cuáles son las características que tiene actualmente.
+
+485
+01:11:29,415 --> 01:11:32,458
+[SPEAKER_06]: O sea, podemos referirnos al hecho.
+
+486
+01:11:33,319 --> 01:11:39,365
+[SPEAKER_06]: Ahora, cómo funciona la custodia de la doctora a partir, digamos, del hecho hasta el día de la fecha es una cosa que se mantiene reservada.
+
+487
+01:11:40,441 --> 01:11:42,242
+[Sabrina Namer]: Bueno, no le voy a saludar parcialmente.
+
+488
+01:11:42,262 --> 01:11:58,267
+[Sabrina Namer]: En verdad entiendo que la testigo puede contestar de modo general acerca de si hubo alguna modificación en el número o el funcionamiento, los recaudos, sin que esto implique ventilar el funcionamiento concreto, poner en riesgo la seguridad de la testigo.
+
+489
+01:11:59,468 --> 01:12:01,469
+[Sabrina Namer]: Entonces, doctora, le voy a pedir que conteste en generalidad.
+
+490
+01:12:03,029 --> 01:12:08,172
+[Cristina Fernández de Kirchner]: Me preguntó sobre el número, no sé exactamente el número que había antes ni el que hay ahora, realmente no lo sé.
+
+491
+01:12:08,892 --> 01:12:24,680
+[Cristina Fernández de Kirchner]: No, o sea, también yo le digo, correte, porque muchas veces la gente me quiere besar, se acerca para un libro para que se lo firme, lo sigo haciendo, lo sigo haciendo, y ellos siempre, el distintivo es que no dejan acercarse, pero yo les digo que se retiren.
+
+492
+01:12:25,600 --> 01:12:30,603
+[Cristina Fernández de Kirchner]: La custodia hace, normalmente, por lo menos en mi experiencia como expresidenta,
+
+493
+01:12:31,543 --> 01:12:37,466
+[Cristina Fernández de Kirchner]: lo que el custodiado le dice que haga.
+
+494
+01:12:38,306 --> 01:12:45,209
+[Cristina Fernández de Kirchner]: Sería insólito que la custodia hiciera algo en contra de lo que yo le digo.
+
+495
+01:12:45,429 --> 01:12:49,171
+[Cristina Fernández de Kirchner]: Me parece que... Yo no tengo... Muchas gracias.
+
+496
+01:12:51,192 --> 01:12:54,093
+[SPEAKER_05]: Yo no tengo más preguntas, señora Presidenta.
+
+497
+01:12:55,193 --> 01:12:56,656
+[Sabrina Namer]: Doctor, ¿alguna otra pregunta?
+
+498
+01:12:58,159 --> 01:12:59,902
+[SPEAKER_02]: Yo una última, si me permite.
+
+499
+01:13:00,123 --> 01:13:02,207
+[SPEAKER_02]: Una última y es recortita.
+
+500
+01:13:02,587 --> 01:13:03,447
+[Sabrina Namer]: Pero no le permití todavía, ¿ok?
+
+501
+01:13:03,467 --> 01:13:03,927
+[Sabrina Namer]: Adelante.
+
+502
+01:13:03,947 --> 01:13:06,408
+[Sabrina Namer]: Supongo que me va a permitir.
+
+503
+01:13:06,428 --> 01:13:06,868
+[SPEAKER_02]: Adelante.
+
+504
+01:13:08,468 --> 01:13:31,114
+[SPEAKER_02]: Si bien usted ya se refirió a que había, así como había hombres misógenos, había también mujeres misógenos, ¿usted recuerda haber recibido maltrato después en relación, ya sabemos, las críticas en relación a la gestión, pero en relación a usted como mamá o a usted como...
+
+505
+01:13:34,295 --> 01:13:40,998
+[SPEAKER_02]: política o como persona, independientemente de las medidas políticas, que la quieran o que no la quieran, que la voten o que no la voten.
+
+506
+01:13:42,179 --> 01:13:43,459
+[SPEAKER_02]: ¿Después del atentado, dice usted?
+
+507
+01:13:44,240 --> 01:13:46,140
+[SPEAKER_02]: Después y durante su gestión.
+
+508
+01:13:46,160 --> 01:13:48,021
+[Cristina Fernández de Kirchner]: Bueno, sí, bueno, siempre, sí.
+
+509
+01:13:48,281 --> 01:13:51,403
+[Cristina Fernández de Kirchner]: No, no, como... Sí, bueno, dijeron...
+
+510
+01:13:53,483 --> 01:14:05,964
+[Cristina Fernández de Kirchner]: Mirá, podría haber traído más cosas, pero realmente no vale la pena, y vamos a hacer un ejercicio de olvido sobre eso, porque en definitiva muchas veces tanta maldad y tanta...
+
+511
+01:14:08,012 --> 01:14:09,333
+[Cristina Fernández de Kirchner]: No es bueno recordar.
+
+512
+01:14:09,373 --> 01:14:16,416
+[Cristina Fernández de Kirchner]: En ese sentido, para poder seguir muchas veces hay que pasar por alto determinadas cosas.
+
+513
+01:14:16,776 --> 01:14:17,216
+[SPEAKER_02]: Ya lo sé.
+
+514
+01:14:17,376 --> 01:14:24,279
+[SPEAKER_02]: Y yo tengo las tapas esas a las que usted podría referirse, que son muy dolorosas y que por eso no se las muestro.
+
+515
+01:14:24,639 --> 01:14:33,243
+[SPEAKER_02]: Pero me gustaría que el tribunal lo sepa y que usted le diga a qué se refieren sin mostrarle las tapas ni nada, sin perjuicio de hacer saber que las voy a presentar.
+
+516
+01:14:33,543 --> 01:14:46,666
+[Sabrina Namer]: Sí, doctora, igualmente entiendo que la testigo ha establecido de algún modo algún límite y también en eso, y en este caso como presidenta del tribunal, voy a cuidar justamente los límites para otra redictimización.
+
+517
+01:14:47,246 --> 01:15:03,190
+[Sabrina Namer]: Entonces, doctora, entiendo también y conozco las tapas y las situaciones a las que hace referencia, entiendo que no corresponde que sean ventiladas en esta audiencia, ya con lo que preguntó con respecto a su objetivo como fiscal, entiendo que está agotado el interrogatorio.
+
+518
+01:15:04,778 --> 01:15:21,904
+[Cristina Fernández de Kirchner]: Bien, realmente, perdón doctora, le puedo decir para que quede tranquila que además de tapas me han dedicado libros con mentiras y cosas, es una cosa, una bibliografía, además de tapología, la tapología que son las tapas y la bibliografía también, pero bueno.
+
+519
+01:15:21,924 --> 01:15:25,645
+[Cristina Fernández de Kirchner]: Gracias doctora.
+
+520
+01:15:25,665 --> 01:15:30,347
+[Dr. Chipola]: Señora presidenta, yo tendría una preguntita más que acá el colega me solicitó.
+
+521
+01:15:31,500 --> 01:15:32,961
+[Sabrina Namer]: A ver, perdón, que no estoy bien.
+
+522
+01:15:33,001 --> 01:15:33,881
+[Sabrina Namer]: ¿El doctor Chipola?
+
+523
+01:15:33,981 --> 01:15:35,002
+[Sabrina Namer]: No, no sabía a quién me estaba hablando.
+
+524
+01:15:36,762 --> 01:15:37,163
+[Sabrina Namer]: Adelante.
+
+525
+01:15:37,703 --> 01:15:47,087
+[Dr. Chipola]: Doctora Fernández, en atención a los posteos realizados, ¿qué rol le atribuye a la familia Caputo en su atentado?
+
+526
+01:15:49,448 --> 01:16:01,133
+[Cristina Fernández de Kirchner]: El que han presentado pruebas y descripción, mis abogados, defensores, mis creyentes en la instrucción, ustedes deberían conocer.
+
+527
+01:16:10,988 --> 01:16:12,549
+[Dr. Chipola]: No tengo más preguntas.
+
+528
+01:16:14,850 --> 01:16:15,030
+[SPEAKER_06]: Muy bien.
+
+529
+01:16:15,050 --> 01:16:15,690
+[SPEAKER_06]: Yo le voy a pedir... Sí, doctor.
+
+530
+01:16:15,750 --> 01:16:16,911
+[SPEAKER_06]: Una pregunta más y no molesto más.
+
+531
+01:16:17,831 --> 01:16:20,573
+[Sabrina Namer]: No le voy a creer, pero bueno, adelante.
+
+532
+01:16:24,834 --> 01:16:32,578
+[SPEAKER_06]: Es sorprendido que la que en ese momento era jefa de la oposición no hubiera, hasta el día de hoy que estoy hablando, repudiado el atentado.
+
+533
+01:16:33,598 --> 01:16:38,045
+[Cristina Fernández de Kirchner]: Conociéndola, como la conozco desde que era muy joven, no, de ella no me sorprende nada.
+
+534
+01:16:38,686 --> 01:16:39,527
+[SPEAKER_06]: Bueno, gracias.
+
+535
+01:16:39,828 --> 01:16:39,968
+[Sabrina Namer]: Bien.
+
+536
+01:16:41,776 --> 01:16:43,598
+[Sabrina Namer]: Doctora, yo le pedí algunas aclaraciones.
+
+537
+01:16:43,818 --> 01:16:47,381
+[Sabrina Namer]: Usted habló en un momento que le revolearon el libro.
+
+538
+01:16:49,082 --> 01:16:49,903
+[Sabrina Namer]: ¿Qué significa?
+
+539
+01:16:49,983 --> 01:16:52,885
+[Sabrina Namer]: ¿Cómo en el momento de los hechos que se haya revoleado?
+
+540
+01:16:53,926 --> 01:17:03,575
+[Cristina Fernández de Kirchner]: Es como que el libro, en lugar de entregarme el libro en la mano, como hacen todos, de repente vi un libro que se caía, que después me explicaron que aparentemente es
+
+541
+01:17:04,235 --> 01:17:11,922
+[Cristina Fernández de Kirchner]: que el hecho de que cuando el señor que empuñaba el arma hace esto, le tira el libro.
+
+542
+01:17:12,422 --> 01:17:16,766
+[Cristina Fernández de Kirchner]: Pero cuando yo estoy parada ahí, a mí me llega como que alguien me tira el libro.
+
+543
+01:17:16,786 --> 01:17:26,934
+[Cristina Fernández de Kirchner]: En realidad, después me entero, con el paso del tiempo, que en realidad no lo tira, que estaba con el libro tomado y cuando el señor empuña el arma para dispararme...
+
+544
+01:17:27,695 --> 01:17:42,406
+[Cristina Fernández de Kirchner]: le hace tirar el libro por eso hay simultaneidad tan perfecta entre el tiro fallido y la caída del libro es una sincronización fílmica
+
+545
+01:17:45,050 --> 01:17:46,451
+[Sabrina Namer]: Otra pregunta de las cosas.
+
+546
+01:17:47,172 --> 01:17:54,959
+[Sabrina Namer]: Usted en algún momento hizo referencia a las situaciones, a lo que se informó con psiquiatras y con especialistas, sobre situaciones traumáticas.
+
+547
+01:17:55,159 --> 01:17:55,319
+[Sabrina Namer]: Sí.
+
+548
+01:17:56,160 --> 01:18:00,283
+[Sabrina Namer]: Nos contó que agradeció no haber visto la situación y no haber visto el arma.
+
+549
+01:18:00,304 --> 01:18:07,069
+[Sabrina Namer]: Y le dio precisiones a la señora fiscal en cuanto a cómo se modificó su vida, digamos, con posterioridad.
+
+550
+01:18:07,810 --> 01:18:16,733
+[Sabrina Namer]: Mi pregunta es, cuando usted vio los videos y vio la situación, ¿qué le pasó, qué sintió, qué pasó por su cabeza, cómo lo vivenció esto?
+
+551
+01:18:17,134 --> 01:18:19,414
+[Sabrina Namer]: Y si fue, si no fue una situación traumática.
+
+552
+01:18:19,434 --> 01:18:19,474
+[Sabrina Namer]: Eh...
+
+553
+01:18:22,865 --> 01:18:39,771
+[Cristina Fernández de Kirchner]: Bueno, a lo mejor hubo un trauma y no me di cuenta, pero trato de no ver esa imagen, pero es una imagen que muchas veces se repite en los medios de comunicación, que es la empuñadura del arma,
+
+554
+01:18:40,855 --> 01:18:43,156
+[Cristina Fernández de Kirchner]: Pero es difícil.
+
+555
+01:18:43,516 --> 01:18:45,276
+[Cristina Fernández de Kirchner]: Sí, claro, tiene que tener algún impacto, ¿no?
+
+556
+01:18:45,596 --> 01:18:46,196
+[Cristina Fernández de Kirchner]: Seguramente.
+
+557
+01:18:47,957 --> 01:18:49,537
+[Cristina Fernández de Kirchner]: No me psicoanalizo, nunca lo hice.
+
+558
+01:18:50,838 --> 01:18:53,618
+[Cristina Fernández de Kirchner]: Tal vez debería hacerlo y poder contestarle la pregunta.
+
+559
+01:18:56,239 --> 01:19:05,681
+[Cristina Fernández de Kirchner]: Pero sí, calculo que no es una experiencia recomendable para nadie, realmente.
+
+560
+01:19:06,041 --> 01:19:07,582
+[Cristina Fernández de Kirchner]: Pero bueno, lo tomo como...
+
+561
+01:19:10,223 --> 01:19:36,676
+[Cristina Fernández de Kirchner]: resultado viendo lo que se ha hecho en este país viendo los dirigentes políticos que le han hecho las cosas que le han hecho a este país en materia de endeudamiento, de empobrecimiento de hacer daño, de endeudar al país, el fondo monetario y caminan por la vida como si nada y a mí me haya pasado esto y tal vez, no sé tal vez
+
+562
+01:19:40,001 --> 01:19:46,264
+[Cristina Fernández de Kirchner]: Siempre digo que Dios y la Virgen no permitieron que saliera el tiro.
+
+563
+01:19:46,645 --> 01:19:52,988
+[Cristina Fernández de Kirchner]: Y después los militantes no permitieron que volviera a montar el arma, cargarla y dispararme.
+
+564
+01:19:54,008 --> 01:19:56,690
+[Cristina Fernández de Kirchner]: Pero bueno, Dios sabe por qué hace las cosas.
+
+565
+01:19:57,470 --> 01:19:58,691
+[Cristina Fernández de Kirchner]: Eso sí, soy muy creyente.
+
+566
+01:20:05,674 --> 01:20:06,795
+[SPEAKER_08]: Buenos días, ¿cómo lo hago?
+
+567
+01:20:09,836 --> 01:20:16,940
+[SPEAKER_08]: Ante una pregunta del doctor Marano, según mis apuntes, usted respondió, la custodia hace lo que el custodiado le dice que haga.
+
+568
+01:20:18,020 --> 01:20:30,507
+[SPEAKER_08]: Mi pregunta es si en este caso en particular usted dio instrucciones a su custodia con respecto a las personas que esos días se acercaban a su domicilio y hacían un cordón humano.
+
+569
+01:20:30,787 --> 01:20:33,128
+[SPEAKER_08]: A ver si en el caso concreto dio alguna instrucción.
+
+570
+01:20:33,961 --> 01:21:00,160
+[Cristina Fernández de Kirchner]: No, no, no, lo que pasa es que hay una práctica de la militancia desde tiempos muy, desde siempre, que además está, y bueno, y la verdad que fueron los militantes los que realmente impidieron lo que pasó, pero eso fue siempre así, fue inclusive la primera vez que vine a declarar acá como Doropi, no como víctima, sino como acusada,
+
+571
+01:21:01,392 --> 01:21:05,794
+[Cristina Fernández de Kirchner]: donde la seguridad la hizo militantes.
+
+572
+01:21:06,054 --> 01:21:06,434
+[Cristina Fernández de Kirchner]: Sí, sí.
+
+573
+01:21:07,795 --> 01:21:15,498
+[Cristina Fernández de Kirchner]: Es común, no es un episodio que se produjo ahí entre el 22 de agosto y el 1 de septiembre.
+
+574
+01:21:16,038 --> 01:21:24,942
+[Cristina Fernández de Kirchner]: Siempre la seguridad, por lo menos en los actos... Cuando uno es presidenta hay toda una organización en los actos, pero cuando vos dejas...
+
+575
+01:21:25,962 --> 01:21:36,428
+[Cristina Fernández de Kirchner]: el cargo público, la organización de los actos está a cargo de la militancia, no hay protocolo, no hay todo lo que interviene en el dispositivo de un presidente en ejercicio.
+
+576
+01:21:36,889 --> 01:21:37,729
+[Cristina Fernández de Kirchner]: Claro, sí.
+
+577
+01:21:39,851 --> 01:21:45,314
+[Cristina Fernández de Kirchner]: Y no es que la custodia tampoco hace lo que yo digo, no digo, si dicen no, vamos a ir por esta parte, van por la parte que dicen ellos.
+
+578
+01:21:45,694 --> 01:21:51,998
+[Cristina Fernández de Kirchner]: Me refiero a mi persona vinculada con el exterior.
+
+579
+01:21:59,363 --> 01:22:23,806
+[Sabrina Namer]: Bueno, para finalizar entonces, no sé doctora, si quiere, ya ha dicho muchas cosas sobre los hechos, sobre lo que ha ocurrido en esta circunstancia, si quiere decir algo para finalizar, si le quiere decir algo a los imputados, si le quiere decir algo, agregar algo a lo que ya ha dicho doctora.
+
+580
+01:22:25,587 --> 01:22:38,320
+[Cristina Fernández de Kirchner]: No, simplemente reiterar una vez más que este juicio es un juicio que es a los autores materiales del hecho faltan los autores intelectuales faltan los financiadores
+
+581
+01:22:39,387 --> 01:22:52,912
+[Cristina Fernández de Kirchner]: Y creo que el Poder Judicial, en ese caso lo que yo considero el Partido Judicial, protegió y sigue protegiendo a quienes tuvieron que ver en este atentado.
+
+582
+01:22:53,052 --> 01:22:56,554
+[Cristina Fernández de Kirchner]: Tenemos sentados acá a los tres autores materiales, pero no...
+
+583
+01:22:57,414 --> 01:23:20,246
+[Cristina Fernández de Kirchner]: no a los ideólogos, no a los financiadores, y creo que un reclamo mío debería ser una deuda que tiene que saldar no conmigo, no conmigo, con la democracia, y creo que con toda la gente que de alguna u otra manera
+
+584
+01:23:21,988 --> 01:23:49,994
+[Cristina Fernández de Kirchner]: cree que la política sigue siendo un instrumento para cambiar la vida de la sociedad y que no puede ser refugio de gente que piense que la política sirve para matar para estigmatizar para en fin nada más bueno entonces su testimonio ha concluido le agradecemos su presencia y bueno ya puede continuar con su jornada gracias muchas gracias de nada
+
+585
+01:23:57,783 --> 01:24:25,000
+[Sabrina Namer]: Bien, vamos a concluir entonces con la audiencia del día de hoy vamos a pasar a un cuarto intermedio hasta el próximo miércoles y en el transcurso de la semana o de modo más inmediato posible vamos a saber quiénes son los testigos para la próxima audiencia por secretaría.
+
+586
+01:24:25,280 --> 01:24:26,001
+[Sabrina Namer]: Que les vaya muy bien

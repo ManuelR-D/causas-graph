@@ -1,0 +1,3071 @@
+1
+00:00:00,191 --> 00:00:01,732
+[Sabrina Namer]: y testigos convocados.
+
+2
+00:00:02,433 --> 00:00:03,154
+[Nicolás Moller-Pousa]: Buen día, doctora.
+
+3
+00:00:03,774 --> 00:00:05,796
+[Nicolás Moller-Pousa]: Buen día a todos.
+
+4
+00:00:06,376 --> 00:00:11,761
+[Nicolás Moller-Pousa]: Doctora, ya se encuentran presentes todas las partes, con lo cual estaríamos en condición de comenzar la audiencia.
+
+5
+00:00:11,781 --> 00:00:21,690
+[Nicolás Moller-Pousa]: Le informo que en cuanto a los testigos, han sido citados para el día de la fecha los señores Ángel Germán Mafulo, Gabriel Corona, Daniel Martín Pérez Torres...
+
+6
+00:00:23,908 --> 00:00:26,190
+[Nicolás Moller-Pousa]: y Ricardo Eduardo Cepi.
+
+7
+00:00:26,851 --> 00:00:31,334
+[Nicolás Moller-Pousa]: El primer testigo ya se encuentra presente, es el señor Ángel Germán Mafulo.
+
+8
+00:00:31,815 --> 00:00:42,724
+[Nicolás Moller-Pousa]: El señor Mafulo vive en la ciudad de Bariloche, por lo tanto, debido a la distancia, va a declarar desde dicha ciudad, del Juzgado Federal de Bariloche, se encuentra, está dando fe de...
+
+9
+00:00:44,101 --> 00:00:49,363
+[Nicolás Moller-Pousa]: De la declaración y de su identidad, el secretario Nicolás Moller-Pousa.
+
+10
+00:00:50,023 --> 00:00:54,104
+[Nicolás Moller-Pousa]: Así que ese es el primer testigo, doctora, el señor Ángel Germán Mafulo.
+
+11
+00:00:55,125 --> 00:01:00,547
+[Sabrina Namer]: Muy bien, a ver si podemos ver a la gente de Bariloche para agradecerles la colaboración para esta audiencia.
+
+12
+00:01:01,307 --> 00:01:10,950
+[Sabrina Namer]: Si podemos ver... No conectan.
+
+13
+00:01:19,685 --> 00:01:21,226
+[Nicolás Moller]: buen día, buen día para todos
+
+14
+00:01:23,949 --> 00:01:52,758
+[Sabrina Namer]: Buen día a todos al personal del juzgado de Bariloche antes que nada le queremos agradecer su cooperación para la realización de esta para la recepción de esta declaración testimonial entiendo que está todo si ya han recibido han verificado la identidad del testigo estamos en condiciones de recibir la declaración directamente Sí, correcto Bueno, muy bien Eh
+
+15
+00:01:55,312 --> 00:01:57,734
+[Sabrina Namer]: A ver, ¿usted es el señor Germán Mafulo?
+
+16
+00:01:58,074 --> 00:01:59,074
+[Sabrina Namer]: ¿Ángel Germán Mafulo?
+
+17
+00:01:59,094 --> 00:02:00,175
+[Nicolás Moller]: Yo soy Nicolás Moller.
+
+18
+00:02:00,295 --> 00:02:05,899
+[Nicolás Moller]: Acá, ahora se sienta acá frente a la pantalla el testigo, así pueden dar inicio a las preguntas.
+
+19
+00:02:06,519 --> 00:02:08,020
+[Sabrina Namer]: Muy bien, muchas gracias, doctor.
+
+20
+00:02:08,260 --> 00:02:08,800
+[Nicolás Moller]: No, por favor.
+
+21
+00:02:11,002 --> 00:02:16,425
+[Ángel Germán Mafulo]: Por favor.
+
+22
+00:02:16,505 --> 00:02:18,286
+[Ángel Germán Mafulo]: Buenas.
+
+23
+00:02:18,306 --> 00:02:22,129
+[Sabrina Namer]: Buen día, señor Ángel Germán Mafulo.
+
+24
+00:02:22,209 --> 00:02:23,450
+[Ángel Germán Mafulo]: Exactamente, correcto.
+
+25
+00:02:24,902 --> 00:02:38,676
+[Sabrina Namer]: Señor, mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Oral Federal Número 6, que está en esta capital federal, que está llevando adelante este juicio oral y público al que usted ha sido convocado en calidad de testigo.
+
+26
+00:02:40,478 --> 00:02:40,698
+[Sabrina Namer]: Sí, juro.
+
+27
+00:03:10,648 --> 00:03:10,808
+[Sabrina Namer]: Bien.
+
+28
+00:03:11,389 --> 00:03:13,530
+[Sabrina Namer]: Dígame, por favor, su nombre y apellido completos.
+
+29
+00:03:13,550 --> 00:03:16,812
+[Ángel Germán Mafulo]: Mi nombre es Ángel Germán.
+
+30
+00:03:18,613 --> 00:03:20,254
+[Ángel Germán Mafulo]: Apellido más fulo, M-A-W-F-U-L-L-O.
+
+31
+00:03:20,274 --> 00:03:20,675
+[Ángel Germán Mafulo]: Perfecto.
+
+32
+00:03:25,462 --> 00:03:33,284
+[Sabrina Namer]: Bien, sus demás datos personales han sido ya recibidos, esto simplemente para que quede constancia en la afirmación sobre su identidad.
+
+33
+00:03:34,984 --> 00:03:47,047
+[Sabrina Namer]: Le han dicho también quiénes son las partes en este debate, le pregunto si las conoce, si tiene con ellas alguna relación de amistad, enemistad, es deudor, acreedor, o alguna situación que le impida decir la verdad.
+
+34
+00:03:47,927 --> 00:03:48,167
+[Sabrina Namer]: No.
+
+35
+00:03:49,047 --> 00:03:49,127
+[Sabrina Namer]: No.
+
+36
+00:03:50,130 --> 00:03:53,071
+[Sabrina Namer]: Bien, su testimonio ha sido requerido por la Fiscalía.
+
+37
+00:03:53,791 --> 00:03:59,613
+[Sabrina Namer]: Directamente le va a hacer preguntas la señora fiscal o su equipo y usted puede contestarles de manera directa a ellos.
+
+38
+00:03:59,673 --> 00:04:02,354
+[Sabrina Namer]: Adelante, doctora o doctor, ¿quién va a preguntar?
+
+39
+00:04:03,214 --> 00:04:10,237
+[SPEAKER_12]: En el día de hoy, doctora, me va a hacer preguntar a los auxiliares fiscales que me acompañen con un pie en la garganta.
+
+40
+00:04:10,397 --> 00:04:11,697
+[Sabrina Namer]: Bueno, los escucharemos.
+
+41
+00:04:11,777 --> 00:04:12,777
+[Sabrina Namer]: Entonces, adelante.
+
+42
+00:04:14,778 --> 00:04:16,779
+[SPEAKER_03]: Hola, Ángel, ¿cómo va?
+
+43
+00:04:16,819 --> 00:04:17,299
+[Ángel Germán Mafulo]: Hola, mucho gusto.
+
+44
+00:04:17,705 --> 00:04:17,925
+[SPEAKER_03]: ¿Qué tal?
+
+45
+00:04:17,945 --> 00:04:18,185
+[SPEAKER_03]: ¿Todo bien?
+
+46
+00:04:18,966 --> 00:04:29,672
+[SPEAKER_03]: Bueno, para arrancar la declaración queremos mostrar unos videos en los que el señor aparece para contextualizar el interrogatorio.
+
+47
+00:04:34,434 --> 00:04:41,278
+[SPEAKER_03]: Los videos son el de TV Pública, que ya fue exhibido anteriormente, que es el archivo identificado como 431-6371, que está en el disco 5, jaja 5,
+
+48
+00:04:45,412 --> 00:04:47,894
+[SPEAKER_03]: Carpeta DRJA, carpeta TV Pública 1.
+
+49
+00:04:51,978 --> 00:04:56,982
+[SPEAKER_03]: Y luego el video aportado por Kier Altamirano, que está en el sistema Lex, que está identificado como archivo 2020-0901-205304.
+
+50
+00:05:26,244 --> 00:05:33,875
+[SPEAKER_03]: si se reconoce en ese vídeo por favor le pido que nos indique quién es el chico de la roja ok bueno seguimos ahora con la reproducción
+
+51
+00:06:11,770 --> 00:06:14,092
+[SPEAKER_03]: Bueno, y ahora pasamos al siguiente video que antes mencioné.
+
+52
+00:06:14,973 --> 00:06:15,373
+[Corona]: Gracias.
+
+53
+00:06:39,536 --> 00:06:40,777
+[Corona]: el cordón el cordón
+
+54
+00:07:12,468 --> 00:07:22,416
+[SPEAKER_03]: Bueno, ahora que veo los videos, le voy a pedir que empiece contándonos por qué concurrió ese día a ese lugar y si recuerda dónde es.
+
+55
+00:07:24,037 --> 00:07:32,824
+[Ángel Germán Mafulo]: Sí, bueno, yo ese día concurrí a la casa donde habita la ex vicepresidenta.
+
+56
+00:07:34,025 --> 00:07:36,007
+[Ángel Germán Mafulo]: Había llevado mi libro para que me lo firme.
+
+57
+00:07:36,107 --> 00:07:41,391
+[Ángel Germán Mafulo]: Es una referente para mí, es una persona que admiro mucho.
+
+58
+00:07:42,316 --> 00:07:48,939
+[Ángel Germán Mafulo]: Y bueno, fui para que me lo firme, con la ilusión de que si la podía ver y me lo firmaba, iba a empezar a estudiar en la facu.
+
+59
+00:07:49,379 --> 00:07:52,580
+[Ángel Germán Mafulo]: Era como algo, como dije, bueno, si me firma el libro, empiezo a estudiar en la facu.
+
+60
+00:07:53,361 --> 00:07:56,102
+[Ángel Germán Mafulo]: Y bueno, nada, fui a que me pueda firmar el libro.
+
+61
+00:07:56,882 --> 00:08:00,063
+[Ángel Germán Mafulo]: El libro que se cae en el piso es el libro que yo había llevado.
+
+62
+00:08:00,083 --> 00:08:04,385
+[SPEAKER_03]: ¿Y recuerda a qué hora concurrió?
+
+63
+00:08:05,685 --> 00:08:11,568
+[Ángel Germán Mafulo]: Y eran las 7, 7 y moneda, no recuerdo bien, pero más o menos el horario, 7 y 7 y piquito.
+
+64
+00:08:12,878 --> 00:08:14,500
+[SPEAKER_03]: ¿Había ido previamente a ese lugar?
+
+65
+00:08:15,440 --> 00:08:34,819
+[Ángel Germán Mafulo]: Sí, había ido a hacer la primera vigilia, que cuando habían dicho que, bueno, que como que le iban a llevar, como que le iban a procesar y eso, bueno, había ido el primer día y después, bueno, por cuestiones laborales y eso, no pude ir y fui ese día, fue la segunda vez que fui.
+
+66
+00:08:36,640 --> 00:08:38,042
+[SPEAKER_03]: ¿Cuándo fue ese primer día que fue?
+
+67
+00:08:38,899 --> 00:08:39,699
+[Ángel Germán Mafulo]: No, no me acuerdo.
+
+68
+00:08:39,739 --> 00:08:47,682
+[Ángel Germán Mafulo]: Fue el primer día que había pasado que se había decretado que le iban a procesar o que le iban a detener o algo así.
+
+69
+00:08:48,603 --> 00:08:51,684
+[Ángel Germán Mafulo]: Había sido la primera vez que había salido en los medios que fue la primera vigilia.
+
+70
+00:08:51,864 --> 00:08:53,985
+[Ángel Germán Mafulo]: No me acuerdo el día, pero sé que había sido la primera vigilia.
+
+71
+00:08:55,525 --> 00:08:57,266
+[SPEAKER_03]: ¿Recuerdas si ese día hubo alguna manifestación?
+
+72
+00:08:58,066 --> 00:08:59,127
+[Ángel Germán Mafulo]: No, no, no.
+
+73
+00:08:59,267 --> 00:09:01,908
+[Ángel Germán Mafulo]: Llegué y había gente que estaba ahí abajo.
+
+74
+00:09:01,928 --> 00:09:02,908
+[Ángel Germán Mafulo]: Nos quedamos hablando.
+
+75
+00:09:02,928 --> 00:09:05,529
+[Ángel Germán Mafulo]: La gente había ido también solo.
+
+76
+00:09:05,549 --> 00:09:05,569
+[Ángel Germán Mafulo]: Y...
+
+77
+00:09:08,174 --> 00:09:15,577
+[Ángel Germán Mafulo]: Y nada, me amanecí, me quedé toda la noche, y después al otro día de la mañana me fui para mi domicilio.
+
+78
+00:09:16,778 --> 00:09:22,080
+[Ángel Germán Mafulo]: Salió la vicepresidenta, saludó a la gente, se subió del coche y se fue, y ahí me fui para mi domicilio.
+
+79
+00:09:23,401 --> 00:09:27,943
+[SPEAKER_03]: ¿En los siguientes días volvió a concurrir, además del hecho que se le mostró en el video?
+
+80
+00:09:28,643 --> 00:09:28,743
+[SPEAKER_03]: No.
+
+81
+00:09:28,803 --> 00:09:28,843
+[SPEAKER_03]: Ok.
+
+82
+00:09:31,681 --> 00:10:00,303
+[Ángel Germán Mafulo]: nos puede relatar ahora concretamente en relación a lo que se ve en el video qué fue lo que usted escuchó qué fue lo que pasó yo estaba en el cordón en ese momento porque bueno yo en Comodoro Pí el primer día que fui que me llevaron como testigo no lo declaré porque nada eran las 8 de la mañana estaba cansado estaba nervioso pasamos toda la noche tenía hambre no habíamos comido nada y
+
+83
+00:10:00,912 --> 00:10:28,040
+[Ángel Germán Mafulo]: y declaré sencillo lo que había pasado, el chico de este sabor Montiel de mi costado derecho sentí un empujón y sentí un clac como si fuese un ruido y cuando me doy vuelta ahí se ve mi cara de sorprendido como que yo veo como un resfilón de algo gris o algo metálico y en ese momento lo miro que se ve mi cara de sorprendido en el video
+
+84
+00:10:28,933 --> 00:10:56,132
+[Ángel Germán Mafulo]: de verlo, mirar para adelante y ver a la ex vicepresidenta que se agacha a buscar el libro ese libro que era el mío yo ese libro se lo había dado a una señora porque había pegado onda con los chicos que estaban ahí en la organización ese día y bueno, les conté que les quería que me firme el libro Cristina que la quería ver, que era como un sueño que yo poderla ver y conocer y que me firme el libro
+
+85
+00:10:57,001 --> 00:11:00,202
+[Ángel Germán Mafulo]: Y los chicos me dijeron que, bueno, que me quedé por ahí cerca del cordón.
+
+86
+00:11:00,702 --> 00:11:02,822
+[Ángel Germán Mafulo]: Y después, bueno, me dijeron que, bueno, que faltaba gente.
+
+87
+00:11:02,842 --> 00:11:06,423
+[Ángel Germán Mafulo]: Si me quería sumar, ya que soy de porte grande, le dije que sí.
+
+88
+00:11:07,183 --> 00:11:13,225
+[Ángel Germán Mafulo]: Y ahí los chicos me dijeron, mirá, si vos te quedás en el cordón, no podés darle el libro porque desarmás el cordón.
+
+89
+00:11:13,245 --> 00:11:19,746
+[Ángel Germán Mafulo]: Y yo leí a una señora que estaba atrás mío con la nena que quería... La nena quería conocer a Cristina.
+
+90
+00:11:19,766 --> 00:11:21,987
+[Ángel Germán Mafulo]: Leí para que le dé el libro.
+
+91
+00:11:22,067 --> 00:11:24,528
+[Ángel Germán Mafulo]: Y en ese momento, cuando este chico estaba en Montiel...
+
+92
+00:11:27,907 --> 00:11:56,825
+[Ángel Germán Mafulo]: es como que con el arma me empuja golpea el libro mío y es el que se cae del piso y después Cristina tiene en su mano y bueno nada yo enseguida me di cuenta cuando volví a mirar de vuelta de que él como que se quiere dar a la fuga y es donde yo intercedo como para que no se escape perdón perdón lo que usted usted dice que lo tenía atrás a Zabat Montiel
+
+93
+00:11:57,265 --> 00:11:57,645
+[Ángel Germán Mafulo]: Al cual.
+
+94
+00:11:58,346 --> 00:11:59,447
+[SPEAKER_12]: Y lo empujan.
+
+95
+00:12:00,468 --> 00:12:13,998
+[Ángel Germán Mafulo]: Claro, yo estaba en el cordón y él con... Yo siento el empujón y por mi lado derecho es donde sale y quiere dispararle a la vicepresidenta.
+
+96
+00:12:15,099 --> 00:12:18,061
+[SPEAKER_12]: ¿Y qué es lo que produce la caída del libro?
+
+97
+00:12:18,762 --> 00:12:19,182
+[Ángel Germán Mafulo]: El arma.
+
+98
+00:12:19,202 --> 00:12:21,023
+[Ángel Germán Mafulo]: Yo después con los videos lo veo.
+
+99
+00:12:21,064 --> 00:12:26,748
+[SPEAKER_12]: Vos entendiste bien, yo no...
+
+100
+00:12:32,399 --> 00:12:45,729
+[Ángel Germán Mafulo]: Usted entonces es el que tira el libro con el arma No, el libro no se tira el libro es la chica que está atrás mío que era una nena que estaba con su madre que como yo estaba en el cordón no le podía dar el libro, se lo di a la madre con la hija
+
+101
+00:12:46,708 --> 00:12:59,077
+[Ángel Germán Mafulo]: y la nena tenía el libro como para que Cristina pare, y yo le decía, Cristina, Cristina, en ese momento se escucha mi voz, que yo le digo, Cristina, te amo, cuando ella te está acercando, que se ve en uno de los videos, se escucha una voz que dice, Cristina, te amo, esta es mi voz.
+
+102
+00:13:01,558 --> 00:13:13,227
+[Ángel Germán Mafulo]: Él cuando empuja con la intención de querer dispararle a la ex vicepresidenta, es donde golpea el libro y se cae el libro al piso, y ahí es donde él gatilla y el disparo no sale.
+
+103
+00:13:17,045 --> 00:13:38,114
+[Ángel Germán Mafulo]: que eso yo después me di cuenta por los videos cuando llegué a mi casa ese día no pude dormir estaba por todo lo que había pasado como muy shockeado y bueno de ver los videos me di cuenta de que lo que hace que caiga el libro es el arma que golpea contra el libro y cae al piso ¿recuerda cómo estaba vestido en ese momento?
+
+104
+00:13:38,134 --> 00:13:41,415
+[SPEAKER_03]: no, no, cómo estaba vestido la persona que intentó batillar
+
+105
+00:13:43,570 --> 00:14:08,809
+[Ángel Germán Mafulo]: Sí, tenía el barbijo, tenía un barbijo en la cara, una campera me parece que negra o gris Y el barbijo me acuerdo patente porque estaba con el barbijo y con el gorro, como para que no se le vea la cara No, no, perdón, siga, siga No, no, no, eso, eso, estaba así, con una campera oscura, el barbijo, un barbijo, me parece que blanco era, un barbijo clarito y un gorro
+
+106
+00:14:10,223 --> 00:14:13,165
+[SPEAKER_03]: Y cuando usted se da cuenta de esto y se da vuelta, ¿qué es lo que ocurre?
+
+107
+00:14:13,765 --> 00:14:18,008
+[Ángel Germán Mafulo]: Claro, mi cara de sorprendido, yo siento el empujón y siento un clac.
+
+108
+00:14:18,869 --> 00:14:26,994
+[Ángel Germán Mafulo]: Cuando siento ese clac, en el video se ve claramente mi cara de sorprendido, de darme vuelta, mirar, mirar para adelante.
+
+109
+00:14:27,014 --> 00:14:31,657
+[Ángel Germán Mafulo]: Yo cuando miro para adelante veo que la ex vicepresidenta como que se agacha a buscar el libro.
+
+110
+00:14:31,677 --> 00:14:35,059
+[Ángel Germán Mafulo]: Y cuando me vuelvo a dar vuelta para mirar, veo como que quiere huir.
+
+111
+00:14:35,079 --> 00:14:37,421
+[Ángel Germán Mafulo]: Y cuando quiere huir, ahí enseguida mi cabeza...
+
+112
+00:14:38,077 --> 00:14:40,698
+[Ángel Germán Mafulo]: Como que fue instantáneo de que algo quiso hacer.
+
+113
+00:14:40,718 --> 00:14:45,779
+[Ángel Germán Mafulo]: Y veo que gente como que se la avalanza y ahí yo también me avalanzo y lo agarro para que no se escape.
+
+114
+00:14:47,060 --> 00:14:49,800
+[SPEAKER_03]: ¿Y en ese momento esta persona dice algo?
+
+115
+00:14:50,400 --> 00:14:56,182
+[Ángel Germán Mafulo]: Sí, después cuando se acercó, que se acercó un muchacho también, Federico, que es un chico de deporte grande, que es concejal.
+
+116
+00:14:58,163 --> 00:15:01,744
+[Ángel Germán Mafulo]: Ahí lo agarraron y yo soy compañero, yo soy compañero, decía.
+
+117
+00:15:03,704 --> 00:15:05,865
+[Ángel Germán Mafulo]: Y bueno, y el muchacho que estaba al lado mío en el cordón...
+
+118
+00:15:06,909 --> 00:15:11,654
+[Ángel Germán Mafulo]: Un chico grandote también, le decía, ¿dónde tenés el fierro?
+
+119
+00:15:11,934 --> 00:15:23,425
+[Ángel Germán Mafulo]: Y ahí sentimos cuando se cayó en el piso, y ahí se lo llevaron a él, a la vuelta, y nosotros nos quedamos ahí como custodiando eso hasta que venga la policía, hasta que vea el arma.
+
+120
+00:15:26,027 --> 00:15:28,209
+[SPEAKER_03]: ¿Usted en particular se quedó custodiando del arma entonces?
+
+121
+00:15:28,690 --> 00:15:31,092
+[Ángel Germán Mafulo]: Claro, con los chicos que estábamos ahí que lo detuvimos.
+
+122
+00:15:32,619 --> 00:15:36,721
+[SPEAKER_03]: ¿Recuerdas si había alguien que estuviera pisando el arma en concreto?
+
+123
+00:15:37,001 --> 00:15:46,467
+[Ángel Germán Mafulo]: Sí, había un chico que lo había pisado, no me acuerdo quién era, pero había uno de los chicos que lo había pisado, yo me acuerdo, y nos quedamos como haciendo un cordón ahí como para que no se pierda eso, como que era la prueba.
+
+124
+00:15:49,488 --> 00:15:59,994
+[Ángel Germán Mafulo]: Y bueno, en ese momento nos quedamos, los chicos, el concejal este se los llevó para la vuelta y después volvieron y estábamos esperando que venga la Policía Federal como para que levante el arma del piso.
+
+125
+00:16:00,683 --> 00:16:05,186
+[Ángel Germán Mafulo]: Y nosotros nos quedamos ahí como para que no se vaya o no se pierda.
+
+126
+00:16:07,267 --> 00:16:08,889
+[SPEAKER_03]: Y viene la Policía Federal y ¿qué ocurre?
+
+127
+00:16:10,290 --> 00:16:17,654
+[Ángel Germán Mafulo]: No, no, en ese momento después llegó la policía y bueno, como que... ¿Cómo es que se diría?
+
+128
+00:16:19,155 --> 00:16:25,820
+[Ángel Germán Mafulo]: Perimetraban el lugar y a nosotros nos hicieron entrar a lo que es la casa de la ex vicepresidenta, allá en Hall.
+
+129
+00:16:27,581 --> 00:16:29,422
+[Ángel Germán Mafulo]: Bueno, en ese momento a uno de los chicos también que...
+
+130
+00:16:30,512 --> 00:16:40,136
+[Ángel Germán Mafulo]: que había filmado, le preguntaron si él tenía el video, le hicieron como borrar un video o algo así, que después se lo devolvieron y después nos fuimos a Comodoro Pi.
+
+131
+00:16:40,356 --> 00:16:41,817
+[Ángel Germán Mafulo]: Nos llevaron a Comodoro Pi, declaró.
+
+132
+00:16:43,177 --> 00:16:45,298
+[SPEAKER_03]: ¿A usted le tomaron los datos en ese momento?
+
+133
+00:16:45,938 --> 00:16:48,739
+[Ángel Germán Mafulo]: Sí, sí, ahí adentro del edificio de Cristina.
+
+134
+00:16:48,759 --> 00:16:54,302
+[Ángel Germán Mafulo]: Después nos hicieron salir y después nos llevaron para Comodoro Pi.
+
+135
+00:16:55,922 --> 00:16:59,604
+[SPEAKER_03]: ¿Y estas personas que los llevaron a Comodoro Pi y que les tomaron los datos, etcétera?
+
+136
+00:16:59,624 --> 00:17:00,104
+[Ángel Germán Mafulo]: Era la custodia.
+
+137
+00:17:01,265 --> 00:17:13,289
+[SPEAKER_03]: Ah, en el auto cuando lo traen a Comodoro, ¿recuerda haber viajado con alguien más?
+
+138
+00:17:13,309 --> 00:17:16,170
+[SPEAKER_03]: O sea, ¿quién viajó concretamente con usted?
+
+139
+00:17:18,931 --> 00:17:19,951
+[SPEAKER_03]: ¿O cómo vino a Comodoro?
+
+140
+00:17:20,631 --> 00:17:26,033
+[Ángel Germán Mafulo]: La verdad es que no te sabría decir, no me acuerdo mucho, estaba como medio shockeado de lo que había pasado.
+
+141
+00:17:26,935 --> 00:17:54,756
+[Ángel Germán Mafulo]: imagínese usted que en el celular me llevaban millones de mensajes sos vos, sos vos, sos vos estaba como en medio de un shock en ese momento no recuerdo, me parece que sí, con alguien vine no recuerdo eso no se lo podría afirmar bien sí sé que era con una persona de seguridad de la ex vicepresidenta un muchacho de pelo blanco era en tanto ese día como en los días o en el día anterior que usted fue
+
+142
+00:17:55,717 --> 00:18:00,780
+[SPEAKER_03]: a las inmediaciones del domicilio de la ex vicepresidenta ¿recuerdas si hubo algún altercado?
+
+143
+00:18:00,900 --> 00:18:02,301
+[SPEAKER_03]: ¿cómo era el clima en ese momento?
+
+144
+00:18:02,321 --> 00:18:18,750
+[Ángel Germán Mafulo]: no, era de paz estar ahí, los chicos compartiendo un mate estaban sentados era algo tranquilo yo por lo menos la primera vez que fui no vi nada ni peleas ni nada por el estilo
+
+145
+00:18:21,371 --> 00:18:24,613
+[Ángel Germán Mafulo]: Y el segundo día que fui no había tanta gente.
+
+146
+00:18:24,633 --> 00:18:35,099
+[Ángel Germán Mafulo]: Y también un clima tranquilo, de cánticos, de nada, nada de agresiones ni nada por el estilo en ese momento.
+
+147
+00:18:35,279 --> 00:18:40,062
+[SPEAKER_03]: ¿Ustedes pensaban que podía llegar a pasar algo así, que podían llegar a agredir a Cris?
+
+148
+00:18:40,742 --> 00:18:41,363
+[Ángel Germán Mafulo]: No, no, no.
+
+149
+00:18:41,423 --> 00:18:45,705
+[Ángel Germán Mafulo]: Si ustedes miran el video van a ver mi cara como de sorprendido de no entender lo que está pasando.
+
+150
+00:18:45,725 --> 00:18:46,926
+[Ángel Germán Mafulo]: Se ve claramente...
+
+151
+00:18:47,510 --> 00:18:55,155
+[Ángel Germán Mafulo]: en el video, mi cara de sorpresa, de no entender, de sorpresa, nunca se me había imaginado.
+
+152
+00:18:57,276 --> 00:19:10,244
+[SPEAKER_03]: ¿Recuerdas si durante el transcurso de ese año, o anteriormente también, hubo algún otro hecho de agresión o de conducta hostil contra la ex vicepresidenta, por parte de alguna persona o grupo de personas?
+
+153
+00:19:10,264 --> 00:19:15,668
+[Ángel Germán Mafulo]: Ah, sí, no sé si había sido ese año, en el Congreso, le habían apiedrado al Congreso,
+
+154
+00:19:17,998 --> 00:19:19,338
+[SPEAKER_03]: ¿Algún otro hecho, recuerda?
+
+155
+00:19:19,499 --> 00:19:22,239
+[Ángel Germán Mafulo]: No, no me acuerdo, no.
+
+156
+00:19:22,279 --> 00:19:25,881
+[Ángel Germán Mafulo]: La verdad es que trato de no mirar mucha tele, trato de no contaminarme mucho con la tele.
+
+157
+00:19:27,301 --> 00:19:32,263
+[SPEAKER_03]: ¿Sabes si hay alguna agrupación en particular que quisiera hacerle daño a la ex vicepresidenta?
+
+158
+00:19:33,083 --> 00:19:42,546
+[Ángel Germán Mafulo]: Sí, bueno, después de eso lo vi en la tele, lo vi que salió, que estaba Revolución Federal y todo eso, eso lo vi por los medios de comunicación, pero hasta el momento yo no sabía nada.
+
+159
+00:19:44,808 --> 00:19:45,108
+[SPEAKER_03]: Está bien.
+
+160
+00:19:45,508 --> 00:19:49,390
+[SPEAKER_03]: ¿Y después del hecho, siguió yendo al domicilio de la ex vicepresidenta?
+
+161
+00:19:49,411 --> 00:19:50,511
+[SPEAKER_03]: ¿O fue alguna vez?
+
+162
+00:19:51,272 --> 00:19:52,052
+[Ángel Germán Mafulo]: No, no, no.
+
+163
+00:19:52,092 --> 00:19:53,933
+[Ángel Germán Mafulo]: Después de lo que pasó, eso no.
+
+164
+00:19:58,596 --> 00:19:59,856
+[SPEAKER_03]: Bueno, nosotros no tenemos más preguntas.
+
+165
+00:20:00,396 --> 00:20:00,637
+[SPEAKER_03]: Gracias.
+
+166
+00:20:01,317 --> 00:20:01,737
+[SPEAKER_03]: No, no fue.
+
+167
+00:20:04,018 --> 00:20:05,399
+[Sabrina Namer]: ¿Alguna pregunta de resto de las partes?
+
+168
+00:20:06,360 --> 00:20:06,720
+[Sabrina Namer]: ¿Ninguna?
+
+169
+00:20:07,500 --> 00:20:08,301
+[Mariano]: Sí, señora presidenta.
+
+170
+00:20:08,321 --> 00:20:09,541
+[Sabrina Namer]: Doctor, adelante.
+
+171
+00:20:09,902 --> 00:20:10,202
+[Mariano]: ¿Qué tal?
+
+172
+00:20:10,242 --> 00:20:10,522
+[Mariano]: ¿Cómo lo hace?
+
+173
+00:20:11,905 --> 00:20:14,286
+[Mariano]: Ahí se escucha bien, disculpe Ángel, ¿me escuchás?
+
+174
+00:20:14,767 --> 00:20:15,727
+[Mariano]: Sí, sí, excelente.
+
+175
+00:20:16,647 --> 00:20:17,088
+[Mariano]: Perfecto.
+
+176
+00:20:18,028 --> 00:20:22,470
+[Mariano]: Recién refirió a un episodio donde habían apedreado el Congreso.
+
+177
+00:20:22,490 --> 00:20:27,093
+[Mariano]: ¿Fue ahí cuando lo apedreaban o cómo tomó conocimiento de ese hecho?
+
+178
+00:20:27,773 --> 00:20:29,734
+[Ángel Germán Mafulo]: Por los medios de comunicación.
+
+179
+00:20:30,775 --> 00:20:31,175
+[Mariano]: Muy bien.
+
+180
+00:20:33,437 --> 00:20:44,221
+[Mariano]: Le quiero hacer una consulta respecto a una parte de su declaración en donde dijo que en el hall, entiendo, a uno de los chicos que había filmado le hicieron borrar un video.
+
+181
+00:20:44,561 --> 00:20:45,601
+[Mariano]: ¿Conocía al chico?
+
+182
+00:20:46,402 --> 00:20:47,142
+[Ángel Germán Mafulo]: No, no, no.
+
+183
+00:20:47,302 --> 00:20:50,723
+[Ángel Germán Mafulo]: Era de que nos hicieron entrar a todos al hall en ese momento.
+
+184
+00:20:50,743 --> 00:20:58,526
+[Ángel Germán Mafulo]: Y bueno, los custodios en un momento le dijeron al chico que si él tenía el video, bueno, como que no...
+
+185
+00:20:59,998 --> 00:21:01,880
+[Ángel Germán Mafulo]: Como que se quería tapar lo que había pasado.
+
+186
+00:21:02,120 --> 00:21:09,546
+[Ángel Germán Mafulo]: Se veía algo como que se quería tapar, pero después cuando se dieron cuenta que ya todos los medios de comunicación, había salido en todos lados, después se lo devolvieron.
+
+187
+00:21:11,048 --> 00:21:16,512
+[Mariano]: Y esta situación en donde le pedían que borrara el video, usted dijo en plural, custodios, ¿cuántos eran?
+
+188
+00:21:17,733 --> 00:21:20,576
+[Ángel Germán Mafulo]: No, no me acuerdo, si era uno o dos.
+
+189
+00:21:20,616 --> 00:21:22,798
+[Ángel Germán Mafulo]: La verdad que estaba, imagínese, estaba en shock, estaba...
+
+190
+00:21:24,092 --> 00:21:25,553
+[Mariano]: Entiendo, le pregunto por si se acuerda.
+
+191
+00:21:25,853 --> 00:21:28,656
+[Mariano]: ¿Recuerda las características personales de alguno de esos custodios?
+
+192
+00:21:28,716 --> 00:21:30,377
+[Mariano]: ¿Color de pelo, altura?
+
+193
+00:21:30,397 --> 00:21:33,599
+[Ángel Germán Mafulo]: No, no, si le digo no.
+
+194
+00:21:33,619 --> 00:21:46,269
+[Ángel Germán Mafulo]: Me acuerdo si eso patente como que se quería tapar para que no se viera lo que había pasado, que fue inútil porque después habiendo tantas cámaras de televisión se vio claramente lo que pasó.
+
+195
+00:21:47,129 --> 00:21:47,990
+[Mariano]: Yo no tengo más preguntas.
+
+196
+00:21:50,678 --> 00:21:59,425
+[Sabrina Namer]: Muy bien, entonces... Una pregunta nomás.
+
+197
+00:21:59,825 --> 00:22:02,047
+[Daniel Martín Pérez Torres]: Buenos días.
+
+198
+00:22:02,767 --> 00:22:04,609
+[Daniel Martín Pérez Torres]: Después se lo devolvieron al video.
+
+199
+00:22:05,009 --> 00:22:05,689
+[Daniel Martín Pérez Torres]: Dijo esto usted.
+
+200
+00:22:06,130 --> 00:22:07,110
+[Daniel Martín Pérez Torres]: ¿Cómo lo sabe esto?
+
+201
+00:22:08,031 --> 00:22:14,176
+[Ángel Germán Mafulo]: Porque antes de que ensayáramos, nosotros entramos al hall de la ex vicepresidenta.
+
+202
+00:22:15,637 --> 00:22:17,018
+[Ángel Germán Mafulo]: Bueno, nos tomaron los datos...
+
+203
+00:22:18,019 --> 00:22:36,465
+[Ángel Germán Mafulo]: al chico ahí le dijeron eso y después posterior a eso nos hicieron salir y después le dijeron ya los medios de comunicación ya lo tienen y le devolvieron el video le dijeron como que no había problema con eso ¿y esto se lo comentó la misma persona?
+
+204
+00:22:36,485 --> 00:22:47,229
+[Ángel Germán Mafulo]: no, porque nosotros estábamos ahí, éramos como 7 o 8 personas que estábamos en el hall y estaban los chicos ahí, esos chicos que después le devolvieron el video y yo escuchaba porque estaba al lado
+
+205
+00:22:49,501 --> 00:22:50,381
+[Sabrina Namer]: Gracias, señor.
+
+206
+00:22:50,441 --> 00:22:53,462
+[Ángel Germán Mafulo]: No, por favor.
+
+207
+00:22:53,502 --> 00:22:54,342
+[Sabrina Namer]: Le voy a hacer una pregunta.
+
+208
+00:22:54,622 --> 00:23:02,024
+[Sabrina Namer]: Desde su lugar, ¿usted podía ver alrededor de la doctora Fernández de Kirchner la custodia?
+
+209
+00:23:02,944 --> 00:23:08,125
+[Sabrina Namer]: ¿Había algún tipo de reacción, algún tipo de protección desde el lugar donde usted estaba?
+
+210
+00:23:08,246 --> 00:23:09,046
+[Sabrina Namer]: ¿Qué es lo que podía ver?
+
+211
+00:23:10,246 --> 00:23:15,907
+[Ángel Germán Mafulo]: Sí, yo en ese momento vi que cuando se estaba acercando la ex vicepresidenta, estaban con sus custodios.
+
+212
+00:23:16,688 --> 00:23:18,288
+[Ángel Germán Mafulo]: Nosotros estábamos como haciendo el cordón.
+
+213
+00:23:19,233 --> 00:23:34,987
+[Ángel Germán Mafulo]: pero no era que estaban los custodios adelante de la ex vicepresidenta, sino como que la ex vicepresidenta iba pasando y iba saludando a la gente, y como que no era una custodia, es como que le permitían que se salude con la gente y eso.
+
+214
+00:23:36,448 --> 00:23:43,054
+[Ángel Germán Mafulo]: Sí, pero sí se lo veía la custodia cuando pasó, pero bueno, se ve que no pudieron prever eso,
+
+215
+00:23:45,232 --> 00:23:55,680
+[Ángel Germán Mafulo]: Y el muchacho este, casi gracias a Dios que no salió ese disparo, porque si hubiese salido ese disparo, yo capaz que hoy en día no estaría acá, yo no estaría vivo, porque no sé qué hubiese pasado si ese disparo hubiese salido.
+
+216
+00:23:56,080 --> 00:23:58,642
+[Ángel Germán Mafulo]: La verdad que para mí fue algo muy shockante.
+
+217
+00:24:00,484 --> 00:24:02,806
+[Ángel Germán Mafulo]: Si ese disparo hubiese salido, yo no sé si estaría hoy acá vivo, capaz.
+
+218
+00:24:02,826 --> 00:24:03,226
+[Ángel Germán Mafulo]: Y usted, o sea...
+
+219
+00:24:10,304 --> 00:24:31,148
+[Sabrina Namer]: percibía algún tipo de, mirándolo desde el lugar donde estaba siempre, cuando fue la situación de intento de disparo, percibió algún tipo de sorpresa de todas las partes, de cómo reaccionaron ante este intento, tanto la doctora Fernández de Kirchner como la custodia, ¿qué es lo que usted vio?
+
+220
+00:24:32,717 --> 00:25:02,048
+[Ángel Germán Mafulo]: yo a Cristina no la pude ver la verdad que no, me hubiese encantado verla es una persona que me hubiese encantado verla pero no tuve la fortuna de poder verla y la custodia sí, sorprendido como que no lo esperaban todos, yo creo que todos yo también la verdad que no después cuando veía el video no lo entendía no entendía que una persona haya ido con un arma a querer matar a otra persona, a una ex vicepresidenta la verdad que no me entraba en la cabeza
+
+221
+00:25:03,688 --> 00:25:25,922
+[Ángel Germán Mafulo]: fue algo muy fuerte, la verdad fue algo muy fuerte, después, posterior a ese episodio, fue algo muy fuerte, algo que la verdad me marcó, porque como le digo, si ese disparo hubiese salido, yo capaz que hoy no estaría acá, porque no sé cómo hubiese reaccionado la custodia, si a la ex vicepresidenta le hubiesen disparado en la cabeza, o si me hubiese dado vuelta yo para agarrarlo, como se ve en el video,
+
+222
+00:25:26,493 --> 00:25:29,535
+[Ángel Germán Mafulo]: capaz que me hubiese disparado a mí también, el muchacho este, Sábado Montiel.
+
+223
+00:25:29,555 --> 00:25:31,876
+[Ángel Germán Mafulo]: No sé qué hubiese pasado, no sé si estaría hoy acá yo.
+
+224
+00:25:31,896 --> 00:25:32,576
+[Ángel Germán Mafulo]: Fue algo muy fuerte para mí.
+
+225
+00:25:32,596 --> 00:25:32,936
+[Ángel Germán Mafulo]: Bueno, muy bien.
+
+226
+00:25:32,956 --> 00:25:39,379
+[Sabrina Namer]: No hay más preguntas, ¿no es cierto?
+
+227
+00:25:39,660 --> 00:25:54,267
+[Sabrina Namer]: Bueno, le agradecemos su conexión para esta audiencia, ya puede continuar con su jornada, y si por alguna cuestión está alguna constancia, hablamos con la gente de Bariloche para que se la pueda expedir, ¿sí?
+
+228
+00:25:54,407 --> 00:25:56,028
+[Ángel Germán Mafulo]: Muchísimas gracias.
+
+229
+00:25:56,980 --> 00:25:57,500
+[Sabrina Namer]: Gracias a usted.
+
+230
+00:25:58,501 --> 00:26:06,986
+[Sabrina Namer]: Bueno, muchas gracias al personal y por la colaboración del Poder Bariloche, que estén muy bien, y ya estaríamos desconectando, entonces, ¿no?
+
+231
+00:26:07,667 --> 00:26:10,808
+[Sabrina Namer]: Salvo que haga falta algo de secretaría, no, podemos desconectar.
+
+232
+00:26:11,409 --> 00:26:13,430
+[Sabrina Namer]: Bueno, muchas gracias a la gente de Bariloche.
+
+233
+00:26:17,693 --> 00:26:19,073
+[Sabrina Namer]: Hacemos pasar al siguiente testigo.
+
+234
+00:26:19,934 --> 00:26:24,757
+[Nicolás Moller-Pousa]: Sí, doctora, se encuentra previsto como segundo testigo el señor Gabriel Corona.
+
+235
+00:27:24,350 --> 00:27:26,231
+[Sabrina Namer]: Señor Corona, buen día, ¿me escucha bien?
+
+236
+00:27:26,752 --> 00:27:27,252
+[Corona]: Todo bien, gracias.
+
+237
+00:27:27,272 --> 00:27:27,813
+[Sabrina Namer]: ¿Cómo está?
+
+238
+00:27:27,893 --> 00:27:39,842
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto con los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Federal Nº 6, que está llevando adelante este juicio oral y público al que usted ha sido convocado en calidad de testigo.
+
+239
+00:27:40,843 --> 00:27:57,291
+[Sabrina Namer]: Le hago saber, antes de recibir la declaración, que como testigo tiene la obligación de decir verdad y que la ley establece pena de prisión de hasta 10 años por el delito de falso testimonio, que es un delito que se configura cuando quien declara miente o no dice todo lo que conoce sobre el hecho por el cual está siendo interrogado.
+
+240
+00:27:58,092 --> 00:28:00,693
+[Sabrina Namer]: Asimismo, la ley establece que le reciamos juramento de ley.
+
+241
+00:28:01,193 --> 00:28:06,396
+[Sabrina Namer]: Le pregunto entonces si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera le fuera preguntado.
+
+242
+00:28:07,176 --> 00:28:07,957
+[Gabriel Ángel Corona]: Sí, juro.
+
+243
+00:28:07,977 --> 00:28:10,118
+[Sabrina Namer]: Bueno, dígame por favor su nombre y apellido completo.
+
+244
+00:28:10,960 --> 00:28:11,957
+[Gabriel Ángel Corona]: Gabriel Ángel Corona.
+
+245
+00:28:16,272 --> 00:28:22,914
+[Sabrina Namer]: Señor Corona, el resto de sus datos personales ya están, obran en secretaría, esto simplemente para que quede un registro en la afirmación.
+
+246
+00:28:24,574 --> 00:28:29,996
+[Sabrina Namer]: También el personal de secretaría le ha hecho conocer quiénes son las partes en este debate.
+
+247
+00:28:30,776 --> 00:28:41,239
+[Sabrina Namer]: Le pregunto si las conoce, si tiene con ellas alguna relación de amistad, enemistad, es deudora, creedor, o alguna situación que se conoce como las generales de la ley por la cual usted no pueda decir la verdad.
+
+248
+00:28:41,700 --> 00:28:41,840
+[Gabriel Ángel Corona]: No.
+
+249
+00:28:42,580 --> 00:28:42,720
+[Sabrina Namer]: Bien.
+
+250
+00:28:43,576 --> 00:28:45,997
+[Sabrina Namer]: Su testimonio ha sido requerido por la Fiscalía.
+
+251
+00:28:46,017 --> 00:28:51,179
+[Sabrina Namer]: Le voy a ceder la palabra al equipo que acompaña a la doctora Baybún para que le haga las preguntas.
+
+252
+00:28:51,279 --> 00:28:51,719
+[Sabrina Namer]: Adelante.
+
+253
+00:28:53,360 --> 00:28:53,920
+[SPEAKER_03]: ¿Cómo va, Gabriel?
+
+254
+00:28:53,960 --> 00:28:55,240
+[SPEAKER_03]: ¿Todo bien?
+
+255
+00:28:56,121 --> 00:29:03,303
+[SPEAKER_03]: Bueno, para empezar, de nuevo, vamos a pedir si se puede exhibir el video de TV Pública como para circunstanciar después un poco el interrogatorio.
+
+256
+00:29:04,704 --> 00:29:05,744
+[SPEAKER_03]: Es el que ya fue identificado, archivo 431-6371.
+
+257
+00:29:09,441 --> 00:29:13,824
+[SPEAKER_03]: Y le voy a pedir a Gabriel si se puede identificar en el video cuando lo vea.
+
+258
+00:29:43,812 --> 00:29:46,553
+[Gabriel Ángel Corona]: Bueno, ahí se me ve detrás.
+
+259
+00:29:48,033 --> 00:29:48,513
+[SPEAKER_03]: ¿Cuál es usted?
+
+260
+00:29:52,174 --> 00:29:52,914
+[Gabriel Ángel Corona]: Ese que se ve ahí.
+
+261
+00:29:53,374 --> 00:29:55,035
+[Gabriel Ángel Corona]: Ese que están marcando ahora con la flecha.
+
+262
+00:29:56,035 --> 00:29:56,355
+[Gabriel Ángel Corona]: Está bien.
+
+263
+00:30:02,556 --> 00:30:06,037
+[SPEAKER_03]: Bueno, ¿nos puede contar entonces ese día por qué fue a ese lugar?
+
+264
+00:30:07,497 --> 00:30:21,003
+[Gabriel Ángel Corona]: Bueno, ese día fui, como había ido algunos otros días anteriores, a acompañar en ese momento la vicepresidenta.
+
+265
+00:30:23,324 --> 00:30:28,407
+[Gabriel Ángel Corona]: Éramos un montón de gente, de compañeras y compañeros, que habitualmente no llegábamos hasta ahí.
+
+266
+00:30:29,387 --> 00:30:49,175
+[Gabriel Ángel Corona]: sentíamos que éramos la custodia, la custodia en el buen sentido, la custodia popular al pueblo que la quería acompañar en esos trances de duda que desde una serie de cosas que se venían sucediendo, juicios y demás, después de una...
+
+267
+00:30:50,707 --> 00:30:55,950
+[Gabriel Ángel Corona]: declaración rimbombante de un fiscal que en ese momento la venía acusando en otros casos.
+
+268
+00:30:57,891 --> 00:31:09,096
+[Gabriel Ángel Corona]: Bueno, esa esquina famosa de Juncal y Uruguay se llenó de vecinos y no vecinos de esa zona que iban a agredirla de alguna u otra manera.
+
+269
+00:31:09,596 --> 00:31:14,539
+[Gabriel Ángel Corona]: Entonces sentimos que teníamos que cuidarla y por eso fui y por eso estaba allí.
+
+270
+00:31:16,384 --> 00:31:22,429
+[SPEAKER_03]: ¿Recuerda qué eran estas personas que se juntaban ahí a agredir a vecinos y no vecinos?
+
+271
+00:31:23,049 --> 00:31:23,490
+[SPEAKER_03]: ¿Quiénes eran?
+
+272
+00:31:25,612 --> 00:31:35,259
+[Gabriel Ángel Corona]: Algunos eran o se escudaban detrás de la bandera nacional, otros seguramente eran militantes de otro vacío, etc.
+
+273
+00:31:37,043 --> 00:31:44,432
+[Gabriel Ángel Corona]: O sea, no tuve contacto con ellos en ningún momento, más que verlos allí.
+
+274
+00:31:45,152 --> 00:31:54,543
+[Gabriel Ángel Corona]: Siempre la obra de la policía hacía que hubiese una separación importante entre una militancia y la otra.
+
+275
+00:31:55,684 --> 00:31:58,307
+[SPEAKER_03]: ¿Sabe si pertenecían a alguna agrupación en particular a estas personas?
+
+276
+00:31:58,347 --> 00:31:58,387
+[SPEAKER_03]: No.
+
+277
+00:31:59,578 --> 00:32:04,701
+[SPEAKER_03]: ¿Y recuerda hechos concretos de agresiones o conductas hostiles por parte de estas personas?
+
+278
+00:32:05,381 --> 00:32:21,790
+[Gabriel Ángel Corona]: Sí, sí, conductas hostiles de parte de estas personas, desde lo verbal, en algún momento queriendo agredir con palos que sostenían desde sus banderas y demás.
+
+279
+00:32:22,650 --> 00:32:27,733
+[Gabriel Ángel Corona]: Una cosa muy llamativa fue uno de esos días
+
+280
+00:32:30,094 --> 00:32:50,892
+[Gabriel Ángel Corona]: pasó un muchacho jovencito en bicicleta gritó fuertemente en contra nuestra cuando algunos le contestaron algunos de los compañeros le contestaron él frenó queriéndose como pelear y demás nosotros teníamos muy claro que lo que teníamos que ir a hacer ahí no era ir a pelear con nadie
+
+281
+00:32:53,127 --> 00:33:21,338
+[Gabriel Ángel Corona]: Era sino resguardar Nosotros creíamos que de esa manera resguardábamos Creíamos que cuidábamos de esa manera Bueno, después apareció que ese muchacho en bicicleta Tenía una herramienta como una llave inglesa Creo que no lo vi, no vi la llave inglesa Es lo que se comentó después Esa fue una de las agresiones Después una vecina muy mayor, muy mayor
+
+282
+00:33:23,706 --> 00:33:48,203
+[Gabriel Ángel Corona]: quiso agredir a algunos compañeros con un cuchillo tramontina al grito al grito de ladrones chorros planeros y todas estas cosas que habitualmente se dice una señora que no podía hacer nada una señora muy mayor de hecho la policía que estaba allí la acompañó hasta su domicilio y nada más se terminó ahí la cuestión
+
+283
+00:33:50,089 --> 00:33:53,692
+[Gabriel Ángel Corona]: ¿Algún otro altercado en esos días?
+
+284
+00:33:53,732 --> 00:33:56,254
+[Gabriel Ángel Corona]: No, después otros altercados.
+
+285
+00:33:56,394 --> 00:34:09,124
+[Gabriel Ángel Corona]: Bueno, el altercado mayor que fue la mañana, creo que fue un sábado, la mañana del sábado, cuando llegamos y nos encontramos que estaba todo vallado.
+
+286
+00:34:10,625 --> 00:34:13,447
+[Gabriel Ángel Corona]: Detrás de la valla había camiones hidrantes.
+
+287
+00:34:14,969 --> 00:34:18,451
+[Gabriel Ángel Corona]: Camiones hidrantes que provocaban permanentemente a nosotros como...
+
+288
+00:34:19,952 --> 00:34:25,617
+[Gabriel Ángel Corona]: como militantes, porque se arrimaban hasta la valla, aceleraban hasta la valla y volvían para atrás.
+
+289
+00:34:27,739 --> 00:34:39,009
+[Gabriel Ángel Corona]: La actitud de la militancia, y no militancia, porque también había un montón de ciudadanos y ciudadanas que no eran militantes, lo que hicieron fue sentarse en el suelo.
+
+290
+00:34:41,111 --> 00:34:41,952
+[Gabriel Ángel Corona]: Sentarse en el suelo.
+
+291
+00:34:42,552 --> 00:34:46,736
+[Gabriel Ángel Corona]: Había una valla de por medio igual y no iba a pasar más que eso.
+
+292
+00:34:48,842 --> 00:35:14,967
+[Gabriel Ángel Corona]: bueno, de hecho después todo lo que pasó yo no lo vi en vivo si no lo vi después por televisión digo lo que pasó ese día que hubo corridas hubo agresiones a compañeros diputados al gobernador de la provincia de Buenos Aires pero eso no lo vi eso después me enteré por televisión o sea por los medios
+
+293
+00:35:15,753 --> 00:35:18,675
+[SPEAKER_03]: ¿Recuerda que le estiraban cosas de los balcones de los edificios?
+
+294
+00:35:19,875 --> 00:35:29,881
+[Gabriel Ángel Corona]: No, lo que se veía sí, pero la verdad eso no era agresión grave.
+
+295
+00:35:30,682 --> 00:35:32,823
+[Gabriel Ángel Corona]: Sí, eran agresiones, por supuesto, pero no graves.
+
+296
+00:35:33,343 --> 00:35:36,665
+[Gabriel Ángel Corona]: Sí, insultos y demás, desde los balcones y demás.
+
+297
+00:35:37,546 --> 00:35:41,488
+[SPEAKER_03]: Bueno, y el día del hecho que se vio en el video, ¿a qué hora llegó usted?
+
+298
+00:35:42,794 --> 00:35:51,701
+[Gabriel Ángel Corona]: Y yo trabajo en Radio Nacional, estoy en Maipú, 555, salgo a las 5 de la tarde y habré llegado a las 6 de la tarde al lugar.
+
+299
+00:35:52,562 --> 00:35:53,843
+[SPEAKER_03]: ¿Y nos puede relatar cómo fue?
+
+300
+00:35:55,084 --> 00:35:58,367
+[Gabriel Ángel Corona]: Sí, bueno, ahí ya había un montón de gente que al ir...
+
+301
+00:35:59,803 --> 00:36:28,032
+[Gabriel Ángel Corona]: en distintos días, si no nos conocíamos antes y nos dimos como una pequeña comunidad se dio ahí de conocernos allí bueno, llegué y había gente estuve un buen rato allí siempre se daba en un horario no era siempre el mismo, en un horario donde llegaba la noticia ahí viene Cristina, ahí viene Cristina cuando eso sucedía era como que automáticamente
+
+302
+00:36:29,187 --> 00:36:38,538
+[Gabriel Ángel Corona]: Chicas y chicos muy jóvenes armaban como cordones para que no se desbande la gente y no se le vaya encima y demás.
+
+303
+00:36:38,939 --> 00:36:40,040
+[Gabriel Ángel Corona]: Bueno, ese día no fue la excepción.
+
+304
+00:36:40,761 --> 00:36:42,083
+[Gabriel Ángel Corona]: Ahí viene Cristina, ahí viene Cristina.
+
+305
+00:36:42,103 --> 00:36:44,405
+[Gabriel Ángel Corona]: Llegó Cristina, bajó
+
+306
+00:36:45,570 --> 00:37:11,027
+[Gabriel Ángel Corona]: del auto, en algunas oportunidades ella saludaba desde ahí y entraba directamente, en esta oportunidad bajó del auto y se fue, digamos, para la vereda de enfrente de donde nosotros estábamos, y donde nosotros estábamos era de la puerta de ingreso al edificio, 30 metros que hay hasta la esquina, bueno, casi llegando a la esquina, a la ochava.
+
+307
+00:37:13,049 --> 00:37:14,169
+[Gabriel Ángel Corona]: Ella se fue para enfrente,
+
+308
+00:37:15,140 --> 00:37:20,921
+[Gabriel Ángel Corona]: era una algarabía total cada vez que ella venía, de gritos y de afectos y demás.
+
+309
+00:37:23,442 --> 00:37:34,545
+[Gabriel Ángel Corona]: Cuando ella vuelve, se aleja de un poco de donde estoy, la pierdo de vista, porque era mucha la gente que había, y en verdad estábamos muy apretados.
+
+310
+00:37:34,565 --> 00:37:44,027
+[Gabriel Ángel Corona]: Y empieza a venir así, caminando como cerquita del cordón de la vereda, siempre en la calle ella.
+
+311
+00:37:45,670 --> 00:38:05,058
+[Gabriel Ángel Corona]: En ese momento alguien le entrega un libro, no veo ella qué hace porque no llego a ver, era mucha la gente, y aparte había como una usina que no me dejaba ver eso, pero creo que era un libro, y en un momento ella como que hace así,
+
+312
+00:38:06,937 --> 00:38:07,477
+[Gabriel Ángel Corona]: Con las manos.
+
+313
+00:38:09,778 --> 00:38:13,358
+[Gabriel Ángel Corona]: Yo no lo vi, pero me dijeron que era porque se le cayó el libro que tenía en la mano.
+
+314
+00:38:13,979 --> 00:38:15,899
+[Gabriel Ángel Corona]: Yo no vi que se le haya caído el libro, insisto.
+
+315
+00:38:15,919 --> 00:38:21,340
+[Gabriel Ángel Corona]: Soy bastante petiso, había gente más alta delante de mí y no lo vi exactamente.
+
+316
+00:38:21,440 --> 00:38:23,581
+[Gabriel Ángel Corona]: Pero después dijeron que se le cayó un libro.
+
+317
+00:38:23,601 --> 00:38:29,682
+[Gabriel Ángel Corona]: En ese momento, de acá, así, veo un arma y siento...
+
+318
+00:38:31,392 --> 00:38:34,053
+[Gabriel Ángel Corona]: como dos gatillas, gatillaron dos veces.
+
+319
+00:38:34,414 --> 00:38:40,177
+[Gabriel Ángel Corona]: Yo miro así, pero fue automático, todo al mismo tiempo, alguien gritó, tiene un fierro, tiene un fierro, tiene un fierro.
+
+320
+00:38:41,517 --> 00:38:43,878
+[Gabriel Ángel Corona]: Uno de los militantes, ¿sí?
+
+321
+00:38:44,679 --> 00:38:49,141
+[Gabriel Ángel Corona]: Enseguida se abalanzaron militantes contra la persona que estaba haciendo eso.
+
+322
+00:38:49,161 --> 00:39:00,467
+[Gabriel Ángel Corona]: Yo hago así, la verdad no llegué ni a ver, porque me di vuelta así, ya lo habían retirado, se lo llevaron para la vuelta, lo retiraron,
+
+323
+00:39:01,422 --> 00:39:06,504
+[Gabriel Ángel Corona]: Algunos compañeros querían agredirlo y hubo algunos otros compañeros que no lo permitieron.
+
+324
+00:39:09,686 --> 00:39:14,268
+[Gabriel Ángel Corona]: Y en ese momento del movimiento y todo, yo pateo algo, siento que pateo algo.
+
+325
+00:39:15,629 --> 00:39:17,710
+[Gabriel Ángel Corona]: Miro al piso y era el arma.
+
+326
+00:39:21,131 --> 00:39:22,712
+[Gabriel Ángel Corona]: No sabía qué hacer, por supuesto no la toqué.
+
+327
+00:39:24,042 --> 00:39:38,165
+[Gabriel Ángel Corona]: Empecé a pedir que viniera, a ver, yo me encuentro con el arma de casualidad, estaba parado ahí, cuando me movieron por toda esta cosa, toco el arma con el pie, siento algo en el pie, miro y mira el arma.
+
+328
+00:39:40,166 --> 00:39:48,648
+[Gabriel Ángel Corona]: Bueno, automáticamente una persona que estaba ahí, que no lo conozco, le digo, che, está el arma acá, el arma la tengo acá.
+
+329
+00:39:50,676 --> 00:39:57,201
+[Gabriel Ángel Corona]: Y empezó a gritar esta persona como llamando a la custodia de Cristina.
+
+330
+00:39:58,301 --> 00:40:03,345
+[Gabriel Ángel Corona]: A todo esto, si ustedes me preguntan qué pasaba para afuera después de esto, lo desconozco.
+
+331
+00:40:04,586 --> 00:40:16,015
+[Gabriel Ángel Corona]: Me quedé como hipnotizado con esta situación que estaba viviendo y protegiendo, no sé si se puede decir protegiendo el arma,
+
+332
+00:40:18,348 --> 00:40:42,365
+[Gabriel Ángel Corona]: bueno vino definitivamente alguien de la custodia me rodearon eran no sé si tres o cuatro de la custodia que me rodearon y me dijeron bueno listo ya está quedate ahí que ahora te vamos a llamar me corrieron a todo esto ya se habían dispersado a las personas que estaban ahí bueno
+
+333
+00:40:43,563 --> 00:40:49,667
+[Gabriel Ángel Corona]: Al rato me vino a buscar una de las personas de la custodia y me hace ingresar al edificio, en la planta baja.
+
+334
+00:40:51,288 --> 00:40:58,613
+[Gabriel Ángel Corona]: En ese edificio y en la planta baja había allá varias personas que también habían presenciado todo esto.
+
+335
+00:40:58,633 --> 00:41:06,199
+[Gabriel Ángel Corona]: Ahí nos quedamos hasta que vino alguien de la custodia que me pidió todos mis datos.
+
+336
+00:41:06,219 --> 00:41:09,541
+[Gabriel Ángel Corona]: Le entregué todos mis datos, le di todos mis datos.
+
+337
+00:41:12,441 --> 00:41:38,447
+[Gabriel Ángel Corona]: y ahí se terminó eso hasta ahí fue todo lo demás lo viví por supuesto que todo esto que yo estoy contando ahora lo cuento con esta frialdad pero lo viví con mucho nerviosismo en el lugar y no estoy acostumbrado a ninguna de todas esas cosas por supuesto soy un laburante de radio obviamente
+
+338
+00:41:39,970 --> 00:41:42,052
+[Gabriel Ángel Corona]: No era para mí habitual vivir estas cosas.
+
+339
+00:41:44,233 --> 00:41:54,921
+[Gabriel Ángel Corona]: Bueno, eso fue lo que sucedió y hasta aquí no tuve más que las noticias que se fueron dando a través de los medios.
+
+340
+00:41:55,702 --> 00:41:56,983
+[SPEAKER_03]: Cuando usted estaba a resguardo del arma...
+
+341
+00:41:58,535 --> 00:42:17,083
+[Gabriel Ángel Corona]: era concretamente lo que hacía con la arma estaba con un pie encima yo le puse el pie encima porque mi temor era que la patearan y que se terminara perdiendo algunos quisieron el dámela era para entregarla
+
+342
+00:42:19,319 --> 00:42:37,677
+[Gabriel Ángel Corona]: Y una persona que estaba al lado mío dijo, no, no, no, le gritaba, estaba duro, pero duro, estaba así con el pie derecho sobre el arma, sobre el cañón del arma, y esta persona gritaba hasta que vino la custodia.
+
+343
+00:42:38,638 --> 00:42:40,019
+[Gabriel Ángel Corona]: ¿Usted la vio bien el arma entonces?
+
+344
+00:42:40,179 --> 00:42:40,840
+[Gabriel Ángel Corona]: Sí, sí, sí.
+
+345
+00:42:40,880 --> 00:42:42,401
+[SPEAKER_03]: ¿La podría reconocer si la viera de nuevo?
+
+346
+00:42:43,021 --> 00:42:58,352
+[Gabriel Ángel Corona]: Sí, bueno, pero eso también digo, la podría reconocer, estaba oscuro entre la gente, o sea, no podría precisar si era exactamente, si usted me la muestra ahora, no sé si era exactamente esa el arma que yo vi.
+
+347
+00:42:58,873 --> 00:43:01,195
+[SPEAKER_03]: Bueno, igualmente vamos a pedir que se le exhiba.
+
+348
+00:43:04,302 --> 00:43:06,244
+[SPEAKER_03]: ¿Sabes la diferencia entre revólver y pistola?
+
+349
+00:43:06,524 --> 00:43:06,884
+[SPEAKER_03]: Sí, sí.
+
+350
+00:43:07,225 --> 00:43:07,865
+[SPEAKER_03]: ¿Y esto qué era?
+
+351
+00:43:08,466 --> 00:43:09,387
+[SPEAKER_03]: Esto era una pistola.
+
+352
+00:43:10,247 --> 00:43:15,832
+[SPEAKER_03]: Bueno, vamos a ver qué se le exhiba el arma para ver si la recuerda.
+
+353
+00:43:27,162 --> 00:43:30,866
+[Corona]: Sí, sí, sí.
+
+354
+00:43:32,146 --> 00:43:32,566
+[SPEAKER_03]: Sí, era esa.
+
+355
+00:43:33,027 --> 00:43:33,427
+[SPEAKER_03]: ¿Era esa?
+
+356
+00:43:33,547 --> 00:43:33,727
+[SPEAKER_03]: Sí.
+
+357
+00:43:34,928 --> 00:43:45,236
+[SPEAKER_03]: ¿Cuánto tiempo pasó entre que vio ese movimiento, ese brazo, y que escuchó ese ruido, y que después sintió el golpe del arma en su pie?
+
+358
+00:43:46,157 --> 00:43:55,584
+[Gabriel Ángel Corona]: Minutos, pero no podría precisar cuánto, pero fue todo demasiado rápido, o al menos lo que sentí en ese momento.
+
+359
+00:43:55,825 --> 00:43:58,307
+[Gabriel Ángel Corona]: Pero habrán pasado cinco minutos, no sé, menos.
+
+360
+00:43:58,327 --> 00:43:58,827
+[Gabriel Ángel Corona]: Vale.
+
+361
+00:44:01,169 --> 00:44:18,937
+[SPEAKER_03]: Bueno, ahora quería preguntarle respecto si recuerda en el transcurso de ese año o anteriormente también, otros hechos de agresión o conductas hostiles contra la ex vicepresidenta por parte de personas o grupo de personas.
+
+362
+00:44:18,957 --> 00:44:21,278
+[SPEAKER_03]: Bueno, yo ya he estado participando, no.
+
+363
+00:44:23,659 --> 00:44:24,980
+[SPEAKER_03]: ¿Le suena el nombre de Revolución Federal?
+
+364
+00:44:25,000 --> 00:44:25,040
+[SPEAKER_03]: Sí.
+
+365
+00:44:27,108 --> 00:44:28,029
+[SPEAKER_03]: medios después.
+
+366
+00:44:30,411 --> 00:44:34,895
+[SPEAKER_03]: Y luego del hecho que se le exhibió en el video, ¿volvió a ir al domicilio de la ex vicepresidenta?
+
+367
+00:44:36,276 --> 00:44:37,017
+[Gabriel Ángel Corona]: Fui una vez más.
+
+368
+00:44:37,998 --> 00:44:47,706
+[Gabriel Ángel Corona]: Fui una vez más, posterior a todo el hecho y demás, una tarde, un mediodía antes de entrar a trabajar.
+
+369
+00:44:49,868 --> 00:44:50,388
+[Gabriel Ángel Corona]: En esos días...
+
+370
+00:44:52,704 --> 00:45:03,187
+[Gabriel Ángel Corona]: porque me habían contado y había visto que parecía un santuario la puerta todo lo que había pegado y demás ¿pero fue en esos días o fue muy posteriormente?
+
+371
+00:45:04,288 --> 00:45:11,950
+[SPEAKER_03]: no, no, fue en esos días a los dos o tres días ¿tengo un segundo?
+
+372
+00:45:15,154 --> 00:45:16,856
+[SPEAKER_03]: ¿El santuario para qué eran?
+
+373
+00:45:17,577 --> 00:45:19,199
+[SPEAKER_03]: ¿Cuál era la finalidad del santuario?
+
+374
+00:45:19,299 --> 00:45:23,964
+[Gabriel Ángel Corona]: Eran todas reconocimientos y cosas de apoyo a la vicepresidenta.
+
+375
+00:45:27,168 --> 00:45:31,213
+[Gabriel Ángel Corona]: Frases de amor, de apoyo, dibujos, dibujos de niños inclusive.
+
+376
+00:45:31,613 --> 00:45:32,194
+[Gabriel Ángel Corona]: ¿A otras personas?
+
+377
+00:45:34,624 --> 00:45:35,545
+[Gabriel Ángel Corona]: Muy poquita ya.
+
+378
+00:45:35,945 --> 00:45:38,407
+[Gabriel Ángel Corona]: Sí, había otras personas, pero muy pocas.
+
+379
+00:45:38,708 --> 00:45:46,874
+[Gabriel Ángel Corona]: O sea, no tenía nada que ver con la cantidad de gente que había en los días anteriores a lo sucedido, al hecho.
+
+380
+00:45:48,596 --> 00:45:55,682
+[SPEAKER_03]: ¿Y recuerda si vio o si escuchó algo respecto a alguna vecina del edificio de Cristina?
+
+381
+00:45:55,842 --> 00:45:56,843
+[SPEAKER_03]: Usted antes mencionó una vecina.
+
+382
+00:45:58,223 --> 00:46:23,470
+[Gabriel Ángel Corona]: no era del edificio la vecina recuerda alguna vecina del propio edificio de Cristina Fernández de Kirchner no usted imagínese que en el momento que había tanta gente por ahí entre tanta gente había vecinos pero uno no los conoce no los conozco así que no puedo decir si son del edificio o no
+
+383
+00:46:33,873 --> 00:46:40,034
+[SPEAKER_03]: ¿Cuánto tiempo tardó en llegar la custodia hasta usted, cuando usted estaba a resguardo del arma?
+
+384
+00:46:41,315 --> 00:46:47,416
+[Gabriel Ángel Corona]: Minutos también, o sea, no puedo precisar tampoco en tiempo, pero minutos, minutos.
+
+385
+00:46:48,016 --> 00:46:53,497
+[Gabriel Ángel Corona]: O sea, vino primero un custodio y dijo, está bien, quédate acá, y se fue.
+
+386
+00:46:54,097 --> 00:47:00,979
+[Gabriel Ángel Corona]: Yo, esto es una interpretación, yo creo que me dijo, ya vuelvo porque quiso volver...
+
+387
+00:47:02,202 --> 00:47:06,645
+[Gabriel Ángel Corona]: con dos o tres más para rodear y que no se vea que ahí estaban tomando el arma.
+
+388
+00:47:07,346 --> 00:47:11,989
+[Gabriel Ángel Corona]: Porque me dijo, no digas nada, como diciendo, no digas nada que tenés el arma ahí.
+
+389
+00:47:13,150 --> 00:47:16,372
+[SPEAKER_03]: ¿Podría describir físicamente a esta persona o a alguno de los custodios?
+
+390
+00:47:17,273 --> 00:47:22,797
+[Gabriel Ángel Corona]: Mira, la verdad que mucho no me acuerdo, pero fue todo tan rápido.
+
+391
+00:47:23,958 --> 00:47:30,163
+[Gabriel Ángel Corona]: Uno de los custodios era un señor de unos cincuenta y pico de años, más alto que yo,
+
+392
+00:47:31,725 --> 00:47:39,252
+[Gabriel Ángel Corona]: que fue el que primero hizo contacto conmigo y dijo, espérame acá, y después volvió con tres más, que a los otros dos o tres más, no recuerdo.
+
+393
+00:47:39,733 --> 00:47:41,634
+[Gabriel Ángel Corona]: La verdad, si los veo, no los conozco.
+
+394
+00:47:42,035 --> 00:47:42,355
+[Gabriel Ángel Corona]: Solo ese señor.
+
+395
+00:47:42,375 --> 00:47:43,416
+[Gabriel Ángel Corona]: Bueno, nosotros no tenemos más preguntas.
+
+396
+00:47:43,436 --> 00:47:44,417
+[Gabriel Ángel Corona]: ¿Alguna pregunta más al resto de las partes?
+
+397
+00:47:44,457 --> 00:47:45,658
+[Gabriel Ángel Corona]: Doctor, adelante.
+
+398
+00:47:46,459 --> 00:47:55,307
+[Sabrina Namer]: Muchas gracias, señora Presidenta.
+
+399
+00:47:56,565 --> 00:47:58,065
+[Mariano]: Señor Corona, le quería preguntar.
+
+400
+00:47:58,125 --> 00:47:59,306
+[Mariano]: Estoy aquí, no sé si me ve.
+
+401
+00:47:59,946 --> 00:48:00,986
+[Mariano]: ¿Cómo está?
+
+402
+00:48:01,826 --> 00:48:04,707
+[Mariano]: ¿Había venido a declarar previamente o es la primera vez hoy que viene?
+
+403
+00:48:05,227 --> 00:48:06,227
+[Mariano]: Es la primera vez, doctor.
+
+404
+00:48:06,427 --> 00:48:08,788
+[Mariano]: Porque contó que le habían pedido sus datos, entiendo.
+
+405
+00:48:08,848 --> 00:48:10,648
+[Mariano]: ¿Lo llamaron alguna vez para declarar?
+
+406
+00:48:11,449 --> 00:48:12,329
+[Mariano]: ¿No se volvieron a comunicar?
+
+407
+00:48:12,349 --> 00:48:12,489
+[Mariano]: Nunca.
+
+408
+00:48:13,029 --> 00:48:13,649
+[Mariano]: ¿Cómo?
+
+409
+00:48:13,729 --> 00:48:24,912
+[SPEAKER_12]: Perdón, pero la Fiscalía pudo ubicarlo pidiéndole a la custodia justamente los datos de este señor.
+
+410
+00:48:24,932 --> 00:48:25,572
+[Mariano]: Claro, perfecto.
+
+411
+00:48:25,652 --> 00:48:25,932
+[Mariano]: Bueno, no
+
+412
+00:48:27,021 --> 00:48:31,622
+[Mariano]: entiendo que había sido así, pero me llamó la atención porque se los había facilitado a la custodia el día del hecho.
+
+413
+00:48:33,402 --> 00:48:47,865
+[Mariano]: Lo que le quería preguntar tiene que ver con un trayecto de su declaración en donde usted le avisa a una persona que tenía al lado sobre el arma y dice que esta persona comenzó a gritar llamando a la custodia, ¿recuerda?
+
+414
+00:48:48,565 --> 00:48:49,866
+[Mariano]: ¿Cómo llamaba a la custodia?
+
+415
+00:48:50,806 --> 00:48:51,466
+[Mariano]: ¿Qué gritaba?
+
+416
+00:48:51,826 --> 00:48:52,646
+[Mariano]: A eso me refiero.
+
+417
+00:48:53,026 --> 00:48:56,047
+[Mariano]: Le gritaba la cápsula, la cápsula, llamen a la cápsula.
+
+418
+00:48:57,226 --> 00:49:00,609
+[Gabriel Ángel Corona]: Yo no sé qué se... Hasta ese día no sabía de qué se trataba.
+
+419
+00:49:02,511 --> 00:49:07,075
+[Mariano]: ¿Y esta persona recuerda cómo estaba vestida o alguna seña personal?
+
+420
+00:49:07,515 --> 00:49:09,777
+[Gabriel Ángel Corona]: Era un militante, era un militante más.
+
+421
+00:49:10,318 --> 00:49:14,321
+[Gabriel Ángel Corona]: Estaba vestido con un suéter y un jean.
+
+422
+00:49:19,006 --> 00:49:22,068
+[Mariano]: ¿Se lo ve en alguno de los videos que le exhibieron hoy a este militante?
+
+423
+00:49:22,989 --> 00:49:23,129
+[Mariano]: No.
+
+424
+00:49:23,209 --> 00:49:23,250
+[Mariano]: Ok.
+
+425
+00:49:26,162 --> 00:49:36,830
+[Mariano]: Nos contó también, señor Corona, que ya dentro del hall una persona de la custodia le pidió sus datos, como decía, ¿le dijo, le indicó algo más, le refirió a alguna otra cosa o se limitó a pedirle los datos?
+
+426
+00:49:37,850 --> 00:49:42,334
+[Gabriel Ángel Corona]: Pero de verdad esto, por favor tómelo, porque no me lo acuerdo, pasó bastante tiempo.
+
+427
+00:49:42,754 --> 00:49:44,115
+[Gabriel Ángel Corona]: Creo que me dijo que era comisario.
+
+428
+00:49:46,708 --> 00:49:51,050
+[Gabriel Ángel Corona]: El comisario tal, pero si me pregunta el nombre, la verdad no lo recuerdo.
+
+429
+00:49:51,070 --> 00:50:02,635
+[Mariano]: Y lo último, quiero preguntarle si en esa instancia del hall escuchó alguna otra conversación de los custodios entre sí o de los custodios hacia terceros, hacia ciudadanos, militantes o personas que estaban en la zona.
+
+430
+00:50:02,655 --> 00:50:07,197
+[Gabriel Ángel Corona]: Sí, había otros militantes a los cuales estaban haciendo lo mismo, o sea, pidiéndole los datos.
+
+431
+00:50:07,417 --> 00:50:08,617
+[Mariano]: O sea, escuchaba que le pedía los datos.
+
+432
+00:50:08,697 --> 00:50:09,277
+[Mariano]: Sí, sí, sí.
+
+433
+00:50:09,317 --> 00:50:10,518
+[Mariano]: Muy bien, yo no tengo más preguntas.
+
+434
+00:50:14,227 --> 00:50:16,309
+[Sabrina Namer]: Bien, el resto de las partes tampoco.
+
+435
+00:50:16,989 --> 00:50:17,610
+[Sabrina Namer]: Bien, mis colegas.
+
+436
+00:50:18,631 --> 00:50:20,452
+[Sabrina Namer]: Bueno, su testimonio entonces ha concluido.
+
+437
+00:50:20,472 --> 00:50:22,594
+[Sabrina Namer]: Le agradecemos su presencia en esta audiencia.
+
+438
+00:50:22,894 --> 00:50:23,374
+[Sabrina Namer]: Gracias, doctora.
+
+439
+00:50:23,434 --> 00:50:26,637
+[Sabrina Namer]: Y si necesita alguna constancia para su trabajo, se la entregamos por secretaría.
+
+440
+00:50:27,158 --> 00:50:27,998
+[Gabriel Ángel Corona]: Muy amable, muchas gracias.
+
+441
+00:50:28,018 --> 00:50:28,859
+[Sabrina Namer]: Bueno, ni nada.
+
+442
+00:50:30,020 --> 00:50:32,102
+[Sabrina Namer]: Hacemos pasar al próximo testigo, por favor.
+
+443
+00:50:33,743 --> 00:50:34,323
+[Nicolás Moller-Pousa]: Sí, doctora.
+
+444
+00:50:34,584 --> 00:50:38,407
+[Nicolás Moller-Pousa]: El próximo testigo es el señor Daniel Martín Pérez Torres.
+
+445
+00:50:38,427 --> 00:50:38,727
+[Sabrina Namer]: Muy bien.
+
+446
+00:50:53,415 --> 00:50:53,613
+[Corona]: Gracias.
+
+447
+00:51:33,309 --> 00:51:36,052
+[Daniel Martín Pérez Torres]: Bueno, pues, gracias.
+
+448
+00:51:36,072 --> 00:51:36,452
+[Sabrina Namer]: Buenos días.
+
+449
+00:51:36,953 --> 00:51:38,175
+[Sabrina Namer]: Buenos días, señor, ¿cómo está?
+
+450
+00:51:38,415 --> 00:51:38,936
+[Sabrina Namer]: ¿Me escucha bien?
+
+451
+00:51:39,556 --> 00:51:39,717
+[Sabrina Namer]: Sí.
+
+452
+00:51:40,077 --> 00:51:50,330
+[Sabrina Namer]: Bueno, mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Oral Federal Número 6, que lo ha convocado a prestar declaración en este juicio oral y público.
+
+453
+00:51:51,711 --> 00:52:01,518
+[Sabrina Namer]: Usted ha sido convocado en calidad de testigo, le hago saber que la ley establece penas de prisión de hasta 10 años para el testigo que miente o es reticente cuando declara, no dice todo lo que sabe.
+
+454
+00:52:02,179 --> 00:52:10,725
+[Sabrina Namer]: Asimismo establece que le recibamos juramento de decir verdad, le pregunto entonces si jurado promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+455
+00:52:11,366 --> 00:52:12,587
+[Daniel Martín Pérez Torres]: Sí, juro.
+
+456
+00:52:12,607 --> 00:52:17,310
+[Sabrina Namer]: Bueno, dígame por favor su nombre y apellido completo.
+
+457
+00:52:17,450 --> 00:52:20,332
+[Daniel Martín Pérez Torres]: Daniel Martín Pérez Torres.
+
+458
+00:52:20,352 --> 00:52:20,713
+[Daniel Martín Pérez Torres]: ¿Qué edad tiene?
+
+459
+00:52:20,733 --> 00:52:20,973
+[Daniel Martín Pérez Torres]: 47 años.
+
+460
+00:52:21,532 --> 00:52:22,072
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+461
+00:52:22,092 --> 00:52:30,456
+[Daniel Martín Pérez Torres]: Hacemos un completo.
+
+462
+00:52:30,476 --> 00:52:33,937
+[Sabrina Namer]: Bien, el resto de sus datos personales ha quedado registrado en secretaría.
+
+463
+00:52:33,957 --> 00:52:38,679
+[Sabrina Namer]: El personal del tribunal le informó quiénes son las partes en este debate.
+
+464
+00:52:39,279 --> 00:52:48,663
+[Sabrina Namer]: Le pregunto si las conoce, si tiene con ellas alguna relación de amistad, enemistades, deudor, acreedor, alguna situación particular de cercanía que le impida decir la verdad.
+
+465
+00:52:50,129 --> 00:52:56,352
+[Daniel Martín Pérez Torres]: Sí, conozco algunas partes, pero soy simpatizante de la expresidenta.
+
+466
+00:52:57,153 --> 00:53:00,815
+[Sabrina Namer]: ¿Simpatizante, pero tiene alguna relación más allá de esta simpatía?
+
+467
+00:53:01,892 --> 00:53:02,272
+[Daniel Martín Pérez Torres]: Ninguna.
+
+468
+00:53:02,572 --> 00:53:04,613
+[Sabrina Namer]: ¿Esta simpatía le impide decir la verdad?
+
+469
+00:53:04,953 --> 00:53:05,334
+[Daniel Martín Pérez Torres]: Para nada.
+
+470
+00:53:05,874 --> 00:53:06,614
+[Sabrina Namer]: Bueno, muy bien.
+
+471
+00:53:06,674 --> 00:53:11,176
+[Sabrina Namer]: Entonces, su testimonio ha sido pedido por distintas partes de este debate.
+
+472
+00:53:11,776 --> 00:53:13,677
+[Sabrina Namer]: Va a empezar a hacerle preguntas a la Fiscalía.
+
+473
+00:53:13,737 --> 00:53:15,278
+[Sabrina Namer]: Usted les contesta directamente.
+
+474
+00:53:15,298 --> 00:53:20,980
+[Sabrina Namer]: Salvo que sea necesario, pueden directamente responder esas preguntas.
+
+475
+00:53:21,000 --> 00:53:23,301
+[Sabrina Namer]: Mi intervención, perdón, puede responder esas preguntas.
+
+476
+00:53:23,641 --> 00:53:25,362
+[Sabrina Namer]: Adelante, señor Fiscal.
+
+477
+00:53:26,443 --> 00:53:27,783
+[SPEAKER_03]: ¿Cómo va, todo bien?
+
+478
+00:53:27,823 --> 00:53:28,944
+[SPEAKER_03]: ¿Cómo estás?
+
+479
+00:53:28,984 --> 00:53:29,104
+[SPEAKER_03]: Bien.
+
+480
+00:53:30,023 --> 00:53:46,048
+[SPEAKER_03]: Bueno, primero nos gustaría pedir la exhibición del acta de Fojas 125-126, de donde surge el nombre del testigo, para ver si reconoce su firma, si alguna de las firmas que aparecen en ese acta es suya, y después haremos las preguntas, si puede ser.
+
+481
+00:54:18,170 --> 00:54:19,812
+[SPEAKER_03]: ¿Alguna de las firmas que aparecen ahí es suya?
+
+482
+00:54:19,832 --> 00:54:29,260
+[Daniel Martín Pérez Torres]: Yo no recuerdo esa firma, ninguna es mía.
+
+483
+00:54:29,841 --> 00:54:34,946
+[SPEAKER_03]: ¿Recuerda, Darío, el 1 de septiembre de 2022 a las inmediaciones del domicilio de la ex vicepresidenta?
+
+484
+00:54:36,407 --> 00:54:38,249
+[Daniel Martín Pérez Torres]: El 1 de septiembre fue el mismo día del atentado, ¿no?
+
+485
+00:54:38,449 --> 00:54:38,589
+[Daniel Martín Pérez Torres]: Sí.
+
+486
+00:54:39,190 --> 00:54:40,231
+[Daniel Martín Pérez Torres]: Sí, sí, estuve ahí.
+
+487
+00:54:40,691 --> 00:54:41,131
+[SPEAKER_03]: ¿A qué hora llegó?
+
+488
+00:54:42,113 --> 00:54:56,599
+[Daniel Martín Pérez Torres]: Yo estuve durante el día, no recuerdo ahora, porque esos días había estado, en diferentes días había estado, y volví, yo estaba volviendo cuando se produjo el atentado, lo escuché en la radio del auto, había llegado unos 5 o 10 minutos después al lugar.
+
+489
+00:54:57,639 --> 00:55:02,501
+[Sabrina Namer]: ¿Y qué fue lo que... Perdón, doctor, antes de continuar, ¿me necesita seguir archivando el acta o lo puedo sacar de pantalla?
+
+490
+00:55:02,521 --> 00:55:02,861
+[Sabrina Namer]: Perdón, no.
+
+491
+00:55:05,782 --> 00:55:10,184
+[SPEAKER_12]: Fue convocado simplemente porque estaba en un acta anunciada que...
+
+492
+00:55:11,314 --> 00:55:15,319
+[Sabrina Namer]: Está bien, pero esto en principio no es un tema, entiendo que no es un tema controvertido.
+
+493
+00:55:15,339 --> 00:55:18,923
+[SPEAKER_12]: No es controvertido, pero porque lo convocaron.
+
+494
+00:55:19,323 --> 00:55:25,290
+[Sabrina Namer]: Está bien, doctora, después en todo caso vamos a preguntar al testigo sobre los hechos, pero no compartimos, seguimos compartiendo pantallas.
+
+495
+00:55:25,310 --> 00:55:26,311
+[Sabrina Namer]: Bien, adelante entonces.
+
+496
+00:55:28,234 --> 00:55:30,997
+[SPEAKER_03]: Bueno, ¿qué fue lo que vio o escuchó al llegar?
+
+497
+00:55:31,843 --> 00:55:57,525
+[Daniel Martín Pérez Torres]: No, había mucho tumulto, la zona estaba convulsionada y justo en el momento donde estaba el agresor, que lo tenían un grupo de militantes, lo tenían como retenido, justo en el momento que se lo entregaban al personal de seguridad, entiendo que la custodia de la expresidenta.
+
+498
+00:55:58,445 --> 00:55:58,985
+[Daniel Martín Pérez Torres]: ¿Esto dónde era?
+
+499
+00:55:59,946 --> 00:56:08,570
+[Daniel Martín Pérez Torres]: Era sobre la calle Uruguay, creo que era la entrada principal del edificio, como la vueltita donde sucedió el hecho.
+
+500
+00:56:08,610 --> 00:56:10,191
+[SPEAKER_03]: ¿Recuerda si se decía que había ocurrido?
+
+501
+00:56:12,392 --> 00:56:20,537
+[Daniel Martín Pérez Torres]: La información que yo tenía, más que nada que me escuchan en la radio, había puesto un poco el canal de televisión, y todavía no se sabía bien qué es lo que había ocurrido,
+
+502
+00:56:21,629 --> 00:56:29,621
+[Daniel Martín Pérez Torres]: Yo recién ahí me enteré que había intentado gatillar y que en ese momento, por suerte, no había aburrido.
+
+503
+00:56:29,641 --> 00:56:32,165
+[SPEAKER_03]: ¿Llegó a ver el arma con la que intentó gatillar?
+
+504
+00:56:32,205 --> 00:56:32,806
+[SPEAKER_03]: En ningún momento.
+
+505
+00:56:34,887 --> 00:56:36,949
+[SPEAKER_03]: ¿Y le tomaron los datos en ese momento, los de la custodia?
+
+506
+00:56:38,049 --> 00:56:40,411
+[Daniel Martín Pérez Torres]: Me tomaron los datos, sí, en ese momento.
+
+507
+00:56:40,871 --> 00:56:42,112
+[Daniel Martín Pérez Torres]: ¿Y después qué hizo?
+
+508
+00:56:43,733 --> 00:56:53,960
+[Daniel Martín Pérez Torres]: Me dijeron que simplemente me iban a convocar, pero recién hasta el momento que me llamaron a la Fiscalía, que creo que fuiste vos, nunca yo tuve ningún contacto con la causa.
+
+509
+00:56:54,960 --> 00:56:58,363
+[SPEAKER_03]: ¿Y recuerda haber ingresado al edificio de la ex vicepresidenta en algún momento?
+
+510
+00:56:58,623 --> 00:56:59,423
+[SPEAKER_03]: No, en ningún momento.
+
+511
+00:57:00,324 --> 00:57:00,364
+[SPEAKER_03]: Ok.
+
+512
+00:57:01,940 --> 00:57:05,283
+[SPEAKER_03]: Usted dijo antes que había concurrido también días previos al día del hecho.
+
+513
+00:57:06,924 --> 00:57:07,945
+[SPEAKER_03]: ¿Recuerda qué días fueron?
+
+514
+00:57:08,045 --> 00:57:08,786
+[SPEAKER_03]: ¿Cuántas veces fue?
+
+515
+00:57:09,747 --> 00:57:20,317
+[Daniel Martín Pérez Torres]: La verdad que desde el primer día que empezaron las situaciones estas, que no fue el día un viernes, he concurrido varios días previos.
+
+516
+00:57:21,077 --> 00:57:29,228
+[Daniel Martín Pérez Torres]: No sabría decirte, pero he ocurrido en diferentes momentos que me permite mi trabajo, me acercaba a estar ahí, a hacerme presente.
+
+517
+00:57:29,869 --> 00:57:30,830
+[Daniel Martín Pérez Torres]: ¿Y la primera vez que fue?
+
+518
+00:57:32,192 --> 00:57:32,993
+[SPEAKER_03]: ¿Por qué motivo fue?
+
+519
+00:57:34,275 --> 00:57:57,865
+[Daniel Martín Pérez Torres]: Fue cuando me enteré que estaban manifestando en la esquina de la casa, creo que fue el día que pidieron una condena, un viernes creo que fue un día que había gente cazurando, me parece que en reacción a un pedido de condena en otro juicio relacionado de la expresidenta.
+
+520
+00:57:58,518 --> 00:58:00,219
+[SPEAKER_03]: ¿Y usted fue espontáneamente en ese momento?
+
+521
+00:58:00,239 --> 00:58:10,606
+[Daniel Martín Pérez Torres]: Sí, siempre, espontáneamente, siempre me manifiesto, hoy que soy simpaticente, siempre es un tema que me convoca.
+
+522
+00:58:11,807 --> 00:58:15,650
+[SPEAKER_03]: ¿Y en los días subsidentes que también fue, vio algún altercado?
+
+523
+00:58:17,889 --> 00:58:33,785
+[Daniel Martín Pérez Torres]: No, solamente Escuché El día anterior Que fue el delivery Pero tampoco estaba en ese momento El delivery que Discutió con unos militantes Que estaban ahí presentes Que fue la noche anterior
+
+524
+00:58:34,626 --> 00:58:36,947
+[Daniel Martín Pérez Torres]: Pero no, tampoco en ese momento no estaba.
+
+525
+00:58:37,547 --> 00:58:44,891
+[Daniel Martín Pérez Torres]: Sí, obviamente, a veces había gente que no le gustaba la presencia de simpatizantes en el lugar.
+
+526
+00:58:44,911 --> 00:58:48,932
+[Daniel Martín Pérez Torres]: A veces se encontraba mucha gente, se importaba el tránsito y eso.
+
+527
+00:58:48,972 --> 00:58:52,014
+[SPEAKER_03]: Por ahí no era muy de agrado a algunas personas.
+
+528
+00:58:52,674 --> 00:58:57,916
+[SPEAKER_03]: ¿Recuerdas si les tiraban cosas de los balcones o los insultaban?
+
+529
+00:58:57,936 --> 00:59:03,739
+[Daniel Martín Pérez Torres]: No recuerdo puntualmente, pero puede ser que agua o algún huevo en un momento.
+
+530
+00:59:04,871 --> 00:59:06,653
+[Daniel Martín Pérez Torres]: No recuerdo qué día exactamente ni qué momento.
+
+531
+00:59:07,534 --> 00:59:14,981
+[Daniel Martín Pérez Torres]: Más que nada era el reclamo de vecinos de que no les gustaba que estésemos haciendo presencia en el lugar.
+
+532
+00:59:15,001 --> 00:59:18,385
+[SPEAKER_03]: Y durante esos días, ¿cómo era el clima en el lugar?
+
+533
+00:59:19,326 --> 00:59:20,167
+[SPEAKER_03]: El clima en el sentido de...
+
+534
+00:59:21,477 --> 00:59:23,939
+[SPEAKER_03]: No meteorológico.
+
+535
+00:59:23,959 --> 00:59:39,428
+[Daniel Martín Pérez Torres]: Como te explicaba, hay gente simpatizando a favor y gente que por ahí pasaba y algún insulto de un auto o algún vecino que le molestaba porque le costaba transitar y demás, pero nunca vi nada que haya pasado a una situación mayor.
+
+536
+00:59:40,249 --> 00:59:43,130
+[SPEAKER_03]: ¿Ustedes pensaban que podía llegar a pasar algo como lo que finalmente ocurrió?
+
+537
+00:59:43,531 --> 00:59:45,632
+[Daniel Martín Pérez Torres]: No, la verdad que no me imaginaba algo así.
+
+538
+00:59:47,013 --> 00:59:47,153
+[Daniel Martín Pérez Torres]: Eh...
+
+539
+00:59:53,395 --> 00:59:57,496
+[SPEAKER_03]: Bueno, de nuestra parte no hay más preguntas.
+
+540
+00:59:57,536 --> 00:59:59,056
+[Sabrina Namer]: El resto de las partes, ¿alguna pregunta?
+
+541
+01:00:00,437 --> 01:00:00,537
+[Sabrina Namer]: No.
+
+542
+01:00:01,337 --> 01:00:02,357
+[Sabrina Namer]: Mis colegas tampoco.
+
+543
+01:00:02,637 --> 01:00:07,018
+[Sabrina Namer]: Bueno, si no hay más preguntas, su testimonio ha concluido, puede continuar con su jornada.
+
+544
+01:00:07,918 --> 01:00:10,239
+[Sabrina Namer]: Si necesita alguna constancia, se la damos por secretaría.
+
+545
+01:00:12,399 --> 01:00:14,500
+[Sabrina Namer]: Hacemos pasar el último testimonio para el día de hoy.
+
+546
+01:00:14,520 --> 01:00:15,860
+[Sabrina Namer]: Hasta luego, que vaya muy bien.
+
+547
+01:00:17,372 --> 01:00:22,994
+[Nicolás Moller-Pousa]: Sí, doctora, tenemos presente al último testigo del día de la fecha, que es el señor Ricardo Eduardo Cepi.
+
+548
+01:00:24,255 --> 01:00:24,895
+[Sabrina Namer]: Bueno, adelante.
+
+549
+01:01:27,476 --> 01:01:28,117
+[Sabrina Namer]: ¿Me escucha bien?
+
+550
+01:01:28,677 --> 01:01:29,397
+[Sabrina Namer]: Sí, perfecto.
+
+551
+01:01:29,437 --> 01:01:41,442
+[Sabrina Namer]: Bueno, mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Oral Federal número seis, que está llevando adelante este juicio de público al que usted fue convocado en calidad de testigo.
+
+552
+01:01:42,302 --> 01:01:56,345
+[Sabrina Namer]: Antes de recibir la declaración, le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se configura cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+553
+01:01:56,405 --> 01:01:58,365
+[Sabrina Namer]: Asimismo, establece que le recibamos juramento.
+
+554
+01:01:58,885 --> 01:02:04,106
+[Sabrina Namer]: Le pregunto entonces si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera le fuera preguntado.
+
+555
+01:02:04,647 --> 01:02:05,507
+[Ricardo Eduardo Cepi]: Sí, Juan.
+
+556
+01:02:05,527 --> 01:02:05,707
+[Sabrina Namer]: Bien.
+
+557
+01:02:05,927 --> 01:02:07,787
+[Sabrina Namer]: Dígame, por favor, su nombre, apellido completo.
+
+558
+01:02:07,807 --> 01:02:11,168
+[Ricardo Eduardo Cepi]: Ricardo Eduardo Cepi.
+
+559
+01:02:11,208 --> 01:02:11,348
+[Sabrina Namer]: Bien.
+
+560
+01:02:11,937 --> 01:02:15,078
+[Ricardo Eduardo Cepi]: C-E-W-P-I.
+
+561
+01:02:15,118 --> 01:02:16,859
+[Sabrina Namer]: ¿Qué edad tiene?
+
+562
+01:02:16,879 --> 01:02:17,439
+[Sabrina Namer]: 67 años.
+
+563
+01:02:18,219 --> 01:02:19,400
+[Sabrina Namer]: ¿Su profesión u ocupación?
+
+564
+01:02:19,420 --> 01:02:21,281
+[Sabrina Namer]: Soy fotoperiodista.
+
+565
+01:02:25,382 --> 01:02:37,387
+[Sabrina Namer]: Señor Sepia, el personal de tribunal le ha informado quiénes son las partes en este debate, le pregunto si las conoce, si tiene con ellas alguna relación de amistad, enemistad, es deudor o acreedor, o algo en particular que le impida decir la verdad.
+
+566
+01:02:37,698 --> 01:02:38,098
+[Ricardo Eduardo Cepi]: No, no, ninguno.
+
+567
+01:02:38,798 --> 01:02:39,479
+[Ricardo Eduardo Cepi]: No los conozco.
+
+568
+01:02:39,499 --> 01:02:39,679
+[Sabrina Namer]: Bien.
+
+569
+01:02:40,219 --> 01:02:42,579
+[Sabrina Namer]: Su testimonio fue ofrecido por la querella a este debate.
+
+570
+01:02:42,599 --> 01:02:48,001
+[Sabrina Namer]: Le voy a ceder la palabra entonces a los doctores, o a alguno de los doctores, para que lleve adelante las preguntas.
+
+571
+01:02:48,701 --> 01:02:49,121
+[Sabrina Namer]: Adelante.
+
+572
+01:02:52,602 --> 01:02:53,383
+[SPEAKER_06]: Hola, señor.
+
+573
+01:02:54,223 --> 01:02:55,063
+[SPEAKER_06]: Sepi, ¿me escucha?
+
+574
+01:02:55,523 --> 01:02:56,183
+[Ricardo Eduardo Cepi]: Sí, perfecto.
+
+575
+01:02:56,844 --> 01:03:00,765
+[SPEAKER_06]: Bueno, la primera pregunta es si en el día...
+
+576
+01:03:01,960 --> 01:03:10,886
+[SPEAKER_06]: del atentado contra Cristina Fernández de Kirchner o en alguno de los días circundantes, usted estuvo en la zona de su domicilio.
+
+577
+01:03:13,427 --> 01:03:19,952
+[Ricardo Eduardo Cepi]: Sí, bueno, yo conozco la zona aparte de vivir a pocas cuadras, 12 cuadras, Paraná y Sarmiento.
+
+578
+01:03:22,055 --> 01:03:28,057
+[Ricardo Eduardo Cepi]: Conozco la zona porque soy fotoperiodista y varias veces he ido a hacer coberturas a esa esquina.
+
+579
+01:03:28,337 --> 01:03:41,400
+[Ricardo Eduardo Cepi]: Actualmente, en este caso, yo había estado de viaje, había escuchado que había habido muchas noticias referentes a vallados, etc.
+
+580
+01:03:41,440 --> 01:03:47,262
+[Ricardo Eduardo Cepi]: Y cuando regreso de viaje, se me ocurrió pasar yendo a la peluquería, que es parte de mi barrio.
+
+581
+01:03:49,469 --> 01:03:55,094
+[Ricardo Eduardo Cepi]: Pasar y pasé a eso de las 7 de la tarde aproximadamente.
+
+582
+01:03:56,175 --> 01:04:06,985
+[Ricardo Eduardo Cepi]: Exactamente al pasar, yo siempre llevo cámaras fotográficas y voy haciendo, si veo alguna situación la cubro periodísticamente.
+
+583
+01:04:08,947 --> 01:04:13,792
+[Ricardo Eduardo Cepi]: En este momento me representa la agencia Getty, es una agencia internacional de fotos.
+
+584
+01:04:14,972 --> 01:04:19,875
+[Ricardo Eduardo Cepi]: Y entonces, o me puede pedir un trabajo o generar yo algo.
+
+585
+01:04:21,996 --> 01:04:25,358
+[Ricardo Eduardo Cepi]: Pasé, hice una serie de fotos de lo que ocurría a eso de las siete de la tarde.
+
+586
+01:04:25,378 --> 01:04:29,721
+[Ricardo Eduardo Cepi]: Y entonces, sí, esa es la respuesta.
+
+587
+01:04:29,761 --> 01:04:35,204
+[Ricardo Eduardo Cepi]: Estuve por esa zona el día primero de septiembre.
+
+588
+01:04:36,697 --> 01:04:44,525
+[Ricardo Eduardo Cepi]: el 1 de septiembre, según las fotos que tengo, que son 11 a las 2-3 minutos antes de las 7 de la tarde de las 19 horas.
+
+589
+01:04:44,565 --> 01:04:48,389
+[SPEAKER_06]: ¿Y qué hizo usted luego con esas fotos?
+
+590
+01:04:48,409 --> 01:05:00,381
+[Ricardo Eduardo Cepi]: Bueno, en principio fui a mi domicilio, que también es mi estudio, las descargué, las evalué, no las subí a la plataforma,
+
+591
+01:05:01,957 --> 01:05:17,104
+[Ricardo Eduardo Cepi]: Y quedaron en mi archivo, yo tengo mi archivo desde los años 80 más o menos, voy juntando mi material fotográfico o ahorro vídeo también, y quedaron en mi archivo.
+
+592
+01:05:18,854 --> 01:05:38,812
+[Ricardo Eduardo Cepi]: A partir de esa noche me entero por los medios del intento de asesinato y empiezo a... Bueno, eso ocurrió, según los medios de comunicación, dos o tres minutos antes de las nueve de la noche, con lo cual yo había estado dos horas antes ahí.
+
+593
+01:05:39,993 --> 01:05:45,118
+[Ricardo Eduardo Cepi]: Regreso al material fotográfico y comienzo a mirarlo, que era lo que yo tenía.
+
+594
+01:05:47,034 --> 01:06:00,364
+[Ricardo Eduardo Cepi]: Yo había fotografiado desde la vereda de enfrente lo que sería la entrada de servicio del departamento de Cristina Fernández de Kirchner, un lugar que estaba siempre lleno de gente.
+
+595
+01:06:01,405 --> 01:06:09,712
+[Ricardo Eduardo Cepi]: Entonces se ve la policía de la ciudad de Buenos Aires que estaba haciendo una especie de pequeña contención, alguna gente atrás.
+
+596
+01:06:11,381 --> 01:06:35,322
+[Ricardo Eduardo Cepi]: Y en otra de las fotos se ve que estaban como dirigiendo el tránsito Todo eso lo transité caminando Ya le digo, dos horas antes de lo que fue el intento de asesinato Miré el material, lo evalué Y nada, la verdad que yo no había estado en el momento exacto Creo que sí había estado otro fotógrafo de Getty
+
+597
+01:06:37,249 --> 01:06:58,486
+[Ricardo Eduardo Cepi]: o por Getty, mejor dicho, y entonces en la medida, días posteriores, ya estoy hablando del 5 o del 6, en la medida que se acercaban, que los medios de comunicación iban dando información, puntualmente se generó un bache, en mi interpretación, se generó un bache,
+
+598
+01:06:59,386 --> 01:07:14,535
+[Ricardo Eduardo Cepi]: entre lo que algún medio de comunicación comentaba que habían sido filmados en la salida de la estación de subte de Obelisco hasta el momento del atentado.
+
+599
+01:07:15,295 --> 01:07:18,777
+[Ricardo Eduardo Cepi]: Y en ese bache yo me pongo a mirar a ver si había visto algo.
+
+600
+01:07:19,818 --> 01:07:25,521
+[Ricardo Eduardo Cepi]: No veo nada que me llame la atención hasta la última fotografía que ve una persona mujer.
+
+601
+01:07:26,422 --> 01:07:40,064
+[Ricardo Eduardo Cepi]: parecida a mi criterio y en ese momento, parecida a lo que podían ser las fotos que se veían de Juliarte.
+
+602
+01:07:42,625 --> 01:07:54,567
+[Ricardo Eduardo Cepi]: Entonces las amplié, las miré, dudé también, y se me ocurrió en ese momento llamar a un colega que me dio el teléfono del fiscal Rígolo,
+
+603
+01:07:56,621 --> 01:07:57,982
+[Ricardo Eduardo Cepi]: No del fiscal, sino de la fiscalía.
+
+604
+01:07:58,122 --> 01:08:05,728
+[Ricardo Eduardo Cepi]: Entonces espontáneamente me presenté y me trajo el material como para que algún perito lo pudiera evaluar.
+
+605
+01:08:05,788 --> 01:08:09,411
+[Ricardo Eduardo Cepi]: Mi agenda debe haber sido el día 7.
+
+606
+01:08:12,253 --> 01:08:21,041
+[Ricardo Eduardo Cepi]: Me tomaron declaración, o sea que lo mío fue una entrega de las 11 fotos espontáneas y de ahí perdí contacto con el material y no...
+
+607
+01:08:22,437 --> 01:08:30,782
+[SPEAKER_06]: No sé si hay algo más que puedo... Sí, en ese sentido queríamos solicitarle al tribunal si se le pudieran exhibir las fotos.
+
+608
+01:08:31,122 --> 01:08:45,410
+[SPEAKER_06]: Al testigo son fotos que, de acuerdo, comunicamos ayer a Secretaría, están contenidas en un pendrive Kingston negro de 32 gigas, según consta en el expediente.
+
+609
+01:08:45,450 --> 01:08:49,152
+[Sabrina Namer]: Muy bien, estamos para exhibirlas.
+
+610
+01:08:49,172 --> 01:08:49,372
+[Sabrina Namer]: Adelante.
+
+611
+01:09:12,803 --> 01:09:27,174
+[SPEAKER_06]: Ah, pero lo que pasa es que nosotros de acá vemos solo esa pantalla que no se ve nada, entonces tal vez lo abro acá en el YouTube, tal vez me... Por el rechoque.
+
+612
+01:09:27,694 --> 01:09:29,416
+[Sabrina Namer]: Ansepi, ¿las ve bien?
+
+613
+01:09:29,456 --> 01:09:30,156
+[Sabrina Namer]: ¿Las llega a ver bien?
+
+614
+01:09:30,296 --> 01:09:36,261
+[Sabrina Namer]: Por si hay alguna pregunta, bien.
+
+615
+01:09:36,281 --> 01:09:37,121
+[Sabrina Namer]: Tenemos alguna computadora.
+
+616
+01:09:37,141 --> 01:09:37,782
+[SPEAKER_06]: Bien, acá...
+
+617
+01:09:47,360 --> 01:10:15,950
+[Sabrina Namer]: si ahí tenemos una impresión para que las puedan ver mejor para si apagamos la luz ahora si se ven mejor las fotos en la pantalla esta bueno a ver si tratamos de apagar la luz ahora a ver si podemos tener mejor visión de las fotos
+
+618
+01:10:19,272 --> 01:10:23,696
+[Ricardo Eduardo Cepi]: Ah, está perfecto, sí.
+
+619
+01:10:24,357 --> 01:10:26,498
+[Ricardo Eduardo Cepi]: Sí, yo tengo acá también un pendrive con las mismas.
+
+620
+01:10:26,719 --> 01:10:27,639
+[Ricardo Eduardo Cepi]: Son 11 fotografías.
+
+621
+01:10:28,520 --> 01:10:44,054
+[Ricardo Eduardo Cepi]: Las 11 fotografías están tomadas con una cámara digital, en formato RAW, que es un formato documental, que no se puede alterar, y permiten la ampliación con un programa fotográfico, con Photoshop.
+
+622
+01:10:45,229 --> 01:11:02,446
+[Ricardo Eduardo Cepi]: De las 11 fotografías, las primeras, que es de donde yo vengo caminando, que es por la calle Juncal, es un policía del gobierno de la ciudad que está acomodando el tránsito, y se ve la gente que está en las dos veredas.
+
+623
+01:11:04,128 --> 01:11:08,952
+[Ricardo Eduardo Cepi]: Al pasar por enfrente, en la vereda de enfrente, son las fotos esas que está mirando que son...
+
+624
+01:11:10,224 --> 01:11:17,268
+[Ricardo Eduardo Cepi]: Generalmente son... Es como lo que... Como generales, ¿no?
+
+625
+01:11:18,909 --> 01:11:29,696
+[Ricardo Eduardo Cepi]: No tienen ninguna... O sea, son fotos que fueron tomadas dos horas antes y que posiblemente tienen nada más que lo documentable y cómo estaba la situación en ese momento.
+
+626
+01:11:29,736 --> 01:11:35,099
+[Ricardo Eduardo Cepi]: De hecho yo las entrego por si podían servir para algo, no por algo en especial.
+
+627
+01:11:35,119 --> 01:11:36,680
+[Ricardo Eduardo Cepi]: A excepción de la última foto...
+
+628
+01:11:38,123 --> 01:11:46,325
+[Ricardo Eduardo Cepi]: Y cuando la han pillado y al radio que la tienen, la última foto, o sea, lo que sería el fotógrafo, esas son las primeras, donde están los policías.
+
+629
+01:11:47,366 --> 01:11:58,569
+[Ricardo Eduardo Cepi]: La última foto me llamó la atención la cara de una mujer que evidentemente, me parece que en ese momento me dijeron que no coincidían los horarios o desconozco, no sé.
+
+630
+01:12:00,029 --> 01:12:05,551
+[Ricardo Eduardo Cepi]: Esa foto sí recuerdo, tiene el horario de toma de las 18.58, una cosa así.
+
+631
+01:12:09,065 --> 01:12:13,687
+[Ricardo Eduardo Cepi]: No sé si se ve, porque yo la amplié lo máximo posible.
+
+632
+01:12:13,707 --> 01:12:22,750
+[SPEAKER_09]: Si me permite, doctora, para que no pase por alto, ¿quién le dijo a usted que no coincidían los horarios?
+
+633
+01:12:22,770 --> 01:12:25,931
+[Ricardo Eduardo Cepi]: No, eso fue una... O sea, ¿cómo no coincidían los horarios?
+
+634
+01:12:26,012 --> 01:12:26,712
+[SPEAKER_09]: No, los horarios no coincidían.
+
+635
+01:12:26,732 --> 01:12:35,535
+[SPEAKER_09]: Usted acaba de señalar que cuando se dio la foto y usted señaló de la mujer, le dijeron que no coincidían los horarios, no coincidían los horarios de la presencia de la mujer con la foto.
+
+636
+01:12:36,075 --> 01:12:37,256
+[SPEAKER_09]: ¿Cómo lo quiere decir?
+
+637
+01:12:37,296 --> 01:12:37,336
+[SPEAKER_09]: Sí.
+
+638
+01:12:38,716 --> 01:13:02,381
+[Ricardo Eduardo Cepi]: A ver, yo lo que me refiero es que no coincidían los horarios con el momento en que César, seguramente por los medios de comunicación, yo me moví a partir de lo que los medios de comunicación decían, el dato que tenía era que en algún momento, creo que fue a las 13 horas o algo así, los vieron, perdón si me falta algún pequeño detalle, 13 horas los vieron por salir del subte odolítico,
+
+639
+01:13:03,841 --> 01:13:11,886
+[Ricardo Eduardo Cepi]: El intento de asesinato fue a las dos minutos antes de las 21 horas.
+
+640
+01:13:11,906 --> 01:13:14,468
+[Ricardo Eduardo Cepi]: Y ahí es donde no me coincidían los horarios, a eso me refiero.
+
+641
+01:13:14,988 --> 01:13:17,070
+[Ricardo Eduardo Cepi]: No me daban ese horario.
+
+642
+01:13:17,090 --> 01:13:22,393
+[Ricardo Eduardo Cepi]: Yo la verdad que desconozco si esta foto pertenece o no pertenece.
+
+643
+01:13:22,433 --> 01:13:28,017
+[Ricardo Eduardo Cepi]: Por eso fue mi presentación espontánea, como para que algún perito, si le sirve de algo, lo pueda utilizar.
+
+644
+01:13:28,797 --> 01:13:30,659
+[Ricardo Eduardo Cepi]: Y otra de las cosas es...
+
+645
+01:13:32,026 --> 01:13:37,068
+[Ricardo Eduardo Cepi]: tener una idea de cómo se desarrolló ese día dos horas antes.
+
+646
+01:13:38,268 --> 01:13:40,629
+[Ricardo Eduardo Cepi]: Una cosa es escucharlo y otra cosa es verlo en un libro.
+
+647
+01:13:40,969 --> 01:13:45,251
+[Ricardo Eduardo Cepi]: Alguna imagen, no una presentación espontánea, no por mucha otra cosa.
+
+648
+01:13:46,351 --> 01:13:46,711
+[SPEAKER_06]: Sí.
+
+649
+01:13:48,832 --> 01:14:00,837
+[SPEAKER_06]: Señor Serpi, y respecto de las fotografías, más allá de esta fotografía en la que se ve a esta mujer, ¿algo le llamó la atención de las fotografías o
+
+650
+01:14:02,353 --> 01:14:07,440
+[SPEAKER_06]: lo llevo a una pregunta anterior ¿por qué fue que tomó esas fotografías en concreto?
+
+651
+01:14:08,125 --> 01:14:10,506
+[Ricardo Eduardo Cepi]: Eso es una cuestión profesional.
+
+652
+01:14:10,526 --> 01:14:17,927
+[Ricardo Eduardo Cepi]: O sea, yo al pasar por el lugar tomo las fotografías y después decido si periodísticamente tienen valor o no tienen valor.
+
+653
+01:14:18,027 --> 01:14:25,749
+[Ricardo Eduardo Cepi]: Que haya tomado valor el haber pasado y el haber tomado las fotografías ocurrió a partir del intento de asesinato.
+
+654
+01:14:25,849 --> 01:14:31,631
+[Ricardo Eduardo Cepi]: Si no, esas fotografías estarían en un archivo porque periódicamente yo voy tomando imágenes.
+
+655
+01:14:32,411 --> 01:14:37,312
+[Ricardo Eduardo Cepi]: Hoy mismo estoy con mi bolso y ahora pasaré por la Plaza de Mayo y tomaré fotografías.
+
+656
+01:14:38,733 --> 01:14:57,865
+[Ricardo Eduardo Cepi]: De esa situación O sea, mi trabajo es ese Yo hago periodismo A qué persona se refiere como parecida La que yo creí en ese momento O la que yo dudé en ese momento Es la que está detrás de la que tiene polera azul ¿La ve?
+
+657
+01:15:00,386 --> 01:15:00,526
+[Nicolás Moller]: Ah
+
+658
+01:15:03,249 --> 01:15:04,430
+[Ricardo Eduardo Cepi]: Está bien, pero si no era, no era.
+
+659
+01:15:04,450 --> 01:15:06,933
+[Ricardo Eduardo Cepi]: O sea, lo mío fue una cuestión espontánea de entregar el material.
+
+660
+01:15:08,214 --> 01:15:10,656
+[Ricardo Eduardo Cepi]: Y algún perito lo podría ver.
+
+661
+01:15:11,697 --> 01:15:12,538
+[SPEAKER_06]: Sí, disculpe.
+
+662
+01:15:12,738 --> 01:15:21,947
+[SPEAKER_06]: Y respecto de ese día, del momento en el que sacó las fotografías y de ese lugar, ¿usted recuerda qué estaba haciendo el personal de la ciudad?
+
+663
+01:15:22,708 --> 01:15:24,029
+[SPEAKER_06]: Que se puede ver en las fotografías.
+
+664
+01:15:25,739 --> 01:15:51,761
+[Ricardo Eduardo Cepi]: no, estaban haciendo como una contención y pasaban autos, o sea el tránsito estaba abierto había alguien que estaba como dirigiendo como si fuera cortando el tránsito en la esquina todo un cordón de policía del gobierno de la ciudad de Buenos Aires en el momento en que yo pasé recuerdo haber visto policía federal en la cuadra que está más cerca de digamos de la plaza
+
+665
+01:15:53,017 --> 01:16:05,062
+[Ricardo Eduardo Cepi]: pero que estaban no en la esquina esta, sino que estaban como agrupados ahí en la plaza Vicente López, camino a la plaza Vicente López en la esquina de Juncal.
+
+666
+01:16:05,822 --> 01:16:09,724
+[Ricardo Eduardo Cepi]: Nada más que eso, no vi ninguna otra cosa que me llamara la atención.
+
+667
+01:16:09,744 --> 01:16:15,606
+[SPEAKER_06]: Bueno, muchas gracias.
+
+668
+01:16:15,626 --> 01:16:16,046
+[SPEAKER_06]: No más preguntas.
+
+669
+01:16:17,567 --> 01:16:20,788
+[Sabrina Namer]: Bueno, alguna pregunta, doctora, adelante.
+
+670
+01:16:22,910 --> 01:16:24,031
+[SPEAKER_03]: ¿Cómo va Ricardo?
+
+671
+01:16:24,051 --> 01:16:24,351
+[SPEAKER_03]: ¿Todo bien?
+
+672
+01:16:24,891 --> 01:16:25,392
+[SPEAKER_03]: Sí, bien.
+
+673
+01:16:25,412 --> 01:16:25,992
+[SPEAKER_03]: Dos preguntas nomás.
+
+674
+01:16:26,413 --> 01:16:29,215
+[SPEAKER_03]: En los días anteriores al día del hecho, ¿fuiste también?
+
+675
+01:16:30,155 --> 01:16:52,292
+[Ricardo Eduardo Cepi]: No, yo tengo familiares en Venado Torto, cuando vino a Venado Torto había escuchado, no, en los días anteriores relacionados con este tema, yo sí hice coberturas, después que hice coberturas que están en la web y que salen firmadas con mi nombre, en momentos anteriores y años anteriores, ahí en esa esquina, sí.
+
+676
+01:16:52,694 --> 01:17:00,658
+[SPEAKER_03]: ¿Hiciste coberturas alguna vez de manifestaciones de sectores opositores al entonces gobierno nacional o a la ex vicepresidenta?
+
+677
+01:17:01,898 --> 01:17:03,199
+[SPEAKER_03]: Coberturas de cualquier tipo, digo.
+
+678
+01:17:04,059 --> 01:17:08,161
+[Ricardo Eduardo Cepi]: Fue en el año 82 acá.
+
+679
+01:17:08,321 --> 01:17:12,023
+[Ricardo Eduardo Cepi]: Perdón, en el año 82, en el 84 hice todo tipo de coberturas.
+
+680
+01:17:13,083 --> 01:17:20,887
+[SPEAKER_03]: La pregunta es si recordás haber hecho alguna cobertura o algunas coberturas de manifestaciones contrarias a Cristina Fernández de Kirchner.
+
+681
+01:17:23,542 --> 01:17:36,426
+[Ricardo Eduardo Cepi]: Esa es una interpretación un poco extraña, porque digamos que las marchas en el momento en que estaba el gobierno de Macri eran opositoras al peronismo.
+
+682
+01:17:36,626 --> 01:17:43,529
+[Ricardo Eduardo Cepi]: O sea, yo voy a hacer eventos, hago coberturas en eventos o en situaciones.
+
+683
+01:17:45,229 --> 01:17:45,669
+[Ricardo Eduardo Cepi]: Cuando hay...
+
+684
+01:17:50,098 --> 01:18:02,404
+[Ricardo Eduardo Cepi]: Cuando la tasa de desempleo es grande, yo hago alguna imagen que se refiere a ese tema, la subo a una plataforma, esa plataforma muestra las fotos en los diarios del mundo, y los diarios, si les interesa, las juntan para su noticia.
+
+685
+01:18:02,424 --> 01:18:03,965
+[Ricardo Eduardo Cepi]: Ese es mi trabajo.
+
+686
+01:18:04,045 --> 01:18:04,625
+[Ricardo Eduardo Cepi]: Sí, he hecho.
+
+687
+01:18:06,686 --> 01:18:10,988
+[SPEAKER_03]: ¿Recordás haber cubierto manifestaciones como, por ejemplo, la Marcha de las Antorchas?
+
+688
+01:18:11,008 --> 01:18:12,789
+[SPEAKER_03]: No sé si la conoces.
+
+689
+01:18:13,310 --> 01:18:13,410
+[Ricardo Eduardo Cepi]: No.
+
+690
+01:18:14,250 --> 01:18:17,952
+[SPEAKER_03]: Manifestaciones en la Plaza de Mayo, en las que haya habido bolsas mortuorias.
+
+691
+01:18:18,902 --> 01:18:20,602
+[Ricardo Eduardo Cepi]: No, esa nota no la escuché.
+
+692
+01:18:20,642 --> 01:18:21,523
+[SPEAKER_03]: ¿A ese tipo de manifestaciones?
+
+693
+01:18:21,543 --> 01:18:22,883
+[SPEAKER_03]: A ese tipo de manifestaciones no.
+
+694
+01:18:24,083 --> 01:18:26,983
+[Ricardo Eduardo Cepi]: O sea, esa manifestación puntualmente no estuve.
+
+695
+01:18:28,144 --> 01:18:33,985
+[SPEAKER_03]: ¿Manifestaciones en las que se hayan hecho expresiones de violencia contra la figura de Cristina Fernández de Kirchner?
+
+696
+01:18:37,405 --> 01:18:46,627
+[Ricardo Eduardo Cepi]: Generalmente en una marcha hay carteles, ha habido marchas donde hay gente con un cartel que...
+
+697
+01:18:49,964 --> 01:18:58,928
+[Ricardo Eduardo Cepi]: que tiene la imagen de Cristina Fernández de Kirchner, y si es en contra de Cristina Fernández de Kirchner, también hay, pero las matas son así, ya tienen carteles de toda Inglaterra.
+
+698
+01:18:58,948 --> 01:18:59,669
+[Ricardo Eduardo Cepi]: Está bien, no tengo más preguntas.
+
+699
+01:18:59,729 --> 01:18:59,869
+[Ricardo Eduardo Cepi]: Gracias.
+
+700
+01:18:59,889 --> 01:19:07,793
+[Sabrina Namer]: Bueno, el resto, doctor Mariano, adelante.
+
+701
+01:19:08,825 --> 01:19:10,206
+[Mariano]: Muchas gracias, señora Presidente.
+
+702
+01:19:11,367 --> 01:19:17,972
+[Mariano]: Señor Cepi, entendí que empezó a trabajar en la capital en el año 82 como fotoperiodista.
+
+703
+01:19:18,092 --> 01:19:23,676
+[Ricardo Eduardo Cepi]: En el año 84 vine acá y empecé a trabajar en la agencia Duerios y Noticias.
+
+704
+01:19:24,997 --> 01:19:31,923
+[Mariano]: ¿Es posible estimar, aunque sea aproximadamente, en cuántas manifestaciones de carácter político trabajó como fotoperiodista o cuántas cubrió?
+
+705
+01:19:35,889 --> 01:19:41,454
+[Ricardo Eduardo Cepi]: No, son del 84 al 2024, son muchos años.
+
+706
+01:19:42,214 --> 01:19:42,875
+[Mariano]: Son muchas.
+
+707
+01:19:43,715 --> 01:19:50,461
+[Mariano]: En esas manifestaciones, en su experiencia, ¿ha visto venta ambulante de productos, ya sea alimenticios o de otro tipo de productos?
+
+708
+01:19:50,481 --> 01:19:54,063
+[Ricardo Eduardo Cepi]: ¿En las manifestaciones?
+
+709
+01:19:54,083 --> 01:19:56,245
+[Mariano]: Sí, circundando las manifestaciones, obviamente.
+
+710
+01:19:59,367 --> 01:20:01,689
+[Ricardo Eduardo Cepi]: Los típicos choripanes, sí.
+
+711
+01:20:01,709 --> 01:20:02,510
+[Ricardo Eduardo Cepi]: Muy bien.
+
+712
+01:20:02,995 --> 01:20:07,960
+[Mariano]: ¿Recuerda algún otro tipo de producto que vendieran en alguna manifestación en la que haya participado en la capital federal?
+
+713
+01:20:13,278 --> 01:20:16,018
+[Mariano]: No refiero a pines, banderas, remeras.
+
+714
+01:20:16,858 --> 01:20:18,139
+[Ricardo Eduardo Cepi]: Pines, banderas, remeras, sí.
+
+715
+01:20:18,479 --> 01:20:18,859
+[Mariano]: Muy bien.
+
+716
+01:20:19,359 --> 01:20:20,939
+[Mariano]: Yo no tengo más preguntas, señor presidente.
+
+717
+01:20:20,999 --> 01:20:21,439
+[Mariano]: Muchas gracias.
+
+718
+01:20:21,479 --> 01:20:38,503
+[Ricardo Eduardo Cepi]: Recuerdo, por ejemplo, que a partir de eso un colega mío espontáneamente también publicó una fotografía en Clarín sobre la venta de algodones en las inmediaciones dentro de lo que fueron las manifestaciones.
+
+719
+01:20:39,504 --> 01:20:40,484
+[Mariano]: ¿Recuerda el nombre del colega?
+
+720
+01:20:42,526 --> 01:20:53,138
+[Ricardo Eduardo Cepi]: Sí, la foto debe estar firmada, sí, yo con los nombres soy Andrade, Rolando Andrade.
+
+721
+01:20:54,962 --> 01:20:59,406
+[Ricardo Eduardo Cepi]: Es una investigación periodística, fotográfica de él.
+
+722
+01:21:00,187 --> 01:21:11,616
+[Mariano]: Pero en concreto, ¿productos alimenticios recuerda solamente choripanes, productos de parrilla, no otros productos como helados, por ejemplo, en la época Bernal o por el estilo que usted haya presenciado?
+
+723
+01:21:16,112 --> 01:21:18,732
+[Ricardo Eduardo Cepi]: No he estado atento a si hay o no hay.
+
+724
+01:21:19,292 --> 01:21:23,493
+[Ricardo Eduardo Cepi]: Sí, Coca-Cola puede ser que vendan, puede ser que vendan también las manifestaciones.
+
+725
+01:21:23,593 --> 01:21:29,954
+[Ricardo Eduardo Cepi]: Hay manifestaciones más grandes, hay manifestaciones en Plaza de Mayo, hay manifestaciones que duran todo el día.
+
+726
+01:21:30,295 --> 01:21:30,495
+[Mariano]: Muy bien.
+
+727
+01:21:30,535 --> 01:21:36,316
+[Mariano]: Bueno, no tengo más preguntas, señor presidente.
+
+728
+01:21:38,956 --> 01:21:39,456
+[SPEAKER_12]: Una última, si me permite.
+
+729
+01:21:39,476 --> 01:21:39,937
+[SPEAKER_12]: Doctora, adelante.
+
+730
+01:21:39,957 --> 01:21:42,157
+[SPEAKER_12]: ¿De qué fecha data la publicación de Andrade en Clarín?
+
+731
+01:21:42,740 --> 01:21:43,881
+[Ricardo Eduardo Cepi]: No, no, desconozco.
+
+732
+01:21:44,441 --> 01:21:45,801
+[Ricardo Eduardo Cepi]: Eso fue siguiendo las noticias.
+
+733
+01:21:47,542 --> 01:21:50,323
+[SPEAKER_12]: Para permitirnos buscarla.
+
+734
+01:21:50,344 --> 01:21:54,665
+[Ricardo Eduardo Cepi]: Es muy probable que si yo... Porque yo estuve acá en este edificio desde el día 7.
+
+735
+01:21:54,926 --> 01:21:58,567
+[Ricardo Eduardo Cepi]: Es probable que haya sido 8 o 9.
+
+736
+01:21:58,607 --> 01:22:02,389
+[Ricardo Eduardo Cepi]: O 10, más o menos.
+
+737
+01:22:02,409 --> 01:22:10,733
+[Ricardo Eduardo Cepi]: Porque fue posterior a mi... Yo me encontré con Colubas, que justamente me lo encontró Andrado a la salida de acá, que ellos no estaban entrando, sino que yo había venido...
+
+738
+01:22:11,577 --> 01:22:23,824
+[Ricardo Eduardo Cepi]: porque me habían dado el teléfono del fiscal Rígolo, a quien entregué, no a él, sino a Javier, creo que es el nombre, de la persona que se me entregué el material y donde dice la declaración.
+
+739
+01:22:23,864 --> 01:22:34,751
+[Ricardo Eduardo Cepi]: A la salida me encuentro con colegas, con amigos, y a los dos o tres días vi esa publicación.
+
+740
+01:22:35,972 --> 01:22:37,192
+[SPEAKER_12]: Muchas gracias.
+
+741
+01:22:37,513 --> 01:22:39,654
+[Ricardo Eduardo Cepi]: Perdón, pero usted Andrade se lo cruzó a Cancomadro Pi ?
+
+742
+01:22:41,136 --> 01:22:43,118
+[Ricardo Eduardo Cepi]: Nos cruzamos frecuentemente, sí, por la calle.
+
+743
+01:22:43,158 --> 01:22:47,762
+[Sabrina Namer]: Pero Andrade no había venido a declarar por esta causa, vino por otra cosa.
+
+744
+01:22:47,882 --> 01:22:52,205
+[Sabrina Namer]: ¿Por qué usted habló algo de esa foto con Andrade acá en Comodropino?
+
+745
+01:22:52,826 --> 01:23:03,775
+[Ricardo Eduardo Cepi]: Cuando yo bajé me encontré con tres colegas que me preguntaron qué estaba haciendo, de dónde venía, porque ellos estaban cubriendo la... ¿Cómo hacen los periodistas cuando están en la puerta?
+
+746
+01:23:04,743 --> 01:23:06,684
+[Ricardo Eduardo Cepi]: Estaba en la puerta de acá de Comodoro Pi.
+
+747
+01:23:07,184 --> 01:23:11,126
+[Ricardo Eduardo Cepi]: Entonces dije, bueno, me pasó esto, que tuve este material, entonces espontáneamente lo entregué.
+
+748
+01:23:12,187 --> 01:23:16,289
+[Ricardo Eduardo Cepi]: Esa fue la respuesta, ese fue el diálogo que tuve con los tres fotógrafos.
+
+749
+01:23:16,329 --> 01:23:17,209
+[Ricardo Eduardo Cepi]: Muy bien, doctor Ubeira.
+
+750
+01:23:17,309 --> 01:23:22,932
+[Sabrina Namer]: Muchas gracias, doctora, gracias.
+
+751
+01:23:26,714 --> 01:23:33,418
+[Ricardo Eduardo Cepi]: Bueno, muy bien, entonces... Perdón, el gremio mío es pequeño, nos conocemos todos, somos amigos, muchos, y entonces me vieron salir...
+
+752
+01:23:34,885 --> 01:23:39,248
+[Ricardo Eduardo Cepi]: como que ellos no podían entrar y había cordón policial para poder ingresar y todo eso.
+
+753
+01:23:39,468 --> 01:23:42,050
+[Ricardo Eduardo Cepi]: Entonces me preguntaron de dónde venía, qué estaba haciendo y les conté.
+
+754
+01:23:42,590 --> 01:23:42,931
+[Sabrina Namer]: Muy bien.
+
+755
+01:23:43,611 --> 01:23:44,612
+[Sabrina Namer]: ¿Hay alguna otra pregunta?
+
+756
+01:23:45,112 --> 01:23:45,192
+[Sabrina Namer]: No.
+
+757
+01:23:45,973 --> 01:23:47,434
+[Sabrina Namer]: ¿Colegas tampoco?
+
+758
+01:23:47,474 --> 01:23:49,595
+[Sabrina Namer]: Bueno, entonces su testimonio ha concluido.
+
+759
+01:23:49,675 --> 01:23:50,776
+[Sabrina Namer]: Muchas gracias por su presencia.
+
+760
+01:23:51,056 --> 01:23:51,897
+[Sabrina Namer]: Que vaya muy bien.
+
+761
+01:23:51,917 --> 01:23:52,097
+[Sabrina Namer]: Gracias.
+
+762
+01:23:56,042 --> 01:24:00,306
+[Sabrina Namer]: Secretaría, ¿hay algo para informar o ya estaremos en condiciones, las partes, alguna pregunta, algún planteo?
+
+763
+01:24:00,346 --> 01:24:05,672
+[Sabrina Namer]: Estamos en condiciones ya de pasar a un cuarto intermedio hasta el próximo miércoles.
+
+764
+01:24:08,254 --> 01:24:15,701
+[Sabrina Namer]: Bueno, les voy a adelantar el próximo miércoles cómo va a ser la dinámica de la audiencia, porque atento que...
+
+765
+01:24:16,815 --> 01:24:36,269
+[Sabrina Namer]: se ha anticipado que va a venir a declarar la doctora Fernández de Kirchner, hubo muchas acreditaciones de periodistas y muchos pedidos, entonces para no desorganizar el desarrollo de la audiencia, primero aclaro que como hasta ahora solamente va a presenciar el público que esté de bien decreditado,
+
+766
+01:24:37,170 --> 01:24:46,139
+[Sabrina Namer]: Y además, para no entorpecer el desarrollo, vamos a hacer una pequeña ronda de fotos para que después se retiren y podamos seguir con el desarrollo normal de la audiencia.
+
+767
+01:24:46,860 --> 01:24:50,924
+[Sabrina Namer]: Esto más que nada para que lo sepan y no se sorprendan la próxima audiencia.
+
+768
+01:24:51,785 --> 01:24:54,248
+[Sabrina Namer]: Que les vaya muy bien, nos encontramos el próximo miércoles.

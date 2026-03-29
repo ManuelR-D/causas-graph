@@ -1,0 +1,4351 @@
+1
+00:02:26,701 --> 00:02:27,523
+[Sabrina Namer]: Buenos días a todos.
+
+2
+00:02:27,623 --> 00:02:29,226
+[Sabrina Namer]: Vamos a iniciar la audiencia del día de hoy.
+
+3
+00:02:29,246 --> 00:02:36,741
+[Sabrina Namer]: Señor secretario, señor secretario, ¿me pueden informar, por favor, si están presentes las partes y los testigos para el día de la fecha?
+
+4
+00:02:40,913 --> 00:02:42,173
+[SPEAKER_12]: Bueno, buen día a todos, ¿cómo están?
+
+5
+00:02:42,974 --> 00:02:47,555
+[SPEAKER_12]: Sí, doctora, ya se encuentra presente en todas las partes, estamos en condiciones de comenzar la audiencia.
+
+6
+00:02:47,575 --> 00:02:56,838
+[SPEAKER_12]: En cuanto a los testigos que tenemos previstos y citados para el día de la fecha, ya se encuentra en sala para declarar ahora el señor Oscar Aníbal Novitsky.
+
+7
+00:02:58,618 --> 00:03:01,839
+[SPEAKER_12]: Perdón, Diego Alejandro Randizi es con el que vamos a empezar.
+
+8
+00:03:01,859 --> 00:03:06,461
+[SPEAKER_12]: Y después también tenemos previstos para el día de la fecha los señores Oscar Aníbal Novitsky,
+
+9
+00:03:07,638 --> 00:03:18,080
+[SPEAKER_12]: Ricardo Ariel Fusco, Karina Conde, Camila Ramona Martínez, Sergio, y finalmente, Sergio Alejandro Díaz Castillo.
+
+10
+00:03:19,400 --> 00:03:22,141
+[SPEAKER_12]: Perdón, hay uno más también, que es el señor Víctor Emanuel Cabrera.
+
+11
+00:03:22,921 --> 00:03:31,923
+[SPEAKER_12]: Y después, no sé, me acaban de informar que la querella, y habría algún pedido para desistir del testigo Fusco, ¿puede ser, doctor?
+
+12
+00:03:32,780 --> 00:03:33,280
+[SPEAKER_11]: Hola, ¿cómo están?
+
+13
+00:03:33,460 --> 00:03:41,045
+[SPEAKER_11]: Sí, el testigo Fusco lo podríamos desistir, habíamos avisado ayer también por Secretaría, pero sí, por nuestra parte lo podríamos desistir.
+
+14
+00:03:42,706 --> 00:03:44,267
+[SPEAKER_12]: Fue pedido también por la Fiscalía.
+
+15
+00:03:46,509 --> 00:03:47,890
+[Sabrina Namer]: ¿La Fiscalía tiene interés en mantenerlo?
+
+16
+00:03:51,421 --> 00:03:54,542
+[SPEAKER_16]: Buenos días, señor presidente, buenos días.
+
+17
+00:03:56,903 --> 00:04:08,148
+[SPEAKER_16]: Entiendo que el criterio del tribunal, si la declaración que prestó el testigo en la etapa de instrucción se incorpora, la Fiscalía no tendría objeción en cuanto a que se desista.
+
+18
+00:04:08,328 --> 00:04:19,833
+[SPEAKER_16]: Si hubiera objeción a que se incorpore esa declaración prestada en la etapa de instrucción, habiendo sido convocado, encontrándose en la antesala del servidor público, la Fiscalía haría un interrogatorio acotado.
+
+19
+00:04:22,353 --> 00:04:23,895
+[Sabrina Namer]: Me parece que no es el criterio de tribunal.
+
+20
+00:04:24,135 --> 00:04:31,942
+[Sabrina Namer]: El criterio de tribunal es que o viene o se incorpora por lectura con el consentimiento, pero si se desiste no se incorpora por lectura.
+
+21
+00:04:32,722 --> 00:04:35,885
+[Sabrina Namer]: Por eso estoy preguntando si la querella lo está desistiendo.
+
+22
+00:04:37,166 --> 00:04:43,432
+[Sabrina Namer]: Tengo que entender entonces, doctor, que usted está interesado en hacer un interrogatorio corto si no se incorpora por lectura.
+
+23
+00:04:44,059 --> 00:04:52,025
+[SPEAKER_16]: Si no se incorporaba por lectura porque hubiera alguna oposición ante una objeción a la incorporación por lectura, insistiría en su declaración.
+
+24
+00:04:52,145 --> 00:04:55,087
+[SPEAKER_16]: Si hubiera conformidad en la incorporación por lectura, no tenemos problema.
+
+25
+00:04:55,107 --> 00:04:59,150
+[Sabrina Namer]: Bien, entonces pregunto si hay conformidad en la incorporación por lectura, porque la querella lo estaba desistiendo.
+
+26
+00:05:00,331 --> 00:05:02,612
+[Sabrina Namer]: ¿Hay conformidad en la incorporación por lectura de la resta de las partes?
+
+27
+00:05:06,775 --> 00:05:07,556
+[Sabrina Namer]: Sí, sí, no, no sé.
+
+28
+00:05:08,863 --> 00:05:14,147
+[SPEAKER_01]: Es un testigo que no hace mucho a la cuestión de Carrizo, prefiero escuchar a las otras defensas, señora Presidente.
+
+29
+00:05:15,208 --> 00:05:20,511
+[Sabrina Namer]: Bueno, el resto de las partes, la querella está pidiendo su desistimiento.
+
+30
+00:05:20,531 --> 00:05:21,572
+[Sabrina Namer]: No es un testigo tampoco de mi parte.
+
+31
+00:05:21,592 --> 00:05:22,353
+[SPEAKER_14]: Bueno, doctor Chítaro.
+
+32
+00:05:24,434 --> 00:05:27,576
+[SPEAKER_14]: No lo hemos ofrecido, señor Presidente.
+
+33
+00:05:27,616 --> 00:05:28,877
+[Sabrina Namer]: Bueno, entonces, gracias.
+
+34
+00:05:29,097 --> 00:05:33,460
+[Sabrina Namer]: Entonces la querella presta conformidad por incorporar por lectura, entonces se incorpora por lectura directamente.
+
+35
+00:05:34,281 --> 00:05:34,421
+[Sabrina Namer]: Bien.
+
+36
+00:05:38,730 --> 00:05:52,617
+[Sabrina Namer]: Bueno, a ver entonces, ¿cuál era el apellido del testigo Fusco?
+
+37
+00:05:52,657 --> 00:05:56,079
+[SPEAKER_12]: Se incorporaría por lectura su declaración de fojas 246-253 del PDF de la parte 2 del legajo 45.
+
+38
+00:05:56,119 --> 00:05:56,199
+[SPEAKER_12]: Bien.
+
+39
+00:06:03,747 --> 00:06:15,257
+[Sabrina Namer]: Por otro lado, y para ir ordenándonos todos, por secretaría hemos manejado un pequeño adelanto de cronograma para ver cómo vamos a seguir una vez acabado, terminado la etapa de producción de prueba.
+
+40
+00:06:15,938 --> 00:06:20,582
+[Sabrina Namer]: Ya habíamos dicho, doctor Ruiz, para el comienzo de la primera jornada de legatos...
+
+41
+00:06:22,203 --> 00:06:23,204
+[SPEAKER_12]: Sí.
+
+42
+00:06:24,264 --> 00:06:34,130
+[SPEAKER_12]: En principio, si todo va bien, la idea sería terminar todo lo que es testimoniales antes de la feria judicial y comenzar con alegatos de las acusadoras.
+
+43
+00:06:34,190 --> 00:06:36,191
+[SPEAKER_12]: No sé quién comenzará, si la fiscalía o la querella.
+
+44
+00:06:36,231 --> 00:06:42,294
+[SPEAKER_12]: La idea sería comenzar, creo que es el miércoles 13 de agosto, el segundo miércoles después de la feria.
+
+45
+00:06:42,314 --> 00:06:43,314
+[SPEAKER_12]: Ya se los confirmo.
+
+46
+00:06:45,416 --> 00:07:12,816
+[Sabrina Namer]: bien comenzaría la querella que tendría una jornada para alegar después la fiscalía una jornada haríamos una audiencia un día una jornada sin audiencia y luego habría dos jornadas para que aleguen las defensas después cualquier cosa por supuesto esto como siempre se puede hablar si hay alguna dificultad pero en principio el cronograma sería ese para que vayan organizándose
+
+47
+00:07:13,521 --> 00:07:29,334
+[SPEAKER_14]: Disculpe, en todo caso después vamos al nivel de detalle, pero no, lo miro al secretario porque la estimación, primer alegato de la defensa estaría el 3 de septiembre, con este esquema en el caso de que se vaya cumplimentando, sería así, 3 de septiembre.
+
+48
+00:07:29,434 --> 00:07:35,679
+[SPEAKER_12]: Segundo alegato de las acusadoras, el 20 de agosto.
+
+49
+00:07:37,115 --> 00:07:38,276
+[SPEAKER_12]: Después tendríamos 27 libres y 13.
+
+50
+00:07:38,336 --> 00:07:39,797
+[SPEAKER_12]: Perfecto, doctora, lo dijo muy bien.
+
+51
+00:07:39,817 --> 00:07:41,859
+[SPEAKER_12]: Bueno, muchas gracias.
+
+52
+00:07:41,879 --> 00:07:46,944
+[Sabrina Namer]: Bueno, después cualquier cosa, obviamente, se acercan a secretaría o se charla, pero este es el cronograma previsto.
+
+53
+00:07:48,165 --> 00:07:50,587
+[Sabrina Namer]: Bueno, hacemos pasar al primer testigo, por favor.
+
+54
+00:08:01,536 --> 00:08:02,097
+[Sabrina Namer]: Novisky, ¿no es cierto?
+
+55
+00:08:02,137 --> 00:08:03,078
+[Sabrina Namer]: Ah, empezamos con Randisi.
+
+56
+00:08:03,118 --> 00:08:03,198
+[Sabrina Namer]: Sí.
+
+57
+00:08:51,070 --> 00:08:54,252
+[Sabrina Namer]: Bueno, buen día señor Randizi, ¿me escucha bien?
+
+58
+00:08:55,273 --> 00:08:55,854
+[Diego Alejandro Randisi]: Sí, sí, escucho bien.
+
+59
+00:08:55,874 --> 00:08:56,254
+[Sabrina Namer]: ¿Cómo está?
+
+60
+00:08:56,294 --> 00:09:06,482
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal que está llevando a cabo este debate oral y público, al que usted ha sido convocado en calidad de testigo.
+
+61
+00:09:07,242 --> 00:09:19,452
+[Sabrina Namer]: Antes de comenzar a tomarle declaración, le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se comete cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual es interrogado.
+
+62
+00:09:20,212 --> 00:09:23,094
+[Sabrina Namer]: Asimismo establece que le recibamos juramento de decir verdad.
+
+63
+00:09:23,634 --> 00:09:28,276
+[Sabrina Namer]: Le pregunto si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+64
+00:09:28,836 --> 00:09:29,277
+[Diego Alejandro Randisi]: Sí, juro.
+
+65
+00:09:29,597 --> 00:09:31,438
+[Sabrina Namer]: Bien, dígame por favor su nombre, apellido completo.
+
+66
+00:09:31,458 --> 00:09:33,159
+[Diego Alejandro Randisi]: Diego Alejandro Randisi.
+
+67
+00:09:35,060 --> 00:09:36,320
+[Sabrina Namer]: ¿Qué edad tiene?
+
+68
+00:09:39,142 --> 00:09:40,282
+[Sabrina Namer]: ¿Su profesión o ocupación?
+
+69
+00:09:40,522 --> 00:09:41,383
+[Diego Alejandro Randisi]: Policía aeroportuaria.
+
+70
+00:09:48,175 --> 00:09:51,957
+[Sabrina Namer]: Señor Randizi, cuando usted ingresó al tribunal, se le informó quiénes son las partes en este debate.
+
+71
+00:09:51,977 --> 00:09:58,742
+[Sabrina Namer]: Le pregunto si tiene con eso alguna relación de amistad, enemistad, desdeudor, acreedor o alguna situación que comprometa su obligación de decir verdad.
+
+72
+00:09:59,222 --> 00:09:59,943
+[Diego Alejandro Randisi]: No, no tengo ninguna.
+
+73
+00:10:01,383 --> 00:10:04,085
+[Sabrina Namer]: Su testimonio fue requerido por distintas partes de este debate.
+
+74
+00:10:04,105 --> 00:10:07,928
+[Sabrina Namer]: Voy a ceder la palabra a la Fiscalía para que comience con las preguntas.
+
+75
+00:10:08,008 --> 00:10:10,689
+[Sabrina Namer]: Adelante, doctor o algún integrante del equipo.
+
+76
+00:10:12,671 --> 00:10:16,173
+[SPEAKER_16]: Señora Presidente, por una cuestión de orden, si no hay objeciones, empezaría la querella.
+
+77
+00:10:17,576 --> 00:10:18,277
+[Sabrina Namer]: No hay problema.
+
+78
+00:10:19,777 --> 00:10:19,957
+[SPEAKER_11]: Gracias.
+
+79
+00:10:20,858 --> 00:10:20,898
+[SPEAKER_11]: Sí.
+
+80
+00:10:20,938 --> 00:10:22,639
+[SPEAKER_11]: Hola, señor Randizi.
+
+81
+00:10:23,819 --> 00:10:24,039
+[SPEAKER_11]: Acá.
+
+82
+00:10:24,479 --> 00:10:24,700
+[SPEAKER_11]: Sí.
+
+83
+00:10:25,920 --> 00:10:26,280
+[SPEAKER_11]: ¿Cómo está?
+
+84
+00:10:29,462 --> 00:10:30,322
+[SPEAKER_11]: Una primera pregunta.
+
+85
+00:10:31,382 --> 00:10:33,363
+[SPEAKER_11]: Son pocas las que le vamos a hacer.
+
+86
+00:10:33,884 --> 00:10:39,126
+[SPEAKER_11]: Si usted participó en algún allanamiento vinculado con este proceso...
+
+87
+00:10:40,959 --> 00:10:46,504
+[Diego Alejandro Randisi]: Sí, participé en uno que se realizó en el domicilio de Brenda Gugliarte.
+
+88
+00:10:47,325 --> 00:10:48,325
+[SPEAKER_11]: ¿Recuerda cuándo fue esto?
+
+89
+00:10:49,006 --> 00:10:49,887
+[Diego Alejandro Randisi]: La fecha exacta, no.
+
+90
+00:10:51,408 --> 00:10:54,771
+[SPEAKER_11]: ¿Y recuerda cuál fue su rol en ese operativo?
+
+91
+00:10:54,791 --> 00:10:57,133
+[Diego Alejandro Randisi]: Sí, estaba como responsable del allanamiento.
+
+92
+00:10:58,254 --> 00:11:02,177
+[SPEAKER_11]: ¿Y cuántas personas había además de usted a cargo del operativo?
+
+93
+00:11:03,999 --> 00:11:05,220
+[Diego Alejandro Randisi]: Serían cuatro personas más.
+
+94
+00:11:07,277 --> 00:11:09,298
+[SPEAKER_11]: ¿Recuerda a qué hora se hizo?
+
+95
+00:11:10,018 --> 00:11:10,718
+[SPEAKER_11]: Alrededor de las 23.
+
+96
+00:11:10,758 --> 00:11:12,519
+[SPEAKER_11]: ¿Alrededor de las 23?
+
+97
+00:11:13,759 --> 00:11:13,919
+[SPEAKER_11]: Sí.
+
+98
+00:11:15,060 --> 00:11:20,421
+[SPEAKER_11]: ¿Y en el allanamiento qué lugares revisaron, investigaron?
+
+99
+00:11:21,321 --> 00:11:23,622
+[Diego Alejandro Randisi]: Era una vivienda multifamiliar.
+
+100
+00:11:26,003 --> 00:11:35,526
+[Diego Alejandro Randisi]: Cuando llegamos fuimos recibidos por el propietario, el cual nos facilitó el ingreso, previa a toda la formalidad de la lectura, de oficio y demás.
+
+101
+00:11:36,883 --> 00:11:56,141
+[Diego Alejandro Randisi]: frente a los testigos una vez que ingresamos eran varias viviendas como de alquiler departamentos de alquiler y bueno nos condujo hasta una habitación que era donde vivía Brenda Uliarte cuando llegamos nosotros estaba deshabitada
+
+102
+00:11:58,432 --> 00:12:00,013
+[SPEAKER_11]: ¿Y recuerda cómo estaba?
+
+103
+00:12:00,594 --> 00:12:01,995
+[SPEAKER_11]: ¿Por qué dice que estaba deshabitada?
+
+104
+00:12:03,236 --> 00:12:17,207
+[Diego Alejandro Randisi]: Estaba vacía, había algunos muebles rotos, un somier roto y papeles, pero todo desordenado y no había mobiliario en uso, ni ningún habitante tampoco.
+
+105
+00:12:19,830 --> 00:12:27,576
+[SPEAKER_11]: Respecto de los elementos que había en esa habitación, ¿recuerda si encontraron alguno que les pareciera de interés?
+
+106
+00:12:29,040 --> 00:12:58,069
+[Diego Alejandro Randisi]: Se secuestraron varios Papeles, manuscritos Algún chip de teléfono Que lo habíamos encontrado Una memoria tipo pendrive Pero que estaba en una Como un decodificador de cable Algo así Lo llevamos para que se peritara Si se ameritaba Y nos ponen los papeles manuscritos
+
+107
+00:12:58,593 --> 00:13:06,335
+[SPEAKER_11]: Respecto de esos papeles manuscritos, ¿se acuerda de cuál era el contenido o alguna particularidad que les haya llamado la atención?
+
+108
+00:13:07,515 --> 00:13:07,735
+[Diego Alejandro Randisi]: Sí.
+
+109
+00:13:09,016 --> 00:13:12,817
+[Diego Alejandro Randisi]: El contenido había muchos papeles como de alguien que había estudiado colegio secundario.
+
+110
+00:13:15,998 --> 00:13:17,958
+[Diego Alejandro Randisi]: Después algunos con teléfonos escritos.
+
+111
+00:13:18,418 --> 00:13:20,179
+[Diego Alejandro Randisi]: Había uno en particular que...
+
+112
+00:13:22,355 --> 00:13:44,578
+[Diego Alejandro Randisi]: nombraba una ley que no me acuerdo ahora el nombre específico, pero era papel escrito, letra, imprenta, mayúscula, que hacía referencia a un enfrentamiento entre dos personas, sobre una que llevaba un arma blanca y una que llevaba un arma de fuego,
+
+113
+00:13:45,862 --> 00:13:56,207
+[Diego Alejandro Randisi]: y rezaba algo así como que a X cantidad, o a menor cantidad de metros, la persona que portaba el arma de fuego estaba en desventaja con respecto a la persona que portaba el arma blanca.
+
+114
+00:13:57,768 --> 00:14:03,470
+[SPEAKER_11]: Ese papel en concreto, ¿recuerda dónde lo encontraron?
+
+115
+00:14:03,490 --> 00:14:12,855
+[Diego Alejandro Randisi]: Estaba en el medio de la habitación, había una cajonera desarmada, unos cajones, y estaba ahí en el medio de la habitación, junto con otras cosas, ¿no?
+
+116
+00:14:16,188 --> 00:14:17,588
+[SPEAKER_11]: ¿Estaba dentro de la cajonera?
+
+117
+00:14:18,609 --> 00:14:20,169
+[Diego Alejandro Randisi]: No, no, no, estaba afuera, sobre el piso.
+
+118
+00:14:21,370 --> 00:14:22,110
+[SPEAKER_11]: ¿Sobre el piso?
+
+119
+00:14:22,770 --> 00:14:25,211
+[SPEAKER_11]: Perdón, simplemente porque necesito aclarar este punto.
+
+120
+00:14:25,511 --> 00:14:26,712
+[SPEAKER_11]: ¿Estaba sobre el piso?
+
+121
+00:14:26,772 --> 00:14:30,153
+[SPEAKER_11]: ¿Se refiere a apoyado arriba de la cajonera o tirado en el piso?
+
+122
+00:14:30,213 --> 00:14:32,114
+[Diego Alejandro Randisi]: No, apoyado sobre la baldosa, digamos.
+
+123
+00:14:32,754 --> 00:14:33,554
+[SPEAKER_11]: ¿Sobre la baldosa?
+
+124
+00:14:33,695 --> 00:14:35,035
+[Diego Alejandro Randisi]: Sí, sobre la baldosa, el piso, sí.
+
+125
+00:14:35,995 --> 00:14:37,096
+[Diego Alejandro Randisi]: Tirado, tirado en el piso.
+
+126
+00:14:40,077 --> 00:14:40,357
+[SPEAKER_11]: Bien.
+
+127
+00:14:42,338 --> 00:14:42,658
+[SPEAKER_11]: ¿Recuerda...?
+
+128
+00:14:45,880 --> 00:14:54,364
+[SPEAKER_11]: Entre el resto de los papeles que usted dice que había, ¿cómo estaban ordenados el resto de los papeles?
+
+129
+00:14:54,424 --> 00:14:56,105
+[SPEAKER_11]: Eso usted decía que quizás eran del colegio.
+
+130
+00:14:57,485 --> 00:14:58,726
+[Diego Alejandro Randisi]: No, estaban desordenados.
+
+131
+00:14:59,486 --> 00:15:00,606
+[Diego Alejandro Randisi]: Apilados, desordenados.
+
+132
+00:15:00,626 --> 00:15:09,550
+[Diego Alejandro Randisi]: Yo le digo, en un mueble que había al costado, tipo estantería, pero estaban desordenados, en cajones.
+
+133
+00:15:09,570 --> 00:15:12,011
+[Diego Alejandro Randisi]: No había un orden.
+
+134
+00:15:15,848 --> 00:15:31,737
+[SPEAKER_11]: Bueno, yo simplemente entiendo que pasó mucho tiempo y que debe haber sido un procedimiento entre cientos de procedimientos en los que participa, pero yo abierto que hay una diferencia bastante marcada entre la declaración que prestó el testigo en la instrucción
+
+135
+00:15:36,320 --> 00:15:49,705
+[SPEAKER_11]: y la que está prestando en el día de hoy, entonces a mí me interesaría, porque es un punto relevante para nosotros, quizás exhibirle esa declaración, simplemente para aclarar el punto vinculado con dónde estaba el papel que mencionó antes.
+
+136
+00:15:49,725 --> 00:16:02,270
+[Sabrina Namer]: Por favor, ¿en qué parte de la declaración estaría lo que le interesa?
+
+137
+00:16:02,490 --> 00:16:02,530
+[SPEAKER_11]: Sí.
+
+138
+00:16:04,429 --> 00:16:11,936
+[SPEAKER_11]: Está en la página 6 de la declaración que prestó en la instrucción.
+
+139
+00:16:20,483 --> 00:16:27,849
+[SPEAKER_11]: La página 6 en... Voy a tratar exactamente, pero... Perdón, es la del día 7 de agosto, ¿no es cierto?
+
+140
+00:16:30,231 --> 00:16:30,311
+[SPEAKER_11]: Sí.
+
+141
+00:16:30,331 --> 00:16:30,471
+[SPEAKER_11]: Bueno.
+
+142
+00:16:30,531 --> 00:16:31,352
+[SPEAKER_11]: Sí, 7 de agosto...
+
+143
+00:16:37,622 --> 00:16:41,886
+[SPEAKER_11]: Dice... ¿Qué fue lo...?
+
+144
+00:16:43,027 --> 00:16:52,114
+[SPEAKER_11]: Había unas hojas, aproximadamente en el sexto renglón, dice... Había unas hojas de carpeta manuscritas... Léalo, doctor, léalo directamente.
+
+145
+00:16:52,154 --> 00:16:54,877
+[SPEAKER_11]: Sí, le leo lo que declaró, simplemente para aclarar.
+
+146
+00:16:55,237 --> 00:16:58,980
+[SPEAKER_11]: Usted dijo... Había unas hojas de carpeta manuscritas que no recuerdo puntualmente.
+
+147
+00:16:59,561 --> 00:17:01,622
+[SPEAKER_11]: El texto, pero en ese momento, nos llamó la atención.
+
+148
+00:17:03,884 --> 00:17:04,425
+[SPEAKER_11]: Y después dice...
+
+149
+00:17:07,015 --> 00:17:11,496
+[SPEAKER_11]: Esos papeles no los encontré yo puntualmente y no recuerdo quién los encontró ni quién me los acercó.
+
+150
+00:17:11,556 --> 00:17:16,978
+[SPEAKER_11]: Estaban dentro de una carpeta que parecía ser de un colegio secundario que en algunas carátulas tenía el nombre de Brenda.
+
+151
+00:17:16,998 --> 00:17:19,539
+[SPEAKER_11]: Era una carpeta de ganchos que se abrían y se sacaban las hojas.
+
+152
+00:17:20,039 --> 00:17:23,560
+[SPEAKER_11]: Nosotros abrimos los ganchos y sacamos los manuscritos que nos llamaban la atención.
+
+153
+00:17:24,700 --> 00:17:33,903
+[SPEAKER_11]: Y después el fiscal le pregunta para que diga a qué se referían los manuscritos en cuestión y usted dice decía algo de una ley, una ley que no sé qué, una ley de algo.
+
+154
+00:17:35,223 --> 00:17:35,263
+[SPEAKER_11]: Eh...
+
+155
+00:17:39,198 --> 00:17:46,462
+[SPEAKER_11]: No sé si recuerda esta declaración y si es escrito que usted dice que se refería a una ley de algo.
+
+156
+00:17:47,562 --> 00:17:49,203
+[SPEAKER_11]: ¿Es este mismo que está diciendo ahora?
+
+157
+00:17:49,223 --> 00:17:56,407
+[SPEAKER_11]: Y en ese caso, si recuerda si efectivamente estaba en el piso o si estaba dentro de una carpeta del colegio.
+
+158
+00:17:56,447 --> 00:17:58,008
+[SPEAKER_11]: Entiendo que pasó mucho tiempo, pero... Sí, sí.
+
+159
+00:17:58,048 --> 00:18:02,950
+[Diego Alejandro Randisi]: Sobre el contenido manuscrito lo recuerdo perfectamente.
+
+160
+00:18:03,630 --> 00:18:04,891
+[Diego Alejandro Randisi]: Eso no tengo dudas.
+
+161
+00:18:06,186 --> 00:18:11,050
+[Diego Alejandro Randisi]: Nunca lo había sentido nombrar, nos llamó la atención, por eso es que se secuestró.
+
+162
+00:18:11,490 --> 00:18:14,813
+[Diego Alejandro Randisi]: Ahora la ubicación, sí, había muchos papeles, mucho desorden.
+
+163
+00:18:19,197 --> 00:18:31,387
+[Diego Alejandro Randisi]: Así que yo, como estaba responsable del allanamiento, había otros oficiales que estaban en cargo de la requisa y me iban acercando a lo que iban encontrando para evaluar si iban a ser secuestrados o no.
+
+164
+00:18:32,827 --> 00:18:34,829
+[SPEAKER_11]: Bien, porque después le leo también, ¿no?
+
+165
+00:18:34,889 --> 00:18:38,912
+[SPEAKER_11]: Pero en la página 7, referido a este papel, ¿no?
+
+166
+00:18:40,594 --> 00:18:44,678
+[SPEAKER_11]: Usted dice, la regla de Tueller es lo que decía el papelito que secuestramos.
+
+167
+00:18:45,739 --> 00:18:58,570
+[SPEAKER_11]: Simplemente esto, si se acuerda, mi único punto es si se acuerda, si lo encontró en el piso o si recuerda, como declaró anteriormente, que estaba en una carpeta o si no se acuerda.
+
+168
+00:19:00,230 --> 00:19:01,091
+[Diego Alejandro Randisi]: No, no lo puedo recordar.
+
+169
+00:19:01,431 --> 00:19:04,613
+[Diego Alejandro Randisi]: Puntualmente, ya le digo, había papeles por todos lados.
+
+170
+00:19:04,894 --> 00:19:18,404
+[Diego Alejandro Randisi]: En el centro de la habitación había una cajonera desarmada con papeles y el mueble este que estaba al costado, que era otra cajonera, o repisas, que también estaban las hojas que yo le mencioné anteriormente, como de alguien que había hecho el colegio secundario.
+
+171
+00:19:19,145 --> 00:19:20,966
+[SPEAKER_11]: Está bien, pero no se acuerda específicamente de eso.
+
+172
+00:19:20,986 --> 00:19:22,207
+[Diego Alejandro Randisi]: No, específicamente no.
+
+173
+00:19:23,728 --> 00:19:24,589
+[SPEAKER_11]: Bueno, está bien.
+
+174
+00:19:24,749 --> 00:19:29,753
+[SPEAKER_11]: No, respecto de esto, y para el testigo en general, nosotros, si no se acuerda, no tenemos más preguntas.
+
+175
+00:19:30,349 --> 00:19:32,010
+[Sabrina Namer]: Muy bien.
+
+176
+00:19:32,030 --> 00:19:34,791
+[Sabrina Namer]: ¿La Fiscalía, alguna pregunta?
+
+177
+00:19:34,811 --> 00:19:36,032
+[SPEAKER_16]: Sí, gracias, señor presidente.
+
+178
+00:19:36,412 --> 00:19:37,513
+[SPEAKER_16]: Buenos días.
+
+179
+00:19:38,914 --> 00:19:40,194
+[SPEAKER_16]: Me dice su rango actual.
+
+180
+00:19:42,055 --> 00:19:43,416
+[SPEAKER_16]: Comisionado mayor.
+
+181
+00:19:43,456 --> 00:19:44,397
+[SPEAKER_16]: ¿Algunas preguntas puntuales?
+
+182
+00:19:44,897 --> 00:19:45,057
+[SPEAKER_16]: Sí.
+
+183
+00:19:47,658 --> 00:19:52,721
+[SPEAKER_16]: Previamente al procedimiento, ¿qué sabían ustedes respecto del domicilio?
+
+184
+00:19:52,741 --> 00:19:54,842
+[SPEAKER_16]: ¿A qué domicilio iban a ir?
+
+185
+00:19:54,862 --> 00:19:58,024
+[SPEAKER_16]: ¿A quién pertenecía?
+
+186
+00:19:58,044 --> 00:20:00,145
+[SPEAKER_16]: ¿Cuál era el interés respecto de ese domicilio?
+
+187
+00:20:02,424 --> 00:20:04,926
+[Diego Alejandro Randisi]: Sí, sabíamos que era el domicilio de Brenda Uliarte.
+
+188
+00:20:07,628 --> 00:20:09,069
+[SPEAKER_16]: ¿El propósito de la diligencia?
+
+189
+00:20:09,089 --> 00:20:10,710
+[SPEAKER_16]: ¿Qué era lo que debían...?
+
+190
+00:20:11,271 --> 00:20:12,852
+[Diego Alejandro Randisi]: No, secuestrar elementos de interés.
+
+191
+00:20:13,232 --> 00:20:18,316
+[Diego Alejandro Randisi]: No recuerdo puntualmente el orden de allanamiento que es lo que decía, pero elementos de interés.
+
+192
+00:20:18,716 --> 00:20:23,000
+[SPEAKER_16]: ¿Y de la perspectiva del caso, cuáles podrían ser esos elementos de interés?
+
+193
+00:20:25,321 --> 00:20:29,124
+[SPEAKER_16]: ¿Tenían en mente alguna clase de elementos, de objetos?
+
+194
+00:20:29,144 --> 00:20:29,845
+[SPEAKER_16]: No, en particular no.
+
+195
+00:20:33,390 --> 00:20:38,592
+[SPEAKER_16]: ¿Tenían previsto o contemplado el secuestro de armamento, armas?
+
+196
+00:20:38,812 --> 00:20:38,992
+[SPEAKER_16]: Sí.
+
+197
+00:20:40,232 --> 00:20:40,912
+[SPEAKER_07]: Sí, obviamente que sí.
+
+198
+00:20:43,213 --> 00:20:44,573
+[SPEAKER_16]: Una breve descripción del lugar.
+
+199
+00:20:44,633 --> 00:20:48,515
+[SPEAKER_16]: Usted hizo referencia a una vivienda familiar, pero si puede ampliar un poco.
+
+200
+00:20:48,915 --> 00:20:56,017
+[Diego Alejandro Randisi]: Bueno, nos recibió el propietario que resultó ser el padre de Brenda Uliarte, el propietario del lugar.
+
+201
+00:20:58,298 --> 00:21:02,499
+[Diego Alejandro Randisi]: Ingresamos por un... Había un local al frente, tipo almacén,
+
+202
+00:21:04,263 --> 00:21:20,348
+[Diego Alejandro Randisi]: Al costado estaba el ingreso a la vivienda, era un pasillo que conducía a varios departamentos y recorrimos el pasillo unos 6, 7 metros, subimos una escalera, esto era un pasillo al aire libre, ¿no?
+
+203
+00:21:22,069 --> 00:21:28,771
+[Diego Alejandro Randisi]: Subimos una escalera y la habitación estaba en un primer piso a la izquierda.
+
+204
+00:21:31,272 --> 00:21:33,653
+[Diego Alejandro Randisi]: Después la escalera seguía y conducía a otro departamento.
+
+205
+00:21:35,758 --> 00:21:38,040
+[SPEAKER_16]: ¿Esas habitaciones estaban individualizadas?
+
+206
+00:21:38,060 --> 00:21:39,301
+[SPEAKER_16]: ¿Había ocupantes?
+
+207
+00:21:39,641 --> 00:21:41,523
+[Diego Alejandro Randisi]: Sí, había ocupantes, sí.
+
+208
+00:21:41,583 --> 00:21:45,686
+[SPEAKER_16]: ¿Y qué procedimiento adoptaron respecto a estos ocupantes?
+
+209
+00:21:45,706 --> 00:21:48,748
+[Diego Alejandro Randisi]: No, ninguno.
+
+210
+00:21:49,169 --> 00:21:57,015
+[Diego Alejandro Randisi]: Hicimos la consulta en su momento con el resto de las personas que habitaban el lugar y nos pidieron solamente identificarlos.
+
+211
+00:22:02,135 --> 00:22:03,735
+[SPEAKER_16]: Algunas preguntas puntuales del procedimiento.
+
+212
+00:22:03,815 --> 00:22:04,816
+[SPEAKER_16]: ¿Recuerda si fue filmado?
+
+213
+00:22:05,436 --> 00:22:06,196
+[Diego Alejandro Randisi]: Sí, fue filmado.
+
+214
+00:22:07,276 --> 00:22:07,816
+[SPEAKER_16]: ¿Cómo se filmó?
+
+215
+00:22:07,996 --> 00:22:08,436
+[SPEAKER_16]: ¿Quién lo filmó?
+
+216
+00:22:09,177 --> 00:22:11,337
+[Diego Alejandro Randisi]: Un oficial que participaba, un oficial nuestro.
+
+217
+00:22:13,197 --> 00:22:15,718
+[SPEAKER_16]: ¿Cómo tenía una cámara portátil del equipo?
+
+218
+00:22:15,738 --> 00:22:17,518
+[Diego Alejandro Randisi]: No, cámara portátil.
+
+219
+00:22:19,579 --> 00:22:20,599
+[SPEAKER_16]: ¿Se obtuvieron fotografías?
+
+220
+00:22:21,659 --> 00:22:22,079
+[Diego Alejandro Randisi]: Sí, también.
+
+221
+00:22:22,899 --> 00:22:24,700
+[SPEAKER_16]: ¿Recuerda, se ha confeccionado un croquis?
+
+222
+00:22:25,120 --> 00:22:25,180
+[SPEAKER_07]: Sí.
+
+223
+00:22:29,353 --> 00:22:31,253
+[SPEAKER_16]: ¿Cómo fue la convocatoria de testigos?
+
+224
+00:22:31,754 --> 00:22:33,154
+[SPEAKER_16]: ¿Usted recuerda algo puntualmente?
+
+225
+00:22:33,174 --> 00:22:34,115
+[Diego Alejandro Randisi]: En la vía pública.
+
+226
+00:22:38,516 --> 00:22:47,020
+[SPEAKER_16]: ¿Recuerda si se labró un documento de cadena de custodia respecto del material secuestrado?
+
+227
+00:22:47,120 --> 00:22:47,260
+[SPEAKER_16]: Sí.
+
+228
+00:22:48,281 --> 00:22:50,141
+[SPEAKER_16]: ¿En una práctica habitual de la fuerza?
+
+229
+00:22:50,882 --> 00:22:51,602
+[SPEAKER_07]: Sí, práctica habitual.
+
+230
+00:22:56,464 --> 00:23:07,051
+[SPEAKER_16]: ¿Algún detalle más que tenga presente o que recuerda respecto de lo que sería el lugar donde habitaba la señorita Brenda Uriarte?
+
+231
+00:23:07,711 --> 00:23:23,601
+[Diego Alejandro Randisi]: La habitación sería 4x4, un baño, la cocina integrada, que había una cocina, digamos como artefacto, que había quedado ahí, y salió un mobiliario roto,
+
+232
+00:23:25,167 --> 00:23:27,709
+[Diego Alejandro Randisi]: La puerta estaba cerrada con llave, no se abrió el propietario.
+
+233
+00:23:30,931 --> 00:23:35,133
+[Diego Alejandro Randisi]: Y no lo puedo precisar ninguna otra cosa más que me haya llamado la atención.
+
+234
+00:23:43,418 --> 00:23:50,123
+[SPEAKER_16]: Usted tiene presente en estas preguntas que le formularon antes, la querella, cómo fue el...
+
+235
+00:23:51,349 --> 00:24:01,173
+[SPEAKER_16]: la labor del personal que procedió a revisar los papeles, concretamente si usted revisó o quién revisó, cómo se distribuyeron esas tareas.
+
+236
+00:24:01,573 --> 00:24:14,898
+[Diego Alejandro Randisi]: Sí, nuestro rol es un oficial que hace las veces de escribiente, que es el que va labrando el acta, y dos o tres oficiales más que se ocupan de la requisa.
+
+237
+00:24:17,659 --> 00:24:20,140
+[Diego Alejandro Randisi]: Yo estaba en el lugar supervisando las tareas,
+
+238
+00:24:23,143 --> 00:24:45,486
+[SPEAKER_16]: Don presidente, nos quedaría por exhibir algunas fotos y el acta y también una parte específica de la filmación del procedimiento vinculado con la pregunta que le he formulado.
+
+239
+00:24:45,666 --> 00:24:46,387
+[SPEAKER_16]: Cuando usted lo disponga.
+
+240
+00:24:48,246 --> 00:24:51,538
+[Sabrina Namer]: Bueno, doctor, a ver si tenemos... ¿Qué fotos?
+
+241
+00:24:51,558 --> 00:24:53,545
+[Sabrina Namer]: ¿Están individualizadas las fotos que le quiere decir el testigo?
+
+242
+00:24:56,022 --> 00:25:03,384
+[SPEAKER_09]: Sí, las fotos para exhibirles serían las fotos identificadas como DSC 0011 hasta la 0067.
+
+243
+00:25:03,864 --> 00:25:13,886
+[SPEAKER_09]: Son las fotos que pedimos que estuvieran disponibles en la presentación del 2 de mayo de 2024 e incorporar al ex el 3 de mayo de 2024 a foja 172-173.
+
+244
+00:25:13,906 --> 00:25:20,587
+[SPEAKER_09]: Y a raíz de eso el tribunal pidió al juzgado que las remitiera y las remitió efectivamente mediante DO 14055-126.
+
+245
+00:25:23,708 --> 00:25:31,413
+[Sabrina Namer]: La idea es ir pasándolas rápidamente como para que las vea y en alguna en particular vamos a hacerle alguna pregunta más concreta.
+
+246
+00:26:17,035 --> 00:26:26,819
+[SPEAKER_09]: Si no, si no se pueden ir pasando, vamos directamente a unas fotos en particular, como para no estar... Vamos a la número 62.
+
+247
+00:26:27,179 --> 00:26:42,886
+[SPEAKER_09]: No sé si ahí ve el papel.
+
+248
+00:26:43,186 --> 00:26:46,788
+[SPEAKER_09]: ¿Recuerda qué era ese papel que se ve en la foto?
+
+249
+00:26:50,040 --> 00:26:55,564
+[Diego Alejandro Randisi]: Coincide con lo que yo había descrito del papel manuscrito en letra clara, imprenta, ¿sí?
+
+250
+00:26:56,585 --> 00:27:01,268
+[SPEAKER_09]: Y viendo esa foto, ¿recuerda algo más con relación a dónde es que se encontró?
+
+251
+00:27:01,628 --> 00:27:04,010
+[SPEAKER_09]: Lo que le preguntaba antes el abogado de la querella.
+
+252
+00:27:05,151 --> 00:27:07,873
+[Diego Alejandro Randisi]: Tengo el recuerdo que estaba en el resto de una cajonera.
+
+253
+00:27:14,858 --> 00:27:17,660
+[Diego Alejandro Randisi]: Había bastante desorden en el lugar, pero sí, lo recuerdo que estaba así, joa.
+
+254
+00:27:18,302 --> 00:27:21,664
+[Diego Alejandro Randisi]: el resto una cajonera, ahí junto con el resto una cajonera.
+
+255
+00:27:21,684 --> 00:27:22,105
+[SPEAKER_09]: Está bien.
+
+256
+00:27:22,885 --> 00:27:25,367
+[SPEAKER_09]: Pasamos a la siguiente foto, la número 63.
+
+257
+00:27:25,627 --> 00:27:40,697
+[SPEAKER_09]: Ese es el lugar donde se encuentra, que usted recuerda.
+
+258
+00:27:40,937 --> 00:27:41,457
+[SPEAKER_09]: Sí, sí, sí.
+
+259
+00:27:42,218 --> 00:27:45,400
+[SPEAKER_09]: ¿Sabe quién la encontró concretamente?
+
+260
+00:27:46,672 --> 00:27:52,694
+[SPEAKER_09]: ¿Usted habló antes de dos o tres personas que hacían la revisión, pero concretamente el apellido de esa persona, el que encontró ese papel?
+
+261
+00:27:54,755 --> 00:27:56,476
+[SPEAKER_09]: No, no se lo puedo apreciar con exactitud.
+
+262
+00:27:58,296 --> 00:27:59,477
+[SPEAKER_09]: ¿Y quién saca la fotografía?
+
+263
+00:27:59,497 --> 00:28:01,458
+[SPEAKER_09]: No, tampoco.
+
+264
+00:28:02,558 --> 00:28:02,798
+[SPEAKER_09]: No, no.
+
+265
+00:28:07,393 --> 00:28:18,396
+[SPEAKER_09]: Bueno, vamos a pedir entonces que se exhiba un fragmento, un video, a ver si tal vez viéndolo usted recuerda alguna precisión más con respecto a quién encontró el papel.
+
+266
+00:28:21,938 --> 00:28:29,400
+[SPEAKER_09]: El video está identificado como 004-2437-URSA1, termina en 23-2403-1030 y nos interesa el minuto 5.22 y de ahí unos segundos en adelante.
+
+267
+00:28:43,411 --> 00:29:01,397
+[SPEAKER_02]: A ver, lo pausamos ahí.
+
+268
+00:29:15,092 --> 00:29:16,892
+[SPEAKER_09]: La persona que está con la cámara de fotos.
+
+269
+00:29:17,873 --> 00:29:19,173
+[SPEAKER_09]: Sí.
+
+270
+00:29:19,193 --> 00:29:19,493
+[SPEAKER_09]: ¿Quién es?
+
+271
+00:29:19,733 --> 00:29:20,073
+[SPEAKER_09]: ¿Recuerda?
+
+272
+00:29:22,233 --> 00:29:23,374
+[Diego Alejandro Randisi]: Se llega a ver en un momento el rostro.
+
+273
+00:29:24,134 --> 00:29:26,454
+[Diego Alejandro Randisi]: Nos obligamos a que yo trabaje habitualmente, por eso le digo.
+
+274
+00:29:29,235 --> 00:29:30,255
+[SPEAKER_07]: No, no recuerdo el apellido.
+
+275
+00:29:30,335 --> 00:29:30,435
+[SPEAKER_07]: ¿No?
+
+276
+00:29:30,835 --> 00:29:30,935
+[Diego Alejandro Randisi]: No.
+
+277
+00:29:31,655 --> 00:29:31,995
+[SPEAKER_07]: Está bien.
+
+278
+00:29:37,616 --> 00:29:38,516
+[SPEAKER_09]: No, entonces no hay más preguntas.
+
+279
+00:29:40,337 --> 00:29:40,937
+[Sabrina Namer]: Muy bien.
+
+280
+00:29:41,017 --> 00:29:41,617
+[Sabrina Namer]: ¿Alguna otra pregunta?
+
+281
+00:29:42,393 --> 00:29:46,397
+[SPEAKER_16]: Estaría pendiente el tema del acta para el reconocimiento de la firma.
+
+282
+00:29:47,358 --> 00:29:47,859
+[Sabrina Namer]: Ah, bueno.
+
+283
+00:29:48,460 --> 00:29:49,340
+[Sabrina Namer]: A ver si está el acta.
+
+284
+00:29:49,361 --> 00:29:50,181
+[Sabrina Namer]: ¿La tienen para chivir?
+
+285
+00:29:51,323 --> 00:29:51,623
+[SPEAKER_16]: Sí, sí.
+
+286
+00:29:53,064 --> 00:29:54,386
+[Sabrina Namer]: Bueno, le chivimos original.
+
+287
+00:30:14,422 --> 00:30:15,262
+[Diego Alejandro Randisi]: Reconozco mi firma, sí.
+
+288
+00:30:17,703 --> 00:30:19,003
+[SPEAKER_16]: Bueno, no tengo más preguntas.
+
+289
+00:30:19,043 --> 00:30:19,764
+[SPEAKER_16]: Gracias, comisionado.
+
+290
+00:30:19,824 --> 00:30:21,144
+[SPEAKER_16]: Gracias, señora presidenta.
+
+291
+00:30:21,644 --> 00:30:22,044
+[Sabrina Namer]: De nada.
+
+292
+00:30:22,344 --> 00:30:23,345
+[Sabrina Namer]: Bueno, muchas gracias.
+
+293
+00:30:23,405 --> 00:30:28,206
+[Sabrina Namer]: Entonces, si no hay más preguntas, puede retirarse y si necesita alguna constancia, se la... Ah, perdón, doctor.
+
+294
+00:30:28,226 --> 00:30:28,446
+[SPEAKER_06]: No lo vi.
+
+295
+00:30:28,466 --> 00:30:28,646
+[SPEAKER_06]: No lo vi.
+
+296
+00:30:28,686 --> 00:30:29,306
+[Sabrina Namer]: Adelante, doctor.
+
+297
+00:30:29,326 --> 00:30:30,427
+[Sabrina Namer]: Muy breve, señora presidenta.
+
+298
+00:30:30,467 --> 00:30:30,827
+[Sabrina Namer]: Comisionado.
+
+299
+00:30:31,827 --> 00:30:31,887
+[Sabrina Namer]: Sí.
+
+300
+00:30:31,967 --> 00:30:32,707
+[Sabrina Namer]: Espera que me corro, pues.
+
+301
+00:30:32,728 --> 00:30:32,968
+[Sabrina Namer]: No lo veo.
+
+302
+00:30:33,868 --> 00:30:34,208
+[SPEAKER_06]: Ahí está.
+
+303
+00:30:34,248 --> 00:30:34,488
+[SPEAKER_06]: Eh...
+
+304
+00:30:43,472 --> 00:30:45,713
+[SPEAKER_06]: Algunas preguntas puntuales o algunas aclaraciones.
+
+305
+00:30:45,953 --> 00:30:47,694
+[SPEAKER_06]: Usted nos habló de mobiliario roto.
+
+306
+00:30:48,615 --> 00:30:50,596
+[SPEAKER_06]: ¿Nos puede describir qué mobiliario era?
+
+307
+00:30:50,676 --> 00:30:51,737
+[SPEAKER_06]: ¿Qué tan roto estaba?
+
+308
+00:30:52,637 --> 00:30:55,559
+[SPEAKER_06]: ¿A qué se refiere con mobiliario roto concretamente?
+
+309
+00:30:55,599 --> 00:31:04,144
+[Diego Alejandro Randisi]: Había la parte de abajo un somier abierto en la parte de abajo, sin patas, o sea, con la tela rasgada.
+
+310
+00:31:08,586 --> 00:31:09,447
+[Diego Alejandro Randisi]: Después ese...
+
+311
+00:31:10,588 --> 00:31:15,591
+[Diego Alejandro Randisi]: Ese mueble ahí se ve en la foto, estaban los cajones dispersos, no estaban en su lugar.
+
+312
+00:31:17,052 --> 00:31:21,814
+[SPEAKER_06]: Ese somier estaba en condiciones de ser usado, tenía sábanas, tenía una fazada, almohadas.
+
+313
+00:31:22,234 --> 00:31:25,296
+[Diego Alejandro Randisi]: Nada, ropa no había en el lugar.
+
+314
+00:31:25,836 --> 00:31:35,442
+[SPEAKER_06]: A usted por las características del lugar, ¿le dio la impresión que en ese lugar habitaba gente, había gente ahí habitando, que era un lugar que estaba cerrado hacía mucho tiempo, que...
+
+315
+00:31:36,482 --> 00:31:37,342
+[SPEAKER_06]: ¿Me comprende lo que le digo?
+
+316
+00:31:37,382 --> 00:31:37,862
+[SPEAKER_06]: Sí, sí, sí.
+
+317
+00:31:38,482 --> 00:31:46,044
+[SPEAKER_06]: Esto que me dice que estaban los muebles rotos y que no había ropa y que no... Muebles como que habían sido dejados en el lugar.
+
+318
+00:31:46,344 --> 00:31:51,105
+[Diego Alejandro Randisi]: Había instalación de televisión por cable, digamos.
+
+319
+00:31:53,246 --> 00:31:58,467
+[Diego Alejandro Randisi]: Había una cocina, artefacto de cocina que estaba en el lugar, cocina de Rafa.
+
+320
+00:32:01,238 --> 00:32:02,859
+[SPEAKER_06]: el baño estaba en condiciones de uso también.
+
+321
+00:32:03,540 --> 00:32:06,622
+[SPEAKER_06]: ¿Sabes si esa cocina funcionaba, si ese televisor funcionaba?
+
+322
+00:32:07,043 --> 00:32:09,365
+[SPEAKER_06]: No, televisor no había, estaba el decodificador únicamente.
+
+323
+00:32:12,987 --> 00:32:14,248
+[Diego Alejandro Randisi]: La cocina tenía todas sus partes.
+
+324
+00:32:15,670 --> 00:32:18,492
+[Diego Alejandro Randisi]: Puedo constatar que funcionaba en ese momento, pero tenía todas sus partes.
+
+325
+00:32:20,373 --> 00:32:24,457
+[Diego Alejandro Randisi]: En el horno había utensilios de cocina,
+
+326
+00:32:26,348 --> 00:32:27,969
+[Diego Alejandro Randisi]: pasadera o algo así.
+
+327
+00:32:28,149 --> 00:32:29,830
+[SPEAKER_06]: ¿Había una heladera con alimentos?
+
+328
+00:32:29,850 --> 00:32:29,890
+[SPEAKER_06]: No.
+
+329
+00:32:30,230 --> 00:32:31,170
+[SPEAKER_06]: ¿Alimentos frescos?
+
+330
+00:32:31,971 --> 00:32:32,551
+[SPEAKER_06]: No.
+
+331
+00:32:38,154 --> 00:32:41,515
+[SPEAKER_06]: ¿Le han mostrado unas fotografías donde aparece un papel?
+
+332
+00:32:42,796 --> 00:32:42,956
+[SPEAKER_06]: Sí.
+
+333
+00:32:45,277 --> 00:32:49,119
+[SPEAKER_06]: ¿Usted sabe cuándo, en qué momento del procedimiento fueron tomadas esas fotos?
+
+334
+00:32:53,938 --> 00:32:58,582
+[Diego Alejandro Randisi]: Nosotros ni bien ingresamos al lugar, inmediatamente se empieza con las tareas de requisa.
+
+335
+00:33:00,203 --> 00:33:04,526
+[SPEAKER_06]: Pero la fotografía del papel concretamente, ¿saben qué momento fue tomada?
+
+336
+00:33:06,467 --> 00:33:07,348
+[SPEAKER_06]: Al momento de ser hallado.
+
+337
+00:33:09,350 --> 00:33:11,791
+[SPEAKER_06]: Y en el lugar donde fue hallado, ¿se refiere a eso?
+
+338
+00:33:12,172 --> 00:33:12,432
+[SPEAKER_06]: Claro.
+
+339
+00:33:13,273 --> 00:33:18,236
+[SPEAKER_06]: O una vez encontrado el papel y listo para llevárselo con motivo de la diligencia.
+
+340
+00:33:18,296 --> 00:33:19,357
+[SPEAKER_06]: ¿Me comprende mi pregunta?
+
+341
+00:33:19,397 --> 00:33:20,378
+[SPEAKER_06]: Sí, sí, lo comprendo.
+
+342
+00:33:22,974 --> 00:33:51,506
+[Diego Alejandro Randisi]: nosotros trabajamos en lugar con los testigos hábiles el personal que encuentra el papel lo lee y en ese momento que se identifica como para secuestrar se le toma la fotografía donde se lo encuentra pero previamente esto está a la vista de los testigos no podemos fotografiar cada papel que se encuentra en el lugar si después no se va a secuestrar seríamos de definición que no sería necesaria
+
+343
+00:33:52,516 --> 00:33:57,177
+[SPEAKER_06]: O sea, ven el papel, pero la foto se toma donde estaba el papel, donde fue encontrado el papel.
+
+344
+00:33:57,437 --> 00:33:59,757
+[SPEAKER_06]: Y se hace contar en el acta la ubicación también.
+
+345
+00:33:59,998 --> 00:34:00,518
+[SPEAKER_06]: Perfecto.
+
+346
+00:34:01,598 --> 00:34:03,318
+[SPEAKER_06]: Y le hago la última consulta, comisionado.
+
+347
+00:34:03,538 --> 00:34:07,879
+[SPEAKER_06]: ¿Usted sabe por qué ese video está en blanco y negro?
+
+348
+00:34:09,239 --> 00:34:16,341
+[Diego Alejandro Randisi]: No, es una cámara que quizás, cuando hay poca iluminación, se activa la visión nocturna, el modo nocturno, y se pone así.
+
+349
+00:34:16,381 --> 00:34:17,021
+[Diego Alejandro Randisi]: Se pone así.
+
+350
+00:34:17,181 --> 00:34:18,721
+[SPEAKER_06]: ¿Y sabe quién filmó el video?
+
+351
+00:34:19,281 --> 00:34:20,902
+[SPEAKER_06]: No, no sé quién importaba la cámara, no.
+
+352
+00:34:21,322 --> 00:34:22,142
+[SPEAKER_06]: No recuerdo.
+
+353
+00:34:22,983 --> 00:34:24,504
+[SPEAKER_06]: Muy bien, gracias señora Presidenta.
+
+354
+00:34:28,106 --> 00:34:28,667
+[Sabrina Namer]: Ahora sí, ¿no?
+
+355
+00:34:28,687 --> 00:34:30,808
+[Sabrina Namer]: A ver, no hay más preguntas.
+
+356
+00:34:30,888 --> 00:34:33,470
+[Sabrina Namer]: Bueno, ahora sí, entonces concluyó su declaración.
+
+357
+00:34:33,530 --> 00:34:34,671
+[Sabrina Namer]: Le agradecemos su presencia.
+
+358
+00:34:34,691 --> 00:34:36,312
+[Diego Alejandro Randisi]: A ustedes, muchas gracias.
+
+359
+00:34:39,994 --> 00:34:41,515
+[Sabrina Namer]: Hacemos pasar al testigo.
+
+360
+00:34:42,796 --> 00:34:43,436
+[Sabrina Namer]: Adelante, sí.
+
+361
+00:34:45,238 --> 00:34:45,718
+[Sabrina Namer]: Noviskin.
+
+362
+00:34:58,353 --> 00:35:06,159
+[Novitsky]: Bueno, bueno, después lo vemos otra vez.
+
+363
+00:35:23,345 --> 00:35:23,685
+[Novitsky]: Bueno, bueno, bueno.
+
+364
+00:35:54,378 --> 00:35:56,859
+[Sabrina Namer]: Buen día, señor Novitsky, ¿cómo está?
+
+365
+00:35:56,879 --> 00:35:57,319
+[Oscar Aníbal Novitsky]: ¿Me escucha bien?
+
+366
+00:35:57,339 --> 00:35:57,599
+[Sabrina Namer]: Sí.
+
+367
+00:35:57,679 --> 00:36:07,501
+[Sabrina Namer]: Bueno, mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal, que está llevando adelante este juicio oral y público al que usted ha sido convocado en calidad de testigo.
+
+368
+00:36:08,382 --> 00:36:21,465
+[Sabrina Namer]: Antes de recibir la declaración, le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se comete cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+369
+00:36:22,385 --> 00:36:25,266
+[Sabrina Namer]: Asimismo, establece que le recibamos juramento a decir verdad.
+
+370
+00:36:25,847 --> 00:36:30,789
+[Sabrina Namer]: Le pregunto si jura o promete, acuerdo sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+371
+00:36:31,269 --> 00:36:31,729
+[Oscar Aníbal Novitsky]: Sí, juro.
+
+372
+00:36:32,029 --> 00:36:32,870
+[Sabrina Namer]: Bien.
+
+373
+00:36:32,890 --> 00:36:34,670
+[Sabrina Namer]: Dígame, por favor, su nombre, apellido completo.
+
+374
+00:36:34,950 --> 00:36:35,931
+[Oscar Aníbal Novitsky]: Oscar Aníbal Novitsky.
+
+375
+00:36:37,411 --> 00:36:38,512
+[Sabrina Namer]: ¿Qué edad tiene?
+
+376
+00:36:38,572 --> 00:36:39,012
+[Oscar Aníbal Novitsky]: 42 años.
+
+377
+00:36:42,153 --> 00:36:42,994
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+378
+00:36:43,574 --> 00:36:44,414
+[Oscar Aníbal Novitsky]: Secundario completo.
+
+379
+00:36:47,336 --> 00:36:48,656
+[Sabrina Namer]: ¿Su profesión u ocupación?
+
+380
+00:36:48,676 --> 00:36:50,317
+[Oscar Aníbal Novitsky]: Policía de seguridad aeroportuaria.
+
+381
+00:36:55,595 --> 00:36:55,735
+[Sabrina Namer]: Bien.
+
+382
+00:36:56,156 --> 00:37:00,038
+[Sabrina Namer]: Señor Novigy, cuando usted se registró en el tribunal, le informaron quiénes son las partes en este debate.
+
+383
+00:37:00,319 --> 00:37:06,383
+[Sabrina Namer]: Les pregunto si las conoce, si tiene con eso alguna relación de amistad, enemistades, deudor acreedor, alguna situación que le impida decir la verdad.
+
+384
+00:37:06,743 --> 00:37:07,244
+[Oscar Aníbal Novitsky]: No, ninguna.
+
+385
+00:37:11,166 --> 00:37:13,648
+[Sabrina Namer]: Su testimonio fue requerido por distintas partes de este debate.
+
+386
+00:37:13,668 --> 00:37:16,891
+[Sabrina Namer]: Le voy a ceder la palabra a la querella para que empiece.
+
+387
+00:37:17,331 --> 00:37:18,412
+[Sabrina Namer]: Bien, adelante, doctor.
+
+388
+00:37:18,432 --> 00:37:18,852
+[SPEAKER_11]: Hola, ¿cómo está?
+
+389
+00:37:19,172 --> 00:37:20,033
+[SPEAKER_11]: ¿Cómo le va?
+
+390
+00:37:21,344 --> 00:37:30,809
+[SPEAKER_11]: Bueno, tenemos algunas preguntas muy específicas, pero la primera es si recuerda haber participado de algún allanamiento en el marco de esta investigación.
+
+391
+00:37:31,569 --> 00:37:32,349
+[SPEAKER_11]: Sí, sí, recuerdo.
+
+392
+00:37:32,930 --> 00:37:35,551
+[SPEAKER_11]: ¿En cuántos allanamientos participó?
+
+393
+00:37:37,212 --> 00:37:37,772
+[Oscar Aníbal Novitsky]: Creo que uno.
+
+394
+00:37:38,532 --> 00:37:38,732
+[SPEAKER_11]: ¿Uno?
+
+395
+00:37:39,553 --> 00:37:41,954
+[SPEAKER_11]: ¿Recuerda a quién era o en qué domicilio era?
+
+396
+00:37:42,434 --> 00:37:49,878
+[Oscar Aníbal Novitsky]: Era en un domicilio, que era una de las chicas que estaba involucrada y me atendió el padre en un kiosco.
+
+397
+00:37:52,075 --> 00:37:54,897
+[Oscar Aníbal Novitsky]: Ingresamos y bueno, se secuestró papeles varios.
+
+398
+00:37:55,177 --> 00:37:58,099
+[Oscar Aníbal Novitsky]: Igualmente mucho no recuerdo sobre el procedimiento.
+
+399
+00:37:59,640 --> 00:38:01,381
+[SPEAKER_11]: ¿Cuál era su rol en ese procedimiento?
+
+400
+00:38:04,783 --> 00:38:07,144
+[Oscar Aníbal Novitsky]: Creo que estaba de auxiliar en ese momento.
+
+401
+00:38:08,185 --> 00:38:09,185
+[Oscar Aníbal Novitsky]: La verdad no me acuerdo.
+
+402
+00:38:11,227 --> 00:38:12,848
+[Oscar Aníbal Novitsky]: O tipo organizador también.
+
+403
+00:38:13,868 --> 00:38:14,489
+[SPEAKER_11]: ¿Cuántos eran?
+
+404
+00:38:16,070 --> 00:38:16,790
+[Oscar Aníbal Novitsky]: No, no recuerdo.
+
+405
+00:38:19,171 --> 00:38:21,493
+[SPEAKER_11]: No recuerda cuánto personal de Fuerza de Seguridad había.
+
+406
+00:38:22,015 --> 00:38:42,540
+[Oscar Aníbal Novitsky]: Siempre somos cuatro, no recuerdo en ese momento particular, pero somos siempre cuatro investigaciones, gente de la seguridad preventiva, y en ese particular fue a cargo un oficial superior, porque era por la causa, ¿no?
+
+407
+00:38:43,740 --> 00:38:45,941
+[SPEAKER_11]: ¿Recuerda cuál era su rango en ese momento?
+
+408
+00:38:47,941 --> 00:38:49,161
+[Oscar Aníbal Novitsky]: Supongo que principal, ¿no?
+
+409
+00:38:50,142 --> 00:38:50,682
+[Oscar Aníbal Novitsky]: Principal.
+
+410
+00:38:51,102 --> 00:38:51,542
+[Oscar Aníbal Novitsky]: O mayor.
+
+411
+00:38:52,583 --> 00:39:00,706
+[SPEAKER_11]: Bueno, entonces, durante el procedimiento, ¿recuerda a qué lugares ingresaron o a qué lugares revisaron?
+
+412
+00:39:00,726 --> 00:39:18,732
+[Oscar Aníbal Novitsky]: Lo que recuerdo es que ingresamos, nos atendió el padre de la chica, ingresamos, fuimos a una habitación que era chiquita y allanamos lugares.
+
+413
+00:39:19,492 --> 00:39:21,453
+[SPEAKER_11]: ¿Lo que allanaron fue solamente esa habitación chiquita?
+
+414
+00:39:21,493 --> 00:39:21,533
+[SPEAKER_11]: Sí.
+
+415
+00:39:22,261 --> 00:39:24,122
+[Oscar Aníbal Novitsky]: No, todo, creo que todo.
+
+416
+00:39:25,882 --> 00:39:26,782
+[Oscar Aníbal Novitsky]: No me acuerdo de la orden.
+
+417
+00:39:26,802 --> 00:39:29,983
+[SPEAKER_11]: No, no, pero más allá de la orden, lo que usted recuerda.
+
+418
+00:39:30,003 --> 00:39:31,164
+[Oscar Aníbal Novitsky]: No, no me acuerdo, no, no recuerdo.
+
+419
+00:39:32,184 --> 00:39:36,325
+[SPEAKER_11]: ¿Y la habitación, chiquita, les dijeron de quién era esa habitación?
+
+420
+00:39:36,545 --> 00:39:36,965
+[Oscar Aníbal Novitsky]: Sí, sí.
+
+421
+00:39:38,066 --> 00:39:38,686
+[SPEAKER_11]: ¿Qué les dijeron?
+
+422
+00:39:38,906 --> 00:39:41,507
+[Oscar Aníbal Novitsky]: Nos llevó el padre, que era de la chica.
+
+423
+00:39:42,567 --> 00:39:45,368
+[SPEAKER_11]: Bien, ¿y recuerda cómo estaba la habitación, qué había?
+
+424
+00:39:46,443 --> 00:39:54,389
+[Oscar Aníbal Novitsky]: Yo tengo unos vagos recuerdos, era una habitación desordenada, con pocas cosas, como que no había alguien habitando en ese momento.
+
+425
+00:39:56,370 --> 00:39:57,651
+[Oscar Aníbal Novitsky]: Es la impresión que me dio.
+
+426
+00:39:59,112 --> 00:40:03,715
+[SPEAKER_11]: ¿Y ahí en el procedimiento qué procedieron a hacer?
+
+427
+00:40:03,775 --> 00:40:04,356
+[SPEAKER_11]: ¿Revisaron...?
+
+428
+00:40:05,777 --> 00:40:13,022
+[Oscar Aníbal Novitsky]: Lo de siempre, se ingresa, se lee la orden, siempre en presencia de testigos.
+
+429
+00:40:14,684 --> 00:40:21,688
+[Oscar Aníbal Novitsky]: se revisa y se lleva la documentación o elementos que diga la orden.
+
+430
+00:40:22,048 --> 00:40:25,210
+[Oscar Aníbal Novitsky]: En ese caso creo que fueron papeles varios.
+
+431
+00:40:26,551 --> 00:40:28,792
+[SPEAKER_11]: ¿Lo que encontraron de interés entonces fueron esos papeles?
+
+432
+00:40:30,353 --> 00:40:39,218
+[Oscar Aníbal Novitsky]: Sí, no me acuerdo si secuestró algo más, pero sé que papeles hubo porque había uno en particular que nos llamó la atención y lo llevamos.
+
+433
+00:40:41,079 --> 00:40:42,680
+[SPEAKER_11]: ¿Recuerda qué era ese papel en particular?
+
+434
+00:40:43,278 --> 00:40:52,866
+[Oscar Aníbal Novitsky]: Sí, estaba un manuscrito que me acuerdo que en ese momento lo googleamos, la ley de Truller o Truller.
+
+435
+00:40:54,467 --> 00:40:59,431
+[SPEAKER_11]: ¿Recuerda en qué consistía el manuscrito o en qué consistía esa ley aproximadamente?
+
+436
+00:40:59,451 --> 00:41:06,898
+[Oscar Aníbal Novitsky]: No me acuerdo si estaba escrita, no sé si es una ley textual o... Yo sé que lo googleamos y era una persona la...
+
+437
+00:41:10,053 --> 00:41:20,477
+[Oscar Aníbal Novitsky]: las posibilidades que tiene de defenderse en un enfrentamiento cuando te están atacando con un arma blanca y vos tenés un arma de fuego.
+
+438
+00:41:23,098 --> 00:41:24,558
+[SPEAKER_11]: ¿Recuerdas quién lo encontró ese papel?
+
+439
+00:41:25,639 --> 00:41:26,699
+[Oscar Aníbal Novitsky]: No, la verdad no.
+
+440
+00:41:27,119 --> 00:41:28,180
+[SPEAKER_11]: ¿Recuerdas quién lo encontró usted?
+
+441
+00:41:29,820 --> 00:41:31,081
+[Oscar Aníbal Novitsky]: No, puede ser.
+
+442
+00:41:32,541 --> 00:41:33,121
+[Oscar Aníbal Novitsky]: No lo recuerdo.
+
+443
+00:41:35,982 --> 00:41:37,383
+[SPEAKER_11]: ¿Y recuerda dónde estabas?
+
+444
+00:41:40,061 --> 00:41:51,404
+[Oscar Aníbal Novitsky]: La verdad que no, la verdad que creo que habían filmaciones igual, ingresamos con cámara o... ¿Esa filmación sabe quién la hizo, quién era la persona que filmaba?
+
+445
+00:41:52,484 --> 00:41:59,426
+[Oscar Aníbal Novitsky]: No me acuerdo quién tenía la cámara, tendría que tener la oficina, alguna oficina nuestra.
+
+446
+00:42:01,506 --> 00:42:06,668
+[SPEAKER_11]: Si usted viese la filmación, ¿cree que podría identificar quién encontró el papel?
+
+447
+00:42:06,768 --> 00:42:07,528
+[Oscar Aníbal Novitsky]: Sí, obvio, sí.
+
+448
+00:42:08,408 --> 00:42:20,011
+[SPEAKER_11]: Entonces, vamos a solicitar que se le exhiba la misma afirmación que había identificado la Fiscalía previamente, a ver si... ¿Día?
+
+449
+00:42:20,031 --> 00:42:20,092
+[SPEAKER_11]: Sí.
+
+450
+00:43:56,366 --> 00:44:00,368
+[SPEAKER_02]: Literatura, literatura, química.
+
+451
+00:44:05,010 --> 00:44:09,873
+[SPEAKER_02]: Si querés, una comunicación, nos mencionamos, ¿te parece?
+
+452
+00:44:09,893 --> 00:44:09,933
+[SPEAKER_02]: Sí.
+
+453
+00:44:10,593 --> 00:44:11,934
+[SPEAKER_02]: ¿Para ver qué quieren hacer con los apuntes?
+
+454
+00:44:11,974 --> 00:44:12,254
+[SPEAKER_02]: ¿Eso?
+
+455
+00:44:12,874 --> 00:44:18,076
+[SPEAKER_02]: Bueno.
+
+456
+00:44:18,096 --> 00:44:18,656
+[SPEAKER_02]: No te llego.
+
+457
+00:44:33,902 --> 00:44:34,262
+[SPEAKER_02]: ¿Viste?
+
+458
+00:44:34,502 --> 00:44:36,603
+[SPEAKER_02]: Esa no es.
+
+459
+00:44:43,103 --> 00:44:59,959
+[SPEAKER_11]: Bueno, la verdad es que tampoco se ve con demasiada precisión, pero de ese video recuerda, al menos puede recordar quién era la persona quizás que llevaba la cámara por ver a los demás.
+
+460
+00:45:00,380 --> 00:45:02,802
+[Oscar Aníbal Novitsky]: Era mi voz, yo estaba hablando.
+
+461
+00:45:04,644 --> 00:45:06,986
+[Oscar Aníbal Novitsky]: No recuerdo si era yo el que llevaba la cámara, era mi voz.
+
+462
+00:45:08,349 --> 00:45:08,809
+[SPEAKER_11]: Era su voz.
+
+463
+00:45:09,210 --> 00:45:12,793
+[SPEAKER_11]: Y de ese video, ¿recuerda entonces si fue usted quien encontró el papel o no?
+
+464
+00:45:13,193 --> 00:45:13,854
+[Oscar Aníbal Novitsky]: Puede ser, sí.
+
+465
+00:45:16,216 --> 00:45:23,462
+[Oscar Aníbal Novitsky]: No sé si era el trocito de papel o si era el otro que... O el papel más... Pero sí, puede ser.
+
+466
+00:45:23,482 --> 00:45:31,389
+[SPEAKER_11]: Quizás, Ferso, también entonces pediríamos que se exhiba lo que se exhibió antes también, la imagen con el papel en cuestión.
+
+467
+00:45:31,429 --> 00:45:32,750
+[SPEAKER_11]: Se le puede exhibir la fiscalía también.
+
+468
+00:45:51,428 --> 00:45:56,372
+[SPEAKER_11]: No sé si recuerda ese papel en particular.
+
+469
+00:45:57,713 --> 00:45:59,355
+[Oscar Aníbal Novitsky]: No, la verdad que no.
+
+470
+00:46:02,878 --> 00:46:07,181
+[SPEAKER_11]: Bueno, sí, entiendo que pasó mucho tiempo y que es complicado.
+
+471
+00:46:07,702 --> 00:46:10,885
+[SPEAKER_11]: Simplemente entonces una cosa más y eso está.
+
+472
+00:46:11,605 --> 00:46:18,711
+[SPEAKER_11]: Dado que no recuerda, sí solicitaría también si le puedo leer una partecita muy breve de su declaración en la página 3.
+
+473
+00:46:18,851 --> 00:46:18,931
+[SPEAKER_11]: Sí.
+
+474
+00:46:22,075 --> 00:46:28,521
+[SPEAKER_11]: en la página 5 perdón usted declaró en esta causa en la etapa de instrucciones ¿así?
+
+475
+00:46:29,702 --> 00:46:47,558
+[SPEAKER_11]: bueno en esa declaración usted refirió sobre este papel en particular que estaba en un cajón o en la mesita de la tele eso fue lo que dijo en ese momento no sé si con esta referencia puede recordar ahora algo más
+
+476
+00:46:49,322 --> 00:46:53,807
+[Oscar Aníbal Novitsky]: Ahí se veía que encontramos papeles en un cajón, yo supongo que habrá estado en el cajón.
+
+477
+00:46:54,488 --> 00:46:55,590
+[SPEAKER_11]: ¿Adentro del cajón?
+
+478
+00:46:56,150 --> 00:46:58,293
+[Oscar Aníbal Novitsky]: Supongo que sí, la verdad es que no lo puedo precisar.
+
+479
+00:46:59,755 --> 00:47:04,401
+[SPEAKER_11]: Bueno, está bien, igual si no lo puede precisar nosotros no tenemos más preguntas.
+
+480
+00:47:04,721 --> 00:47:05,182
+[SPEAKER_11]: Sí, antes...
+
+481
+00:47:08,577 --> 00:47:12,040
+[SPEAKER_05]: No, no, es solamente una aclaración, señor.
+
+482
+00:47:13,041 --> 00:47:13,902
+[SPEAKER_05]: Usted lo dijo al pasar.
+
+483
+00:47:14,042 --> 00:47:22,589
+[SPEAKER_05]: Este tema de la regla de Tudel, ¿usted la conoció porque se metió en Google o usted en la instrucción que tiene como policía la conocía de antemano?
+
+484
+00:47:23,010 --> 00:47:28,475
+[Oscar Aníbal Novitsky]: Yo en algún momento he escuchado eso, de la ley esa.
+
+485
+00:47:31,357 --> 00:47:33,939
+[Oscar Aníbal Novitsky]: No es que yo tenga la instrucción sobre eso ni nada.
+
+486
+00:47:34,460 --> 00:47:35,621
+[Oscar Aníbal Novitsky]: Me llamó la atención y lo...
+
+487
+00:47:36,979 --> 00:47:38,741
+[Oscar Aníbal Novitsky]: Lo averigüé, averigüé bien qué era.
+
+488
+00:47:39,202 --> 00:47:43,266
+[SPEAKER_05]: Pero por eso le pregunto, ¿en la academia ustedes no le enseñan el tema de la regla cubana?
+
+489
+00:47:43,326 --> 00:47:45,228
+[Oscar Aníbal Novitsky]: No, yo no recuerdo más enseñar.
+
+490
+00:47:45,268 --> 00:47:45,548
+[Oscar Aníbal Novitsky]: Gracias.
+
+491
+00:47:54,217 --> 00:47:54,537
+[SPEAKER_16]: Sí, gracias.
+
+492
+00:47:54,557 --> 00:47:56,759
+[SPEAKER_16]: Buenos días.
+
+493
+00:47:56,799 --> 00:47:57,520
+[SPEAKER_16]: ¿Su rango actual?
+
+494
+00:47:58,060 --> 00:47:59,101
+[Oscar Aníbal Novitsky]: Oficial mayor.
+
+495
+00:47:59,141 --> 00:47:59,442
+[SPEAKER_16]: Oficial.
+
+496
+00:48:03,428 --> 00:48:05,409
+[SPEAKER_16]: Le pregunto respecto del procedimiento.
+
+497
+00:48:05,489 --> 00:48:08,550
+[SPEAKER_16]: ¿Qué información tenían del domicilio?
+
+498
+00:48:08,670 --> 00:48:14,011
+[SPEAKER_16]: ¿Sabían qué vínculo podía tener con la investigación o con qué persona estaba vinculado?
+
+499
+00:48:14,732 --> 00:48:20,894
+[Oscar Aníbal Novitsky]: Sí, sabíamos que algo de información teníamos.
+
+500
+00:48:20,954 --> 00:48:29,636
+[Oscar Aníbal Novitsky]: Sabíamos que era un allanamiento que era de la novia del diputado.
+
+501
+00:48:32,760 --> 00:48:39,784
+[Oscar Aníbal Novitsky]: es lo que teníamos entendido, la verdad no me acuerdo qué información tenía, uno averigua un poco, sí.
+
+502
+00:48:41,125 --> 00:48:53,673
+[SPEAKER_16]: Más allá de los términos de la orden, que no le pregunto, en el análisis previo, ¿qué perspectivas tenían respecto de los elementos a buscar, de acuerdo al caso?
+
+503
+00:48:54,654 --> 00:48:57,796
+[Oscar Aníbal Novitsky]: No, elementos que sirvan a la investigación, no...
+
+504
+00:48:59,708 --> 00:49:05,050
+[Oscar Aníbal Novitsky]: No es que íbamos a buscar nada, no sé, lo que pedía la orden.
+
+505
+00:49:08,291 --> 00:49:11,372
+[Oscar Aníbal Novitsky]: Lo que sirva para la investigación y que esté figurando en la orden.
+
+506
+00:49:11,652 --> 00:49:16,594
+[Oscar Aníbal Novitsky]: No teníamos una perspectiva de algo, yo no seguía la investigación, sino me mandaron a allanar un lugar.
+
+507
+00:49:20,875 --> 00:49:26,517
+[SPEAKER_16]: ¿Evaluaron como posibilidad el secuestro de armas de fuego?
+
+508
+00:49:26,677 --> 00:49:28,138
+[Oscar Aníbal Novitsky]: Sí, sí, siempre.
+
+509
+00:49:31,026 --> 00:49:57,888
+[Oscar Aníbal Novitsky]: mi labor lo que más me preocupa a mí en un allanamiento es el ingreso como es el lugar después del resto está todo escrito en un acta lo que tengo que secuestrar o no y siempre avalado por un juez así que no me preocupa tanto el tema ese de secuestrar o no secuestrar porque a mí mi preocupación principal siempre en los allanamientos es el ingreso que sea todo tranquilo
+
+510
+00:49:58,838 --> 00:50:04,020
+[Oscar Aníbal Novitsky]: que no haya lesiones y que volvamos todos a nuestra casa tranquilos.
+
+511
+00:50:05,080 --> 00:50:07,781
+[SPEAKER_16]: ¿Qué recuerdas sobre la convocatoria de los testigos?
+
+512
+00:50:10,061 --> 00:50:11,082
+[Oscar Aníbal Novitsky]: Siempre en la vida pública.
+
+513
+00:50:13,042 --> 00:50:15,123
+[Oscar Aníbal Novitsky]: No recuerdo dónde fueron.
+
+514
+00:50:15,503 --> 00:50:20,105
+[Oscar Aníbal Novitsky]: Hacemos parada previa, nos equipamos y levantamos generalmente.
+
+515
+00:50:22,945 --> 00:50:24,106
+[SPEAKER_16]: Usted hizo referencia a...
+
+516
+00:50:26,265 --> 00:50:28,006
+[SPEAKER_16]: a una interacción con el padre, ¿puede ser?
+
+517
+00:50:28,627 --> 00:50:28,787
+[Oscar Aníbal Novitsky]: Sí.
+
+518
+00:50:30,488 --> 00:50:31,188
+[SPEAKER_16]: ¿Cómo se inició?
+
+519
+00:50:31,248 --> 00:50:33,629
+[SPEAKER_16]: ¿Cómo fue el momento inicial del procedimiento?
+
+520
+00:50:33,649 --> 00:50:34,570
+[SPEAKER_16]: ¿Qué es lo que usted recuerda?
+
+521
+00:50:35,671 --> 00:50:48,158
+[Oscar Aníbal Novitsky]: Se decidió para no irrumpir el domicilio, que era una buena opción, hablar con la persona del kiosco, hasta que después dimos cuenta que era el padre, para que nos abra la puerta.
+
+522
+00:50:49,179 --> 00:50:51,600
+[Oscar Aníbal Novitsky]: Ahí se le informó lo que íbamos a hacer y entramos.
+
+523
+00:50:53,781 --> 00:50:55,102
+[Oscar Aníbal Novitsky]: Nos abrió rápido, por suerte.
+
+524
+00:50:56,309 --> 00:50:58,590
+[SPEAKER_16]: ¿Cuál fue la actitud del padre a lo largo del procedimiento?
+
+525
+00:50:59,631 --> 00:51:11,837
+[Oscar Aníbal Novitsky]: No recuerdo, pero no hubo, nos abrió, yo lo que sé es que nos abrió bien, nos abrió rápido, no hubo impedimentos, porque si no hubiéramos actuado de otra manera.
+
+526
+00:51:13,198 --> 00:51:15,159
+[SPEAKER_16]: ¿Alguna descripción respecto del inmueble?
+
+527
+00:51:15,299 --> 00:51:16,940
+[SPEAKER_16]: ¿Cómo era la disposición interior?
+
+528
+00:51:17,040 --> 00:51:20,662
+[SPEAKER_16]: ¿Si había habitaciones, otras personas que estaban ahí, así adentro?
+
+529
+00:51:20,682 --> 00:51:21,482
+[SPEAKER_16]: ¿Qué es lo que usted recuerda?
+
+530
+00:51:23,102 --> 00:51:25,263
+[Oscar Aníbal Novitsky]: Sé que era medio complicado el inmueble.
+
+531
+00:51:26,724 --> 00:51:29,625
+[Oscar Aníbal Novitsky]: Me recuerdo como que era una estructura media rara.
+
+532
+00:51:30,946 --> 00:51:32,486
+[Oscar Aníbal Novitsky]: Mucho más no recuerdo.
+
+533
+00:51:32,526 --> 00:51:34,447
+[Oscar Aníbal Novitsky]: Había un kiosco, pasillo.
+
+534
+00:51:37,728 --> 00:51:39,409
+[Oscar Aníbal Novitsky]: Mucho más no recuerdo.
+
+535
+00:51:39,709 --> 00:51:43,711
+[Oscar Aníbal Novitsky]: No me acuerdo igual también, pero puede ser que haya estado la mujer también.
+
+536
+00:51:46,352 --> 00:51:48,013
+[Oscar Aníbal Novitsky]: Bueno, no sé, la verdad no me acuerdo si estaba o no.
+
+537
+00:51:49,956 --> 00:51:54,037
+[SPEAKER_16]: ¿Durante el procedimiento se hizo consulta con el juzgado instructor?
+
+538
+00:51:54,437 --> 00:51:55,837
+[Oscar Aníbal Novitsky]: Seguramente, sí.
+
+539
+00:51:56,217 --> 00:51:57,178
+[SPEAKER_16]: ¿Quién la lleva a cabo?
+
+540
+00:51:57,698 --> 00:52:00,738
+[Oscar Aníbal Novitsky]: Supongo que él estaba a cargo.
+
+541
+00:52:02,899 --> 00:52:11,321
+[SPEAKER_16]: Puedo haberlas hecho yo también, si estaba... Ya tenemos referencia de un procedimiento filmado, de un procedimiento con fotos.
+
+542
+00:52:11,761 --> 00:52:13,921
+[SPEAKER_16]: ¿Recuerda que se hayan levantado croquis?
+
+543
+00:52:14,721 --> 00:52:15,221
+[Oscar Aníbal Novitsky]: Seguro, sí.
+
+544
+00:52:16,322 --> 00:52:17,802
+[SPEAKER_16]: ¿Quién lo hace o quién lo puede haber hecho?
+
+545
+00:52:18,843 --> 00:52:48,272
+[Oscar Aníbal Novitsky]: quién lo pudo haber hecho o no porque según si está complicado o no el procedimiento se le delega a distintas personas es un croquis no es de mucha importancia en el procedimiento para nosotros además de los papeles recuerda si se secuestró algún si quiere un dispositivo tecnológico un modem la verdad no lo no recuerdo recuerdo ese papel particular porque me llamó la atención no
+
+546
+00:52:51,192 --> 00:52:54,034
+[SPEAKER_16]: Le pregunto puntualmente por un documento de cadena de custodia.
+
+547
+00:52:54,334 --> 00:53:03,161
+[SPEAKER_16]: ¿Recuerda que se haya, junto con el acta, se haya redactado o completado este documento?
+
+548
+00:53:04,642 --> 00:53:05,202
+[Oscar Aníbal Novitsky]: ¿Completado?
+
+549
+00:53:05,603 --> 00:53:06,744
+[SPEAKER_16]: Un documento de cadena de custodia.
+
+550
+00:53:06,824 --> 00:53:09,746
+[SPEAKER_16]: Ahora se lo iba a exhibir de todas maneras, pero le pregunto previamente.
+
+551
+00:53:11,707 --> 00:53:12,528
+[Oscar Aníbal Novitsky]: Se tendría derecho.
+
+552
+00:53:13,007 --> 00:53:18,390
+[SPEAKER_16]: ¿Pero recuerda que es como procedimiento que la fuerza trabaje con estos documentos?
+
+553
+00:53:18,430 --> 00:53:19,850
+[Oscar Aníbal Novitsky]: Sí, sí, siempre.
+
+554
+00:53:19,870 --> 00:53:22,352
+[Oscar Aníbal Novitsky]: Todos los secuestros van con cadena de custodia.
+
+555
+00:53:25,493 --> 00:53:37,039
+[SPEAKER_16]: Bueno, habiendo exhibido ya video, foto, me quedaría exhibirle el acta para que reloje la firma y que ahí, a foja siguiente, está el documento de cadena de custodia.
+
+556
+00:53:59,845 --> 00:54:08,748
+[SPEAKER_13]: Perdón, que no lo dije antes, es el acta de allanamiento de Irigoyen 1495 de San Miguel, provincia de Buenos Aires, el original que se encuentra en el sobre 24 de documentación.
+
+557
+00:54:13,050 --> 00:54:13,830
+[SPEAKER_13]: Acá la firma.
+
+558
+00:54:15,011 --> 00:54:15,611
+[SPEAKER_03]: Sí, viste.
+
+559
+00:54:18,012 --> 00:54:19,913
+[SPEAKER_13]: Y el formulario de cadena de custodia.
+
+560
+00:54:19,933 --> 00:54:20,153
+[SPEAKER_13]: Perdón, ¿eh?
+
+561
+00:54:26,055 --> 00:54:26,355
+[SPEAKER_02]: Sí, acá.
+
+562
+00:54:30,388 --> 00:54:34,850
+[SPEAKER_16]: Ahí, en ese formulario, dice descripción de la muestra.
+
+563
+00:54:35,350 --> 00:54:37,351
+[SPEAKER_16]: Secuestro papeles de interés Uliarte.
+
+564
+00:54:38,812 --> 00:54:40,032
+[SPEAKER_16]: ¿El formulario lo firma usted?
+
+565
+00:54:40,372 --> 00:54:42,373
+[SPEAKER_16]: Porque suele hacerlo usted.
+
+566
+00:54:43,534 --> 00:54:52,558
+[Oscar Aníbal Novitsky]: Lo firma... A mí, en este caso, me habrá delegado, supongo, el jefe mío el secuestro este.
+
+567
+00:54:53,778 --> 00:54:58,160
+[Oscar Aníbal Novitsky]: Lo firma... En realidad, lo firma cualquiera que esté en el procedimiento, ¿no?
+
+568
+00:55:00,593 --> 00:55:04,495
+[Oscar Aníbal Novitsky]: garantiza que está custodiado ese elemento.
+
+569
+00:55:05,095 --> 00:55:05,836
+[SPEAKER_16]: Me quedó claro.
+
+570
+00:55:05,876 --> 00:55:06,596
+[SPEAKER_16]: Muchas gracias.
+
+571
+00:55:06,636 --> 00:55:07,396
+[SPEAKER_16]: Gracias, señor presidente.
+
+572
+00:55:09,497 --> 00:55:11,038
+[Sabrina Namer]: Doctor, ¿alguna pregunta más?
+
+573
+00:55:11,758 --> 00:55:11,858
+[Sabrina Namer]: No.
+
+574
+00:55:12,959 --> 00:55:13,859
+[Sabrina Namer]: Bueno.
+
+575
+00:55:13,899 --> 00:55:16,641
+[Sabrina Namer]: Bueno, su testimonio ha concluido.
+
+576
+00:55:16,661 --> 00:55:20,983
+[Sabrina Namer]: Entonces le agradecemos su presencia para este debate y puede continuar con su jornada.
+
+577
+00:55:21,503 --> 00:55:23,424
+[Sabrina Namer]: Si necesita un certificado, se lo damos por secretaría.
+
+578
+00:55:24,544 --> 00:55:24,805
+[Sabrina Namer]: Muy bien.
+
+579
+00:55:30,176 --> 00:55:30,937
+[Sabrina Namer]: Hacemos pasar a...
+
+580
+00:56:30,108 --> 00:56:31,069
+[Sabrina Namer]: Buen día, señor Cabrera.
+
+581
+00:56:31,589 --> 00:56:32,269
+[Víctor Manuel Cabrera]: Buen día.
+
+582
+00:56:32,309 --> 00:56:32,790
+[Sabrina Namer]: ¿Cómo está?
+
+583
+00:56:33,230 --> 00:56:43,315
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Oral que está llevando adelante este juicio oral y público al que usted fue convocado en calidad de testigo.
+
+584
+00:56:44,456 --> 00:56:49,979
+[Sabrina Namer]: Antes de recibir la declaración, le hago saber que la ley establece penas de prisión de hasta diez años para el delito de falso testimonio.
+
+585
+00:56:50,731 --> 00:56:56,915
+[Sabrina Namer]: que es un delito que se configura cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+586
+00:56:57,536 --> 00:56:59,877
+[Sabrina Namer]: Asimismo establece que le recebamos juramento de decir verdad.
+
+587
+00:57:00,478 --> 00:57:05,501
+[Sabrina Namer]: Le pregunto si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+588
+00:57:06,081 --> 00:57:06,502
+[Sabrina Namer]: Sí, juro.
+
+589
+00:57:07,562 --> 00:57:08,963
+[Sabrina Namer]: Dígame su nombre y apellido completos.
+
+590
+00:57:09,584 --> 00:57:10,544
+[Víctor Manuel Cabrera]: Víctor Manuel Cabrera.
+
+591
+00:57:11,265 --> 00:57:11,865
+[Sabrina Namer]: ¿Qué edad tiene?
+
+592
+00:57:11,885 --> 00:57:13,106
+[Víctor Manuel Cabrera]: 36 años.
+
+593
+00:57:14,787 --> 00:57:15,548
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+594
+00:57:16,889 --> 00:57:17,729
+[Víctor Manuel Cabrera]: Secundario completo.
+
+595
+00:57:19,010 --> 00:57:20,151
+[Sabrina Namer]: ¿Su profesión u ocupación?
+
+596
+00:57:20,707 --> 00:57:21,047
+[Víctor Manuel Cabrera]: Policía.
+
+597
+00:57:23,389 --> 00:57:24,309
+[Sabrina Namer]: ¿Dónde presta funciones?
+
+598
+00:57:24,329 --> 00:57:29,013
+[Víctor Manuel Cabrera]: En la UCNIDC del Este y la Policía de Seguridad Aeroportuaria.
+
+599
+00:57:31,154 --> 00:57:31,314
+[Sabrina Namer]: Bien.
+
+600
+00:57:32,435 --> 00:57:36,257
+[Sabrina Namer]: Señor Cabrera, cuando se registró en el tribunal le informaron quiénes son las partes en este debate.
+
+601
+00:57:36,557 --> 00:57:42,702
+[Sabrina Namer]: Les pregunto si las conoce, si tienen con ellas alguna relación de amistad, enemistad, deudor, acreedor o algo que le impida decir la verdad.
+
+602
+00:57:43,222 --> 00:57:43,322
+[Víctor Manuel Cabrera]: No.
+
+603
+00:57:44,208 --> 00:57:44,648
+[Sabrina Namer]: Muy bien.
+
+604
+00:57:45,609 --> 00:57:47,831
+[Sabrina Namer]: Su testimonio ha sido requerido por distintas partes.
+
+605
+00:57:47,851 --> 00:57:51,314
+[Sabrina Namer]: Empieza preguntando la querella o la fiscalía, no sé.
+
+606
+00:57:51,334 --> 00:57:51,874
+[Sabrina Namer]: La fiscalía.
+
+607
+00:57:52,095 --> 00:57:52,535
+[Sabrina Namer]: Adelante.
+
+608
+00:57:52,555 --> 00:57:54,056
+[SPEAKER_16]: Gracias, señora presidenta.
+
+609
+00:57:55,938 --> 00:57:56,738
+[SPEAKER_16]: Buenos días, Cabrera.
+
+610
+00:57:56,758 --> 00:57:58,220
+[Víctor Manuel Cabrera]: Buenos días.
+
+611
+00:57:58,740 --> 00:57:59,861
+[SPEAKER_16]: ¿Cuál es su rango actual?
+
+612
+00:58:00,902 --> 00:58:01,803
+[Víctor Manuel Cabrera]: Oficial principal.
+
+613
+00:58:02,303 --> 00:58:02,964
+[SPEAKER_16]: Oficial principal.
+
+614
+00:58:06,246 --> 00:58:09,429
+[SPEAKER_16]: Oficial, le voy a preguntar por un allanamiento efectuado
+
+615
+00:58:10,777 --> 00:58:15,659
+[SPEAKER_16]: En la calle Grigodín, 1495 San Miguel, en el marco de estas actuaciones, ¿lo tiene presente?
+
+616
+00:58:16,340 --> 00:58:16,480
+[Víctor Manuel Cabrera]: Sí.
+
+617
+00:58:18,080 --> 00:58:18,821
+[SPEAKER_16]: ¿Qué es lo que recuerda?
+
+618
+00:58:18,881 --> 00:58:24,563
+[SPEAKER_16]: ¿Nos puede hacer una breve descripción general de cómo fue este procedimiento?
+
+619
+00:58:26,104 --> 00:58:33,407
+[Víctor Manuel Cabrera]: Sí, nos convocaron primeramente en Aeroparque, donde se hizo la reunión operativa para los asesoramientos.
+
+620
+00:58:33,427 --> 00:58:36,728
+[Víctor Manuel Cabrera]: Ahí fueron los jefes nada más a las reuniones.
+
+621
+00:58:38,389 --> 00:58:40,350
+[Víctor Manuel Cabrera]: Después nos hicimos presente en el domicilio
+
+622
+00:58:43,058 --> 00:58:54,403
+[Víctor Manuel Cabrera]: una persona, un masculino nos nos permite el acceso despejamos toda la finca, eran varios departamentos en un pasillo ¿recuerda quién era este masculino?
+
+623
+00:58:54,424 --> 00:59:08,970
+[Víctor Manuel Cabrera]: no recuerdo el nombre era familiar de de la femenina que fuimos a hacer el hallamiento creo que era el padre si no recuerdo mal una vez que despejamos todo el lugar
+
+624
+00:59:11,348 --> 00:59:38,470
+[Víctor Manuel Cabrera]: este masculino nos indica cuál sería el departamento de la femenina se registra el lugar se hace comunicación con el con el juzgado nos indica que es secuestrar y que no se toman fotos, se labran actas los perros pidieron que identifiquemos a todas las personas del resto de los departamentos y básicamente sería ese el procedimiento
+
+625
+00:59:39,961 --> 00:59:40,901
+[SPEAKER_16]: Algunas preguntas puntuales.
+
+626
+00:59:41,582 --> 00:59:44,423
+[SPEAKER_16]: Respecto del domicilio, ¿qué información previa tenían?
+
+627
+00:59:44,643 --> 00:59:50,625
+[SPEAKER_16]: Si estaba vinculado con alguna persona investigada o no, ¿qué información manejaban respecto a ese domicilio?
+
+628
+00:59:51,065 --> 00:59:53,966
+[Víctor Manuel Cabrera]: Nosotros como auxiliares no teníamos información.
+
+629
+00:59:55,686 --> 00:59:58,127
+[Víctor Manuel Cabrera]: Solamente convocaron a los jefes donde le brindaban la información a ellos.
+
+630
+00:59:59,028 --> 01:00:15,192
+[SPEAKER_16]: Y teniendo en cuenta el caso, ¿qué perspectivas tenían respecto de la diligencia, más allá de los alcances de la orden, respecto a objetos o material a secuestrar?
+
+631
+01:00:20,673 --> 01:00:27,255
+[Víctor Manuel Cabrera]: Cuando hacemos el registro, el preventor nos ordenó que detallemos todo lo que hay, papeles, manuscritos, objetos,
+
+632
+01:00:28,884 --> 01:00:36,907
+[Víctor Manuel Cabrera]: Todo lo que haya se hace una descripción y él después hizo comunicación en el juzgado y ahí le decían qué era importante para secuestrar o qué no.
+
+633
+01:00:38,108 --> 01:00:42,990
+[SPEAKER_16]: Lo que usted tenga presente, ¿fue un procedimiento con una dotación estándar o más reforzada?
+
+634
+01:00:44,410 --> 01:00:46,171
+[Víctor Manuel Cabrera]: No más reforzada.
+
+635
+01:00:49,632 --> 01:00:53,134
+[Víctor Manuel Cabrera]: Había convocado fuerzas especiales para hacer los despejes en algunos domicilios.
+
+636
+01:00:53,154 --> 01:00:55,815
+[Víctor Manuel Cabrera]: Uy, perdón.
+
+637
+01:00:58,263 --> 01:01:05,767
+[Víctor Manuel Cabrera]: Había domicilios que fueron con fuerzas especiales, digamos, con los tácticos, hacer el despeje.
+
+638
+01:01:06,567 --> 01:01:10,329
+[Víctor Manuel Cabrera]: Hubo mucho más personal en cada domicilio.
+
+639
+01:01:10,349 --> 01:01:16,753
+[Víctor Manuel Cabrera]: No fue estándar, digamos, como se hace en la mayoría.
+
+640
+01:01:17,233 --> 01:01:24,297
+[SPEAKER_16]: Y en la medida que usted sepa, ¿usted sabe si esta dotación reforzada era por la diligencia en sí o por el caso en sí?
+
+641
+01:01:25,498 --> 01:01:26,218
+[Víctor Manuel Cabrera]: No sabría decirlo.
+
+642
+01:01:27,648 --> 01:01:33,471
+[SPEAKER_16]: ¿Alguna descripción un poquito más ilustrativa respecto del inmueble?
+
+643
+01:01:34,452 --> 01:01:36,153
+[SPEAKER_16]: ¿Qué era su fachada exterior?
+
+644
+01:01:36,233 --> 01:01:37,073
+[SPEAKER_16]: ¿Qué se veía?
+
+645
+01:01:37,213 --> 01:01:38,814
+[SPEAKER_16]: ¿Cómo fue ese primer ingreso?
+
+646
+01:01:40,435 --> 01:01:50,461
+[Víctor Manuel Cabrera]: Cuando ingresamos, en primera medida se veía una especie de kiosco almacén, que era donde estaba el masculino, que nos franqueaba el acceso al lugar.
+
+647
+01:01:51,281 --> 01:01:52,582
+[Víctor Manuel Cabrera]: Después era un pasillo,
+
+648
+01:01:54,176 --> 01:01:59,280
+[Víctor Manuel Cabrera]: con departamentos en ambos lados y una escalera que llevaba a un primer piso donde había más departamentos.
+
+649
+01:02:01,382 --> 01:02:12,711
+[Víctor Manuel Cabrera]: Bueno, nada, se fueron identificando con letras y el masculino nos dice cuál sería el departamento ocupado por la persona que estábamos yendo a llenar.
+
+650
+01:02:13,591 --> 01:02:18,195
+[SPEAKER_16]: Usted hizo referencia a que cree que el masculino era familia o un vínculo paretesco.
+
+651
+01:02:18,315 --> 01:02:20,217
+[SPEAKER_16]: Le pregunto concretamente, ¿recuerda ser al Padre
+
+652
+01:02:21,645 --> 01:02:26,466
+[Víctor Manuel Cabrera]: Era el padre de Uliarte.
+
+653
+01:02:28,147 --> 01:02:33,628
+[SPEAKER_16]: Le pregunto ahora concretamente qué es lo que tiene presente sobre la convocatoria de los testigos.
+
+654
+01:02:35,249 --> 01:02:36,069
+[SPEAKER_16]: ¿Cuándo fueron convocados?
+
+655
+01:02:36,129 --> 01:02:36,929
+[SPEAKER_16]: ¿Quién los convocó?
+
+656
+01:02:36,949 --> 01:02:38,430
+[SPEAKER_16]: ¿Estaban por la zona?
+
+657
+01:02:38,550 --> 01:02:38,950
+[SPEAKER_16]: ¿En dónde?
+
+658
+01:02:41,491 --> 01:02:43,171
+[Víctor Manuel Cabrera]: Es próximo al lugar.
+
+659
+01:02:43,211 --> 01:02:49,433
+[Víctor Manuel Cabrera]: Nosotros cuando realizamos el despliegue a una distancia provincial del domicilio se convoca en la vía pública.
+
+660
+01:02:53,663 --> 01:03:03,709
+[SPEAKER_16]: Ahora le pregunto concretamente, lo llevo a lo que sería el ingreso al hábitat de Brenda Obliarte.
+
+661
+01:03:03,970 --> 01:03:08,492
+[SPEAKER_16]: ¿Recuerda un poco cómo se veía el lugar?
+
+662
+01:03:11,114 --> 01:03:15,296
+[Víctor Manuel Cabrera]: Y se veía en mal estado, en desuso.
+
+663
+01:03:23,690 --> 01:03:24,110
+[Víctor Manuel Cabrera]: Del ingreso.
+
+664
+01:03:25,250 --> 01:03:30,772
+[Víctor Manuel Cabrera]: Se veía una cama que estaba rota, la cocina sucia, el baño también.
+
+665
+01:03:35,233 --> 01:03:35,954
+[SPEAKER_16]: Lo retrasó un poquito.
+
+666
+01:03:35,994 --> 01:03:37,034
+[SPEAKER_16]: ¿El ingreso, recordás?
+
+667
+01:03:37,134 --> 01:03:39,915
+[SPEAKER_16]: ¿Fue mediante una llave?
+
+668
+01:03:41,775 --> 01:03:48,897
+[Víctor Manuel Cabrera]: Sí, cuando nos identifica el padre cuál era el departamento, él aporta la llave para el ingreso.
+
+669
+01:03:49,337 --> 01:03:50,998
+[Víctor Manuel Cabrera]: No se rompió la puerta ni nada.
+
+670
+01:03:53,999 --> 01:03:57,960
+[SPEAKER_16]: Me estaba haciendo una descripción del lugar, desordenado.
+
+671
+01:03:59,300 --> 01:04:00,281
+[SPEAKER_16]: ¿Había cosas en el piso?
+
+672
+01:04:01,801 --> 01:04:04,121
+[Víctor Manuel Cabrera]: Sí, había papeles en el piso.
+
+673
+01:04:04,141 --> 01:04:05,742
+[Víctor Manuel Cabrera]: Bueno, la cama también estaba rota.
+
+674
+01:04:05,762 --> 01:04:11,063
+[Víctor Manuel Cabrera]: Hay un mueblecito, recuerdo, que también estaba roto ahí, en algún costado.
+
+675
+01:04:11,083 --> 01:04:20,605
+[SPEAKER_16]: Y cuando ingresan, lo que usted recuerda, por supuesto, ¿cómo siguió el procedimiento?
+
+676
+01:04:20,625 --> 01:04:22,526
+[SPEAKER_16]: ¿Qué empezaron a revisar, a ver?
+
+677
+01:04:23,817 --> 01:04:44,347
+[Víctor Manuel Cabrera]: Bueno, primero se identifican las salas, digamos, de un lado está la cocina, que es donde se empezó a hacer la requisa por ese lado, después donde estaba la cama, después el baño que estaba un poquito más para atrás, y el costado donde estaba el mueble, que fue lo último que se requisó.
+
+678
+01:04:47,389 --> 01:04:50,230
+[SPEAKER_16]: Voy ahora un poco de lo general a lo particular.
+
+679
+01:04:51,910 --> 01:04:56,712
+[SPEAKER_16]: ¿Recuerda haber visto papeles y recuerda si se secuestraron papeles?
+
+680
+01:04:58,032 --> 01:05:01,954
+[Víctor Manuel Cabrera]: Sí, se secuestraron papeles manuscritos.
+
+681
+01:05:02,774 --> 01:05:11,216
+[Víctor Manuel Cabrera]: Había carpetas como de escuela, con asignaturas y esas cosas, con el nombre de Brenda.
+
+682
+01:05:11,236 --> 01:05:15,638
+[Víctor Manuel Cabrera]: Y se secuestró también una...
+
+683
+01:05:18,168 --> 01:05:19,749
+[Víctor Manuel Cabrera]: una credencial a nombre de ella.
+
+684
+01:05:19,829 --> 01:05:22,771
+[Víctor Manuel Cabrera]: No recuerdo de qué era, pero sí recuerdo de una credencial.
+
+685
+01:05:24,472 --> 01:05:28,855
+[SPEAKER_16]: Para tratar de recrear la secuencia, ¿usted revisaba los papeles?
+
+686
+01:05:28,875 --> 01:05:33,218
+[SPEAKER_16]: ¿Usted metía la mano en los papeles, los agarraba o quién lo hacía?
+
+687
+01:05:34,139 --> 01:05:40,764
+[Víctor Manuel Cabrera]: Sí, éramos dos auxiliares que íbamos haciendo la requisa y tomando fotos de todo lo que... ¿Usted tomaba fotos?
+
+688
+01:05:42,285 --> 01:05:43,686
+[Víctor Manuel Cabrera]: Sí, sí, pero un par.
+
+689
+01:05:44,927 --> 01:05:45,107
+[SPEAKER_16]: Eh...
+
+690
+01:05:47,105 --> 01:05:51,347
+[SPEAKER_16]: De estos papeles, ¿recuerda que se hayan secuestrado algunos puntualmente?
+
+691
+01:05:51,367 --> 01:05:55,648
+[SPEAKER_16]: ¿Qué es lo que recuerda de esos papeles?
+
+692
+01:05:55,668 --> 01:06:00,170
+[SPEAKER_16]: Y si tiene presente de dónde se obtuvo esos papeles secuestrados.
+
+693
+01:06:02,071 --> 01:06:06,532
+[Víctor Manuel Cabrera]: Lo que recuerdo es la credencial que estaba tirada atrás de un placarcito.
+
+694
+01:06:11,156 --> 01:06:33,889
+[Víctor Manuel Cabrera]: y había un mueblecito tipo para la tele ahí que estaba roto también y había un par de papeles y secuestramos uno manuscrito que era no recuerdo el nombre una regla un procedimiento algo así que eso nos llamó la atención y cuando hicieron la consulta pidieron que lo secuestren
+
+695
+01:06:35,086 --> 01:06:45,212
+[SPEAKER_16]: Ahora sí le pregunto en particular, por una hoja cuadriculada, la regla de Tueller, pistola versus navaja, ¿recuerda esta hoja?
+
+696
+01:06:45,933 --> 01:06:49,114
+[Víctor Manuel Cabrera]: Sí, esa estaba en el mueblecito y estaba roto.
+
+697
+01:06:49,975 --> 01:06:52,837
+[SPEAKER_16]: Eso como que llamó la atención, ¿qué es lo que llamó la atención?
+
+698
+01:06:54,798 --> 01:07:01,682
+[Víctor Manuel Cabrera]: Y el título, como decía, navaja, no recuerdo bien el nombre de la regla.
+
+699
+01:07:03,528 --> 01:07:05,289
+[SPEAKER_16]: ¿Le sonaba el nombre de esta regla?
+
+700
+01:07:05,449 --> 01:07:05,989
+[SPEAKER_16]: ¿Le sonaba?
+
+701
+01:07:06,149 --> 01:07:06,890
+[SPEAKER_16]: ¿Le resultaba conocida?
+
+702
+01:07:06,970 --> 01:07:09,991
+[Víctor Manuel Cabrera]: A mí particularmente no, pero a la persona que estaba a cargo, sí.
+
+703
+01:07:15,953 --> 01:07:16,934
+[SPEAKER_16]: ¿Este papel fue secuestrado?
+
+704
+01:07:17,474 --> 01:07:18,074
+[Oscar Aníbal Novitsky]: Fue secuestrado.
+
+705
+01:07:21,195 --> 01:07:23,176
+[SPEAKER_16]: ¿Algún otro papel que recuerde?
+
+706
+01:07:26,858 --> 01:07:29,999
+[Víctor Manuel Cabrera]: Que yo recuerde ahora particularmente...
+
+707
+01:07:32,641 --> 01:07:34,462
+[SPEAKER_16]: ¿Recuerdas si el procedimiento fue filmado?
+
+708
+01:07:34,482 --> 01:07:37,644
+[Víctor Manuel Cabrera]: Se sacaron fotos y filmaciones.
+
+709
+01:07:37,664 --> 01:07:42,668
+[SPEAKER_16]: ¿Se labró un croquis del lugar?
+
+710
+01:07:42,808 --> 01:07:43,028
+[Víctor Manuel Cabrera]: Sí.
+
+711
+01:07:43,068 --> 01:07:46,831
+[SPEAKER_16]: ¿Quién lo hizo el croquis?
+
+712
+01:07:46,871 --> 01:07:47,451
+[Víctor Manuel Cabrera]: No recuerdo.
+
+713
+01:07:50,694 --> 01:07:53,556
+[SPEAKER_16]: Le pregunto, ¿recuerdas un documento de cadena de custodia?
+
+714
+01:07:54,196 --> 01:07:55,477
+[SPEAKER_16]: ¿Trabajan con esta clase de documentos?
+
+715
+01:07:55,497 --> 01:07:57,519
+[Víctor Manuel Cabrera]: Sí, cada secuestro tiene su cadena de custodia.
+
+716
+01:07:57,599 --> 01:07:57,779
+[SPEAKER_16]: Perfecto.
+
+717
+01:08:06,788 --> 01:08:17,307
+[SPEAKER_16]: quedaría señora Presidente exhibirle al testigo el acta para que reconozca la firma y le exhibiría únicamente la fotografía con el papel cuadriculado
+
+718
+01:08:35,108 --> 01:08:36,609
+[SPEAKER_13]: El acto de allanamiento de Irigoyen.
+
+719
+01:08:37,030 --> 01:08:38,851
+[SPEAKER_13]: Esa es su firma.
+
+720
+01:08:47,378 --> 01:08:48,079
+[SPEAKER_13]: Y reconoce.
+
+721
+01:08:52,482 --> 01:08:57,286
+[SPEAKER_13]: Y tenemos una copia del papel de la regla de Tueller, Vistola versus Navarra.
+
+722
+01:08:57,867 --> 01:08:58,507
+[SPEAKER_13]: Es una fotocopia.
+
+723
+01:09:00,689 --> 01:09:00,789
+[Víctor Manuel Cabrera]: Sí.
+
+724
+01:09:06,659 --> 01:09:10,282
+[SPEAKER_09]: Y pediríamos que se exhiba la foto número 63 de las que mostramos antes.
+
+725
+01:09:12,344 --> 01:09:14,886
+[SPEAKER_09]: Número 63 de las que ya fueron exhibidas anteriormente.
+
+726
+01:09:18,049 --> 01:09:18,770
+[Sabrina Namer]: ¿La exhiben ustedes?
+
+727
+01:09:19,330 --> 01:09:19,590
+[SPEAKER_09]: Sí, sí.
+
+728
+01:09:24,615 --> 01:09:25,896
+[SPEAKER_09]: Luego la 62, perdón.
+
+729
+01:09:28,979 --> 01:09:29,459
+[Sabrina Namer]: ¿La puede ver?
+
+730
+01:09:29,479 --> 01:09:30,200
+[Sabrina Namer]: Sí.
+
+731
+01:09:30,380 --> 01:09:30,560
+[SPEAKER_09]: Sí.
+
+732
+01:09:33,312 --> 01:09:35,534
+[SPEAKER_09]: igual no es esa foto la que quiero exhibir es otra ¿cómo?
+
+733
+01:09:35,834 --> 01:10:01,735
+[SPEAKER_09]: no es esa foto la que quiero exhibir sino otra a ver un segundo bueno ahí ahora que la ve recuerda que haya sido ese el lugar donde se encontró sí recuerda quién la encontró concretamente
+
+734
+01:10:03,788 --> 01:10:04,749
+[Víctor Manuel Cabrera]: No sabría decirle.
+
+735
+01:10:06,370 --> 01:10:09,412
+[SPEAKER_09]: ¿Esa fotografía quién la tomó?
+
+736
+01:10:10,352 --> 01:10:10,533
+[Víctor Manuel Cabrera]: Yo.
+
+737
+01:10:15,916 --> 01:10:18,998
+[Sabrina Namer]: Nada más.
+
+738
+01:10:19,018 --> 01:10:19,519
+[Sabrina Namer]: ¿Otra pregunta?
+
+739
+01:10:19,639 --> 01:10:20,199
+[Sabrina Namer]: ¿La querés ya?
+
+740
+01:10:20,419 --> 01:10:20,619
+[SPEAKER_11]: Sí.
+
+741
+01:10:22,080 --> 01:10:31,307
+[SPEAKER_11]: No sé si pueden volver a poner las fotos, pero usted decía que esa foto la tomó usted la que le mostraron recién.
+
+742
+01:10:31,707 --> 01:10:31,787
+[SPEAKER_11]: Sí.
+
+743
+01:10:33,421 --> 01:10:41,031
+[SPEAKER_11]: Y ante las preguntas de la fiscalía, según entendí, ¿usted dijo que ese fue el lugar en el que se encontró?
+
+744
+01:10:43,575 --> 01:10:43,775
+[Víctor Manuel Cabrera]: Sí.
+
+745
+01:10:44,516 --> 01:10:44,676
+[Víctor Manuel Cabrera]: ¿Sí?
+
+746
+01:10:46,699 --> 01:10:47,860
+[SPEAKER_11]: Sí, sí.
+
+747
+01:10:48,301 --> 01:10:48,922
+[SPEAKER_11]: Ah, digo, ¿por qué?
+
+748
+01:10:48,982 --> 01:10:49,683
+[SPEAKER_11]: Eh...
+
+749
+01:10:52,790 --> 01:10:57,452
+[SPEAKER_11]: Porque la foto, evidentemente, captura una fracción reducida.
+
+750
+01:10:58,413 --> 01:11:03,775
+[SPEAKER_11]: ¿Se puede describir con más precisión qué es ese lugar que se ve en la foto y dónde estaba en la habitación?
+
+751
+01:11:03,795 --> 01:11:11,799
+[Víctor Manuel Cabrera]: Es un mueble tipo para la tele que estaba roto.
+
+752
+01:11:14,780 --> 01:11:16,841
+[Víctor Manuel Cabrera]: Entrando a la habitación, enfrente de la cama.
+
+753
+01:11:18,142 --> 01:11:20,323
+[Víctor Manuel Cabrera]: De mano derecha, si no recuerdo mal.
+
+754
+01:11:21,346 --> 01:11:23,887
+[SPEAKER_11]: Y eso que se ve como una madera, ¿no?
+
+755
+01:11:26,447 --> 01:11:32,808
+[SPEAKER_11]: Esa madera, simplemente para entender, ¿es parte del mueble o es un cajón del mueble?
+
+756
+01:11:35,649 --> 01:11:36,129
+[Víctor Manuel Cabrera]: No, no.
+
+757
+01:11:37,549 --> 01:11:38,769
+[Víctor Manuel Cabrera]: Es parte del mueble.
+
+758
+01:11:40,990 --> 01:11:45,751
+[SPEAKER_11]: Es decir... Perdón que sea reiterativo, pero quiero que me quede bien claro esto.
+
+759
+01:11:45,951 --> 01:11:46,311
+[SPEAKER_11]: El papel...
+
+760
+01:11:47,357 --> 01:11:54,842
+[SPEAKER_11]: Apareció, o según usted recuerda, estaba arriba de ese mueble que estaba... Exactamente, sí.
+
+761
+01:11:54,862 --> 01:11:58,824
+[SPEAKER_11]: Que estaba ubicado ahí en la habitación.
+
+762
+01:12:00,585 --> 01:12:10,071
+[SPEAKER_11]: ¿Recuerda, respecto del papel, de lo que recuerda ese momento, pero si parecía un papel viejo, escrito hace poco?
+
+763
+01:12:11,191 --> 01:12:12,913
+[Víctor Manuel Cabrera]: No, no recuerdo.
+
+764
+01:12:12,953 --> 01:12:13,673
+[Víctor Manuel Cabrera]: No sabría decirlo.
+
+765
+01:12:21,732 --> 01:12:22,232
+[SPEAKER_11]: Un segundito.
+
+766
+01:12:27,477 --> 01:12:28,298
+[SPEAKER_05]: ¿Qué tal, señor Buendía?
+
+767
+01:12:28,398 --> 01:12:32,122
+[SPEAKER_05]: La única pregunta que quiero hacerle es este tema de la regla de Twedgler.
+
+768
+01:12:32,342 --> 01:12:41,711
+[SPEAKER_05]: Ustedes, mientras están en la academia estudiando, ¿le hacen referencia a esta regla conocida?
+
+769
+01:12:42,683 --> 01:12:43,223
+[SPEAKER_05]: ¿Por ustedes?
+
+770
+01:12:44,563 --> 01:12:46,124
+[SPEAKER_05]: Por sus compañeros, eso quiero decir.
+
+771
+01:12:46,524 --> 01:12:48,264
+[Víctor Manuel Cabrera]: No, en mi caso particular, no.
+
+772
+01:12:48,704 --> 01:12:51,565
+[Víctor Manuel Cabrera]: Nunca lo había escuchado.
+
+773
+01:12:52,265 --> 01:12:52,505
+[SPEAKER_11]: Gracias.
+
+774
+01:12:52,886 --> 01:12:55,166
+[SPEAKER_11]: Yo tengo una más.
+
+775
+01:12:55,226 --> 01:13:00,927
+[SPEAKER_11]: En el lugar, bueno, ustedes allanaron esta habitación, entiendo.
+
+776
+01:13:03,708 --> 01:13:10,930
+[SPEAKER_11]: ¿Alguien les, o recuerdo, alguien les dijo quién más vivía en ese complejo habitacional o en esa vivienda?
+
+777
+01:13:12,902 --> 01:13:22,986
+[Víctor Manuel Cabrera]: No, lo que nos manifestaron es que estaban el resto de los departamentos en alquiler y se procedió después a identificar a cada uno de los moradores.
+
+778
+01:13:23,746 --> 01:13:25,887
+[SPEAKER_11]: ¿Todo el resto de los departamentos estaban en alquiler?
+
+779
+01:13:28,388 --> 01:13:33,910
+[Víctor Manuel Cabrera]: No recuerdo si todos, creo que algunos no había gente, pero no sé si no estaban en alquiler o en ese momento no estaban.
+
+780
+01:13:34,630 --> 01:13:39,592
+[SPEAKER_11]: ¿Pero en el lugar vivía, recuerda si vivía alguien más de la familia de...
+
+781
+01:13:41,850 --> 01:13:43,371
+[SPEAKER_11]: El padre vivía en el lugar.
+
+782
+01:13:43,971 --> 01:13:44,191
+[Víctor Manuel Cabrera]: Sí.
+
+783
+01:13:44,751 --> 01:13:47,012
+[Víctor Manuel Cabrera]: Y aparte estaban los departamentos.
+
+784
+01:13:47,412 --> 01:13:51,454
+[SPEAKER_11]: De la familia no recuerdo si había... ¿El padre, recuerdas si vivía algún tío, algún primo?
+
+785
+01:13:52,334 --> 01:13:52,894
+[SPEAKER_11]: No recuerdo.
+
+786
+01:13:53,155 --> 01:13:54,115
+[SPEAKER_11]: ¿Si se lo mencionaron?
+
+787
+01:13:55,175 --> 01:13:56,136
+[Víctor Manuel Cabrera]: No, no, no recuerdo.
+
+788
+01:13:58,237 --> 01:14:09,661
+[SPEAKER_11]: Y además de este papel que encontró, había otros papeles, entiendo, por lo que... Sí, había carpetas de colegio con nombre de ella...
+
+789
+01:14:11,434 --> 01:14:16,357
+[Víctor Manuel Cabrera]: Y como le dije también, una credencial, que no recuerdo de qué era, pero estaba a nombre de ella también.
+
+790
+01:14:16,477 --> 01:14:21,540
+[SPEAKER_11]: Y esos papeles y esa credencial, ¿esos dónde estaban o las carpetas?
+
+791
+01:14:24,622 --> 01:14:31,867
+[Víctor Manuel Cabrera]: Las carpetas no recuerdo, la credencial estaba atrás de un tipo modular, un placarcito que estaba ahí.
+
+792
+01:14:34,208 --> 01:14:36,910
+[SPEAKER_11]: Bueno, eso, no más preguntas por el momento.
+
+793
+01:14:52,101 --> 01:14:54,463
+[SPEAKER_09]: ¿Podríamos hacer una pregunta más antes de pasar a la defensa?
+
+794
+01:14:55,824 --> 01:14:56,285
+[SPEAKER_09]: Sí, gracias.
+
+795
+01:14:58,006 --> 01:15:04,271
+[SPEAKER_09]: Para volver a la foto que seleccioné anteriormente, vamos a mostrar una en la que se ve un poco más ampliada la imagen.
+
+796
+01:15:04,291 --> 01:15:13,499
+[SPEAKER_09]: A ver si eso, ahora que la ve, recuerda que haya sido ahí donde se encontró ese papel.
+
+797
+01:15:15,781 --> 01:15:16,922
+[Víctor Manuel Cabrera]: Ese es el modular al que se refiere.
+
+798
+01:15:18,043 --> 01:15:20,285
+[Víctor Manuel Cabrera]: Sí, era un tipo como el de tele, ¿no?
+
+799
+01:15:21,658 --> 01:15:23,199
+[Víctor Manuel Cabrera]: Tipo RAC, ese.
+
+800
+01:15:24,200 --> 01:15:27,342
+[SPEAKER_09]: Y usted antes mencionó que había dos auxiliares que hacían la requisa.
+
+801
+01:15:27,743 --> 01:15:27,883
+[SPEAKER_09]: Sí.
+
+802
+01:15:28,523 --> 01:15:29,704
+[SPEAKER_09]: ¿Quién era el otro auxiliar?
+
+803
+01:15:30,144 --> 01:15:32,086
+[Víctor Manuel Cabrera]: La oficial Conde, Karina.
+
+804
+01:15:32,106 --> 01:15:35,388
+[SPEAKER_09]: O sea que ese papel o lo encontró usted o lo encontró Conde.
+
+805
+01:15:36,329 --> 01:15:43,454
+[Víctor Manuel Cabrera]: Sí, también estaba el oficial Nowitzki, pero él estaba como el secretario del preventor, o sea,
+
+806
+01:15:44,599 --> 01:15:47,701
+[SPEAKER_09]: Y antes mencionó que había encontrado una credencial usted.
+
+807
+01:15:48,802 --> 01:15:51,844
+[SPEAKER_09]: ¿Recuerda concretamente haber encontrado algún otro elemento?
+
+808
+01:15:52,204 --> 01:15:53,545
+[SPEAKER_09]: Usted personalmente me refiero.
+
+809
+01:15:54,625 --> 01:15:54,745
+[SPEAKER_02]: No.
+
+810
+01:15:55,526 --> 01:15:56,186
+[SPEAKER_09]: Solo la credencial.
+
+811
+01:15:56,346 --> 01:15:56,386
+[SPEAKER_09]: Sí.
+
+812
+01:15:56,406 --> 01:16:04,511
+[SPEAKER_09]: Bueno, simplemente eso.
+
+813
+01:16:04,532 --> 01:16:04,672
+[Sabrina Namer]: Gracias.
+
+814
+01:16:04,692 --> 01:16:05,212
+[Sabrina Namer]: ¿Una pregunta?
+
+815
+01:16:05,232 --> 01:16:07,413
+[Sabrina Namer]: Doctor.
+
+816
+01:16:07,433 --> 01:16:09,975
+[SPEAKER_06]: Gracias señora Presidenta.
+
+817
+01:16:11,723 --> 01:16:12,003
+[SPEAKER_06]: ¿Qué tal?
+
+818
+01:16:12,023 --> 01:16:12,963
+[SPEAKER_06]: Buen día.
+
+819
+01:16:12,983 --> 01:16:14,244
+[SPEAKER_06]: Buen día.
+
+820
+01:16:14,284 --> 01:16:15,404
+[SPEAKER_06]: Mi pregunta es la siguiente.
+
+821
+01:16:16,505 --> 01:16:24,808
+[SPEAKER_06]: Las otras dependencias de este inmueble, estos departamentos que usted dice que fueron identificando a los ocupantes, ¿fueron registrados cada uno de ellos?
+
+822
+01:16:26,268 --> 01:16:28,109
+[Víctor Manuel Cabrera]: Sí, hizo una registración, sí.
+
+823
+01:16:28,309 --> 01:16:31,150
+[SPEAKER_06]: ¿Y encontró algún elemento de interés en algún departamento?
+
+824
+01:16:31,170 --> 01:16:33,191
+[SPEAKER_06]: ¿Manuscritos, papeles?
+
+825
+01:16:34,311 --> 01:16:34,431
+[Víctor Manuel Cabrera]: No.
+
+826
+01:16:35,371 --> 01:16:37,252
+[SPEAKER_06]: ¿Qué había en esos departamentos, recuerda?
+
+827
+01:16:40,552 --> 01:16:41,693
+[Víctor Manuel Cabrera]: No, no recuerdo.
+
+828
+01:16:44,375 --> 01:16:48,659
+[SPEAKER_06]: En ninguno había ningún tipo de papel, no había... Exacto.
+
+829
+01:16:49,940 --> 01:16:58,906
+[Víctor Manuel Cabrera]: Sí, bueno, los papeles que hay en una casa, en un departamento normal, que llamen la atención o que sea relevante... Nada le llamará la atención.
+
+830
+01:16:58,926 --> 01:17:01,628
+[SPEAKER_06]: Gracias, señora presidenta.
+
+831
+01:17:01,648 --> 01:17:03,910
+[Sabrina Namer]: De nada, doctor.
+
+832
+01:17:04,511 --> 01:17:05,271
+[Sabrina Namer]: ¿Alguna otra pregunta?
+
+833
+01:17:05,952 --> 01:17:06,252
+[SPEAKER_02]: ¿Algo legal?
+
+834
+01:17:08,295 --> 01:17:09,836
+[Sabrina Namer]: Bueno, su testimonio ha concluido.
+
+835
+01:17:09,876 --> 01:17:14,337
+[Sabrina Namer]: Le agradecemos su presencia para este debate y puede continuar con su jornada.
+
+836
+01:17:14,357 --> 01:17:18,239
+[Sabrina Namer]: Muchas gracias.
+
+837
+01:17:18,299 --> 01:17:20,440
+[Sabrina Namer]: A ver, le pregunto a las partes.
+
+838
+01:17:22,080 --> 01:17:24,361
+[Sabrina Namer]: Veo que los testigos que quedan son en la misma línea.
+
+839
+01:17:24,421 --> 01:17:26,722
+[Sabrina Namer]: No sé si mantiene el interés en interrogarlos a todos.
+
+840
+01:17:26,742 --> 01:17:31,044
+[Sabrina Namer]: Sí, yo iba a referirme a eso.
+
+841
+01:17:31,224 --> 01:17:35,745
+[SPEAKER_11]: De esta parte, la verdad que me parece que no hay mucho más interés después del último testimonio.
+
+842
+01:17:35,785 --> 01:17:36,826
+[SPEAKER_11]: Me parece que quedó más claro.
+
+843
+01:17:37,966 --> 01:17:39,787
+[SPEAKER_11]: Nosotros no tenemos mucho más interés.
+
+844
+01:17:39,807 --> 01:17:44,408
+[SPEAKER_11]: Quizás se pueden incorporar también por lectura.
+
+845
+01:17:44,428 --> 01:17:47,749
+[SPEAKER_11]: Para nosotros sería lo mejor porque no tiene mucho más sentido.
+
+846
+01:17:48,069 --> 01:17:50,430
+[Sabrina Namer]: Le pregunto a la Fiscalía si comparte criterio la querella.
+
+847
+01:17:52,491 --> 01:17:56,372
+[SPEAKER_16]: Sí, la Fiscalía comparte criterio con la incorporación por lectura de las declaraciones.
+
+848
+01:17:56,392 --> 01:17:57,492
+[SPEAKER_16]: No sería necesario.
+
+849
+01:17:57,892 --> 01:17:58,593
+[Sabrina Namer]: Muy bien, doctor.
+
+850
+01:17:58,613 --> 01:18:02,814
+[Sabrina Namer]: ¿El resto de las partes presta conformidad por la incorporación por lectura o quiere escuchar a los testigos?
+
+851
+01:18:03,434 --> 01:18:04,795
+[SPEAKER_06]: No, señora Presidenta.
+
+852
+01:18:04,875 --> 01:18:05,435
+[SPEAKER_06]: Esta defensa
+
+853
+01:18:06,950 --> 01:18:09,231
+[SPEAKER_06]: No sé concretamente a qué testigos se están refiriendo.
+
+854
+01:18:09,271 --> 01:18:13,633
+[SPEAKER_06]: Entiendo que serán Conde, Martínez y Castillo.
+
+855
+01:18:14,374 --> 01:18:16,354
+[SPEAKER_06]: Martínez y Castillo son los testigos civiles.
+
+856
+01:18:16,374 --> 01:18:24,938
+[SPEAKER_06]: Y Conde es quien encontró o no encontró este famoso papel, según la pregunta que acaba de hacer la Fiscalía.
+
+857
+01:18:25,559 --> 01:18:29,361
+[SPEAKER_06]: La defensa no presta conformidad con ninguna otra incorporación por lectura.
+
+858
+01:18:32,142 --> 01:18:32,322
+[Sabrina Namer]: Bueno.
+
+859
+01:18:34,990 --> 01:18:42,854
+[Sabrina Namer]: ¿Y si eventualmente, porque no son testigos de la defensa, le pregunto si los desiste la parte, o sea, no presta la incorporación por lectura o quiere escucharlos?
+
+860
+01:18:42,874 --> 01:18:45,695
+[SPEAKER_06]: Es que esta defensa no los ofreció.
+
+861
+01:18:45,955 --> 01:18:47,876
+[SPEAKER_06]: No consiento la incorporación por lectura.
+
+862
+01:18:48,517 --> 01:18:48,737
+[Sabrina Namer]: Bueno.
+
+863
+01:18:48,957 --> 01:18:53,459
+[SPEAKER_06]: Con lo cual, si el desistimiento sería liso y llano, bueno, yo no tengo nada para decir.
+
+864
+01:18:53,939 --> 01:19:01,743
+[Sabrina Namer]: Bueno, le pregunto entonces a las partes si quieren incorporación, si los desisten o quieren escucharlos.
+
+865
+01:19:03,627 --> 01:19:06,208
+[SPEAKER_05]: Los desistimos lisa y llanamente.
+
+866
+01:19:06,228 --> 01:19:06,548
+[Sabrina Namer]: Muy bien.
+
+867
+01:19:06,908 --> 01:19:07,568
+[Sabrina Namer]: La Fiscalía.
+
+868
+01:19:11,749 --> 01:19:14,469
+[SPEAKER_16]: La Fiscalía desiste los testigos del procedimiento.
+
+869
+01:19:14,529 --> 01:19:17,190
+[SPEAKER_16]: Ya creo que está suficientemente acreditado e incorporado el acta.
+
+870
+01:19:19,550 --> 01:19:21,991
+[SPEAKER_16]: Pero, en todo caso, estando Conde en la antesala, sí.
+
+871
+01:19:22,491 --> 01:19:25,092
+[SPEAKER_16]: Le insistimos con su testimonio.
+
+872
+01:19:25,572 --> 01:19:25,872
+[Sabrina Namer]: Muy bien.
+
+873
+01:19:26,892 --> 01:19:30,953
+[Sabrina Namer]: Hacemos un cuarto intermedio de cinco minutos y escuchamos al testigo Conde.
+
+874
+01:19:51,067 --> 01:19:52,248
+[Sabrina Namer]: Hacemos pasar al testigo, por favor.
+
+875
+01:20:17,848 --> 01:20:18,669
+[Sabrina Namer]: Buen día, señora Conde.
+
+876
+01:20:18,889 --> 01:20:19,129
+[Sabrina Namer]: Buen día.
+
+877
+01:20:19,149 --> 01:20:19,590
+[Sabrina Namer]: ¿Cómo está?
+
+878
+01:20:19,770 --> 01:20:29,740
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal que está llevando adelante este juicio oral y público al que usted ha sido convocada en calidad de testigo.
+
+879
+01:20:30,460 --> 01:20:41,451
+[Sabrina Namer]: Antes de recibir la declaración, le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se configura cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+880
+01:20:42,572 --> 01:20:49,716
+[Sabrina Namer]: Asimismo establece que le recibamos juramento de decir verdad, le pregunto si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiere, le fuera preguntado.
+
+881
+01:20:50,176 --> 01:20:50,616
+[Conde Karina Daniela]: Sí, juro.
+
+882
+01:20:50,936 --> 01:20:52,977
+[Sabrina Namer]: Bien, dígame su nombre, apellido completo, por favor.
+
+883
+01:20:53,377 --> 01:20:54,498
+[Conde Karina Daniela]: Conde Karina Daniela.
+
+884
+01:20:57,559 --> 01:20:59,140
+[Conde Karina Daniela]: ¿Qué edad tiene?
+
+885
+01:20:59,160 --> 01:20:59,460
+[Conde Karina Daniela]: 39 años.
+
+886
+01:21:01,081 --> 01:21:01,861
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+887
+01:21:02,882 --> 01:21:05,243
+[Conde Karina Daniela]: Secundario completo y estoy terminando una tecnicatura.
+
+888
+01:21:11,506 --> 01:21:12,187
+[Sabrina Namer]: ¿Su profesión o ocupación?
+
+889
+01:21:12,207 --> 01:21:19,395
+[Conde Karina Daniela]: Soy policía de seguridad aeroportuaria.
+
+890
+01:21:19,415 --> 01:21:29,525
+[Sabrina Namer]: Bien, cuando se registró en el tribunal le informaron quiénes son las partes en este debate, le pregunto si las conoce, si tiene alguna relación de amistad en amistades de obra creedora o alguna situación que le impida decir la verdad.
+
+891
+01:21:30,366 --> 01:21:30,987
+[Sabrina Namer]: Sí, no, ninguna.
+
+892
+01:21:31,708 --> 01:21:31,828
+[Sabrina Namer]: Bien.
+
+893
+01:21:34,618 --> 01:21:37,300
+[Sabrina Namer]: Su testimonio ha sido requerido por la Fiscalía.
+
+894
+01:21:37,320 --> 01:21:41,604
+[Sabrina Namer]: Deseo la palabra al Ministerio Público para que haga las preguntas.
+
+895
+01:21:41,644 --> 01:21:42,685
+[Sabrina Namer]: Adelante, por favor.
+
+896
+01:21:42,705 --> 01:21:43,425
+[SPEAKER_09]: Buen día, ¿cómo le va?
+
+897
+01:21:43,445 --> 01:21:43,886
+[Sabrina Namer]: Buen día, ¿qué tal?
+
+898
+01:21:45,647 --> 01:21:49,931
+[SPEAKER_09]: En septiembre de 2022, ¿en qué división trabajaba y qué cargo tenía?
+
+899
+01:21:51,473 --> 01:21:54,155
+[Conde Karina Daniela]: Septiembre de 2022, ¿dónde estoy ahora?
+
+900
+01:21:54,896 --> 01:21:55,416
+[SPEAKER_09]: ¿Qué división es?
+
+901
+01:21:55,816 --> 01:21:59,860
+[Conde Karina Daniela]: Es la Unidad Operacional del Control de Narcotráfico y Delito Complejo del Este.
+
+902
+01:22:00,338 --> 01:22:01,539
+[SPEAKER_09]: ¿Y qué cargo tenía en ese momento?
+
+903
+01:22:03,120 --> 01:22:03,681
+[Conde Karina Daniela]: Auxiliar.
+
+904
+01:22:04,601 --> 01:22:12,067
+[SPEAKER_09]: Bueno, yo le voy a preguntar respecto de unos procedimientos que se realizaron en el marco de esta causa, que usted ya sabe cuál es.
+
+905
+01:22:13,748 --> 01:22:21,594
+[SPEAKER_09]: Entonces la primera pregunta sería si recuerda haber participado en algún procedimiento y en su caso, ¿en cuántos y en qué consistieron dichos procedimientos?
+
+906
+01:22:22,295 --> 01:22:23,155
+[Conde Karina Daniela]: ¿De esta causa?
+
+907
+01:22:23,275 --> 01:22:23,796
+[SPEAKER_09]: De esta causa.
+
+908
+01:22:24,116 --> 01:22:26,478
+[Conde Karina Daniela]: En dos, si no me equivoco.
+
+909
+01:22:27,198 --> 01:22:28,139
+[SPEAKER_09]: ¿Qué eran esos procedimientos?
+
+910
+01:22:28,720 --> 01:22:29,260
+[Conde Karina Daniela]: Allanamientos.
+
+911
+01:22:29,986 --> 01:22:30,767
+[SPEAKER_09]: ¿Recuerdas los domicilios?
+
+912
+01:22:30,787 --> 01:22:33,129
+[SPEAKER_09]: No.
+
+913
+01:22:33,149 --> 01:22:40,194
+[SPEAKER_09]: Bueno, yo voy a iniciar entonces preguntándole respecto a un procedimiento concreto que es un allanamiento en Juan Irigoyen, 1495, en la localidad de San Miguel.
+
+914
+01:22:40,494 --> 01:22:41,135
+[Conde Karina Daniela]: Sí.
+
+915
+01:22:41,195 --> 01:22:49,361
+[Conde Karina Daniela]: No sé si ahora que le dije la dirección... No, no, igual no recuerdo porque imagínate que allanamos un montón de domicilios y las direcciones no las tengo presentes.
+
+916
+01:22:50,482 --> 01:22:53,745
+[SPEAKER_09]: Bueno, era el domicilio de una de las imputadas de esta causa que era Brenda Uliarte.
+
+917
+01:22:54,465 --> 01:22:54,686
+[Conde Karina Daniela]: Sí.
+
+918
+01:22:54,726 --> 01:22:57,428
+[SPEAKER_09]: Ahora que le digo eso, no sé si... Sí, sí, sí, sí, recuerdo.
+
+919
+01:22:58,953 --> 01:23:01,154
+[SPEAKER_09]: Bueno, ¿recuerda cuál era el objetivo de este allanamiento?
+
+920
+01:23:02,615 --> 01:23:08,598
+[Conde Karina Daniela]: Es que no nos habían dicho mucho, solo teníamos que esperar la orden, no sabíamos ni para qué era ni de qué era el allanamiento.
+
+921
+01:23:10,118 --> 01:23:19,443
+[Conde Karina Daniela]: Una vez que nos dijeron, ya creo que media hora faltaba para que saliéramos, nos juntamos todos en Aeroparque y de ahí salimos.
+
+922
+01:23:19,924 --> 01:23:20,904
+[SPEAKER_09]: ¿Qué hora era aproximadamente?
+
+923
+01:23:21,244 --> 01:23:24,046
+[Conde Karina Daniela]: Era la noche, exactamente no recuerdo la hora, pero era de noche.
+
+924
+01:23:24,670 --> 01:23:27,651
+[SPEAKER_09]: Y cuando llegaron al lugar, ¿qué es lo que hicieron?
+
+925
+01:23:27,751 --> 01:23:28,451
+[SPEAKER_09]: ¿Cómo era el lugar?
+
+926
+01:23:29,471 --> 01:23:31,232
+[Conde Karina Daniela]: Era como un kiosco el ingreso.
+
+927
+01:23:31,252 --> 01:23:37,753
+[Conde Karina Daniela]: Y era una casa, tenía como departamentos adentro.
+
+928
+01:23:38,474 --> 01:23:42,515
+[SPEAKER_09]: ¿Para ingresar irrumpieron por la fuerza?
+
+929
+01:23:42,615 --> 01:23:43,675
+[SPEAKER_09]: ¿Le preguntaron a nadie si podían pasar?
+
+930
+01:23:43,835 --> 01:23:49,276
+[Conde Karina Daniela]: No, porque el kiosco estaba abierto y les dijimos que eran allanantes.
+
+931
+01:23:49,296 --> 01:23:51,537
+[Conde Karina Daniela]: Igual yo no estaba a cargo, o sea, yo iba de auxiliar atrás.
+
+932
+01:23:52,681 --> 01:23:59,403
+[Conde Karina Daniela]: El que estaba a cargo le dijo que era un allanamiento, con los testigos ahí ya en el lugar se leyó el acta y bueno, eso fue.
+
+933
+01:23:59,483 --> 01:24:01,644
+[SPEAKER_09]: ¿A quién le dijo que era un allanamiento?
+
+934
+01:24:01,664 --> 01:24:03,724
+[Conde Karina Daniela]: A la que estaba ahí en el kiosco.
+
+935
+01:24:03,744 --> 01:24:12,827
+[Conde Karina Daniela]: No recuerdo si era una, porque eran dos los que estaban en el lugar, era un hombre y una mujer, pero no recuerdo cuál de los dos estaban porque yo no tuve contacto en primera instancia con ellos.
+
+936
+01:24:13,047 --> 01:24:16,168
+[SPEAKER_09]: ¿Recuerda si este hombre y esta mujer tienen algún vínculo con la imputada?
+
+937
+01:24:16,648 --> 01:24:17,829
+[Conde Karina Daniela]: En ese momento no sé.
+
+938
+01:24:19,263 --> 01:24:27,008
+[Conde Karina Daniela]: Sí, era el padre y era la novia del padre los que estaban ahí, pero en primera instancia no sabíamos quiénes eran.
+
+939
+01:24:27,608 --> 01:24:32,532
+[SPEAKER_09]: Ok, ustedes ingresan entonces al domicilio y me puede describir cómo era el lugar.
+
+940
+01:24:32,552 --> 01:24:39,516
+[Conde Karina Daniela]: Y era raro, tenía como muchas escaleras y como muchas habitaciones, pero no recuerdo más que eso.
+
+941
+01:24:40,248 --> 01:24:43,351
+[SPEAKER_09]: ¿De esas habitaciones sabe si alguna le correspondía a la imputada?
+
+942
+01:24:43,371 --> 01:24:44,912
+[SPEAKER_09]: ¿Y en su caso cómo lo supo?
+
+943
+01:24:45,352 --> 01:24:52,338
+[Conde Karina Daniela]: El padre nos dijo que era la última que estaba arriba y estaba cerrada con un candado, si mal no recuerdo, o con una llave, pero estaba cerrada.
+
+944
+01:24:53,179 --> 01:25:03,647
+[Conde Karina Daniela]: Y él abrió, y bueno, cuando nosotros ingresamos, ingresamos con cámara igual, estábamos grabando, y bueno, estaba así, el lugar tenía pocas cosas.
+
+945
+01:25:06,029 --> 01:25:08,852
+[SPEAKER_09]: Dos consultas antes de entrar a la habitación concretamente.
+
+946
+01:25:10,038 --> 01:25:13,120
+[SPEAKER_09]: ¿La función que usted cumplió en el marco de ese allanamiento cuál era?
+
+947
+01:25:14,000 --> 01:25:16,261
+[Conde Karina Daniela]: Auxiliares.
+
+948
+01:25:17,261 --> 01:25:21,243
+[Conde Karina Daniela]: Éramos dos auxiliares y estábamos a requerimiento de lo que el preventor nos mandaba hacer.
+
+949
+01:25:21,283 --> 01:25:25,485
+[Conde Karina Daniela]: O sea, si había que requisar o si había que secuestrar algo.
+
+950
+01:25:26,686 --> 01:25:28,086
+[Conde Karina Daniela]: Eso, los auxiliares.
+
+951
+01:25:28,526 --> 01:25:30,027
+[SPEAKER_09]: Y usted dijo recién que tenían como una cámara.
+
+952
+01:25:30,127 --> 01:25:32,468
+[SPEAKER_09]: ¿Usted tenía una cámara, filmaba, sacaba fotos?
+
+953
+01:25:33,569 --> 01:25:34,769
+[Conde Karina Daniela]: La cámara filmaba todo.
+
+954
+01:25:35,330 --> 01:25:36,210
+[SPEAKER_09]: ¿La tenía usted la cámara?
+
+955
+01:25:37,556 --> 01:25:48,006
+[Conde Karina Daniela]: Sabes que no recuerdo si la tenía yo, yo sé que había una cámara, pero no recuerdo si yo era la que la tenía, porque como en casi todos los procedimientos se usa, a veces lo usamos y a veces no, o sea, depende a quién.
+
+956
+01:25:48,266 --> 01:25:51,369
+[Conde Karina Daniela]: La verdad que yo no recuerdo si yo específicamente la tenía la cámara.
+
+957
+01:25:51,929 --> 01:25:56,373
+[SPEAKER_09]: Y antes de proceder al ingreso a la habitación de Brenda Uliarte, ¿recuerdas que habían convocado testigos?
+
+958
+01:25:56,754 --> 01:25:59,036
+[Conde Karina Daniela]: Sí, sí, sí, los testigos estaban desde el primer momento.
+
+959
+01:25:59,857 --> 01:26:03,520
+[SPEAKER_09]: Ok, bueno, ingresan a la habitación y ¿qué es lo que encuentran?
+
+960
+01:26:04,067 --> 01:26:06,489
+[Conde Karina Daniela]: Y estaba como... No estaba habitada.
+
+961
+01:26:07,349 --> 01:26:14,074
+[Conde Karina Daniela]: Había como... Por lo que recuerdo, así, un poco de imágenes, estaba como todo muy sucio, como abandonado.
+
+962
+01:26:14,794 --> 01:26:15,034
+[Conde Karina Daniela]: Eso.
+
+963
+01:26:16,135 --> 01:26:17,816
+[SPEAKER_09]: ¿Daba la impresión de que alguien viviera ahí?
+
+964
+01:26:18,117 --> 01:26:19,337
+[Conde Karina Daniela]: No, no.
+
+965
+01:26:19,357 --> 01:26:20,178
+[Conde Karina Daniela]: Estaba muy sucio.
+
+966
+01:26:20,198 --> 01:26:23,560
+[Conde Karina Daniela]: O sea, no sé si podría alguien vivir en esa condición.
+
+967
+01:26:24,761 --> 01:26:25,542
+[SPEAKER_09]: ¿Y qué encontraron?
+
+968
+01:26:28,123 --> 01:26:29,044
+[Conde Karina Daniela]: Prácticamente nada.
+
+969
+01:26:29,084 --> 01:26:31,826
+[Conde Karina Daniela]: Había una carpeta de escuela.
+
+970
+01:26:32,666 --> 01:26:32,987
+[Conde Karina Daniela]: Después...
+
+971
+01:26:34,469 --> 01:26:37,570
+[Conde Karina Daniela]: No sé, porque había pocas cosas ahí.
+
+972
+01:26:39,310 --> 01:26:42,931
+[SPEAKER_09]: Bueno, pero dentro de esta carpeta, una carpeta de escuela, ¿qué más?
+
+973
+01:26:43,151 --> 01:26:44,452
+[Conde Karina Daniela]: No, la verdad que no recuerdo.
+
+974
+01:26:45,052 --> 01:26:50,013
+[SPEAKER_09]: ¿Recuerda algo que haya llamado la atención particularmente de lo que estaba ahí en el lugar?
+
+975
+01:26:51,034 --> 01:26:52,414
+[SPEAKER_09]: ¿Algún documento, algún papel?
+
+976
+01:26:52,954 --> 01:26:57,015
+[Conde Karina Daniela]: Sé que secuestramos un papel que decía ley de Tueller o algo así.
+
+977
+01:26:57,435 --> 01:27:03,517
+[Conde Karina Daniela]: La verdad que no tengo ni idea de qué es esa ley, pero sí estaba ahí y tenía como un escrito del otro lado.
+
+978
+01:27:04,280 --> 01:27:06,022
+[SPEAKER_09]: ¿Dónde estaba ese papel con esa ley?
+
+979
+01:27:06,102 --> 01:27:06,683
+[Conde Karina Daniela]: No me acuerdo.
+
+980
+01:27:07,544 --> 01:27:08,205
+[SPEAKER_09]: ¿Quién la encontró?
+
+981
+01:27:09,086 --> 01:27:11,028
+[Conde Karina Daniela]: Tampoco recuerdo si lo encontró.
+
+982
+01:27:13,491 --> 01:27:15,873
+[SPEAKER_09]: ¿Los que requisaban concretamente quiénes eran?
+
+983
+01:27:15,973 --> 01:27:18,997
+[SPEAKER_09]: Usted dijo que participó de la requisa, ¿y quién más?
+
+984
+01:27:19,277 --> 01:27:23,382
+[Conde Karina Daniela]: Los que estábamos ahí, los cuatro que estábamos ahí en realidad son los que practicamos la requisa.
+
+985
+01:27:26,205 --> 01:27:34,228
+[Conde Karina Daniela]: Igual el lugar era chico, o sea, no podíamos, o sea, no había mucho que requisar porque el lugar era chico, más que, no sé, algún mueble que habría, pero no otra cosa.
+
+986
+01:27:34,989 --> 01:27:39,030
+[SPEAKER_09]: En el momento de encontrar este papel que le llama la atención, ¿los testigos estaban presentes?
+
+987
+01:27:39,290 --> 01:27:39,710
+[Conde Karina Daniela]: Sí, sí, sí.
+
+988
+01:27:40,051 --> 01:27:41,831
+[SPEAKER_09]: ¿Pudieron observar ese hallazgo?
+
+989
+01:27:44,812 --> 01:27:48,314
+[SPEAKER_09]: ¿Había alguien más presente además de los preventores y de los testigos?
+
+990
+01:27:49,274 --> 01:27:50,895
+[Conde Karina Daniela]: En ese momento que ingresamos, no.
+
+991
+01:27:51,863 --> 01:27:55,405
+[SPEAKER_09]: ¿El padre o la madre o pareja del padre?
+
+992
+01:27:55,565 --> 01:28:01,467
+[Conde Karina Daniela]: Seguramente sí, porque se les pregunta siempre si quieren estar presentes cuando hacemos la requisa.
+
+993
+01:28:03,688 --> 01:28:08,470
+[SPEAKER_09]: ¿Y el papel me dijo dónde concretamente lo habían encontrado?
+
+994
+01:28:08,550 --> 01:28:10,671
+[Conde Karina Daniela]: No, es que no le dije porque no recuerdo dónde.
+
+995
+01:28:11,611 --> 01:28:20,775
+[SPEAKER_09]: Yo ahora voy a exhibirle, si el tribunal lo permite, unas fotografías que muestran dónde fue hallado este papel, a ver si viéndolas usted recuerda algo más.
+
+996
+01:28:22,157 --> 01:28:40,045
+[SPEAKER_09]: bueno esta es una foto y ahora le mostramos otra foto más de cerca
+
+997
+01:28:54,375 --> 01:28:58,457
+[SPEAKER_09]: viéndolo este papel, ¿recuerda ahora que fuera al que se refería anteriormente?
+
+998
+01:29:00,058 --> 01:29:07,543
+[Conde Karina Daniela]: No, es que tengo en mi cabeza que decía eso ley de Truel o de Tuelo, la verdad que no tengo mucha idea pero no, no
+
+999
+01:29:08,369 --> 01:29:12,050
+[SPEAKER_09]: ¿No recuerda tampoco si fue hallado en ese lugar en particular donde se ve en la foto?
+
+1000
+01:29:12,351 --> 01:29:26,596
+[Conde Karina Daniela]: Tenía pocos muebles, era un mueble como de tele que seguramente es ese, después tenía la cama, una cocina, el inodoro, no sé si había un lavarropa que estaba en desuso, no había muchas cosas, o sea que no había muchas cosas donde podía estar guardado más que creo que en el mueblecito de la tele que estaba ahí.
+
+1001
+01:29:27,456 --> 01:29:27,836
+[SPEAKER_09]: Está bien.
+
+1002
+01:29:30,770 --> 01:29:43,016
+[SPEAKER_09]: Yo simplemente para ver si se le refresca un poco la memoria, querría ver si se le puede leer un fragmento de su declaración anterior donde se refiere a cómo fue que encontró el papel en cuestión.
+
+1003
+01:29:46,538 --> 01:29:47,278
+[SPEAKER_09]: Un segundo que lo abro.
+
+1004
+01:30:05,028 --> 01:30:13,356
+[SPEAKER_09]: Bueno, en una declaración que prestó anteriormente, usted dijo que el lugar era chico, pero la revisión era muy minuciosa, cada rincón.
+
+1005
+01:30:13,516 --> 01:30:17,739
+[SPEAKER_09]: Había unas carpetas que parecían del colegio y un papel que hablaba algo de un arma de fuego.
+
+1006
+01:30:18,360 --> 01:30:23,024
+[SPEAKER_09]: Fue raro, perdón, estaba suelto como arriba de un mueble, como para que alguien lo viera.
+
+1007
+01:30:23,184 --> 01:30:26,607
+[SPEAKER_09]: Fue raro encontrar ese papel ahí arriba como diciendo, mirame, estoy acá.
+
+1008
+01:30:27,028 --> 01:30:29,370
+[SPEAKER_09]: Estaba sobre un mueble cuando nosotros ingresamos al lugar.
+
+1009
+01:30:31,732 --> 01:30:32,613
+[SPEAKER_09]: Ahora que le leo esto.
+
+1010
+01:30:33,493 --> 01:30:35,714
+[SPEAKER_09]: No sé si le refresco un poco la memoria con relación al fondo.
+
+1011
+01:30:35,754 --> 01:30:39,737
+[Conde Karina Daniela]: Sí, o sea, estaba en el mueble, pero yo no recuerdo si yo fue que lo agarré.
+
+1012
+01:30:39,757 --> 01:30:44,360
+[Conde Karina Daniela]: La verdad es que hacemos muchos allanamientos y también declaraciones tenemos siempre.
+
+1013
+01:30:44,380 --> 01:30:47,442
+[Conde Karina Daniela]: O sea, es como, la verdad que no recuerdo exactamente.
+
+1014
+01:30:47,562 --> 01:30:49,703
+[Conde Karina Daniela]: Pero sí, si lo dije, tiene que haber sido así.
+
+1015
+01:30:50,148 --> 01:30:54,611
+[SPEAKER_09]: ¿Y por qué le llamó la atención a usted o al resto del personal ese papel?
+
+1016
+01:30:54,671 --> 01:30:59,834
+[Conde Karina Daniela]: Cuando empezamos la carpeta de escuela no tenía la misma letra.
+
+1017
+01:31:00,034 --> 01:31:02,235
+[Conde Karina Daniela]: O sea, no era la misma letra que estaba en el papel.
+
+1018
+01:31:02,255 --> 01:31:08,379
+[Conde Karina Daniela]: Yo no soy perito calígrafo ni nada de eso, pero se notaba a simple vista que no era la misma letra.
+
+1019
+01:31:09,219 --> 01:31:11,020
+[Conde Karina Daniela]: Eso llamó la atención más que otras cosas.
+
+1020
+01:31:11,400 --> 01:31:13,542
+[SPEAKER_09]: ¿Y algo del contenido también le llamó la atención o no?
+
+1021
+01:31:13,982 --> 01:31:15,343
+[Conde Karina Daniela]: La verdad que nunca había leído eso.
+
+1022
+01:31:16,263 --> 01:31:18,404
+[Conde Karina Daniela]: Esa ley no la tenía ni presente.
+
+1023
+01:31:18,765 --> 01:31:19,285
+[Conde Karina Daniela]: No tengo ni idea.
+
+1024
+01:31:20,037 --> 01:31:23,960
+[SPEAKER_09]: ¿Ustedes tienen alguna hipótesis con relación a qué era lo que iban a encontrar en ese lugar allanado?
+
+1025
+01:31:24,401 --> 01:31:25,622
+[Conde Karina Daniela]: No, no, no.
+
+1026
+01:31:25,702 --> 01:31:25,882
+[SPEAKER_09]: Ok.
+
+1027
+01:31:28,083 --> 01:31:28,484
+[SPEAKER_09]: Un segundo.
+
+1028
+01:31:39,392 --> 01:31:43,576
+[SPEAKER_09]: Y con relación a otras intervenciones que haya tenido en esta causa.
+
+1029
+01:31:44,556 --> 01:31:48,800
+[SPEAKER_09]: No sé si recuerda concretamente...
+
+1030
+01:31:50,457 --> 01:31:52,077
+[SPEAKER_09]: A ver, ¿tenió alguna otra intervención?
+
+1031
+01:31:52,677 --> 01:31:56,378
+[Conde Karina Daniela]: Sí, creo que era en Florencio Varela o por esa zona.
+
+1032
+01:31:58,518 --> 01:31:59,759
+[SPEAKER_09]: En qué consistió esto?
+
+1033
+01:31:59,819 --> 01:32:01,119
+[Conde Karina Daniela]: Un allanamiento también fue.
+
+1034
+01:32:01,659 --> 01:32:04,660
+[SPEAKER_09]: ¿Recuerda de quién era la casa?
+
+1035
+01:32:04,680 --> 01:32:08,760
+[Conde Karina Daniela]: No me acuerdo de quién era la casa, pero sí que vivía con sus abuelos.
+
+1036
+01:32:10,821 --> 01:32:13,501
+[SPEAKER_09]: Usted dijo recién Florencio Varela, ¿puede ser que haya sido en Quilmes en realidad?
+
+1037
+01:32:14,201 --> 01:32:17,722
+[Conde Karina Daniela]: Sí, era por esa zona, la verdad que no me acuerdo bien, pero por esa zona.
+
+1038
+01:32:18,458 --> 01:32:20,780
+[SPEAKER_09]: ¿Recuerda qué se encontró en ese lugar?
+
+1039
+01:32:24,602 --> 01:32:25,262
+[Conde Karina Daniela]: No, no.
+
+1040
+01:32:26,583 --> 01:32:47,617
+[Conde Karina Daniela]: No, sé que la habitación, por lo que me acuerdo, la habitación del que fuimos a llenar, de la casa que fuimos a llenar, en sí de la persona en la que se buscaba, era como, tenía muchas cosas como sangrientas y dibujos de anime y como que todo, tenía dibujos como gente sangrando y esas cosas.
+
+1041
+01:32:48,108 --> 01:32:51,591
+[Conde Karina Daniela]: pero no se encontró más nada que eso.
+
+1042
+01:32:51,611 --> 01:32:53,672
+[SPEAKER_09]: ¿Estaba el dueño de la habitación en ese momento?
+
+1043
+01:32:53,692 --> 01:32:55,794
+[SPEAKER_09]: Sí, sí, sí.
+
+1044
+01:32:56,034 --> 01:32:57,255
+[SPEAKER_09]: ¿Recuerda quién era concretamente?
+
+1045
+01:32:57,675 --> 01:33:02,339
+[Conde Karina Daniela]: No sé, era un típico, o sea, era una... Era amigo de los imputados y tenía alguna relación con él, ¿no?
+
+1046
+01:33:03,579 --> 01:33:05,000
+[Conde Karina Daniela]: No sé qué relación tendría.
+
+1047
+01:33:05,821 --> 01:33:09,063
+[SPEAKER_09]: Y además de estos dos allanamientos, ¿tuvo alguna otra intervención en la causa?
+
+1048
+01:33:09,664 --> 01:33:11,325
+[SPEAKER_09]: ¿Algún procedimiento de secuestro?
+
+1049
+01:33:11,926 --> 01:33:14,768
+[Conde Karina Daniela]: Que recuerden, quizás sí, pero que recuerden...
+
+1050
+01:33:16,553 --> 01:33:22,277
+[SPEAKER_09]: Sí, le dio el secuestro de un celular de una mujer de apellido Gómez Mónaco.
+
+1051
+01:33:22,297 --> 01:33:25,100
+[SPEAKER_09]: ¿Le suena haber participado en ese procedimiento?
+
+1052
+01:33:25,400 --> 01:33:26,220
+[Conde Karina Daniela]: ¿La calle que fue?
+
+1053
+01:33:26,621 --> 01:33:26,841
+[SPEAKER_09]: Sí.
+
+1054
+01:33:27,061 --> 01:33:28,322
+[Conde Karina Daniela]: En la vía pública.
+
+1055
+01:33:28,362 --> 01:33:31,564
+[Conde Karina Daniela]: No relacionaba la... Sí, pero sí.
+
+1056
+01:33:31,625 --> 01:33:33,286
+[SPEAKER_09]: ¿Nos puede contar un poco cómo fue eso?
+
+1057
+01:33:33,366 --> 01:33:33,986
+[SPEAKER_09]: ¿Cuándo fue?
+
+1058
+01:33:34,267 --> 01:33:34,887
+[SPEAKER_09]: ¿Qué consistió?
+
+1059
+01:33:35,387 --> 01:33:41,432
+[Conde Karina Daniela]: Nos llegó la orden de que teníamos que secuestrarle el celular y bueno, fue en la vía pública en sí.
+
+1060
+01:33:41,892 --> 01:33:43,514
+[Conde Karina Daniela]: Estaba en el supermercado y bueno, nosotros...
+
+1061
+01:33:45,135 --> 01:33:49,259
+[Conde Karina Daniela]: Cuando salió, la interceptamos y pudimos cumplir con esa bota.
+
+1062
+01:33:50,940 --> 01:33:53,562
+[SPEAKER_09]: ¿Qué celular era el que secuestraron?
+
+1063
+01:33:53,662 --> 01:33:55,083
+[Conde Karina Daniela]: Era un celular, pero no recuerdo cuál.
+
+1064
+01:33:55,283 --> 01:33:56,364
+[SPEAKER_09]: ¿Ella hizo alguna manifestación?
+
+1065
+01:33:57,105 --> 01:33:58,206
+[Conde Karina Daniela]: No, no, no.
+
+1066
+01:33:59,426 --> 01:34:04,270
+[Conde Karina Daniela]: Si no me equivoco, no tuvo mucha objeción, lo entregó y no hizo nada.
+
+1067
+01:34:04,290 --> 01:34:06,472
+[SPEAKER_09]: ¿Recuerda si aportó la clave o el patrón desbloqueado?
+
+1068
+01:34:07,573 --> 01:34:09,334
+[Conde Karina Daniela]: No recuerdo, pero todo está en el acta.
+
+1069
+01:34:09,815 --> 01:34:12,837
+[Conde Karina Daniela]: Si la aportó, debería estar asentado en el acta.
+
+1070
+01:34:13,776 --> 01:34:19,299
+[SPEAKER_09]: ¿Y sabe si tuvo conocimiento porque le informaron antes del procedimiento o si lo supo después?
+
+1071
+01:34:19,740 --> 01:34:23,662
+[Conde Karina Daniela]: Es que antes de secuestrarle, seguramente no.
+
+1072
+01:34:24,222 --> 01:34:25,483
+[Conde Karina Daniela]: Se le lee el acta.
+
+1073
+01:34:25,823 --> 01:34:27,244
+[Conde Karina Daniela]: Se le lee la orden, en realidad.
+
+1074
+01:34:27,264 --> 01:34:28,925
+[Conde Karina Daniela]: Entonces ella está en conocimiento.
+
+1075
+01:34:29,425 --> 01:34:36,810
+[SPEAKER_09]: Igual le iba a preguntar a usted si usted tuvo conocimiento de que a ella, a esta persona, le hubieran secuestrado previamente o después algún otro teléfono celular.
+
+1076
+01:34:37,110 --> 01:34:39,011
+[Conde Karina Daniela]: No, no tengo ni idea.
+
+1077
+01:34:40,692 --> 01:34:40,752
+[SPEAKER_07]: Ok.
+
+1078
+01:34:40,972 --> 01:34:41,913
+[SPEAKER_07]: No sé si está en conocimiento.
+
+1079
+01:34:47,050 --> 01:34:49,874
+[SPEAKER_09]: Bueno, no tenemos más preguntas.
+
+1080
+01:34:49,914 --> 01:34:51,215
+[Sabrina Namer]: El resto de las partes a una pregunta.
+
+1081
+01:34:52,977 --> 01:34:56,502
+[Sabrina Namer]: Bueno, muy bien, su testimonio ha concluido.
+
+1082
+01:34:56,582 --> 01:34:57,903
+[Sabrina Namer]: Le agradecemos su presencia.
+
+1083
+01:34:57,923 --> 01:35:01,207
+[Sabrina Namer]: Y si necesita una constancia para trabajo, se la entregamos en secretaría.
+
+1084
+01:35:01,307 --> 01:35:01,748
+[Sabrina Namer]: No, está bien.
+
+1085
+01:35:02,108 --> 01:35:03,109
+[Sabrina Namer]: Bueno, que le vaya muy bien.
+
+1086
+01:35:04,191 --> 01:35:04,371
+[Sabrina Namer]: Bien.
+
+1087
+01:35:06,033 --> 01:35:11,279
+[Sabrina Namer]: Si no hay nada por resolver, pasaríamos a un cuarto intermedio para el próximo miércoles.
+
+1088
+01:35:11,319 --> 01:35:12,821
+[Sabrina Namer]: Que les vaya bien.

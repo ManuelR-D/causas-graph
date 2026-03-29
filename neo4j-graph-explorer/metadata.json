@@ -1,0 +1,5 @@
+{
+  "name": "Neo4j Graph Explorer",
+  "description": "Visualize and navigate Neo4j graphs using neovis.js",
+  "requestFramePermissions": []
+}

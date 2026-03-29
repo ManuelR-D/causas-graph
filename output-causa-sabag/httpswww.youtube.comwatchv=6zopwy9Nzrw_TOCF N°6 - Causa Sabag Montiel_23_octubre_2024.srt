@@ -1,0 +1,6995 @@
+1
+00:02:12,533 --> 00:02:13,019
+[SPEAKER_20]: hola hola
+
+2
+00:04:34,252 --> 00:04:35,713
+[SPEAKER_24]: Hola, hola.
+
+3
+00:04:44,938 --> 00:04:49,720
+[Sabrina Namer]: Muy bien, señor secretario, por favor, informe la presencia de las partes y testigos para el día de la fecha.
+
+4
+00:04:51,158 --> 00:04:52,378
+[SPEAKER_01]: Sí, buen día, doctora.
+
+5
+00:04:53,059 --> 00:04:56,000
+[SPEAKER_01]: Ya se encuentra presente la totalidad de las partes, por lo que estoy observando.
+
+6
+00:04:56,340 --> 00:04:59,841
+[SPEAKER_01]: En cuanto a los testigos que están citados para el día de la fecha, son los siguientes.
+
+7
+00:05:00,001 --> 00:05:03,742
+[SPEAKER_01]: En primer lugar, el señor Mario Pablo Borgarelli, que ya se encuentra presente en la sala.
+
+8
+00:05:04,463 --> 00:05:08,824
+[SPEAKER_01]: En segundo lugar, la señora Lorena Berenice Leiva, que también ya se encuentra presente.
+
+9
+00:05:08,844 --> 00:05:11,145
+[SPEAKER_01]: En tercer lugar, Sebastián Ariel Torsini.
+
+10
+00:05:12,363 --> 00:05:15,065
+[SPEAKER_01]: Cuarto lugar, Agustín Eliel Álvarez.
+
+11
+00:05:15,785 --> 00:05:17,807
+[SPEAKER_01]: Quinto lugar, María Laura Longobuco.
+
+12
+00:05:18,127 --> 00:05:19,308
+[SPEAKER_01]: Sexto, Gabriela Vera.
+
+13
+00:05:19,688 --> 00:05:21,929
+[SPEAKER_01]: Séptimo, Nadia Ferreira Gómez.
+
+14
+00:05:22,250 --> 00:05:25,692
+[SPEAKER_01]: Y por último, el señor Matías Muriale.
+
+15
+00:05:26,553 --> 00:05:26,793
+[Sabrina Namer]: Muy bien.
+
+16
+00:05:26,813 --> 00:05:30,115
+[Sabrina Namer]: Doctor, por favor, pase a leer lo resuelto por el tribunal.
+
+17
+00:05:34,395 --> 00:05:45,046
+[SPEAKER_01]: Del pedido de ampliación de la acusación efectuado por el Ministerio Público Fiscal y la Querella, los integrantes de este tribunal, por mayoría, manifiestan y resuelven lo siguiente.
+
+18
+00:05:46,027 --> 00:05:49,551
+[SPEAKER_01]: Del voto conjunto de los doctores Sabrina Namer e Ignacio Fornari.
+
+19
+00:05:50,761 --> 00:06:13,671
+[SPEAKER_01]: que la señora fiscal, en los momentos iniciales del debate, hizo saber a las partes y al tribunal que su teoría del caso no coincidía con la de su colega de primera instancia, pues consideraba que existían motivos para sostener la agravante de violencia de género en la modalidad de violencia política con que, a su entender, se habría producido el intento de homicidio que constituye el objeto principal del presente debate.
+
+20
+00:06:14,451 --> 00:06:20,259
+[SPEAKER_01]: Artículo 80, inciso 11 del Código Penal, en función del artículo 6º, inciso H de la Ley 26.485.
+
+21
+00:06:23,292 --> 00:06:46,499
+[SPEAKER_01]: En este punto, en respuesta a lo manifestado por las defensas, no advertimos que se configure un supuesto de pérdida de objetividad a partir de la posición de la Fiscalía de avisar con anticipación cuál podría llegar a ser su propia valoración jurídica del caso, puesto que ello lo hizo con el fin admitido de no generarle sorpresas posteriores, por lo que no apreciamos motivo legal alguno que le impida ese recurso procesal.
+
+22
+00:06:47,628 --> 00:07:02,479
+[SPEAKER_01]: Ahora bien, avanzado el debate, luego de haberse producido determinados actos procesales, esa advertencia inicial tomó forma concreta a través de un pedido de ampliación de la acusación en los términos del artículo 381 del Código Procesal Penal.
+
+23
+00:07:03,340 --> 00:07:13,588
+[SPEAKER_01]: En tal sentido, el Ministerio Público Fiscal entendió que de esas diligencias se desprendían nuevos elementos probatorios que le permitían acudir a dicha herramienta procesal.
+
+24
+00:07:14,730 --> 00:07:24,019
+[SPEAKER_01]: Idéntica posición adoptó la querella que, hasta ese momento, nada había dicho sobre el tópico y, sin embargo, también consideró que se daban los requisitos para ello.
+
+25
+00:07:25,045 --> 00:07:48,482
+[SPEAKER_01]: De este modo, luego de haberse escuchado a todas las partes del proceso, entendemos, en primer lugar, que no corresponde que el Tribunal determine en esta instancia, por riesgo de adelantar posición sobre el hecho, la prueba y su eventual encuadre típico, si jurídicamente resulta ajustado a derecho aplicar la calificante al caso de todos los imputados o alguno de ellos, y si los elementos probatorios hasta ahora producidos en el debate corresponden
+
+26
+00:07:48,902 --> 00:07:55,217
+[SPEAKER_01]: tienen la robustez necesaria para atribuir a los imputados la nueva gravante por la que las acusadoras pretenden ampliar la acusación.
+
+27
+00:07:56,391 --> 00:08:23,592
+[SPEAKER_01]: Lejos de ello, en esta etapa solamente cabe expedirse sobre la concurrencia de los requisitos formales establecidos por la ley, que no son otros que la aparición en el juicio de circunstancias que justifiquen la pretensión de traer a consideración del tribunal y de las partes la posibilidad de reflotar una calificación legal dejada de lado en instancia anterior y, en función de ella, que las defensas puedan prepararse y producir la prueba pertinente de considerar lo necesario.
+
+28
+00:08:24,617 --> 00:08:47,254
+[SPEAKER_01]: Por lo tanto, más allá de la decisión final que el tribunal adopte sobre el valor de la prueba producida en el juicio y la eventual calificación legal que podría caberle a los acontecimientos, entendemos que la petición de ampliación de la acusación efectuada por las partes acusadoras supera el control judicial de logicidad, razonabilidad y legalidad que permite considerarla un acto jurisdiccional válido.
+
+29
+00:08:48,095 --> 00:09:01,102
+[SPEAKER_01]: encontrándose suficientemente fundada en los términos del artículo 69 del Código Procederal Penal de la Nación para ser admitida, con independencia de la coincidencia o discrepancia que eventualmente pudiera tener este órgano jurisdiccional con aquella fundamentación.
+
+30
+00:09:01,937 --> 00:09:29,707
+[SPEAKER_01]: Toda vez que la declaración indagatoria en el debate del imputado Fernando Andrés Abad Montiel, como así también las declaraciones de la víctima y de los testigos Guillermo Federico Gallo y Diego Bermúdez que motivaron la posición de aquellas, son elementos novedosos que tuvieron lugar durante el juicio oral que, a priori y con el alcance propio de esta incidencia procesal, permiten sostener que el Ministerio Público Fiscal y la querella pueden avanzar con el procedimiento establecido por la norma en que encuadraron su requerimiento, lo que así votamos.
+
+31
+00:09:30,716 --> 00:09:45,561
+[SPEAKER_01]: De conformidad con lo dispuesto, solicitamos a las partes acusadoras que para la próxima audiencia definan la descripción final del hecho que el Tribunal deberá hacer saber a los imputados a partir de la nueva circunstancia agravante por la cual se les ha admitido la ampliación de la acusación.
+
+32
+00:09:45,581 --> 00:09:47,242
+[SPEAKER_01]: A efectos de culminar...
+
+33
+00:09:48,357 --> 00:09:52,159
+[SPEAKER_01]: con el trámite del artículo 381 del ordenamiento adjetivo.
+
+34
+00:09:52,179 --> 00:10:01,325
+[SPEAKER_01]: Asimismo, se otorga igual plazo a las defensas para que puedan evaluar su proceder en los términos del segundo párrafo infine de la norma citada.
+
+35
+00:10:03,066 --> 00:10:05,908
+[SPEAKER_01]: Del voto en disidencia del doctor Adrián Federico Grunberg.
+
+36
+00:10:07,529 --> 00:10:14,654
+[SPEAKER_01]: Definida ya la cuestión por el voto conjunto de mis colegas, solo he de dejar sentada mi discrepancia exponiendo brevemente las razones para ello.
+
+37
+00:10:16,008 --> 00:10:36,046
+[SPEAKER_01]: La primera parte del artículo 381 del Código Procesal Penal de la Nación, en lo que aquí interesa, indica que si de las declaraciones del imputado o del debate surgieren circunstancias agravantes de calificación no contenidas en el requerimiento fiscal o en el auto de remisión pero vinculadas al delito que las motiva, el fiscal podrá ampliar la acusación.
+
+38
+00:10:37,078 --> 00:10:49,480
+[SPEAKER_01]: En primer lugar, considero sintomático que la señora Fiscal General hubiera advertido desde el mismo comienzo del debate que procedería a sostener la mentada agravante del artículo 8611 del Código Penal y que intentaría demostrarlo en el juicio.
+
+39
+00:10:50,369 --> 00:10:59,638
+[SPEAKER_01]: Más allá de este prematuro aviso dirigido a no generar sorpresa alguna a las defensas, lo cierto es que, según mi criterio, no se han verificado los supuestos exigidos por la norma señalada.
+
+40
+00:11:00,399 --> 00:11:09,748
+[SPEAKER_01]: En efecto, ni de la declaración del imputado Sában Montiel, ni de otros elementos expuestos en el debate hasta ahora, ha surgido la circunstancia agravante de calificación antes mencionada.
+
+41
+00:11:11,013 --> 00:11:19,402
+[SPEAKER_01]: En cuanto a la indagatoria de Sadam Montiel, coincido con la doctora López Puley y con el doctor Marano en que sus manifestaciones no han tenido un sesgo o estereotipo de género.
+
+42
+00:11:19,422 --> 00:11:32,177
+[SPEAKER_01]: A priori, y en todo caso, aparecen como referidas a la actuación política de quien resulta damnificada en este juicio, pero sin denotar, al menos en forma ostensible, una cuestión específicamente de género.
+
+43
+00:11:33,184 --> 00:11:49,012
+[SPEAKER_01]: Respecto de las declaraciones de la doctora Cristina Fernández de Kirchner y de los testigos Diego Bermúdez y Guillermo Gallo, entiendo que han brindado reflexiones de contexto en torno al punto, pero no explicitaron ninguna aseveración referente a la especial motivación bajo tratamiento en el ánimo del imputado.
+
+44
+00:11:50,087 --> 00:12:16,677
+[SPEAKER_01]: Por otra parte, cabe poner de resalto que el informe sobre la visita de asistencia técnica en materia de violencia contra las mujeres en la vida política, elaborado por la Delegación de Asistencia Técnica del Comité de Expertas del Mecanismo de Seguimiento de la Convención Belén do Pará, está datado con fecha 26 de abril de 2023, es decir, mucho antes del comienzo de este juicio, por lo que mal podría afirmarse que sus consideraciones y conclusiones, también de contexto, hayan surgido del debate.
+
+45
+00:12:17,477 --> 00:12:22,906
+[SPEAKER_01]: Voto entonces por el rechazo de la ampliación de la acusación postulada por el Ministerio Público Fiscal y la querella.
+
+46
+00:12:24,128 --> 00:12:24,389
+[SPEAKER_01]: Punto 2.
+
+47
+00:12:25,851 --> 00:12:29,958
+[SPEAKER_01]: En otro orden, los integrantes de este tribunal en forma conjunta resuelven
+
+48
+00:12:31,187 --> 00:12:55,797
+[SPEAKER_01]: 1.
+
+49
+00:12:32,027 --> 00:12:55,797
+[SPEAKER_01]: En atención a las manifestaciones efectuadas por la señora fiscal en la sala de audiencias, luego que se le negara la palabra tras las exposiciones de las defensas, este tribunal recuerda a la doctora Gabriela Baigún que, por imperio de los artículos 369, 370 y 375 del Código Procederal Penal de la Nación, la presidencia de este tribunal tiene a su cargo la dirección y moderación del debate oral y público, ejerciendo el poder de policía y disciplinario de la audiencia.
+
+50
+00:12:56,357 --> 00:13:15,089
+[SPEAKER_01]: por lo que se le exhorta abstenerse de actitudes provocativas o contrarias al orden y decoro debidos, como así también al respeto que merecen las restantes partes y el tribunal, bajo aparecimiento de proceder, en caso de nuevos comportamientos improcedentes y en salvaguarda de la función judicial, al régimen sancionatorio previsto por los artículos 18 y 19 de decreto ley 1285 barra 58, ratificado por la ley 14.467 y 66 primer párrafo de la ley número 27.148.
+
+51
+00:13:25,757 --> 00:13:43,535
+[SPEAKER_01]: En tal sentido, no podemos dejar de señalar que, según nuestro entendimiento, las alegaciones y críticas de las defensas en relación a lo sostenido por la Fiscalía de ningún modo han significado una falta de respeto o agravio personal hacia la doctora Gabriela Baigún, circunstancia que no hubiese sido permitida por este tribunal.
+
+52
+00:13:44,782 --> 00:14:01,448
+[SPEAKER_01]: Dos, por otro lado, respecto de la imputada Brenda Elizabeth Uliarte, quien luego del cierre de la audiencia insultó al doctor Gastón Marano e intentó abalanzarse sobre él, este tribunal advierte a la encausada que no admitirá nuevos disturbios o perturbaciones al orden como los que generó el pasado 16 de octubre.
+
+53
+00:14:02,908 --> 00:14:20,438
+[SPEAKER_01]: bajo presidente de ser expulsada de la sala de debate en los términos del artículo 370 del Código Procesal, aplicarse a su respecto al régimen sancionatorio legalmente previsto y proceder de acuerdo a lo dispuesto por el artículo 371 del Código Adjetivo, en caso de que su comportamiento llegare a configurar un ilícito de acción pública.
+
+54
+00:14:21,526 --> 00:14:34,088
+[SPEAKER_01]: También resulta necesario encomendar al Servicio Penitenciario Federal que proceda a reforzar su atención y control en la audiencia para evitar situaciones como las ocurridas con el interno Uliarte que pudieron poner en riesgo la seguridad de los intervinientes en el debate.
+
+55
+00:14:35,502 --> 00:14:56,063
+[SPEAKER_01]: Sin perjuicio de ello, se solicita a las defensas, en atención a lo peticionado por la Unidad 29 del Servicio Penitenciario Federal, mediante oficio del día 16 de octubre, que respeten la ubicación en la sala recomendada por el personal de dicho establecimiento penitenciario, con el propósito de facilitar sus movimientos y contribuir a la seguridad de las personas que se encuentran presenciando la audiencia.
+
+56
+00:14:57,233 --> 00:15:18,463
+[SPEAKER_01]: Tercero, por último, con relación al pedido de extracción de testimonios efectuado por el doctor Alejandro Cipolla por la presunta comisión de un delito de acción pública por parte del testigo Federico Nicolás Lencina, hágase saber al letrado que se encuentra a su disposición la grabación de la audiencia del día 16 de octubre para que pueda realizar las denuncias que a su entender estime pertinentes.
+
+57
+00:15:18,483 --> 00:15:18,783
+[SPEAKER_01]: Nada más, doctor.
+
+58
+00:15:18,803 --> 00:15:26,287
+[Sabrina Namer]: Muy bien, vamos a convocar al primer testigo, por favor.
+
+59
+00:15:26,307 --> 00:15:26,907
+[Sabrina Namer]: Señora Presidenta,
+
+60
+00:15:27,699 --> 00:15:34,728
+[SPEAKER_19]: Antes voy a hacer una solicitud, si me lo permiten.
+
+61
+00:15:34,749 --> 00:15:35,590
+[SPEAKER_19]: Adelante, esperemos un segundo.
+
+62
+00:15:35,610 --> 00:15:36,391
+[SPEAKER_19]: Muchísimas gracias.
+
+63
+00:15:36,411 --> 00:15:44,401
+[SPEAKER_19]: Conforme al artículo 77 voy a solicitar se le haga una evaluación psiquiátrica en mi asistida por una incapacidad sobreviniente.
+
+64
+00:15:45,249 --> 00:15:50,250
+[SPEAKER_19]: Bueno, recién ya se estuvo hablando del episodio ocurrido en la audiencia anterior.
+
+65
+00:15:50,630 --> 00:15:57,612
+[SPEAKER_19]: Entiendo que el mismo se dio porque la misma no llega a comprender cuáles son las funciones ni es lo que se está buscando acá.
+
+66
+00:15:57,932 --> 00:16:08,434
+[SPEAKER_19]: Es decir, no entendió que el doctor Marano es abogado defensor y nada tiene que ver o no tiene intereses contrapuestos como lo podría llegar a tener otras partes.
+
+67
+00:16:10,294 --> 00:16:14,135
+[SPEAKER_19]: Incluso ante preguntas de esta defensa de
+
+68
+00:16:15,796 --> 00:16:31,423
+[SPEAKER_19]: sencillas, ¿no es cierto?, fecha de cumpleaños, nacimiento, si sabe a dónde vivía antes, la misma no lo sabe responder, entiendo de que se dan todas las causales para que el cuerpo médico forense, no digo que
+
+69
+00:16:32,355 --> 00:16:40,246
+[SPEAKER_19]: que se suspenda el trámite para que no se continúe esto, sino que se proceda luego de terminar la audiencia, se le realiza un amplio informe.
+
+70
+00:16:40,546 --> 00:16:45,193
+[SPEAKER_19]: Entiendo que el anterior, el que fue suscripto, si no me equivoco, por un auxiliar farmacéutico,
+
+71
+00:16:46,397 --> 00:16:55,319
+[SPEAKER_19]: carece de sentido, porque acá no se está ya tratando el tema de si está orientada en tiempo y espacio, sino ya se entiende, o directamente si tiene la capacidad de ser juzgada.
+
+72
+00:16:55,760 --> 00:17:00,321
+[SPEAKER_19]: Incluso esto juega en riesgo hasta las partes que ya están en peligro.
+
+73
+00:17:00,361 --> 00:17:11,164
+[SPEAKER_19]: El mismo artículo 77 lo manifiesta en el Código Procesal que cuando ya haya un peligro inminente también en las partes, lo que hubo, incluso más allá de que se encuentra reforzada
+
+74
+00:17:13,528 --> 00:17:28,662
+[SPEAKER_19]: el servicio penitenciario a mi asistida y yo me encuentro alejado totalmente, esto no puede escapar a otro incidente que puede provocar algún daño, vuelvo a reiterar, porque no comprende realmente lo que sucede.
+
+75
+00:17:29,483 --> 00:17:32,306
+[SPEAKER_19]: En este mismo alineamiento y a los fines...
+
+76
+00:17:34,543 --> 00:17:58,748
+[SPEAKER_19]: cuidar voy a decir a todas las partes es que voy a solicitar que se haga a través del cuerpo médico forense y no del servicio penitenciario como se ha intentado en varias oportunidades lo que surge del legajo de control que se le pide constantemente al servicio penitenciario que informe cuál es la situación psiquiátrica de la misma y el servicio penitenciario no tiene esa función por eso ellos solo contestan que la misma se encuentra en el grado 3
+
+77
+00:18:00,158 --> 00:18:04,741
+[SPEAKER_19]: de la tabla 5, no recuerdo el nombre, de la situación de suicidio.
+
+78
+00:18:05,061 --> 00:18:11,986
+[SPEAKER_19]: Pero esto tampoco se ve reflejado con las autoplageraciones que la misma se estuvo realizando, que surge del mismo control.
+
+79
+00:18:12,926 --> 00:18:20,251
+[SPEAKER_19]: Entiendo de que tampoco pueden explicar la gran cantidad de medicamento que se le brinda ni la patología de la misma.
+
+80
+00:18:20,691 --> 00:18:26,655
+[SPEAKER_19]: Entiendo porque no tienen los recursos del servicio penitenciario para determinar eso y sí el cuerpo médico forense.
+
+81
+00:18:28,036 --> 00:18:29,337
+[SPEAKER_19]: Por esto mismo voy a solicitar
+
+82
+00:18:32,117 --> 00:18:48,986
+[SPEAKER_19]: incluso para no entorpecer la audiencia, que se le realice una vez finalizado esta audiencia a través del cuerpo médico forense y no del servicio penitenciario, con los argumentos vertidos, un informe amplio para ver si la misma puede comprender y puede seguir siendo jugada.
+
+83
+00:18:49,006 --> 00:18:52,628
+[SPEAKER_19]: Muchísimas gracias.
+
+84
+00:18:53,812 --> 00:19:07,983
+[Sabrina Namer]: Bueno, a ver, doctor, lo voy a tener por ahora presente, lo vamos a evaluar de manera conjunta con mis colegas, porque es un planteo complejo que tiene que, para su respuesta, merece evaluación de los antecedentes y también de la propia formulación del planteo.
+
+85
+00:19:08,564 --> 00:19:16,270
+[SPEAKER_19]: No, no, por eso mismo hice para no entorpecer la audiencia, como marca el código, que se pase para el final el tema, igual el doctor...
+
+86
+00:19:16,595 --> 00:19:34,903
+[SPEAKER_19]: Sí, no le aseguro que se pueda resolver hoy al final porque, como lo dije antes, necesitamos ver... No, no, igual no es interés de esta parte el tratar de que se resuelva hoy o mañana, sino lo hice en mención solo para el hecho de que no quiero entorpecer el funcionamiento del debate, ¿no es cierto?
+
+87
+00:19:34,923 --> 00:19:35,284
+[SPEAKER_19]: Muy bien, doctor.
+
+88
+00:19:35,324 --> 00:19:37,004
+[Sabrina Namer]: Muchas gracias.
+
+89
+00:19:37,024 --> 00:19:37,565
+[Sabrina Namer]: Se tiene presente.
+
+90
+00:19:37,645 --> 00:19:38,165
+[Sabrina Namer]: Doctor Marano.
+
+91
+00:19:38,345 --> 00:20:08,212
+[Doctor Marano]: Sí, no, simplemente muy brevemente tiene alguna conexión con lo que está diciendo el doctor Cipolla y con lo que leyó antes el secretario, es a los fines que correspondan, sí me gustaría aclarar, ahí decía que se intentó abalanzar sobre el doctor Marano, se abalanzó y me golpeó, digamos, esto es una situación que se concretó, más allá de que no voy a tomar ninguna determinación, digamos, jurídica con eso, la formulación de una denuncia y nada por el estilo, la verdad es que lo he meditado y no lo voy a hacer, pero sí me gustaría que quede la constancia
+
+92
+00:20:08,332 --> 00:20:36,221
+[Sabrina Namer]: porque lo presenciaron todos que ese contacto existió, no es que fue un intento nada más que eso y a los fines de que esté aclarado eso Sí, doctor, igual le agradezco el tribunal, la audiencia pasada se terminó en situaciones confusas y no llegamos a advertir cuál fue exactamente el alcance de la reacción de la imputada Uliarte lo tenemos presente y eventualmente bueno, entiendo que no va a pasar nada con respecto a eso
+
+93
+00:20:37,157 --> 00:20:39,859
+[Sabrina Namer]: Bien, vamos a convocar por favor al primer testigo del día de hoy.
+
+94
+00:21:39,187 --> 00:21:39,807
+[Sabrina Namer]: Buen día, señor Borgarelli.
+
+95
+00:21:39,827 --> 00:21:41,988
+[Sabrina Namer]: Buen día, ¿cómo le va?
+
+96
+00:21:42,008 --> 00:21:52,134
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Federal Número 6, que está llevando adelante este juicio oral y público al que usted ha sido convocado en calidad de testigo.
+
+97
+00:21:53,154 --> 00:22:05,301
+[Sabrina Namer]: Antes de avanzar y tomar la declaración, le hago saber que la ley establece penas hasta 10 años de prisión para el delito de falso testimonio, que es un delito que se configura cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+98
+00:22:06,101 --> 00:22:06,882
+[Sabrina Namer]: Asimismo, la ley...
+
+99
+00:22:07,862 --> 00:22:14,525
+[Sabrina Namer]: Establece que le deseamos juramento, le va a preguntar si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiere y le fuera preguntado.
+
+100
+00:22:14,985 --> 00:22:15,445
+[Borgarelli Mario Pablo]: Sí, juro.
+
+101
+00:22:16,026 --> 00:22:18,066
+[Sabrina Namer]: Bien, dígame su nombre, yo completo, por favor.
+
+102
+00:22:18,387 --> 00:22:19,527
+[Borgarelli Mario Pablo]: Borgarelli Mario Pablo.
+
+103
+00:22:20,287 --> 00:22:20,868
+[Sabrina Namer]: ¿Qué edad tiene?
+
+104
+00:22:21,468 --> 00:22:22,088
+[Borgarelli Mario Pablo]: Treinta y seis.
+
+105
+00:22:24,609 --> 00:22:25,210
+[Borgarelli Mario Pablo]: ¿Sus estudios?
+
+106
+00:22:25,230 --> 00:22:27,571
+[Borgarelli Mario Pablo]: Secundario, bachiller.
+
+107
+00:22:28,451 --> 00:22:29,211
+[Sabrina Namer]: ¿Secundario completo?
+
+108
+00:22:29,451 --> 00:22:29,932
+[Borgarelli Mario Pablo]: Sí, señora.
+
+109
+00:22:32,733 --> 00:22:34,193
+[Sabrina Namer]: ¿Su ocupación o profesión?
+
+110
+00:22:34,213 --> 00:22:35,414
+[Borgarelli Mario Pablo]: Gastronómica.
+
+111
+00:22:39,515 --> 00:22:42,876
+[Sabrina Namer]: Señor Porgarelli, el personal del tribunal le informó quiénes son las partes en este debate.
+
+112
+00:22:42,896 --> 00:22:49,538
+[Sabrina Namer]: Le pregunto si las conoce, si tiene con eso alguna relación de amistad, enemistad, es deudor, acreedor o alguna situación que le impida decir la verdad.
+
+113
+00:22:49,919 --> 00:22:53,260
+[Borgarelli Mario Pablo]: Ninguna.
+
+114
+00:22:53,280 --> 00:22:53,600
+[Sabrina Namer]: Muy bien.
+
+115
+00:22:54,380 --> 00:22:56,941
+[Sabrina Namer]: Su testimonio fue requerido por distintas partes de este debate.
+
+116
+00:22:57,421 --> 00:22:59,122
+[Sabrina Namer]: Va a empezar a hacerle preguntas a la Fiscalía.
+
+117
+00:22:59,502 --> 00:23:00,182
+[Sabrina Namer]: Adelante, por favor.
+
+118
+00:23:01,383 --> 00:23:08,145
+[SPEAKER_27]: Sí, de acuerdo con la Fiscalía quedamos en que vamos a empezar preguntando desde la querella.
+
+119
+00:23:08,165 --> 00:23:08,325
+[SPEAKER_27]: Bueno.
+
+120
+00:23:09,342 --> 00:23:09,962
+[SPEAKER_27]: Hola, ¿cómo está?
+
+121
+00:23:11,363 --> 00:23:15,564
+[SPEAKER_27]: Primero, quería saber si usted conoce al señor Saba Montiel.
+
+122
+00:23:17,064 --> 00:23:20,806
+[Borgarelli Mario Pablo]: Conocido de la adolescencia, nada más.
+
+123
+00:23:21,126 --> 00:23:23,006
+[SPEAKER_27]: ¿En dónde se conocieron más específicamente?
+
+124
+00:23:23,967 --> 00:23:26,647
+[Borgarelli Mario Pablo]: En un boliche donde íbamos todos juntos cuando éramos chicos.
+
+125
+00:23:28,688 --> 00:23:29,408
+[SPEAKER_27]: ¿Cómo se llamaba?
+
+126
+00:23:29,968 --> 00:23:30,388
+[Borgarelli Mario Pablo]: Requiem.
+
+127
+00:23:31,809 --> 00:23:34,990
+[SPEAKER_27]: Y el único contacto que tenían en esa época era en ese boliche.
+
+128
+00:23:35,557 --> 00:23:40,878
+[Borgarelli Mario Pablo]: Sí, éramos parte de un grupo todos juntos, digamos, éramos conocidos, no más.
+
+129
+00:23:42,518 --> 00:23:43,858
+[SPEAKER_27]: Bueno, ¿y cuándo fue eso?
+
+130
+00:23:43,998 --> 00:23:46,819
+[SPEAKER_27]: Me decía en la adolescencia, pero si se acuerda un poco más específicamente.
+
+131
+00:23:48,759 --> 00:23:52,960
+[Borgarelli Mario Pablo]: Entre el 2006 y 2007 más o menos, aproximadamente.
+
+132
+00:23:55,800 --> 00:24:02,882
+[SPEAKER_27]: ¿En ese momento tenían conversaciones sobre política, tenían interés?
+
+133
+00:24:03,282 --> 00:24:03,662
+[SPEAKER_27]: Ninguna.
+
+134
+00:24:04,142 --> 00:24:04,402
+[SPEAKER_27]: ¿Ninguna?
+
+135
+00:24:05,452 --> 00:24:11,657
+[SPEAKER_27]: ¿Y luego usted lo volvió a ver después de ese momento a Zapata Montiel alguna vez?
+
+136
+00:24:11,937 --> 00:24:18,662
+[Borgarelli Mario Pablo]: Nos cruzamos casualmente en Villa del Parque, poco después de que yo me mudara ahí, pero casual, nada más.
+
+137
+00:24:19,743 --> 00:24:22,185
+[SPEAKER_27]: ¿Y cuándo fue que usted se mudó ahí?
+
+138
+00:24:24,746 --> 00:24:27,909
+[Borgarelli Mario Pablo]: Aproximadamente 2018, más o menos, no recuerdo muy bien.
+
+139
+00:24:29,030 --> 00:24:31,311
+[SPEAKER_27]: ¿Y se cruzaron en la calle?
+
+140
+00:24:32,172 --> 00:24:33,413
+[SPEAKER_27]: Sí, en la calle.
+
+141
+00:24:35,150 --> 00:24:36,331
+[SPEAKER_27]: ¿Recuerda cuántas veces?
+
+142
+00:24:37,512 --> 00:24:38,413
+[Borgarelli Mario Pablo]: No lo recuerdo bien.
+
+143
+00:24:40,054 --> 00:24:42,336
+[SPEAKER_27]: Podría tratar de recordar, no hay apuro.
+
+144
+00:24:44,378 --> 00:24:46,280
+[Borgarelli Mario Pablo]: No sabría decirle una o dos veces, capaz.
+
+145
+00:24:48,021 --> 00:24:50,243
+[SPEAKER_27]: ¿Y en esas veces hablaron entre ustedes?
+
+146
+00:24:50,263 --> 00:24:51,204
+[SPEAKER_27]: ¿Recuerda que hablaron?
+
+147
+00:24:51,865 --> 00:24:52,946
+[Borgarelli Mario Pablo]: No recuerdo de qué hablamos.
+
+148
+00:24:56,649 --> 00:24:57,610
+[SPEAKER_27]: Ninguna de las dos veces.
+
+149
+00:24:58,651 --> 00:25:00,452
+[Borgarelli Mario Pablo]: No sabría decirle, pasaron muchos años.
+
+150
+00:25:02,154 --> 00:25:02,234
+[SPEAKER_27]: ¿No?
+
+151
+00:25:04,190 --> 00:25:06,412
+[SPEAKER_27]: ¿Cómo describirías la personalidad de Zabag Montiel?
+
+152
+00:25:08,454 --> 00:25:09,234
+[Borgarelli Mario Pablo]: Introvertido.
+
+153
+00:25:10,275 --> 00:25:10,976
+[Borgarelli Mario Pablo]: Introvertido.
+
+154
+00:25:11,336 --> 00:25:15,259
+[Borgarelli Mario Pablo]: Siempre quiso pertenecer a los grupos cuando éramos chicos, digamos.
+
+155
+00:25:16,060 --> 00:25:16,580
+[Borgarelli Mario Pablo]: No mucho más.
+
+156
+00:25:17,621 --> 00:25:19,002
+[SPEAKER_27]: Podría desplayarse un poco más.
+
+157
+00:25:20,283 --> 00:25:25,748
+[SPEAKER_27]: Ejemplificar con algo por qué dice que es introvertido y por qué dice que quería pertenecer.
+
+158
+00:25:25,988 --> 00:25:31,192
+[Borgarelli Mario Pablo]: Y porque era de esos chicos que no hablaba mucho.
+
+159
+00:25:32,485 --> 00:25:33,346
+[Borgarelli Mario Pablo]: No se hacía notar.
+
+160
+00:25:34,587 --> 00:25:34,947
+[Borgarelli Mario Pablo]: Nada más.
+
+161
+00:25:37,249 --> 00:25:38,650
+[SPEAKER_27]: ¿Y en qué sentido quería pertenecer?
+
+162
+00:25:39,771 --> 00:25:41,112
+[Borgarelli Mario Pablo]: Ser parte del grupo que éramos.
+
+163
+00:25:42,553 --> 00:25:44,695
+[SPEAKER_27]: No, ya sé lo que quiere decir querer pertenecer.
+
+164
+00:25:44,755 --> 00:25:48,758
+[SPEAKER_27]: Le estoy pidiendo que especifique concretamente por qué usted dice que quería pertenecer.
+
+165
+00:25:50,459 --> 00:25:51,540
+[Borgarelli Mario Pablo]: Es mi opinión personal.
+
+166
+00:25:51,560 --> 00:25:54,983
+[Borgarelli Mario Pablo]: No soy psiquiatra ni nada, pero supongo yo que quería pertenecer.
+
+167
+00:25:55,783 --> 00:25:56,804
+[Borgarelli Mario Pablo]: Es una suposición mía.
+
+168
+00:25:57,425 --> 00:25:59,727
+[SPEAKER_27]: Está bien, pero le pregunto ¿en qué se basa esa suposición?
+
+169
+00:26:00,767 --> 00:26:01,348
+[Borgarelli Mario Pablo]: En mi opinión.
+
+170
+00:26:04,816 --> 00:26:07,897
+[SPEAKER_27]: Disculpe, pero usted tiene que responderme la pregunta que le estoy haciendo.
+
+171
+00:26:07,917 --> 00:26:08,818
+[SPEAKER_27]: Creo que es bastante clara.
+
+172
+00:26:08,898 --> 00:26:11,219
+[SPEAKER_27]: Ya entiendo que en su opinión quería pertenecer.
+
+173
+00:26:11,279 --> 00:26:14,520
+[SPEAKER_27]: Le pregunto en qué se funda su opinión, en circunstancias específicas.
+
+174
+00:26:14,540 --> 00:26:16,561
+[Borgarelli Mario Pablo]: En ninguna circunstancia específica.
+
+175
+00:26:17,561 --> 00:26:18,682
+[Borgarelli Mario Pablo]: Es lo que pienso yo.
+
+176
+00:26:19,982 --> 00:26:22,823
+[Borgarelli Mario Pablo]: Si me quiere dar un contexto, no sabría.
+
+177
+00:26:22,863 --> 00:26:26,365
+[SPEAKER_27]: El contexto lo debería dar usted, pero está bien, seguimos.
+
+178
+00:26:26,645 --> 00:26:27,025
+[Borgarelli Mario Pablo]: Seguimos.
+
+179
+00:26:31,387 --> 00:26:32,967
+[SPEAKER_27]: ¿Usted tiene alguna actividad política?
+
+180
+00:26:33,588 --> 00:26:34,008
+[SPEAKER_27]: No, señor.
+
+181
+00:26:34,995 --> 00:26:36,576
+[SPEAKER_27]: ¿Está afiliado a algún partido?
+
+182
+00:26:37,316 --> 00:26:38,177
+[Borgarelli Mario Pablo]: Que yo recuerde, no.
+
+183
+00:26:40,518 --> 00:26:42,880
+[SPEAKER_27]: ¿Concurrió alguna vez a alguna marcha?
+
+184
+00:26:45,822 --> 00:26:47,623
+[Borgarelli Mario Pablo]: ¿Alguna que otra marcha en pandemia habré ido?
+
+185
+00:26:47,703 --> 00:26:48,303
+[Borgarelli Mario Pablo]: Sí, puede ser.
+
+186
+00:26:49,084 --> 00:26:51,065
+[SPEAKER_27]: Puede tratar de recordar un poco mejor.
+
+187
+00:26:54,267 --> 00:26:58,890
+[Borgarelli Mario Pablo]: ¿Habré ido a una marcha de las primeras de la pandemia que se hicieron en el obelisco?
+
+188
+00:26:59,971 --> 00:27:02,152
+[SPEAKER_27]: Bueno, ¿y qué se acuerda de esa marcha?
+
+189
+00:27:05,040 --> 00:27:05,881
+[Borgarelli Mario Pablo]: No mucho, la verdad.
+
+190
+00:27:06,301 --> 00:27:07,382
+[Borgarelli Mario Pablo]: La gente estaba enojada.
+
+191
+00:27:07,402 --> 00:27:09,484
+[Borgarelli Mario Pablo]: Es todo lo que me acuerdo.
+
+192
+00:27:11,465 --> 00:27:12,886
+[SPEAKER_27]: ¿Cómo llegó a esa marcha?
+
+193
+00:27:12,906 --> 00:27:13,607
+[SPEAKER_27]: ¿Alguien lo convocó?
+
+194
+00:27:13,667 --> 00:27:17,069
+[Borgarelli Mario Pablo]: La habré visto por internet.
+
+195
+00:27:18,090 --> 00:27:22,694
+[Borgarelli Mario Pablo]: Quizás ese día justo no trabajaba y me surgieron ganas de ir, capaz.
+
+196
+00:27:23,434 --> 00:27:24,815
+[SPEAKER_27]: ¿Y por internet en dónde?
+
+197
+00:27:26,697 --> 00:27:28,798
+[Borgarelli Mario Pablo]: A través del teléfono, por internet.
+
+198
+00:27:29,199 --> 00:27:31,641
+[SPEAKER_27]: Sí, está bien, pero ¿en qué página o en qué red social?
+
+199
+00:27:32,601 --> 00:27:33,302
+[Borgarelli Mario Pablo]: Instagram, capaz.
+
+200
+00:27:34,438 --> 00:27:35,538
+[Borgarelli Mario Pablo]: Instagram, sí.
+
+201
+00:27:36,659 --> 00:27:39,640
+[SPEAKER_27]: ¿Y recuerda algún contacto suyo?
+
+202
+00:27:39,720 --> 00:27:40,800
+[SPEAKER_27]: ¿Convocaba marchas?
+
+203
+00:27:40,960 --> 00:27:42,100
+[SPEAKER_27]: ¿Quién era ese contacto?
+
+204
+00:27:42,180 --> 00:27:44,021
+[Borgarelli Mario Pablo]: No, no recuerdo.
+
+205
+00:27:44,401 --> 00:27:45,281
+[Borgarelli Mario Pablo]: No sabría decirle.
+
+206
+00:27:47,022 --> 00:27:50,583
+[SPEAKER_27]: ¿Usted conoce la agrupación Nuevo Centro Derecha?
+
+207
+00:27:51,783 --> 00:27:52,304
+[Borgarelli Mario Pablo]: No, señor.
+
+208
+00:27:53,644 --> 00:27:54,624
+[Borgarelli Mario Pablo]: No sabría decirle.
+
+209
+00:27:54,684 --> 00:27:55,705
+[Borgarelli Mario Pablo]: ¿Cómo conocer de nombre?
+
+210
+00:27:55,765 --> 00:27:56,825
+[Borgarelli Mario Pablo]: Sí, la conozco de nombre.
+
+211
+00:27:56,845 --> 00:28:00,086
+[SPEAKER_27]: ¿Y qué es lo que conoce de nombre?
+
+212
+00:28:01,206 --> 00:28:02,687
+[Borgarelli Mario Pablo]: Que se llama Nueva Centro Derecha.
+
+213
+00:28:03,383 --> 00:28:06,665
+[SPEAKER_27]: Está bien, pero conoce algo más, además del nombre, es decir, ¿por qué lo conoce?
+
+214
+00:28:08,706 --> 00:28:13,268
+[SPEAKER_27]: ¿Recuerda si alguna vez recibió algún mensaje de alguien de esa agrupación?
+
+215
+00:28:13,289 --> 00:28:15,630
+[Borgarelli Mario Pablo]: Probablemente, probablemente.
+
+216
+00:28:16,090 --> 00:28:16,991
+[Borgarelli Mario Pablo]: ¿Por qué probablemente?
+
+217
+00:28:18,031 --> 00:28:21,053
+[Borgarelli Mario Pablo]: Porque la recuerdo de nombre, entonces me debe haber llevado algún mensaje.
+
+218
+00:28:22,253 --> 00:28:24,115
+[SPEAKER_27]: ¿Y recuerda que decía ese mensaje?
+
+219
+00:28:24,195 --> 00:28:24,795
+[Borgarelli Mario Pablo]: No, para nada.
+
+220
+00:28:27,777 --> 00:28:27,957
+[Sebasti n Ariel Torsisi]: Sí.
+
+221
+00:28:30,878 --> 00:28:31,539
+[Sebasti n Ariel Torsisi]: Buen día, señor.
+
+222
+00:28:31,739 --> 00:28:32,079
+[Borgarelli Mario Pablo]: ¿Cómo le va?
+
+223
+00:28:32,868 --> 00:28:36,494
+[Sebasti n Ariel Torsisi]: Bien, usted ya está en el quinto sexto, no recuerdo.
+
+224
+00:28:36,534 --> 00:28:39,920
+[Borgarelli Mario Pablo]: Disculpe, no le veo la cara por el señor de acá adelante.
+
+225
+00:28:40,220 --> 00:28:43,025
+[Sebasti n Ariel Torsisi]: Y dígale que se corra, por favor, y nos vemos las caras.
+
+226
+00:28:44,327 --> 00:28:44,948
+[Sebasti n Ariel Torsisi]: O corra usted.
+
+227
+00:28:46,035 --> 00:28:47,216
+[Sebasti n Ariel Torsisi]: Gracias.
+
+228
+00:28:47,556 --> 00:28:49,357
+[Sebasti n Ariel Torsisi]: Ya es el quinto sexto, no recuerdo.
+
+229
+00:28:49,898 --> 00:28:51,899
+[Sebasti n Ariel Torsisi]: Están haciendo una pregunta muy concreta, señor.
+
+230
+00:28:52,259 --> 00:29:05,988
+[Sebasti n Ariel Torsisi]: Todo lo que sepa de su actividad vinculado a organizaciones políticas o que tengan algún tipo de vinculación con respecto al tema de Zabac Montiel, motivo por el cual ha sido citado acá.
+
+231
+00:29:06,009 --> 00:29:10,912
+[Sebasti n Ariel Torsisi]: Lo que estamos preguntando, buenamente, es sobre su participación.
+
+232
+00:29:12,273 --> 00:29:14,134
+[Sebasti n Ariel Torsisi]: Ya está en el sexto, no recuerdo.
+
+233
+00:29:15,115 --> 00:29:15,655
+[Sebasti n Ariel Torsisi]: Bueno,
+
+234
+00:29:16,038 --> 00:29:17,038
+[Sebasti n Ariel Torsisi]: Acá viene a recordar.
+
+235
+00:29:17,719 --> 00:29:21,920
+[Sebasti n Ariel Torsisi]: Entonces le están haciendo una serie de preguntas, yo le vuelvo a preguntar.
+
+236
+00:29:22,560 --> 00:29:28,943
+[Sebasti n Ariel Torsisi]: ¿Esos mensajes a los que de alguna manera aludió mi compañero, recuerda concretamente de qué se trataban?
+
+237
+00:29:29,383 --> 00:29:31,624
+[Borgarelli Mario Pablo]: Sinceramente no recuerdo de qué se trataban.
+
+238
+00:29:33,124 --> 00:29:35,065
+[Sebasti n Ariel Torsisi]: ¿En qué orden le llegaban los mensajes?
+
+239
+00:29:35,085 --> 00:29:37,166
+[Sebasti n Ariel Torsisi]: O sea, ¿por qué le mandaban mensajes?
+
+240
+00:29:37,586 --> 00:29:40,407
+[Borgarelli Mario Pablo]: Quizás en algún momento me afilié a algún tipo de partido.
+
+241
+00:29:40,427 --> 00:29:41,968
+[Sebasti n Ariel Torsisi]: Entonces quizás no.
+
+242
+00:29:42,408 --> 00:29:45,109
+[Sebasti n Ariel Torsisi]: ¿Usted recuerda si se afilió a algún partido en concreto?
+
+243
+00:29:47,237 --> 00:29:48,418
+[Borgarelli Mario Pablo]: No recuerdo bien el nombre.
+
+244
+00:29:49,158 --> 00:29:52,120
+[Borgarelli Mario Pablo]: Puede ser Nuevo Centro de Derecha, puede ser el Partido Libertario.
+
+245
+00:29:52,140 --> 00:29:54,902
+[Borgarelli Mario Pablo]: No sabría decirle, no lo recuerdo.
+
+246
+00:29:55,202 --> 00:29:56,483
+[Sebasti n Ariel Torsisi]: ¿Cómo fue esa afiliación?
+
+247
+00:29:57,704 --> 00:29:58,424
+[Borgarelli Mario Pablo]: En una marcha.
+
+248
+00:29:59,885 --> 00:30:06,830
+[Sebasti n Ariel Torsisi]: Pero le hicieron llenar una ficha, hizo algo concreto, le pidieron un domicilio, tenía contacto con alguien.
+
+249
+00:30:06,930 --> 00:30:11,373
+[Borgarelli Mario Pablo]: Simplemente llené una ficha como tantas fichas que se llenan en tantas marchas.
+
+250
+00:30:11,393 --> 00:30:12,273
+[Borgarelli Mario Pablo]: Nada más.
+
+251
+00:30:12,814 --> 00:30:13,354
+[Borgarelli Mario Pablo]: Una vez sola.
+
+252
+00:30:14,715 --> 00:30:16,196
+[Sebasti n Ariel Torsisi]: ¿Y cuál era el objeto de la ficha?
+
+253
+00:30:18,228 --> 00:30:19,408
+[Borgarelli Mario Pablo]: Supongo que afiliarme.
+
+254
+00:30:20,229 --> 00:30:24,130
+[Sebasti n Ariel Torsisi]: Bien, entonces, a partir de esa afiliación, ¿tenían contacto con usted?
+
+255
+00:30:25,651 --> 00:30:29,132
+[Borgarelli Mario Pablo]: Me habrán mandado un solo mensaje una vez más y nada más.
+
+256
+00:30:29,572 --> 00:30:31,092
+[Sebasti n Ariel Torsisi]: ¿Y cómo se lo mandaban el mensaje?
+
+257
+00:30:32,253 --> 00:30:33,033
+[Borgarelli Mario Pablo]: Vía mail.
+
+258
+00:30:33,973 --> 00:30:34,213
+[Sebasti n Ariel Torsisi]: Bien.
+
+259
+00:30:34,854 --> 00:30:36,394
+[Sebasti n Ariel Torsisi]: ¿Esos mails usted los conserva?
+
+260
+00:30:37,655 --> 00:30:39,275
+[Borgarelli Mario Pablo]: No conservo la misma casilla, no.
+
+261
+00:30:41,456 --> 00:30:43,197
+[Sebasti n Ariel Torsisi]: ¿Y esos mensajes cuándo fueron, señor?
+
+262
+00:30:44,177 --> 00:30:44,837
+[Borgarelli Mario Pablo]: En pandemia.
+
+263
+00:30:46,278 --> 00:30:47,238
+[Sebasti n Ariel Torsisi]: ¿En pandemia cuándo?
+
+264
+00:30:48,864 --> 00:30:51,566
+[Borgarelli Mario Pablo]: Entre 2020 y 2021, casi seguro.
+
+265
+00:30:51,967 --> 00:30:54,869
+[Sebasti n Ariel Torsisi]: Fin del 2020, principio del 2021.
+
+266
+00:30:55,730 --> 00:30:58,612
+[Borgarelli Mario Pablo]: Entre esos dos años.
+
+267
+00:30:58,873 --> 00:31:00,714
+[Borgarelli Mario Pablo]: Entre esos dos años, entre el 2020 y el 2021.
+
+268
+00:31:00,754 --> 00:31:05,058
+[Sebasti n Ariel Torsisi]: Sí, pero para fin de año, llovía, había buen tiempo.
+
+269
+00:31:05,098 --> 00:31:05,738
+[Sebasti n Ariel Torsisi]: Había sol.
+
+270
+00:31:07,079 --> 00:31:07,660
+[Sebasti n Ariel Torsisi]: Había sol.
+
+271
+00:31:07,800 --> 00:31:09,802
+[Borgarelli Mario Pablo]: Había sol, me está preguntando el tiempo, había sol.
+
+272
+00:31:10,622 --> 00:31:11,143
+[Sebasti n Ariel Torsisi]: Había sol.
+
+273
+00:31:11,183 --> 00:31:11,503
+[Sebasti n Ariel Torsisi]: Sí, señor.
+
+274
+00:31:11,563 --> 00:31:13,425
+[Sebasti n Ariel Torsisi]: Ese día que le mandaron el mensaje, ¿había sol?
+
+275
+00:31:15,690 --> 00:31:26,912
+[Sebasti n Ariel Torsisi]: Entonces dígame si ese día había sol, qué día era y qué fecha No recuerdo señor, si recordara de todo corazón le diría ¿No habrá sido en julio de 2022?
+
+276
+00:31:26,992 --> 00:31:36,214
+[Sebasti n Ariel Torsisi]: No creo, no lo sé la verdad ¿Y qué decían los mensajes?
+
+277
+00:31:39,334 --> 00:31:41,935
+[Borgarelli Mario Pablo]: La verdad, la verdad no lo sé, no me acuerdo
+
+278
+00:31:44,452 --> 00:31:46,192
+[Sebasti n Ariel Torsisi]: ¿Pero le mandaban un mensaje de qué tipo?
+
+279
+00:31:46,252 --> 00:31:47,613
+[Sebasti n Ariel Torsisi]: ¿De carácter organizativo?
+
+280
+00:31:47,713 --> 00:31:48,853
+[Sebasti n Ariel Torsisi]: ¿Propagandístico?
+
+281
+00:31:50,133 --> 00:31:51,074
+[Borgarelli Mario Pablo]: No sabría decirle.
+
+282
+00:31:51,454 --> 00:31:56,115
+[Borgarelli Mario Pablo]: Supongo que habrá sido, sí, gracias por afiliarte al partido tal, y nada más.
+
+283
+00:31:56,495 --> 00:31:57,615
+[Sebasti n Ariel Torsisi]: ¿Pero entonces de qué recuerda?
+
+284
+00:31:58,375 --> 00:31:59,336
+[Borgarelli Mario Pablo]: Me está ayudando usted.
+
+285
+00:31:59,856 --> 00:32:01,416
+[Sebasti n Ariel Torsisi]: Bueno, entonces lo voy a seguir ayudando.
+
+286
+00:32:01,996 --> 00:32:02,736
+[Sebasti n Ariel Torsisi]: Dígame una cosa.
+
+287
+00:32:04,077 --> 00:32:04,257
+[Sebasti n Ariel Torsisi]: A ver...
+
+288
+00:32:13,041 --> 00:32:14,602
+[Sebasti n Ariel Torsisi]: Atento a que no recuerde el señor.
+
+289
+00:32:14,622 --> 00:32:18,625
+[Sebasti n Ariel Torsisi]: Acá mi compañero dice que hay una serie de mensajes obtenidos por la PSA.
+
+290
+00:32:19,205 --> 00:32:21,167
+[Sebasti n Ariel Torsisi]: ¿Se los podemos exhibir, señora Presidenta?
+
+291
+00:32:24,329 --> 00:32:25,129
+[Sabrina Namer]: ¿Tienen para compartir?
+
+292
+00:32:26,630 --> 00:32:26,710
+[Sabrina Namer]: Sí.
+
+293
+00:32:26,991 --> 00:32:39,879
+[SPEAKER_29]: Bueno, adelante, por favor, comparta la pantalla.
+
+294
+00:32:39,899 --> 00:32:40,640
+[SPEAKER_29]: ¿Tienen para compartir?
+
+295
+00:32:52,155 --> 00:32:56,340
+[SPEAKER_01]: acercale el papel, ahí le acercamos sí, ahí le acercamos el informe
+
+296
+00:33:12,167 --> 00:33:14,089
+[SPEAKER_23]: Perdón, doctor, para que quede en el registro.
+
+297
+00:33:14,329 --> 00:33:22,675
+[SPEAKER_23]: Se trata del informe de la PCA del 21 de septiembre del 2022, presentado el 22 de septiembre, obrante a fojas 252 del Lexien.
+
+298
+00:33:22,755 --> 00:33:23,215
+[SPEAKER_23]: ¿Correcto?
+
+299
+00:33:23,235 --> 00:33:29,080
+[SPEAKER_27]: Perdón, ¿me repite la fecha que estaba abriendo?
+
+300
+00:33:29,120 --> 00:33:36,405
+[SPEAKER_23]: Sí, el informe de la PCA del 21 de septiembre del 2022, que se encuentra glosado en el sistema Lexien, a fojas 252 de fecha 22 de septiembre.
+
+301
+00:33:41,179 --> 00:33:48,886
+[SPEAKER_27]: No, es el informe de fecha 6 de octubre de 2022.
+
+302
+00:33:49,407 --> 00:33:51,148
+[SPEAKER_27]: Lo mandé a la Secretaría.
+
+303
+00:33:52,289 --> 00:33:53,370
+[SPEAKER_27]: Creo que le debería haber llegado.
+
+304
+00:33:57,194 --> 00:34:01,839
+[SPEAKER_27]: Ahí están los mensajes, justamente a los que estamos refiriendo, que se le envían...
+
+305
+00:34:03,516 --> 00:34:08,058
+[SPEAKER_23]: Entonces se trata del informe de Pat Finder, Hernán Carlos, 7 del 10 del 2022, obrante a fojas 286 del legajo 40.
+
+306
+00:34:08,118 --> 00:34:10,439
+[SPEAKER_23]: Exacto, y a partir de la página 37, que es el folio 18 del informe.
+
+307
+00:34:40,550 --> 00:34:44,152
+[Doctor Marano]: Perdón, señor presidente, ¿habrá manera de que lo comparta la Secretaría?
+
+308
+00:34:44,272 --> 00:34:48,996
+[Sabrina Namer]: Lo tenemos digitalizado para compartirlo de algún modo con las partes, aunque sea por WhatsApp.
+
+309
+00:34:49,336 --> 00:34:50,456
+[SPEAKER_27]: Yo se los mando, yo te lo mando.
+
+310
+00:34:51,597 --> 00:34:52,198
+[Sabrina Namer]: A ver, ¿los quieren?
+
+311
+00:34:52,358 --> 00:34:59,903
+[Sabrina Namer]: Vamos a hacerlo, se los podemos mandar por WhatsApp ahora las partes, o por la Secretaría que los mandamos.
+
+312
+00:35:00,023 --> 00:35:01,804
+[Sabrina Namer]: El resto de las partes lo tiene disponible.
+
+313
+00:35:06,249 --> 00:35:09,792
+[Borgarelli Mario Pablo]: A mí me gustaría verlo también, si no es mucha molestia, porque sinceramente no recuerdo.
+
+314
+00:35:09,832 --> 00:35:11,473
+[Sabrina Namer]: Usted lo va a ver.
+
+315
+00:35:11,914 --> 00:35:16,277
+[Sabrina Namer]: Más allá del modo, el tema es para que todas las partes puedan seguir las preguntas y sus respuestas.
+
+316
+00:35:18,459 --> 00:35:21,661
+[Sabrina Namer]: Bueno, la Fiscalía lo tiene para compartir por pantalla ese mismo informe.
+
+317
+00:35:22,702 --> 00:35:24,263
+[Sabrina Namer]: Bueno, compartámoslo, por favor.
+
+318
+00:35:27,906 --> 00:35:28,827
+[Sabrina Namer]: Doctora Aldazar Fojas, 18, del informe.
+
+319
+00:35:34,751 --> 00:35:37,232
+[SPEAKER_27]: A partir de FOJA 18, sí, pero los mensajes están en FOJA 19.
+
+320
+00:35:37,272 --> 00:35:40,313
+[SPEAKER_27]: A partir de FOJA 19.
+
+321
+00:36:10,534 --> 00:36:14,236
+[Sabrina Namer]: El informe empieza a 18, pero las cosas están mostrando a 19.
+
+322
+00:36:14,316 --> 00:36:14,737
+[Sabrina Namer]: Ah, bueno.
+
+323
+00:36:51,728 --> 00:36:53,189
+[Sabrina Namer]: Muy bien, ¿lo tiene a su vista?
+
+324
+00:36:53,649 --> 00:37:04,097
+[Sabrina Namer]: Lo tengo a mi vista Bueno, ahora la querella le va a hacer preguntas Adelante doctor ¿Lo leyó?
+
+325
+00:37:12,152 --> 00:37:13,493
+[Sebasti n Ariel Torsisi]: Sí.
+
+326
+00:37:13,533 --> 00:37:14,314
+[Sebasti n Ariel Torsisi]: Bien.
+
+327
+00:37:14,354 --> 00:37:19,417
+[Sebasti n Ariel Torsisi]: La primera pregunta es, a este señor Carrol que aparece en los mensajes, ¿usted lo conoce?
+
+328
+00:37:19,497 --> 00:37:21,759
+[Sebasti n Ariel Torsisi]: Y en tal caso, ¿cómo lo conoce?
+
+329
+00:37:21,779 --> 00:37:23,720
+[Borgarelli Mario Pablo]: No lo conozco, no me suena el nombre.
+
+330
+00:37:24,861 --> 00:37:29,624
+[Borgarelli Mario Pablo]: Quizás fue el que me dio la planilla para anotarme en el partido, no lo sé.
+
+331
+00:37:31,165 --> 00:37:34,307
+[Borgarelli Mario Pablo]: Es la primera vez que veo este nombre, o por lo menos que yo recuerdo.
+
+332
+00:37:36,228 --> 00:37:38,950
+[Sebasti n Ariel Torsisi]: Este mensaje le llegó, o sea, con respecto a un tal Carrol.
+
+333
+00:37:40,184 --> 00:37:42,285
+[Sebasti n Ariel Torsisi]: ¿Y usted no lo tiene presente?
+
+334
+00:37:42,606 --> 00:37:43,787
+[Borgarelli Mario Pablo]: No lo tengo presente, señor.
+
+335
+00:37:46,268 --> 00:37:48,030
+[Borgarelli Mario Pablo]: Claramente son mensajes de propaganda.
+
+336
+00:37:48,050 --> 00:37:49,611
+[Borgarelli Mario Pablo]: Hoy marchamos contra el socialismo acá.
+
+337
+00:37:50,792 --> 00:37:53,493
+[Borgarelli Mario Pablo]: Hay seminarios de defensa personal gratuitos.
+
+338
+00:37:53,513 --> 00:37:58,437
+[Borgarelli Mario Pablo]: En Clarín te llama sumarte al chat de la nueva centro derecha.
+
+339
+00:37:58,457 --> 00:38:00,739
+[Borgarelli Mario Pablo]: Sí, son mensajes de propaganda.
+
+340
+00:38:04,101 --> 00:38:06,703
+[Sebasti n Ariel Torsisi]: ¿Usted acudió a la marcha?
+
+341
+00:38:08,184 --> 00:38:09,485
+[Borgarelli Mario Pablo]: No creo haber acudido a la marcha.
+
+342
+00:38:13,915 --> 00:38:15,816
+[Sebasti n Ariel Torsisi]: Aparte de estos mensajes, ¿recibió otros?
+
+343
+00:38:17,157 --> 00:38:20,738
+[Borgarelli Mario Pablo]: Mire, si me estoy acordando de estos ahora, puede que sí, puede que no.
+
+344
+00:38:21,639 --> 00:38:28,482
+[Borgarelli Mario Pablo]: Yo esta cuenta, que no figura el nombre de mi cuenta acá, no la tengo más.
+
+345
+00:38:30,183 --> 00:38:32,845
+[Sebasti n Ariel Torsisi]: Está bien, pero estos mensajes usted los recibió en su cuenta, sí.
+
+346
+00:38:33,285 --> 00:38:35,446
+[Borgarelli Mario Pablo]: Seguramente, porque acá dice mi nombre.
+
+347
+00:38:39,675 --> 00:38:44,718
+[Sebasti n Ariel Torsisi]: Y usted me dice que al señor este carrol no lo ubica ni lo identifica.
+
+348
+00:38:45,198 --> 00:38:47,639
+[Sebasti n Ariel Torsisi]: La pregunta del millón es la siguiente.
+
+349
+00:38:49,620 --> 00:38:58,685
+[Sebasti n Ariel Torsisi]: Digamos, usted acostumbra a recibir mensajes de personas que se identifican y usted no verifica concretamente si esta persona existe, si no existe.
+
+350
+00:39:00,386 --> 00:39:02,447
+[Borgarelli Mario Pablo]: No es la primera vez que sucede, seguramente, sí.
+
+351
+00:39:02,707 --> 00:39:04,428
+[Borgarelli Mario Pablo]: Mensajes de spam recibimos todos.
+
+352
+00:39:05,028 --> 00:39:05,188
+[Borgarelli Mario Pablo]: Ajá.
+
+353
+00:39:11,822 --> 00:39:16,625
+[SPEAKER_27]: En relación, vuelvo a algo que comentábamos al principio.
+
+354
+00:39:16,985 --> 00:39:28,531
+[SPEAKER_27]: Respecto de Zabag Montiel y las veces que usted lo vio más cerca en el tiempo.
+
+355
+00:39:29,591 --> 00:39:35,214
+[SPEAKER_27]: Me decía entonces, le voy a volver a pedir si puede tratar de recordar cuántas veces lo vio.
+
+356
+00:39:38,876 --> 00:39:40,297
+[Borgarelli Mario Pablo]: Dos o tres veces más lo habré visto.
+
+357
+00:39:41,292 --> 00:39:44,754
+[SPEAKER_27]: ¿Y en esas veces usted recuerda alguna conversación?
+
+358
+00:39:44,774 --> 00:39:49,677
+[Borgarelli Mario Pablo]: Que haya tenido con él una vez en una parada de colectivo.
+
+359
+00:39:51,138 --> 00:39:52,619
+[SPEAKER_27]: ¿Puede desplazarse un poco más, por favor?
+
+360
+00:39:54,240 --> 00:39:59,323
+[Borgarelli Mario Pablo]: Él venía enojado diciendo que se iba a ir a comprar un arma a la villa.
+
+361
+00:40:02,566 --> 00:40:03,566
+[Borgarelli Mario Pablo]: ¿Por qué venía enojado?
+
+362
+00:40:04,227 --> 00:40:07,789
+[Borgarelli Mario Pablo]: Porque él decía que había gente que le debía plata.
+
+363
+00:40:09,999 --> 00:40:11,440
+[Borgarelli Mario Pablo]: ¿Usted le preguntó algo más respecto a eso?
+
+364
+00:40:11,500 --> 00:40:12,281
+[Borgarelli Mario Pablo]: Nada más.
+
+365
+00:40:12,721 --> 00:40:17,125
+[Borgarelli Mario Pablo]: Tampoco me interesaba tener tanto conocimiento de su tema.
+
+366
+00:40:17,145 --> 00:40:20,408
+[Borgarelli Mario Pablo]: Yo simplemente le decía, ah, qué mal, uy, qué mal.
+
+367
+00:40:21,569 --> 00:40:22,850
+[Borgarelli Mario Pablo]: Y él se explayaba, pero nada más.
+
+368
+00:40:25,612 --> 00:40:26,853
+[Borgarelli Mario Pablo]: ¿Usted alguna vez fue a su casa?
+
+369
+00:40:28,215 --> 00:40:32,218
+[Borgarelli Mario Pablo]: Una vez ingresé, sí, a su domicilio de la calle Terrada.
+
+370
+00:40:32,238 --> 00:40:34,140
+[Borgarelli Mario Pablo]: ¿Y cómo fue esa situación?
+
+371
+00:40:35,245 --> 00:40:43,168
+[Borgarelli Mario Pablo]: Yo le pedí un cigarrillo, él me dijo que tenía, me mostró su casa de paso, me contó que la alquilaba, y así como entré salí.
+
+372
+00:40:44,649 --> 00:41:03,837
+[SPEAKER_27]: Bueno, no sé si se acordará algo más, porque antes me había dicho que lo había visto una vez, y ahora me dice que lo había visto dos o tres, que le dijo que iba a comprar un arma y que además usted fue a su casa, entonces le pregunto si hay alguna otra circunstancia que le parezca relevante respecto de cuando volvió a ver a Zabal Montiel luego de no verlo por muchos años.
+
+373
+00:41:04,594 --> 00:41:05,475
+[SPEAKER_27]: Esas fueron las veces.
+
+374
+00:41:06,235 --> 00:41:07,076
+[SPEAKER_27]: Esas fueron las veces.
+
+375
+00:41:07,156 --> 00:41:07,576
+[SPEAKER_27]: Sí, señor.
+
+376
+00:41:07,736 --> 00:41:08,256
+[SPEAKER_27]: No se acuerda.
+
+377
+00:41:08,357 --> 00:41:09,938
+[SPEAKER_27]: Bien.
+
+378
+00:41:10,458 --> 00:41:18,924
+[SPEAKER_27]: Usted, luego... Luego del... Es decir, usted sabe lo que pasó con Sábado Montiel y Cristina Fernández de Kirchner.
+
+379
+00:41:20,705 --> 00:41:23,667
+[SPEAKER_27]: Después de eso, ¿usted concurrió a algún medio de televisión?
+
+380
+00:41:23,687 --> 00:41:28,470
+[Borgarelli Mario Pablo]: Sí, di una nota en Telefe.
+
+381
+00:41:28,510 --> 00:41:29,831
+[SPEAKER_27]: ¿Cómo lo contactaron de Telefe?
+
+382
+00:41:31,228 --> 00:41:39,436
+[Borgarelli Mario Pablo]: Tengo una conocida mía que es conocida, una redactora de Telefe, y me preguntaba si podían ir a hacerme un móvil al living de mi casa.
+
+383
+00:41:40,277 --> 00:41:41,398
+[Borgarelli Mario Pablo]: ¿Pero por qué le preguntó eso?
+
+384
+00:41:42,278 --> 00:41:45,241
+[Borgarelli Mario Pablo]: Porque yo era conocido de la adolescencia del señor Montiel.
+
+385
+00:41:45,782 --> 00:41:47,944
+[Borgarelli Mario Pablo]: ¿Y su amiga sabía eso?
+
+386
+00:41:47,984 --> 00:41:48,164
+[Borgarelli Mario Pablo]: Sí.
+
+387
+00:41:51,247 --> 00:41:52,288
+[Borgarelli Mario Pablo]: ¿Recuerda cuándo fue la nota?
+
+388
+00:41:52,348 --> 00:41:52,388
+[Borgarelli Mario Pablo]: Sí.
+
+389
+00:41:57,021 --> 00:41:59,123
+[Borgarelli Mario Pablo]: No, 2021 capaz, no me acuerdo.
+
+390
+00:41:59,143 --> 00:41:59,744
+[Borgarelli Mario Pablo]: 2022, no sé.
+
+391
+00:41:59,904 --> 00:42:03,107
+[Borgarelli Mario Pablo]: No, pero me refiero, ¿se acuerda cuántos días fue después del atentado?
+
+392
+00:42:04,769 --> 00:42:06,470
+[Borgarelli Mario Pablo]: Fue al día siguiente, me parece.
+
+393
+00:42:06,911 --> 00:42:09,473
+[Borgarelli Mario Pablo]: No sabría decirle bien, pero sé que fue cerca de la fecha.
+
+394
+00:42:11,355 --> 00:42:13,877
+[SPEAKER_27]: ¿A usted le sorprendió lo sucedido?
+
+395
+00:42:16,339 --> 00:42:17,700
+[Borgarelli Mario Pablo]: ¿Personalmente me está preguntando?
+
+396
+00:42:17,881 --> 00:42:18,221
+[Borgarelli Mario Pablo]: Sí, sí.
+
+397
+00:42:20,543 --> 00:42:21,184
+[SPEAKER_27]: Un poco sí, sí.
+
+398
+00:42:22,235 --> 00:42:22,776
+[SPEAKER_27]: Un poco no.
+
+399
+00:42:23,577 --> 00:42:24,518
+[SPEAKER_27]: ¿Por qué un poco no?
+
+400
+00:42:25,379 --> 00:42:27,621
+[SPEAKER_27]: Me interesa especialmente eso.
+
+401
+00:42:28,002 --> 00:42:29,644
+[SPEAKER_27]: No, las dos cosas, por qué sí y por qué no.
+
+402
+00:42:29,864 --> 00:42:34,129
+[SPEAKER_27]: Pero si se puede, de vuelta, si se puede playar un poco más, entonces lo voy a preguntar también menos.
+
+403
+00:42:35,491 --> 00:42:40,076
+[Borgarelli Mario Pablo]: Digamos, uno puede esperar cualquier cosa de cualquier persona, digamos.
+
+404
+00:42:40,136 --> 00:42:42,639
+[Borgarelli Mario Pablo]: Por eso me sorprendió un poco y por eso no me sorprendió tanto.
+
+405
+00:42:47,351 --> 00:43:15,505
+[SPEAKER_27]: no hay ninguna otra circunstancia más allá de en general no, no estoy perito psiquiátrico así que no sabría decirlo no, no, no le estoy pidiendo que realice una pericia psiquiátrica le estoy diciendo por qué le llamó la atención y por qué no le llamó la atención algo que usted acaba de referir porque las personas son capaces de cualquier cosa por eso me sorprende y no me sorprende a la vez le voy a hacer una pregunta ¿usted ahora dónde vive?
+
+406
+00:43:17,948 --> 00:43:20,069
+[SPEAKER_27]: En Belgrano.
+
+407
+00:43:20,269 --> 00:43:21,669
+[SPEAKER_27]: ¿Y su familia, su padre?
+
+408
+00:43:22,469 --> 00:43:22,749
+[SPEAKER_27]: También.
+
+409
+00:43:23,809 --> 00:43:24,630
+[SPEAKER_27]: ¿También en Belgrano?
+
+410
+00:43:25,090 --> 00:43:25,590
+[SPEAKER_27]: Vivo con él.
+
+411
+00:43:27,650 --> 00:43:29,051
+[Borgarelli Mario Pablo]: Lo dice el domicilio de mi documento.
+
+412
+00:43:29,971 --> 00:43:30,371
+[Borgarelli Mario Pablo]: Está bien.
+
+413
+00:43:30,951 --> 00:43:35,012
+[Borgarelli Mario Pablo]: ¿Usted conoce a alguien de apellido Tesanos Pinto?
+
+414
+00:43:36,812 --> 00:43:37,673
+[Borgarelli Mario Pablo]: ¿Tesanos Pinto?
+
+415
+00:43:37,913 --> 00:43:38,113
+[Borgarelli Mario Pablo]: Sí.
+
+416
+00:43:39,933 --> 00:43:40,653
+[Borgarelli Mario Pablo]: Ni la menor idea.
+
+417
+00:43:42,514 --> 00:43:43,554
+[Borgarelli Mario Pablo]: Puede recordarme si quiere.
+
+418
+00:43:44,126 --> 00:43:44,446
+[SPEAKER_27]: No, no, no.
+
+419
+00:43:44,646 --> 00:43:49,608
+[SPEAKER_27]: ¿La casa en donde vive usted con su padre es de propiedad de ustedes?
+
+420
+00:43:50,048 --> 00:43:50,228
+[SPEAKER_27]: Sí.
+
+421
+00:43:51,689 --> 00:43:52,349
+[SPEAKER_27]: ¿La compraron?
+
+422
+00:43:52,649 --> 00:43:52,869
+[SPEAKER_27]: Sí.
+
+423
+00:43:54,350 --> 00:43:55,550
+[SPEAKER_27]: ¿Recuerda a quién se la compraron?
+
+424
+00:43:55,770 --> 00:43:55,910
+[SPEAKER_27]: No.
+
+425
+00:43:56,830 --> 00:43:57,071
+[SPEAKER_27]: Bueno.
+
+426
+00:43:58,011 --> 00:44:00,112
+[SPEAKER_27]: No, yo creo que por ahora no tengo más preguntas.
+
+427
+00:44:05,694 --> 00:44:07,034
+[Sebasti n Ariel Torsisi]: ¿Cuál es su medio de vida, señor?
+
+428
+00:44:07,114 --> 00:44:07,654
+[Sebasti n Ariel Torsisi]: ¿De qué vive?
+
+429
+00:44:08,094 --> 00:44:09,495
+[Borgarelli Mario Pablo]: Hago tragos en caterings.
+
+430
+00:44:11,255 --> 00:44:12,676
+[Sebasti n Ariel Torsisi]: ¿En alguna compañía en especial?
+
+431
+00:44:12,716 --> 00:44:12,776
+[Borgarelli Mario Pablo]: No.
+
+432
+00:44:23,150 --> 00:44:24,651
+[Sabrina Namer]: ¿Pregunta, doctor?
+
+433
+00:44:24,671 --> 00:44:25,571
+[Sabrina Namer]: Muy bien.
+
+434
+00:44:25,611 --> 00:44:26,912
+[Sabrina Namer]: ¿El resto de las partes, la Fiscalía?
+
+435
+00:44:30,473 --> 00:44:31,374
+[Borgarelli Mario Pablo]: Buen día, señor.
+
+436
+00:44:31,414 --> 00:44:32,014
+[Borgarelli Mario Pablo]: Buen día, señora.
+
+437
+00:44:32,074 --> 00:44:32,454
+[Borgarelli Mario Pablo]: ¿Cómo le va?
+
+438
+00:44:34,815 --> 00:44:38,817
+[SPEAKER_08]: ¿Me puede decir si usted sabe si Zabag Montiel tiene tatuajes?
+
+439
+00:44:40,197 --> 00:44:41,658
+[Borgarelli Mario Pablo]: Por lo que he visto en la televisión, sí.
+
+440
+00:44:42,178 --> 00:44:43,159
+[SPEAKER_08]: ¿Qué tatuajes le vio?
+
+441
+00:44:45,900 --> 00:44:47,640
+[Borgarelli Mario Pablo]: Me está pidiendo algo imposible.
+
+442
+00:44:47,881 --> 00:44:48,641
+[Borgarelli Mario Pablo]: No sabría decirlo.
+
+443
+00:44:49,602 --> 00:44:51,043
+[Borgarelli Mario Pablo]: Manchas en la piel, le habré visto.
+
+444
+00:44:51,984 --> 00:44:53,566
+[Borgarelli Mario Pablo]: No me puse a verlo específicamente.
+
+445
+00:44:54,587 --> 00:44:55,788
+[SPEAKER_08]: ¿Usted tiene tatuajes?
+
+446
+00:44:57,109 --> 00:44:57,310
+[Borgarelli Mario Pablo]: Sí.
+
+447
+00:44:58,170 --> 00:44:59,572
+[SPEAKER_08]: ¿Qué tipo de tatuajes tiene?
+
+448
+00:45:00,032 --> 00:45:01,033
+[SPEAKER_08]: ¿Nos los puede mostrar?
+
+449
+00:45:05,277 --> 00:45:05,938
+[Borgarelli Mario Pablo]: ¿Lo ve desde ahí?
+
+450
+00:45:07,139 --> 00:45:10,042
+[SPEAKER_08]: Sí, gracias a Dios tengo buena vista.
+
+451
+00:45:11,095 --> 00:45:13,757
+[SPEAKER_08]: No, que usted nos explique, le explique al tribunal y me explique a mí.
+
+452
+00:45:14,117 --> 00:45:22,042
+[Borgarelli Mario Pablo]: No, porque por ejemplo, si estoy viendo la televisión y veo a una persona tatuada moviéndose, no voy a saber específicamente qué clase de tatuaje tiene.
+
+453
+00:45:22,562 --> 00:45:27,185
+[SPEAKER_08]: No, por eso le estoy pidiendo a usted que sus tatuajes me diga qué significan.
+
+454
+00:45:28,506 --> 00:45:32,408
+[Borgarelli Mario Pablo]: ¿Esto es relevante con el caso, señora jueza?
+
+455
+00:45:32,448 --> 00:45:37,852
+[Sabrina Namer]: Entiendo que para la estrategia de la Fiscalía sí, si puede contestarle o sabe qué significan sus tatuajes, respóndaselo.
+
+456
+00:45:38,653 --> 00:45:41,916
+[Borgarelli Mario Pablo]: tengo un búho apuñalado de este lado, tengo una geisha de este lado.
+
+457
+00:45:42,716 --> 00:45:43,777
+[SPEAKER_08]: ¿Qué significa eso?
+
+458
+00:45:44,338 --> 00:45:48,221
+[Borgarelli Mario Pablo]: Simplemente me gustaban, tenía 18 años, no entendía muy bien qué significaba.
+
+459
+00:45:48,241 --> 00:45:57,068
+[SPEAKER_08]: ¿Cuál era su opinión de Cristina Kirchner?
+
+460
+00:45:57,088 --> 00:45:57,868
+[Borgarelli Mario Pablo]: ¿Mi opinión?
+
+461
+00:45:57,969 --> 00:45:58,169
+[SPEAKER_08]: Sí.
+
+462
+00:46:02,812 --> 00:46:05,855
+[Borgarelli Mario Pablo]: Una gran estratega, como todos los políticos.
+
+463
+00:46:11,256 --> 00:46:13,537
+[SPEAKER_08]: Y vuelvo sobre una pregunta que le hizo la querella.
+
+464
+00:46:16,118 --> 00:46:18,819
+[SPEAKER_08]: ¿Cómo se enteró usted del atentado, perdóneme?
+
+465
+00:46:19,099 --> 00:46:19,859
+[Borgarelli Mario Pablo]: Lo vi en televisión.
+
+466
+00:46:21,360 --> 00:46:24,100
+[SPEAKER_08]: ¿Y reconoció enseguida que la persona era Zabak?
+
+467
+00:46:24,261 --> 00:46:24,501
+[Borgarelli Mario Pablo]: Sí.
+
+468
+00:46:25,641 --> 00:46:26,421
+[SPEAKER_08]: ¿Y qué pensó?
+
+469
+00:46:30,283 --> 00:46:30,843
+[Borgarelli Mario Pablo]: Qué idiota.
+
+470
+00:46:32,823 --> 00:46:33,764
+[Borgarelli Mario Pablo]: ¿Cómo se mandó el muere?
+
+471
+00:46:35,945 --> 00:46:37,525
+[SPEAKER_08]: ¿Por qué pensó eso?
+
+472
+00:46:38,005 --> 00:46:39,906
+[Borgarelli Mario Pablo]: Porque las personas son capaces de cualquier cosa.
+
+473
+00:46:48,524 --> 00:46:55,430
+[SPEAKER_08]: Volvamos al programa de Telefe, que era el programa de Georgina Barbarossa, ¿no?
+
+474
+00:46:55,850 --> 00:46:56,010
+[Borgarelli Mario Pablo]: Sí.
+
+475
+00:47:02,275 --> 00:47:06,418
+[SPEAKER_08]: ¿Recuerda haber dicho algo en el programa?
+
+476
+00:47:06,779 --> 00:47:12,964
+[Borgarelli Mario Pablo]: Sí, dije algo muy negativo, lo cual yo me arrepentí y me retracté y pedí disculpas públicamente.
+
+477
+00:47:13,944 --> 00:47:15,286
+[SPEAKER_08]: Díganos, por favor, qué dijo.
+
+478
+00:47:15,606 --> 00:47:16,827
+[Borgarelli Mario Pablo]: Lástima que no ensayó antes.
+
+479
+00:47:17,966 --> 00:47:18,386
+[SPEAKER_08]: ¿Lástima?
+
+480
+00:47:18,567 --> 00:47:19,487
+[Borgarelli Mario Pablo]: Que no ensayó antes.
+
+481
+00:47:19,948 --> 00:47:20,969
+[SPEAKER_08]: Que no ensayó antes.
+
+482
+00:47:21,009 --> 00:47:28,516
+[Borgarelli Mario Pablo]: Sí, yo pedí disculpas, vuelvo a pedir disculpas ahora, públicamente, por mis dichos, me retracto y sé que fue un gran error de parte mía.
+
+483
+00:47:31,018 --> 00:47:35,062
+[SPEAKER_08]: En los... Graf se llaman, ¿no?
+
+484
+00:47:35,122 --> 00:47:40,467
+[SPEAKER_08]: En los Graf del programa, mientras usted sabe, mientras usted estaba, ¿sabe lo que decían?
+
+485
+00:47:40,967 --> 00:47:41,188
+[SPEAKER_08]: No.
+
+486
+00:47:43,249 --> 00:47:43,750
+[SPEAKER_08]: Le pregunto.
+
+487
+00:47:44,056 --> 00:47:44,896
+[SPEAKER_08]: Si sí o si no.
+
+488
+00:47:44,956 --> 00:47:47,497
+[SPEAKER_08]: ¿Usted se presentó como el mejor amigo de Zabac Montiel?
+
+489
+00:47:47,537 --> 00:47:53,939
+[Borgarelli Mario Pablo]: No, a mí me pusieron como el mejor amigo de Zabac Montiel, pero yo siempre aclaré que era un simple conocido de la adolescencia.
+
+490
+00:47:54,699 --> 00:47:57,080
+[SPEAKER_08]: Si era un simple conocido de la adolescencia.
+
+491
+00:47:57,220 --> 00:48:02,742
+[SPEAKER_08]: ¿Le puedo preguntar por qué fue a hablar de él si lo vio dos veces como le contestó a la querella?
+
+492
+00:48:04,670 --> 00:48:07,091
+[Borgarelli Mario Pablo]: Porque le quise hacer un favor a mi amiga, nada más.
+
+493
+00:48:07,251 --> 00:48:10,531
+[Borgarelli Mario Pablo]: Me dijo, tengo dos amigos que son redactores de Telefete y quieren hacer una nota.
+
+494
+00:48:10,792 --> 00:48:12,732
+[Borgarelli Mario Pablo]: Haceme la segunda, me dijo, haceme la gamba.
+
+495
+00:48:12,812 --> 00:48:14,172
+[SPEAKER_08]: ¿El nombre de su amiga, por favor?
+
+496
+00:48:14,492 --> 00:48:16,153
+[Borgarelli Mario Pablo]: Se llama Luna, es todo lo que sé.
+
+497
+00:48:18,733 --> 00:48:19,114
+[Borgarelli Mario Pablo]: No sé el apellido.
+
+498
+00:48:19,134 --> 00:48:19,374
+[Borgarelli Mario Pablo]: Perfecto.
+
+499
+00:48:19,394 --> 00:48:28,776
+[SPEAKER_08]: No, no tengo más preguntas.
+
+500
+00:48:30,456 --> 00:48:31,517
+[Sabrina Namer]: ¿Las defiendes alguna pregunta?
+
+501
+00:48:32,737 --> 00:48:33,217
+[Sabrina Namer]: Adelante, doctor.
+
+502
+00:48:34,147 --> 00:48:34,367
+[Doctor Marano]: ¿Qué tal?
+
+503
+00:48:34,387 --> 00:48:35,047
+[Doctor Marano]: Buen día, ¿cómo está?
+
+504
+00:48:35,147 --> 00:48:35,587
+[Doctor Marano]: Buen día.
+
+505
+00:48:36,388 --> 00:48:44,750
+[Doctor Marano]: Nos relató, en un momento se lo cruzó, entiendo que en Villa del Parque, y Saúl Montiel le decía que venía enojado y que se iba a comprar un arma a la villa.
+
+506
+00:48:44,810 --> 00:48:46,050
+[Doctor Marano]: Esto era así lo que contó.
+
+507
+00:48:47,830 --> 00:48:52,912
+[Doctor Marano]: ¿Sabe si finalmente él tenía armas, consiguió ese arma, se enteró alguna vez que tuviese o no?
+
+508
+00:48:52,952 --> 00:48:56,893
+[Borgarelli Mario Pablo]: Nunca lo supe y nunca intenté saberlo, porque nunca me importó en realidad.
+
+509
+00:48:57,753 --> 00:48:59,333
+[Doctor Marano]: Está bien, pero él no se lo comentó tampoco.
+
+510
+00:48:59,453 --> 00:49:01,554
+[Doctor Marano]: Tampoco volví a cruzar palabra con él.
+
+511
+00:49:02,134 --> 00:49:02,374
+[Borgarelli Mario Pablo]: Muy bien.
+
+512
+00:49:03,360 --> 00:49:11,903
+[Doctor Marano]: Recién hizo referencia a una frase que dijo en el programa de Georgina Barbarosa, se arrepintió luego, pidió disculpas, las pidió de vuelta, que era esta frase, lástima que no ensayó antes.
+
+513
+00:49:13,263 --> 00:49:15,844
+[Doctor Marano]: Más allá que se arrepintió, ¿por qué la dijo esa frase?
+
+514
+00:49:16,104 --> 00:49:18,785
+[Borgarelli Mario Pablo]: Fue una frase de impulso, yo estaba sin dormir.
+
+515
+00:49:19,485 --> 00:49:20,285
+[Borgarelli Mario Pablo]: ¿Una frase cómo, perdón?
+
+516
+00:49:20,305 --> 00:49:28,708
+[Borgarelli Mario Pablo]: Fue una frase de impulso, digamos, yo estaba sin dormir, quizás tenía una o dos cervezas encima, porque yo trabajo de noche.
+
+517
+00:49:30,170 --> 00:49:34,791
+[Borgarelli Mario Pablo]: Entonces, bueno, fue un gran error de parte mía y vuelvo a pedir disculpas para que quede registrado.
+
+518
+00:49:36,592 --> 00:49:45,694
+[Doctor Marano]: Respecto a Zabac Montiel, que lo conoce de la adolescencia, yo le quiero preguntar si tiene algo que comentar respecto a cómo era su relación con las mujeres.
+
+519
+00:49:45,754 --> 00:49:48,335
+[Doctor Marano]: Me refiero a la de Zabac Montiel.
+
+520
+00:49:48,375 --> 00:49:52,376
+[Borgarelli Mario Pablo]: Nunca le vi una, nunca lo escuché hablar de mujeres, nunca le conocí una pareja.
+
+521
+00:49:56,077 --> 00:49:57,638
+[Doctor Marano]: Muy bien, yo no tengo más preguntas, señor presidente.
+
+522
+00:49:58,318 --> 00:49:58,578
+[Doctor Marano]: Gracias.
+
+523
+00:50:03,253 --> 00:50:03,874
+[SPEAKER_11]: Adelante, doctor.
+
+524
+00:50:04,314 --> 00:50:04,614
+[SPEAKER_11]: Gracias.
+
+525
+00:50:04,634 --> 00:50:05,794
+[SPEAKER_11]: Buen día, señor Borgarelli.
+
+526
+00:50:06,234 --> 00:50:06,495
+[SPEAKER_11]: Acá.
+
+527
+00:50:07,435 --> 00:50:07,855
+[SPEAKER_11]: ¿Cómo le va?
+
+528
+00:50:08,195 --> 00:50:08,755
+[SPEAKER_11]: Bien, gracias.
+
+529
+00:50:10,396 --> 00:50:19,459
+[SPEAKER_11]: Algo le refirió a la querella vinculada con la personalidad de Zabat, por lo menos de acuerdo al conocimiento que usted tuvo en esa época que compartieron.
+
+530
+00:50:20,659 --> 00:50:22,400
+[SPEAKER_11]: Dijo algo así como que era introvertido.
+
+531
+00:50:23,440 --> 00:50:27,382
+[SPEAKER_11]: Concretamente, me quiero preguntar si usted lo podría describir.
+
+532
+00:50:27,402 --> 00:50:28,462
+[Borgarelli Mario Pablo]: Repítame de vuelta, por favor.
+
+533
+00:50:29,723 --> 00:50:30,663
+[SPEAKER_11]: Si usted lo puede describir.
+
+534
+00:50:33,702 --> 00:50:35,383
+[SPEAKER_11]: A ver ahí, mejor.
+
+535
+00:50:36,163 --> 00:50:38,044
+[SPEAKER_11]: No sé si, no tengo la fundita.
+
+536
+00:50:39,966 --> 00:50:43,167
+[SPEAKER_11]: A ver ahí si hablo más, más despacio.
+
+537
+00:50:43,568 --> 00:50:44,128
+[SPEAKER_11]: Ahí se escucha.
+
+538
+00:50:47,370 --> 00:50:48,830
+[SPEAKER_11]: Dígame, dígame.
+
+539
+00:50:51,092 --> 00:50:55,634
+[SPEAKER_11]: Si en ese contexto usted lo puede describir como una persona agresiva.
+
+540
+00:50:56,014 --> 00:50:58,536
+[Borgarelli Mario Pablo]: Para nada, simplemente era un tipo introvertido, nada más.
+
+541
+00:51:00,438 --> 00:51:02,841
+[SPEAKER_11]: ¿Considera que era una persona influenciable?
+
+542
+00:51:03,522 --> 00:51:03,742
+[Borgarelli Mario Pablo]: Sí.
+
+543
+00:51:04,743 --> 00:51:05,143
+[SPEAKER_11]: ¿Por qué?
+
+544
+00:51:05,964 --> 00:51:07,105
+[Borgarelli Mario Pablo]: Porque lo considero así.
+
+545
+00:51:08,066 --> 00:51:10,308
+[SPEAKER_11]: ¿Pero nos puede relatar alguna circunstancia?
+
+546
+00:51:10,368 --> 00:51:11,690
+[Borgarelli Mario Pablo]: Que yo recuerde ninguna.
+
+547
+00:51:15,093 --> 00:51:18,617
+[SPEAKER_11]: ¿Considera que era una persona pauladora?
+
+548
+00:51:19,818 --> 00:51:20,639
+[Borgarelli Mario Pablo]: Puede ser, sí.
+
+549
+00:51:21,480 --> 00:51:23,702
+[Borgarelli Mario Pablo]: En este momento no recuerdo, pero puede ser, sí.
+
+550
+00:51:24,768 --> 00:51:39,353
+[SPEAKER_11]: Bien, y ya en lo que tiene que ver con estos encuentros que refirió posteriores, ubicó a partir del año 2018 si no me equivoco, ¿le refirió en algún momento a qué se dedicaba laboralmente?
+
+551
+00:51:40,333 --> 00:51:49,037
+[Borgarelli Mario Pablo]: Me comentó que alquilaba autos para hacer remises y que alquilaba parte de su casa o su casa, una cosa así, no me acuerdo muy bien la verdad.
+
+552
+00:51:50,177 --> 00:51:50,297
+[SPEAKER_11]: Bien.
+
+553
+00:51:51,143 --> 00:51:59,366
+[SPEAKER_11]: Y también le refirió, si mal no recuerdo a la querella, que había ingresado al domicilio en una ocasión, al domicilio de Terrada, ¿correcto?
+
+554
+00:51:59,606 --> 00:51:59,766
+[SPEAKER_11]: Sí.
+
+555
+00:52:00,546 --> 00:52:08,329
+[SPEAKER_11]: ¿Recuerda qué elementos vio en la casa, digamos, elementos de índole personal de Zabac, si vio algo en particular que le llamara la atención?
+
+556
+00:52:08,609 --> 00:52:11,370
+[Borgarelli Mario Pablo]: Instrumentos musicales, nada más.
+
+557
+00:52:11,390 --> 00:52:11,770
+[Borgarelli Mario Pablo]: Muchas gracias.
+
+558
+00:52:11,790 --> 00:52:12,290
+[Borgarelli Mario Pablo]: De nada.
+
+559
+00:52:12,310 --> 00:52:12,710
+[Borgarelli Mario Pablo]: ¿Alguna otra pregunta?
+
+560
+00:52:12,730 --> 00:52:18,272
+[SPEAKER_07]: Gracias, señora presidenta.
+
+561
+00:52:19,573 --> 00:52:20,173
+[SPEAKER_07]: Buen día.
+
+562
+00:52:20,193 --> 00:52:20,473
+[SPEAKER_07]: Buen día.
+
+563
+00:52:22,755 --> 00:52:35,021
+[SPEAKER_07]: De nuevo, en esos grupos adolescentes que iban a bailar, según usted refirió, ¿cómo era la relación de él dentro del grupo?
+
+564
+00:52:39,503 --> 00:52:45,526
+[Borgarelli Mario Pablo]: Digamos, no recuerdo muy bien, si hubiera algo destacable le diría, pero la verdad no me acuerdo muy bien.
+
+565
+00:52:46,017 --> 00:52:48,659
+[SPEAKER_07]: ¿Cómo lo trataba en general la gente dentro del grupo?
+
+566
+00:52:48,779 --> 00:52:50,360
+[Borgarelli Mario Pablo]: No muy bien, no muy bien.
+
+567
+00:52:50,780 --> 00:52:51,501
+[SPEAKER_07]: ¿En qué sentido?
+
+568
+00:52:51,661 --> 00:52:52,581
+[SPEAKER_07]: ¿Si se puede explayar?
+
+569
+00:52:53,982 --> 00:52:59,987
+[Borgarelli Mario Pablo]: Digamos, cada tanto, no siempre, pero cada tanto lo tenían un poco de punto, digamos.
+
+570
+00:53:02,048 --> 00:53:04,710
+[SPEAKER_07]: ¿Qué significa tenerlo de punto?
+
+571
+00:53:04,830 --> 00:53:06,571
+[SPEAKER_07]: Cuéntenos, a ver si recuerda.
+
+572
+00:53:06,631 --> 00:53:12,395
+[Borgarelli Mario Pablo]: Es que no recuerdo muy bien, señora, yo tenía 15 años, tengo 36 ahora, se podrá imaginar que habrán pasado un par de años.
+
+573
+00:53:13,516 --> 00:53:14,997
+[Borgarelli Mario Pablo]: Digamos que lo tenían de punto y ya.
+
+574
+00:53:15,788 --> 00:53:17,369
+[SPEAKER_07]: Bien, digamos que lo que... No siempre.
+
+575
+00:53:17,409 --> 00:53:18,129
+[SPEAKER_07]: Y ya.
+
+576
+00:53:19,050 --> 00:53:22,752
+[SPEAKER_07]: Le voy a hacer una pregunta respecto a lo que acaba de decir, justamente.
+
+577
+00:53:23,212 --> 00:53:26,954
+[SPEAKER_07]: ¿Cómo reaccionaba él ante eso, tenerlo de punto?
+
+578
+00:53:31,697 --> 00:53:33,978
+[Borgarelli Mario Pablo]: El 90% de las veces no reaccionaba mal.
+
+579
+00:53:35,339 --> 00:53:35,459
+[Borgarelli Mario Pablo]: No.
+
+580
+00:53:36,059 --> 00:53:40,982
+[Borgarelli Mario Pablo]: Que yo recuerdo, no reaccionaba... Como cualquier otra persona reaccionaría, digamos, ¿no?
+
+581
+00:53:44,785 --> 00:53:47,547
+[SPEAKER_07]: Es decir, era una persona tranquila, no reaccionaba.
+
+582
+00:53:47,767 --> 00:53:49,589
+[Borgarelli Mario Pablo]: La mayoría de las veces era una persona tranquila.
+
+583
+00:53:50,089 --> 00:53:51,811
+[Borgarelli Mario Pablo]: La mayoría de las veces todos somos tranquilos, ¿o no?
+
+584
+00:53:52,271 --> 00:53:54,813
+[SPEAKER_07]: No, no, yo le estoy preguntando respecto a Zabac, no a todos.
+
+585
+00:53:55,234 --> 00:53:55,594
+[Borgarelli Mario Pablo]: Muy bien.
+
+586
+00:53:57,676 --> 00:53:58,096
+[SPEAKER_07]: Digamos.
+
+587
+00:53:58,676 --> 00:54:00,858
+[Borgarelli Mario Pablo]: Que yo recuerde, no.
+
+588
+00:54:00,958 --> 00:54:03,060
+[Borgarelli Mario Pablo]: No reaccionaba violentamente, que yo recuerde.
+
+589
+00:54:03,260 --> 00:54:03,640
+[Borgarelli Mario Pablo]: Bueno.
+
+590
+00:54:03,680 --> 00:54:04,421
+[Borgarelli Mario Pablo]: En este momento.
+
+591
+00:54:04,721 --> 00:54:05,342
+[SPEAKER_07]: Muchas gracias.
+
+592
+00:54:11,607 --> 00:54:14,049
+[SPEAKER_09]: Tiene algún amigo conocido llamado Cristian González.
+
+593
+00:54:18,177 --> 00:54:19,138
+[Borgarelli Mario Pablo]: Hace años que no lo veo.
+
+594
+00:54:19,558 --> 00:54:23,679
+[SPEAKER_09]: ¿Recuerda si esta persona le comentó en algún momento que Zabag le hubiera pedido prestar un arma?
+
+595
+00:54:24,119 --> 00:54:24,999
+[Borgarelli Mario Pablo]: No recuerdo bien.
+
+596
+00:54:25,119 --> 00:54:27,239
+[Borgarelli Mario Pablo]: Si lo dije, no lo recuerdo en este momento.
+
+597
+00:54:28,700 --> 00:54:35,601
+[SPEAKER_09]: Y con relación a lo que dijo anteriormente respecto de que un poco no lo había sorprendido que Zabag atentara contra Cristina Fernández.
+
+598
+00:54:37,461 --> 00:54:44,403
+[SPEAKER_09]: ¿Hubo algo que Zabag le haya dicho a usted en algún momento o que usted se haya enterado que haya hecho que no lo haya sorprendido tanto?
+
+599
+00:54:45,475 --> 00:54:47,716
+[Borgarelli Mario Pablo]: Que yo recuerde en este momento, no.
+
+600
+00:54:47,756 --> 00:54:49,897
+[SPEAKER_09]: ¿Alguna cuestión, algún comentario de política?
+
+601
+00:54:50,577 --> 00:54:55,379
+[Borgarelli Mario Pablo]: No, que yo recuerde, no.
+
+602
+00:54:55,419 --> 00:54:57,460
+[Doctor Marano]: Presidente, yo tengo dos preguntas.
+
+603
+00:54:58,860 --> 00:54:59,921
+[Doctor Marano]: Muchas gracias.
+
+604
+00:54:59,961 --> 00:55:01,461
+[Doctor Marano]: Le hago dos preguntitas.
+
+605
+00:55:01,481 --> 00:55:08,244
+[Doctor Marano]: La primera, porque usted lo conoce de joven y no hemos tenido la oportunidad de interrogar a muchas personas que lo conocen.
+
+606
+00:55:09,334 --> 00:55:16,798
+[Doctor Marano]: En base a su conocimiento, ¿tiene alguna explicación respecto a por qué hizo eso que aconteció el 1 de septiembre del 2022 y por lo que estamos sentados acá?
+
+607
+00:55:16,858 --> 00:55:19,579
+[Doctor Marano]: ¿Usted le curó alguna explicación en base a su conocimiento de él?
+
+608
+00:55:21,080 --> 00:55:21,460
+[Doctor Marano]: Ninguna.
+
+609
+00:55:22,221 --> 00:55:26,483
+[Doctor Marano]: ¿Usted refirió alguna vez que él aspirara o quisiera ser famoso, buscará fama?
+
+610
+00:55:28,044 --> 00:55:37,769
+[Borgarelli Mario Pablo]: Quizás en algún momento lo pensé como opinión personal, pero en este momento la verdad que no sabría decirlo.
+
+611
+00:55:40,888 --> 00:55:46,812
+[Doctor Marano]: Esa opinión personal que usted tuvo, ¿la puede concatenar con algún hecho que le hiciera pensar eso?
+
+612
+00:55:46,872 --> 00:55:47,412
+[Doctor Marano]: No.
+
+613
+00:55:47,432 --> 00:55:50,374
+[Doctor Marano]: ¿No tiene ningún ejemplo en su vida y demás?
+
+614
+00:55:50,414 --> 00:55:51,234
+[Borgarelli Mario Pablo]: No se me ocurre nada.
+
+615
+00:55:51,435 --> 00:55:52,475
+[Borgarelli Mario Pablo]: Muy bien, yo no tengo más preguntas.
+
+616
+00:55:52,495 --> 00:56:01,161
+[SPEAKER_08]: La última, ¿puede ser?
+
+617
+00:56:02,001 --> 00:56:06,324
+[SPEAKER_08]: ¿Qué fue primero, su aparición en la televisión o su convocatoria como testigo?
+
+618
+00:56:07,004 --> 00:56:08,125
+[Borgarelli Mario Pablo]: Mi aparición en la televisión.
+
+619
+00:56:11,825 --> 00:56:12,225
+[Borgarelli Mario Pablo]: Que yo recuerde.
+
+620
+00:56:12,285 --> 00:56:25,332
+[Borgarelli Mario Pablo]: Gracias.
+
+621
+00:56:45,469 --> 00:56:46,751
+[Sabrina Namer]: Lorena, Iván, ¿no es cierto?
+
+622
+00:56:46,771 --> 00:56:48,433
+[Sabrina Namer]: Exacto.
+
+623
+00:57:32,087 --> 00:57:37,754
+[Sabrina Namer]: Buen día, señora Ley.
+
+624
+00:57:37,774 --> 00:57:39,195
+[Sabrina Namer]: Buen día, señora Ley.
+
+625
+00:57:39,215 --> 00:57:39,716
+[Sabrina Namer]: Bueno, ¿cierto?
+
+626
+00:57:39,736 --> 00:57:40,256
+[Sabrina Namer]: ¿Su apellido?
+
+627
+00:57:40,817 --> 00:57:41,678
+[Sabrina Namer]: Buen día.
+
+628
+00:57:41,718 --> 00:57:42,799
+[Sabrina Namer]: Mi nombre es Sabrina Namer.
+
+629
+00:57:43,340 --> 00:57:52,710
+[Sabrina Namer]: Junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal Nº 6, que está llevando adelante este juicio oral y público al que usted ha sido convocada en calidad de testigo.
+
+630
+00:57:53,831 --> 00:58:10,607
+[Sabrina Namer]: Antes de comenzar a recibir la declaración, le hago saber que la ley establece penas de prisión de hasta 10 años por el delito de falso testimonio, que es un delito que se comete cuando un testigo que está declarando miente o es reticente al no decir todo lo que sabe sobre el hecho por el cual es interrogado.
+
+631
+00:58:12,378 --> 00:58:15,339
+[Sabrina Namer]: Asimismo, la ley establece que le recibamos juramento de decir verdad.
+
+632
+00:58:15,359 --> 00:58:21,763
+[Sabrina Namer]: Le voy a preguntar entonces si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+633
+00:58:22,243 --> 00:58:23,403
+[Sabrina Namer]: Sí, juro.
+
+634
+00:58:23,423 --> 00:58:25,364
+[Sabrina Namer]: Dígame su nombre, apellido completo, por favor.
+
+635
+00:58:25,885 --> 00:58:27,205
+[Sabrina Namer]: Lorena Berenice Leiva.
+
+636
+00:58:27,845 --> 00:58:28,606
+[Sabrina Namer]: ¿Qué edad tiene?
+
+637
+00:58:28,646 --> 00:58:29,286
+[SPEAKER_03]: Treinta y uno.
+
+638
+00:58:31,247 --> 00:58:32,007
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+639
+00:58:32,388 --> 00:58:33,328
+[SPEAKER_03]: Secundario completo.
+
+640
+00:58:35,909 --> 00:58:37,030
+[Sabrina Namer]: ¿Su profesión o ocupación?
+
+641
+00:58:37,888 --> 00:58:42,449
+[SPEAKER_03]: Trabajo como limpieza en un lugar que se llama Casa del Niño.
+
+642
+00:58:43,269 --> 00:58:45,950
+[SPEAKER_03]: Trabajo para el plan Volver al Trabajo.
+
+643
+00:58:49,071 --> 00:58:49,231
+[Sabrina Namer]: Bien.
+
+644
+00:58:50,331 --> 00:58:56,453
+[Sabrina Namer]: El personal del tribunal cuando usted llegó le dijo quiénes son las partes en este debate, le informó, le preguntó si conoce alguna.
+
+645
+00:58:56,473 --> 00:58:57,253
+[Sabrina Namer]: Sí, me preguntaron.
+
+646
+00:58:58,346 --> 00:59:01,268
+[Sabrina Namer]: Bien, le pregunto nuevamente para dejarlo registrado en la audiencia.
+
+647
+00:59:01,808 --> 00:59:08,533
+[Sabrina Namer]: Le pregunto si tiene con alguna de ellas alguna relación de amistad, enemistad desdeudora-credor o alguna circunstancia que le impida decir la verdad.
+
+648
+00:59:09,334 --> 00:59:09,474
+[Sabrina Namer]: No.
+
+649
+00:59:09,854 --> 00:59:09,974
+[Sabrina Namer]: No.
+
+650
+00:59:10,534 --> 00:59:11,495
+[Sabrina Namer]: Bien.
+
+651
+00:59:11,555 --> 00:59:16,238
+[Sabrina Namer]: Su testimonio fue pedido por distintas partes de este debate y le van a hacer preguntas directamente.
+
+652
+00:59:16,258 --> 00:59:19,661
+[Sabrina Namer]: No sé si va a empezar la Fiscalía o va a empezar la querella en este caso.
+
+653
+00:59:20,641 --> 00:59:20,861
+[Sabrina Namer]: Bueno.
+
+654
+00:59:21,482 --> 00:59:21,582
+[SPEAKER_12]: Sí.
+
+655
+00:59:22,968 --> 00:59:25,109
+[SPEAKER_08]: Adelante, doctora.
+
+656
+00:59:25,129 --> 00:59:26,030
+[SPEAKER_08]: Buen día, ¿cómo está?
+
+657
+00:59:26,110 --> 00:59:26,250
+[SPEAKER_08]: Bien.
+
+658
+00:59:26,270 --> 00:59:31,153
+[SPEAKER_08]: Le dijo recién a la señora juez que usted trabajaba limpiando para... Trabajo.
+
+659
+00:59:31,513 --> 00:59:36,156
+[SPEAKER_03]: Trabajaba limpiando para un plan que se llama... Volver al trabajo, el ex potenciar trabajo.
+
+660
+00:59:36,376 --> 00:59:37,437
+[SPEAKER_08]: Potenciar trabajo.
+
+661
+00:59:37,697 --> 00:59:45,181
+[SPEAKER_08]: Ese plan, puede usted decir, fue entregado o fue planeado, fue generado, ¿cuándo?
+
+662
+00:59:46,682 --> 00:59:49,544
+[SPEAKER_03]: Yo pensé con todo esto del plan social, empecé en el 2000...
+
+663
+00:59:52,978 --> 00:59:54,839
+[SPEAKER_03]: En el 2022.
+
+664
+00:59:54,899 --> 00:59:58,620
+[SPEAKER_03]: En el 2022 empecé.
+
+665
+00:59:58,980 --> 00:59:59,500
+[SPEAKER_08]: En el 2022.
+
+666
+00:59:59,960 --> 01:00:00,261
+[SPEAKER_08]: Sí.
+
+667
+01:00:00,421 --> 01:00:02,101
+[SPEAKER_08]: Y sigue todavía con el mismo plan.
+
+668
+01:00:02,261 --> 01:00:05,822
+[SPEAKER_03]: Sí, exacto.
+
+669
+01:00:06,183 --> 01:00:09,344
+[SPEAKER_08]: ¿Usted dijo que conocía a una de las personas?
+
+670
+01:00:09,544 --> 01:00:10,404
+[SPEAKER_03]: No, no los conozco.
+
+671
+01:00:10,644 --> 01:00:11,444
+[SPEAKER_03]: Personalmente no.
+
+672
+01:00:11,684 --> 01:00:12,545
+[SPEAKER_08]: ¿De los imputados?
+
+673
+01:00:12,565 --> 01:00:13,605
+[SPEAKER_03]: Ninguno.
+
+674
+01:00:13,905 --> 01:00:16,186
+[SPEAKER_03]: Que sí me preguntaron, pero no, no los conozco.
+
+675
+01:00:16,706 --> 01:00:19,407
+[SPEAKER_08]: ¿Y a quién conoce no personalmente?
+
+676
+01:00:20,227 --> 01:00:22,188
+[SPEAKER_03]: Virtualmente tuve contacto con Fernando.
+
+677
+01:00:23,410 --> 01:00:23,951
+[SPEAKER_03]: Por Facebook.
+
+678
+01:00:24,591 --> 01:00:26,453
+[SPEAKER_08]: ¿Se refiere a...?
+
+679
+01:00:26,513 --> 01:00:27,494
+[SPEAKER_03]: El 2022, sí.
+
+680
+01:00:29,136 --> 01:00:30,938
+[SPEAKER_08]: ¿Usted lo seguía en Facebook?
+
+681
+01:00:30,978 --> 01:00:35,362
+[SPEAKER_03]: Yo lo tenía como un contacto más, pero no teníamos relación alguna.
+
+682
+01:00:37,364 --> 01:00:40,167
+[SPEAKER_03]: Solamente hablé con él el 25 de agosto del 2022, antes que pase todo esto.
+
+683
+01:00:44,318 --> 01:00:57,429
+[SPEAKER_08]: ¿Recuerda haber visto en el estado de Zabag o en su Facebook alguna publicación alusiva a Cristina Fernández de Kirchner?
+
+684
+01:00:57,449 --> 01:00:57,870
+[SPEAKER_08]: Sí, sí lo vi.
+
+685
+01:00:58,210 --> 01:01:00,052
+[SPEAKER_08]: ¿Cuál, por favor, si es tan amable?
+
+686
+01:01:00,352 --> 01:01:09,240
+[SPEAKER_03]: El señor Fernando Zabag Montiel había puesto públicamente, para que todos miren en Facebook y comenten, tengo ganas de matar a CFK.
+
+687
+01:01:11,405 --> 01:01:17,271
+[SPEAKER_03]: A lo que yo, inocentemente, le digo, no vayas porque vas a perder todo.
+
+688
+01:01:18,492 --> 01:01:22,215
+[SPEAKER_03]: O sea, vas a perder tiempo, vas a perder trabajo, vas a perder todo.
+
+689
+01:01:22,656 --> 01:01:23,696
+[SPEAKER_03]: Todo, todo, todo.
+
+690
+01:01:25,698 --> 01:01:32,585
+[SPEAKER_03]: Y bueno, como soy una doña nadie, soy un don nadie para él, porque no me conoce, yo lo aconsejé de buena fe.
+
+691
+01:01:34,200 --> 01:01:36,881
+[SPEAKER_03]: Si era una broma, fue muy malísimo, la verdad, pésimo.
+
+692
+01:01:37,921 --> 01:01:38,961
+[SPEAKER_03]: Porque no se hace eso.
+
+693
+01:01:41,062 --> 01:01:44,163
+[SPEAKER_03]: Pero lo aconsejé de buena fe, para que no vaya.
+
+694
+01:01:47,283 --> 01:01:49,784
+[SPEAKER_03]: Pero bueno, ahí lo tienen.
+
+695
+01:01:49,824 --> 01:01:53,785
+[SPEAKER_08]: Terminó así.
+
+696
+01:01:53,845 --> 01:01:57,386
+[SPEAKER_08]: De lo único que lo conoce es de ese comentario que le hizo.
+
+697
+01:01:58,614 --> 01:01:59,455
+[SPEAKER_08]: ¿Usted lo seguía?
+
+698
+01:01:59,535 --> 01:02:01,776
+[SPEAKER_08]: ¿Quiere decir que miraba sus publicaciones?
+
+699
+01:02:02,116 --> 01:02:04,377
+[SPEAKER_03]: Sí, miraba, seguía todo de largo.
+
+700
+01:02:04,517 --> 01:02:14,023
+[SPEAKER_03]: Solamente cometí, no sé si un error, en decirle que no vaya, pero lo aconsejé nada más, solamente eso.
+
+701
+01:02:16,324 --> 01:02:22,588
+[SPEAKER_03]: Como diciendo no, no vaya, o sea, ¿en qué cabeza cabe que no personaba eso?
+
+702
+01:02:24,669 --> 01:02:26,290
+[SPEAKER_08]: ¿Usted conoce a León Taylor?
+
+703
+01:02:27,455 --> 01:02:30,276
+[SPEAKER_03]: Lo tengo en contacto, pero no en persona tampoco lo conozco.
+
+704
+01:02:32,356 --> 01:02:34,676
+[SPEAKER_03]: Yo lo tengo en contacto, pero no de persona.
+
+705
+01:02:34,996 --> 01:02:36,057
+[SPEAKER_08]: ¿En contacto de Facebook?
+
+706
+01:02:36,097 --> 01:02:41,558
+[SPEAKER_03]: Claro, son todos contactos de Facebook, pero no tengo vínculos con ellos.
+
+707
+01:02:41,638 --> 01:02:54,880
+[SPEAKER_08]: ¿Recuerda haber mantenido con León Taylor, que usted lo tiene en contacto pero no lo conoce, algún tipo de conversación sobre el particular, es decir, sobre lo que pasó el...
+
+708
+01:02:55,579 --> 01:02:56,900
+[SPEAKER_08]: El día primero de septiembre del 22.
+
+709
+01:02:57,060 --> 01:02:57,480
+[SPEAKER_08]: No.
+
+710
+01:03:00,162 --> 01:03:00,362
+[SPEAKER_08]: ¿No?
+
+711
+01:03:00,662 --> 01:03:00,823
+[SPEAKER_03]: No.
+
+712
+01:03:02,143 --> 01:03:02,904
+[SPEAKER_08]: ¿No recuerda?
+
+713
+01:03:03,004 --> 01:03:04,525
+[SPEAKER_08]: ¿Podemos ayudarla tal vez?
+
+714
+01:03:06,406 --> 01:03:07,087
+[SPEAKER_03]: No recuerdo.
+
+715
+01:03:09,008 --> 01:03:11,910
+[SPEAKER_03]: Pero no, me parece que no, no hablé con él.
+
+716
+01:03:11,950 --> 01:03:14,092
+[SPEAKER_03]: No me acuerdo, ya la verdad pasó mucho tiempo.
+
+717
+01:03:15,292 --> 01:03:17,814
+[SPEAKER_08]: Si le exhibimos la conversación, tal vez...
+
+718
+01:03:23,167 --> 01:03:37,054
+[SPEAKER_09]: doctora solicito que se le exhiba hasta donde son las capturas de pantalla que están en el lex agregadas el 26 de octubre 2022 a fojas 344 barra 8 pueden compartir para que podamos verlas todas en las computadoras dale
+
+719
+01:03:51,433 --> 01:03:54,696
+[SPEAKER_09]: Son las capturas de la conversión entre León Taylor y Lore Leiva.
+
+720
+01:03:54,756 --> 01:03:56,297
+[SPEAKER_09]: Así están identificadas en nuestro PDF.
+
+721
+01:04:12,448 --> 01:04:12,628
+[SPEAKER_29]: Bueno.
+
+722
+01:04:21,944 --> 01:04:22,924
+[SPEAKER_09]: Vamos a la página 4.
+
+723
+01:04:33,906 --> 01:04:35,107
+[SPEAKER_08]: ¿Usted lo puede leer eso?
+
+724
+01:04:35,407 --> 01:04:35,647
+[SPEAKER_08]: Sí.
+
+725
+01:04:36,407 --> 01:04:36,807
+[SPEAKER_08]: Ah, bueno.
+
+726
+01:04:47,449 --> 01:04:47,649
+[SPEAKER_03]: Sí.
+
+727
+01:04:48,730 --> 01:04:50,390
+[SPEAKER_03]: Esto es sobre una charla que tuve con...
+
+728
+01:04:52,132 --> 01:04:54,254
+[SPEAKER_03]: Sábado Montiel, por inbox.
+
+729
+01:04:56,275 --> 01:05:06,744
+[SPEAKER_08]: Bueno, pero ahora recuerda conocer a esta persona con la que usted habla, por lo menos... Sí, sí, sí, porque él había puesto un estado sobre todo este tema de Fernando.
+
+730
+01:05:07,405 --> 01:05:08,446
+[SPEAKER_08]: ¿Qué estado puso?
+
+731
+01:05:12,589 --> 01:05:14,370
+[SPEAKER_03]: No, había puesto que...
+
+732
+01:05:16,620 --> 01:05:22,902
+[SPEAKER_03]: Que como que lo conocía y que como que a Fernando nunca le gustaba trabajar y que quería todo de arriba.
+
+733
+01:05:23,482 --> 01:05:26,363
+[SPEAKER_03]: No sé si lo puedo buscar ahora en el Facebook o no sé.
+
+734
+01:05:26,383 --> 01:05:27,544
+[SPEAKER_03]: No, no, no.
+
+735
+01:05:28,524 --> 01:05:29,344
+[SPEAKER_03]: Y nada, eso.
+
+736
+01:05:30,045 --> 01:05:33,986
+[SPEAKER_03]: Y que León no caía que sea Fernando el que hizo todo esto.
+
+737
+01:05:34,946 --> 01:05:38,848
+[SPEAKER_08]: León lo llama con familiaridad, no lo conoce.
+
+738
+01:05:39,028 --> 01:05:41,388
+[SPEAKER_08]: No, no lo conozco, pero lo llamo por el nombre nomás.
+
+739
+01:05:41,448 --> 01:05:42,469
+[SPEAKER_08]: No, no, no, por eso.
+
+740
+01:05:42,489 --> 01:05:46,050
+[SPEAKER_08]: Pero es... Eh...
+
+741
+01:05:50,163 --> 01:05:53,825
+[SPEAKER_08]: Sí, esto es tal cual lo que dijo acá, eso se lo dijo a León.
+
+742
+01:05:54,105 --> 01:05:54,385
+[SPEAKER_08]: Sí.
+
+743
+01:06:00,768 --> 01:06:01,908
+[SPEAKER_03]: Sí, esto es lo del Estado.
+
+744
+01:06:02,569 --> 01:06:10,832
+[SPEAKER_03]: Sí.
+
+745
+01:06:11,032 --> 01:06:15,594
+[SPEAKER_08]: Hay un chat ahí que dice, el pibe tiene, no sé si lo lee.
+
+746
+01:06:15,714 --> 01:06:18,936
+[SPEAKER_03]: Sí, eso también, lo guardé en ese entonces.
+
+747
+01:06:20,164 --> 01:06:24,491
+[SPEAKER_03]: como que tiene aires de grandeza, que estuvo en crónica, y un montón de cosas más.
+
+748
+01:06:30,479 --> 01:06:31,841
+[SPEAKER_08]: ¿Quién lo agredió permanentemente?
+
+749
+01:06:31,902 --> 01:06:32,723
+[SPEAKER_08]: ¿Usted alguien se refiere?
+
+750
+01:06:32,783 --> 01:06:33,183
+[SPEAKER_03]: No, no.
+
+751
+01:06:34,242 --> 01:06:54,066
+[SPEAKER_03]: yo le dije, es una manera de decir que yo le dije como que él era una persona como agrandada como que el chabón en ese entonces tenía como aires de grandeza porque solamente había salido en crónica y un montón de cosas más que ya no recuerdo pero lo que estoy leyendo sí un poco recuerdo ¿y cómo supo que había salido en crónica?
+
+752
+01:06:54,086 --> 01:07:00,747
+[SPEAKER_08]: porque estaba todo en youtube ¿y salió solo en crónica?
+
+753
+01:07:00,767 --> 01:07:00,927
+[SPEAKER_08]: ¿qué dijo?
+
+754
+01:07:01,948 --> 01:07:06,372
+[SPEAKER_03]: Ay, no sé, le habían preguntado sobre los planes más, a mi ley, un montón de cosas más.
+
+755
+01:07:08,794 --> 01:07:10,455
+[SPEAKER_08]: ¿Y usted está a favor de los planes?
+
+756
+01:07:12,717 --> 01:07:16,020
+[SPEAKER_03]: Mirá, yo lo único que sé es que si no trabajo mi hija no come, así que ni idea.
+
+757
+01:07:16,280 --> 01:07:19,743
+[SPEAKER_03]: Si estoy a favor o en contra, sé que tengo que trabajar igual.
+
+758
+01:07:22,246 --> 01:07:22,786
+[Sabrina Namer]: Muchas gracias.
+
+759
+01:07:22,806 --> 01:07:25,608
+[Sabrina Namer]: De nada.
+
+760
+01:07:25,628 --> 01:07:26,589
+[Sabrina Namer]: ¿La querella alguna pregunta?
+
+761
+01:07:26,609 --> 01:07:28,831
+[Sabrina Namer]: ¿Las defensas alguna pregunta?
+
+762
+01:07:28,851 --> 01:07:29,592
+[Sabrina Namer]: ¿Las defensas alguna pregunta?
+
+763
+01:07:34,926 --> 01:07:37,327
+[Sabrina Namer]: Adelante doctor.
+
+764
+01:07:37,347 --> 01:07:37,587
+[Doctor Marano]: ¿Qué tal?
+
+765
+01:07:37,607 --> 01:07:40,567
+[Doctor Marano]: Buen día, ¿cómo está Lorena?
+
+766
+01:07:42,468 --> 01:07:47,449
+[Doctor Marano]: En sus charlas con Zabac Montiel, ¿él le hizo alguna referencia a su actividad laboral?
+
+767
+01:07:47,469 --> 01:07:48,869
+[Doctor Marano]: Y en su caso, ¿qué referencia?
+
+768
+01:07:48,889 --> 01:07:53,590
+[SPEAKER_03]: ¿En mi charla, o sea, por el privado?
+
+769
+01:07:53,610 --> 01:07:58,391
+[Doctor Marano]: Claro, hablando con Zabac Montiel, que sabemos que no lo conoció físicamente, así que asumo que todas las conversaciones fueron...
+
+770
+01:08:00,060 --> 01:08:28,512
+[SPEAKER_03]: No, él lo que me había dicho era que se había alquilado una casa con Brenda, me había comentado unas cosas personales de Brenda, que no voy a nombrar, y que tenía unos autos, pero nada más, hablamos un poco de que la plata no alcanzaba, de que yo le dije que era un buen pibe porque era un vendedor y que iba a salir adelante, y eso fue todo, pero no me dijo más nada con respecto al trabajo.
+
+771
+01:08:29,129 --> 01:08:32,810
+[Doctor Marano]: Muy bien, ahí refirió que había alquilado una casa, que tenía unos autos, pero usted le dijo que era un vendedor.
+
+772
+01:08:32,890 --> 01:08:33,451
+[Doctor Marano]: ¿Vendedor de qué?
+
+773
+01:08:33,531 --> 01:08:33,991
+[Doctor Marano]: ¿Qué vendía?
+
+774
+01:08:34,131 --> 01:08:35,011
+[SPEAKER_03]: Él vendía copitos.
+
+775
+01:08:35,291 --> 01:08:36,692
+[Doctor Marano]: Ah, y él le contó esto.
+
+776
+01:08:36,732 --> 01:08:38,472
+[Doctor Marano]: Por eso le pregunto, ¿qué le contó él de su actividad?
+
+777
+01:08:39,153 --> 01:08:39,713
+[SPEAKER_03]: Eso nomás.
+
+778
+01:08:42,134 --> 01:08:43,915
+[Doctor Marano]: O sea, él le comunicó que vendía copitos.
+
+779
+01:08:44,055 --> 01:08:50,677
+[SPEAKER_03]: Claro, aparte yo como lo había visto un poquito en crónica, sabía que él vendía y nada más.
+
+780
+01:08:50,976 --> 01:09:00,121
+[Doctor Marano]: Y respecto a esta actividad de venta de copitos, ¿él le hizo alguna vez alguna referencia a haber tenido algún conflicto, algún problema ejerciendo esa labor?
+
+781
+01:09:01,221 --> 01:09:01,441
+[SPEAKER_03]: No.
+
+782
+01:09:06,104 --> 01:09:09,985
+[Doctor Marano]: Ninguno que recuerde, quiera su memoria, se quiere tomar un momento, entiendo que pasó hace tiempo.
+
+783
+01:09:13,047 --> 01:09:13,807
+[SPEAKER_03]: No recuerdo.
+
+784
+01:09:14,608 --> 01:09:14,968
+[Doctor Marano]: Bueno.
+
+785
+01:09:17,267 --> 01:09:23,091
+[Doctor Marano]: ¿Le dijo si pertenecía a alguna agrupación política, algún partido político, si estaba afiliado?
+
+786
+01:09:29,556 --> 01:09:29,997
+[Doctor Marano]: No, no.
+
+787
+01:09:30,177 --> 01:09:30,857
+[Doctor Marano]: ¿Usted conoce?
+
+788
+01:09:31,378 --> 01:09:32,418
+[Doctor Marano]: No, dijo que no lo conoce.
+
+789
+01:09:32,478 --> 01:09:35,501
+[Doctor Marano]: ¿Tuvo algún contacto alguna vez con Nicolás Gabriel Carrizo?
+
+790
+01:09:36,241 --> 01:09:38,163
+[SPEAKER_03]: No, es la primera vez que lo veo.
+
+791
+01:09:38,203 --> 01:09:38,403
+[Doctor Marano]: Bueno.
+
+792
+01:09:43,387 --> 01:09:48,330
+[Doctor Marano]: ¿Usted fue contactada en algún momento por alguien de la prensa en referencia a este tema que estamos discutiendo en el juicio?
+
+793
+01:09:49,411 --> 01:09:51,473
+[SPEAKER_03]: Sí, por un periodista de Crónica.
+
+794
+01:09:52,533 --> 01:09:54,375
+[Doctor Marano]: ¿Me puede contar un poco sobre esa interacción?
+
+795
+01:09:54,395 --> 01:09:55,375
+[Doctor Marano]: ¿En qué terminó?
+
+796
+01:09:55,555 --> 01:09:56,316
+[Doctor Marano]: ¿De qué hablaron?
+
+797
+01:09:56,616 --> 01:09:59,278
+[SPEAKER_03]: No, me preguntaban si yo sabía algo de todo esto.
+
+798
+01:09:59,958 --> 01:10:00,439
+[SPEAKER_03]: Nada más.
+
+799
+01:10:00,719 --> 01:10:01,980
+[Doctor Marano]: ¿Recuerda el nombre del periodista?
+
+800
+01:10:02,000 --> 01:10:10,526
+[SPEAKER_03]: ¿Sebastián Gasulla puede ser?
+
+801
+01:10:10,546 --> 01:10:11,086
+[SPEAKER_03]: Sí, me parece que era él.
+
+802
+01:10:13,323 --> 01:10:14,224
+[Doctor Marano]: ¿No se acuerda con precisión?
+
+803
+01:10:14,244 --> 01:10:17,967
+[SPEAKER_03]: Me parece que se llamaba Sebastián Gasulla, algo así.
+
+804
+01:10:19,548 --> 01:10:22,710
+[Doctor Marano]: ¿Puede ser que haya sido contactada por alguien llamado Sebastián Tempone?
+
+805
+01:10:24,231 --> 01:10:26,373
+[SPEAKER_03]: Sí.
+
+806
+01:10:26,433 --> 01:10:28,054
+[Doctor Marano]: ¿Me puede contar un poco más de esta interacción?
+
+807
+01:10:28,114 --> 01:10:29,535
+[Doctor Marano]: ¿Usted salió en algún medio de prensa?
+
+808
+01:10:29,595 --> 01:10:30,616
+[Doctor Marano]: ¿Habló de esto?
+
+809
+01:10:30,636 --> 01:10:31,677
+[Doctor Marano]: ¿No llegó a hacerlo?
+
+810
+01:10:31,737 --> 01:10:35,820
+[SPEAKER_03]: No, no, no.
+
+811
+01:10:35,920 --> 01:10:36,340
+[Doctor Marano]: Muy bien.
+
+812
+01:10:45,668 --> 01:10:56,517
+[Doctor Marano]: Respecto a esta situación del Estado, que usted leyó que se lo exhibieron ahí, que dijo que habló con él, ¿cuál fue su primera impresión de ese Estado?
+
+813
+01:10:56,977 --> 01:11:03,983
+[Doctor Marano]: ¿Le pareció, conociendo a Zabac Montiel previamente, que lo decía en serio, que era una broma, que era para llamar la atención?
+
+814
+01:11:04,163 --> 01:11:08,066
+[SPEAKER_03]: Yo realmente pensé que lo decía en serio, no pensé que iba a ser eso.
+
+815
+01:11:09,847 --> 01:11:09,867
+[SPEAKER_03]: Y...
+
+816
+01:11:12,293 --> 01:11:16,995
+[SPEAKER_03]: Cuando pasa todo esto, mi mamá me dice, Lorena, detuvieron a un Fernando Zabag Montiel.
+
+817
+01:11:19,237 --> 01:11:21,798
+[SPEAKER_03]: Ay, pero yo hablé con el mamá, le digo, no.
+
+818
+01:11:23,979 --> 01:11:30,462
+[SPEAKER_03]: Le dije no y le tuve que decir no, pero le comenté que no vaya, que no vaya, que no vaya y fue.
+
+819
+01:11:31,363 --> 01:11:31,743
+[Doctor Marano]: Muy bien.
+
+820
+01:11:32,408 --> 01:11:39,551
+[Doctor Marano]: Señora Presidenta, yo voy a pedir que se le exhiba el folio 11 del informe de PSA del 1 de noviembre de 2022.
+
+821
+01:11:40,131 --> 01:11:45,513
+[Doctor Marano]: Creo que es el mismo que le estaban exhibiendo antes para hacerle una pregunta sobre uno de los mensajes que allí se encuentran.
+
+822
+01:11:53,837 --> 01:11:55,718
+[Doctor Marano]: Creo que es el mismo.
+
+823
+01:11:55,778 --> 01:11:56,758
+[Doctor Marano]: Creo que es el mismo, sí, sí.
+
+824
+01:11:57,678 --> 01:12:01,380
+[Doctor Marano]: O por lo menos está reiterado el mensaje que ustedes le habían exhibido
+
+825
+01:12:14,176 --> 01:12:21,680
+[Doctor Marano]: O mire, ¿me alcanza con lo que le están exhibiendo?
+
+826
+01:12:21,700 --> 01:12:24,162
+[Doctor Marano]: Porque está el mensaje sobre el que le quiero preguntar.
+
+827
+01:12:25,142 --> 01:12:32,687
+[Doctor Marano]: Yo le hice una pregunta respecto a si él le comentó haber tenido algún conflicto en el ejercicio de la tarea de venta de copos.
+
+828
+01:12:33,709 --> 01:12:41,635
+[Doctor Marano]: Yo le pediría si de la lectura de esos mensajes, usted me dijo no recordaba, si puede ampliar o variar la respuesta en algún sentido.
+
+829
+01:12:42,016 --> 01:12:44,238
+[SPEAKER_03]: Me parece que eso lo dijo en un comentario.
+
+830
+01:12:44,638 --> 01:12:46,660
+[Doctor Marano]: Pero no sé qué es lo que dijo, usted cuéntenos.
+
+831
+01:12:46,760 --> 01:12:56,508
+[SPEAKER_03]: Se había agarrado las piñas con unos peruanos, pero no sé si era mientras él ejercía la labor, no sé si fue aparte, no sé.
+
+832
+01:12:57,233 --> 01:13:01,914
+[Doctor Marano]: Ok, pero usted recuerda haberlo hablado con él, haberlo leído, ¿de dónde salió ese dato?
+
+833
+01:13:01,934 --> 01:13:05,155
+[SPEAKER_03]: No, lo comentó en uno de sus estados de fe.
+
+834
+01:13:06,615 --> 01:13:09,756
+[Doctor Marano]: Él puso algo así como me agarré a trompadas con unos peruanos, algo por el estilo.
+
+835
+01:13:10,116 --> 01:13:11,216
+[SPEAKER_03]: Peruanos, así.
+
+836
+01:13:12,236 --> 01:13:14,317
+[Doctor Marano]: Ok, muy bien.
+
+837
+01:13:15,037 --> 01:13:18,317
+[Doctor Marano]: Y esta conversación que se le está exhibiendo, ¿usted recuerda con quién la tuvo?
+
+838
+01:13:21,178 --> 01:13:22,778
+[SPEAKER_03]: Esto yo le había comentado a León.
+
+839
+01:13:23,379 --> 01:13:25,639
+[Doctor Marano]: Ok, muy bien.
+
+840
+01:13:27,625 --> 01:13:28,806
+[Doctor Marano]: No tengo nada más que preguntarle.
+
+841
+01:13:28,906 --> 01:13:31,547
+[Doctor Marano]: Gracias.
+
+842
+01:13:31,587 --> 01:13:32,907
+[SPEAKER_07]: Gracias, señora presidenta.
+
+843
+01:13:33,648 --> 01:13:36,109
+[SPEAKER_07]: Podemos dejar en pantalla justo lo sacaron.
+
+844
+01:13:37,229 --> 01:13:37,649
+[SPEAKER_07]: A ver.
+
+845
+01:13:39,070 --> 01:13:40,110
+[SPEAKER_07]: Un poquito más abajo.
+
+846
+01:13:42,712 --> 01:13:43,752
+[SPEAKER_07]: Buenos días, señorita.
+
+847
+01:13:43,972 --> 01:13:44,452
+[SPEAKER_07]: Buenos días.
+
+848
+01:13:44,472 --> 01:13:44,953
+[SPEAKER_07]: Acá estoy.
+
+849
+01:13:47,574 --> 01:13:49,495
+[SPEAKER_07]: Siguiendo con este chat.
+
+850
+01:13:50,675 --> 01:13:52,556
+[SPEAKER_07]: ¿Usted conoce a Andrés Pinto?
+
+851
+01:13:52,576 --> 01:13:55,217
+[SPEAKER_07]: ¿Andrés Pinto?
+
+852
+01:13:55,717 --> 01:13:56,738
+[SPEAKER_07]: No.
+
+853
+01:13:56,758 --> 01:13:57,058
+[SPEAKER_07]: Bien.
+
+854
+01:13:58,443 --> 01:14:03,085
+[SPEAKER_07]: Recuerda, a ver si podemos poner por lo menos el contenido.
+
+855
+01:14:03,105 --> 01:14:04,385
+[SPEAKER_07]: Más abajo, por favor.
+
+856
+01:14:07,347 --> 01:14:08,667
+[SPEAKER_07]: A ver, ¿qué número es acá?
+
+857
+01:14:08,727 --> 01:14:11,288
+[SPEAKER_07]: Para decir exactamente.
+
+858
+01:14:15,190 --> 01:14:16,030
+[SPEAKER_07]: Es más abajo.
+
+859
+01:14:17,470 --> 01:14:20,632
+[SPEAKER_07]: Después de Loreleyva, el primero que aparece.
+
+860
+01:14:20,812 --> 01:14:22,392
+[SPEAKER_07]: A ver, más abajo.
+
+861
+01:14:24,193 --> 01:14:25,974
+[SPEAKER_07]: Sí, entonces es un informe diferente.
+
+862
+01:14:26,054 --> 01:14:26,294
+[SPEAKER_07]: A ver.
+
+863
+01:14:27,356 --> 01:14:29,438
+[SPEAKER_07]: A ver si lo podemos ubicar en pantalla.
+
+864
+01:14:30,219 --> 01:14:32,621
+[SPEAKER_07]: Un momento que voy a decir exactamente la descripción.
+
+865
+01:14:33,622 --> 01:14:35,964
+[SPEAKER_07]: Tenemos el número en folio.
+
+866
+01:14:37,985 --> 01:14:43,550
+[SPEAKER_07]: Sí, el informe PCA, primero de noviembre 2022, loreleybaileonteilor.pdf, en fojas 11.
+
+867
+01:15:07,036 --> 01:15:09,197
+[SPEAKER_07]: Se puede ubicar, si no lo replico.
+
+868
+01:15:34,602 --> 01:15:37,305
+[Sabrina Namer]: Primero de noviembre, doctora, ¿es el mensaje que quiere escribir?
+
+869
+01:15:37,325 --> 01:15:37,365
+[Sabrina Namer]: Sí.
+
+870
+01:15:51,939 --> 01:15:53,280
+[SPEAKER_20]: Ojas 11 de ese informe.
+
+871
+01:16:03,335 --> 01:16:04,816
+[Doctor Marano]: Yo lo tengo impreso.
+
+872
+01:16:04,836 --> 01:16:08,358
+[SPEAKER_07]: Si no, lo leo.
+
+873
+01:16:08,378 --> 01:16:09,198
+[Sabrina Namer]: Bien.
+
+874
+01:16:09,238 --> 01:16:10,099
+[SPEAKER_07]: Lo ubicamos, doctora.
+
+875
+01:16:10,139 --> 01:16:31,911
+[SPEAKER_07]: Bueno, luego de intervenciones en la línea de lo que usted acaba de decir, Lore Leiva, aparece un Andrés Pinto contestando o comentando lo que usted dice, que dice expresamente lo hizo para hacerse el héroe salvador del país, re equivocado el chabón.
+
+876
+01:16:33,175 --> 01:16:33,856
+[SPEAKER_07]: ¿Recuerda ahora?
+
+877
+01:16:36,739 --> 01:16:37,460
+[SPEAKER_07]: Bueno, no.
+
+878
+01:16:38,762 --> 01:16:39,202
+[SPEAKER_07]: Está bien.
+
+879
+01:16:40,824 --> 01:16:43,327
+[SPEAKER_07]: De mi parte, no hay más preguntas.
+
+880
+01:16:43,507 --> 01:16:44,609
+[SPEAKER_07]: El doctor Oso la sigue.
+
+881
+01:16:44,649 --> 01:16:47,112
+[Sebastin Ariel Torsisi]: Sí, buen día.
+
+882
+01:16:48,994 --> 01:16:49,354
+[SPEAKER_11]: Eh...
+
+883
+01:16:50,593 --> 01:16:59,140
+[SPEAKER_11]: Nos hablaste de un posteo en particular que había hecho Fernando en algún momento.
+
+884
+01:16:59,761 --> 01:17:08,989
+[SPEAKER_11]: Quiero preguntar si, exceptuando esa ocasión, era habitual que él hiciera publicaciones por esa red social vinculadas con cuestiones políticas.
+
+885
+01:17:09,009 --> 01:17:12,472
+[SPEAKER_03]: Me parece que no.
+
+886
+01:17:13,713 --> 01:17:13,873
+[SPEAKER_22]: Bien.
+
+887
+01:17:16,971 --> 01:17:18,352
+[SPEAKER_03]: No lo recuerdo, disculpe.
+
+888
+01:17:18,372 --> 01:17:22,535
+[SPEAKER_03]: No, no, no le prestaba mucha atención, solamente me llamó la atención ese estado nomás.
+
+889
+01:17:22,956 --> 01:17:32,223
+[SPEAKER_11]: Bien, y en esa interacción que tuviste con él, ¿te refirió en algún momento o en alguna otra oportunidad que tuvieran su poder algún arma de fuego?
+
+890
+01:17:33,124 --> 01:17:36,006
+[SPEAKER_03]: No, no me habló de ningún arma.
+
+891
+01:17:41,751 --> 01:17:41,951
+[SPEAKER_09]: Gracias.
+
+892
+01:17:41,971 --> 01:17:43,092
+[Sabrina Namer]: ¿Alguna pregunta breve?
+
+893
+01:17:43,112 --> 01:17:43,512
+[Sabrina Namer]: Adelante, doctor.
+
+894
+01:17:44,297 --> 01:17:47,019
+[SPEAKER_09]: Usted antes dijo que vio el estado de Thad Montiel.
+
+895
+01:17:47,079 --> 01:17:49,500
+[SPEAKER_09]: Usted le habló, le dijo que no lo hiciera.
+
+896
+01:17:49,520 --> 01:17:50,041
+[SPEAKER_09]: Que no vaya.
+
+897
+01:17:50,581 --> 01:17:52,562
+[SPEAKER_09]: ¿Él le dio alguna razón de por qué quería hacer eso?
+
+898
+01:17:54,943 --> 01:17:57,025
+[SPEAKER_03]: Sinceramente no recuerdo el por qué.
+
+899
+01:17:58,385 --> 01:17:59,046
+[SPEAKER_09]: ¿Qué le respondía?
+
+900
+01:17:59,066 --> 01:18:00,887
+[SPEAKER_09]: Cuando usted le decía no lo hagas, ¿qué le respondía?
+
+901
+01:18:00,907 --> 01:18:02,828
+[SPEAKER_03]: Y él me dijo que no, que no iba a pasar nada.
+
+902
+01:18:05,189 --> 01:18:08,431
+[SPEAKER_09]: ¿En algún momento de la conversación que mantuvieron se puso agresivo con usted?
+
+903
+01:18:09,092 --> 01:18:11,333
+[SPEAKER_03]: No, que yo recuerdo no.
+
+904
+01:18:29,443 --> 01:18:30,323
+[SPEAKER_13]: Sí, qué tal, buenos días.
+
+905
+01:18:30,984 --> 01:18:34,865
+[SPEAKER_13]: Una pregunta, ¿tuvo algún contacto por mensajes con Brenda Uliarte?
+
+906
+01:18:35,265 --> 01:18:40,827
+[SPEAKER_03]: No la conozco, es la primera vez que lo veo, los tres, tanto Fernando, Carrizo y Brenda, es la primera.
+
+907
+01:18:40,847 --> 01:18:43,928
+[SPEAKER_13]: Con ella nunca tuvo usted intercambio de mensajes.
+
+908
+01:18:43,968 --> 01:18:46,989
+[SPEAKER_03]: No, ninguno.
+
+909
+01:18:47,009 --> 01:18:47,269
+[SPEAKER_13]: Gracias.
+
+910
+01:18:51,056 --> 01:18:58,799
+[Sabrina Namer]: Entiendo que no hay más preguntas, entonces su testimonio ha concluido, que esté muy bien, y si necesita alguna constancia para su trabajo, se la damos en el lugar donde se registró.
+
+911
+01:18:59,259 --> 01:19:00,239
+[Sabrina Namer]: No, no, muchas gracias.
+
+912
+01:19:00,279 --> 01:19:01,099
+[Sabrina Namer]: Bueno, gracias a usted.
+
+913
+01:19:01,119 --> 01:19:01,659
+[Sabrina Namer]: Hasta luego.
+
+914
+01:19:01,739 --> 01:19:02,360
+[Sabrina Namer]: Que le vaya bien.
+
+915
+01:19:04,380 --> 01:19:10,262
+[SPEAKER_01]: Es el señor Sebastián Ariel Torsisi.
+
+916
+01:19:12,263 --> 01:19:12,903
+[Sebastin Ariel Torsisi]: Torsisi.
+
+917
+01:19:41,507 --> 01:19:41,607
+[Sebastin Ariel Torsisi]: Bueno.
+
+918
+01:20:02,200 --> 01:20:03,921
+[Sabrina Namer]: Señor Torcici, buen día.
+
+919
+01:20:03,961 --> 01:20:15,208
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal Nº 6, que está llevando adelante este juicio de la República, al que usted ha sido convocado en calidad de testigo.
+
+920
+01:20:16,029 --> 01:20:17,850
+[Sabrina Namer]: Antes de comenzar a tomar la declaración...
+
+921
+01:20:18,470 --> 01:20:32,373
+[Sabrina Namer]: Le hago saber que la ley establece penas de prisión de hasta 10 años por el delito de falso testimonio, que se configura cuando un testigo que está declarando miente o es reticente, que significa no decir todo lo que conoce por el hecho por el cual está siendo interrogado.
+
+922
+01:20:33,214 --> 01:20:36,274
+[Sabrina Namer]: Asimismo, la ley establece que le recibamos juramento de decir verdad.
+
+923
+01:20:36,734 --> 01:20:42,096
+[Sabrina Namer]: Le pregunto entonces si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera le fuera preguntado.
+
+924
+01:20:42,636 --> 01:20:43,556
+[Sabrina Namer]: Sí, sí, juro.
+
+925
+01:20:43,576 --> 01:20:45,857
+[Sabrina Namer]: Bien, dígame su nombre, apellido completo, por favor.
+
+926
+01:20:46,197 --> 01:20:47,617
+[Sebasti n Ariel Torsisi]: Sebastián Ariel Torsisi.
+
+927
+01:20:52,420 --> 01:20:53,961
+[Sebasti n Ariel Torsisi]: ¿Qué edad tiene?
+
+928
+01:20:55,803 --> 01:20:56,624
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+929
+01:20:57,485 --> 01:20:58,966
+[Sebasti n Ariel Torsisi]: Universitario incompleto.
+
+930
+01:21:01,769 --> 01:21:02,549
+[Sabrina Namer]: ¿A qué se dedica?
+
+931
+01:21:02,630 --> 01:21:03,470
+[Sabrina Namer]: ¿Cuál es su ocupación?
+
+932
+01:21:03,711 --> 01:21:07,534
+[Sebasti n Ariel Torsisi]: Soy empleado en la Universidad de San Martín desde el año 2007.
+
+933
+01:21:19,015 --> 01:21:23,957
+[Sabrina Namer]: ¿Me pueden recordar, porque se me confundió la guía, quiénes son las partes que pidieron al testigo, por favor?
+
+934
+01:21:25,277 --> 01:21:26,878
+[SPEAKER_08]: La Fiscalía, seguro.
+
+935
+01:21:26,938 --> 01:21:28,418
+[Sabrina Namer]: Bueno, bien.
+
+936
+01:21:29,338 --> 01:21:38,402
+[Sabrina Namer]: Antes de pasarle la palabra a quienes solicitaron la declaración, usted cuando se registró en el tribunal le informaron quiénes son las partes en este debate.
+
+937
+01:21:39,022 --> 01:21:46,044
+[Sabrina Namer]: Les pregunto si las conoce, si tiene con ellas alguna relación de amistad, enemistad, es deudor, acreedor o alguna circunstancia que le impida decir la verdad.
+
+938
+01:21:46,684 --> 01:21:48,305
+[Sebasti n Ariel Torsisi]: No los conozco a ninguna de las partes.
+
+939
+01:21:48,325 --> 01:21:48,465
+[Sabrina Namer]: Bien.
+
+940
+01:21:49,173 --> 01:21:53,175
+[Sabrina Namer]: Bueno, su testimonio ha sido requerido en principio por la Fiscalía.
+
+941
+01:21:53,195 --> 01:21:55,937
+[Sabrina Namer]: Le cedo la palabra al Ministerio Público para que le haga preguntas.
+
+942
+01:21:56,477 --> 01:21:57,558
+[Sebasti n Ariel Torsisi]: Hola, ¿qué tal?
+
+943
+01:21:57,578 --> 01:21:59,699
+[SPEAKER_09]: No sé si dijo antes, pero ¿qué estudios tiene?
+
+944
+01:22:00,480 --> 01:22:02,641
+[Sebasti n Ariel Torsisi]: Universitario e incompleto, digamos.
+
+945
+01:22:02,901 --> 01:22:03,441
+[Sebasti n Ariel Torsisi]: ¿Qué estudió?
+
+946
+01:22:03,662 --> 01:22:05,743
+[Sebasti n Ariel Torsisi]: Filosofía, estuve hasta cuarto año.
+
+947
+01:22:06,423 --> 01:22:07,724
+[SPEAKER_09]: Y dijo que no conoce a Sábar Montiel.
+
+948
+01:22:08,124 --> 01:22:08,284
+[Sebasti n Ariel Torsisi]: No.
+
+949
+01:22:09,225 --> 01:22:09,925
+[SPEAKER_09]: Le hago una consulta.
+
+950
+01:22:10,466 --> 01:22:13,768
+[SPEAKER_09]: La dirección de mail, sebastiánbrildom.com.
+
+951
+01:22:14,248 --> 01:22:15,308
+[SPEAKER_09]: ¿La reconoce como suya?
+
+952
+01:22:15,448 --> 01:22:17,710
+[Sebasti n Ariel Torsisi]: Fue una dirección que usé alguna vez, sí.
+
+953
+01:22:18,836 --> 01:22:24,700
+[SPEAKER_09]: Y el teléfono 11-22-97-5787, ¿lo reconoces?
+
+954
+01:22:24,820 --> 01:22:24,940
+[SPEAKER_09]: No.
+
+955
+01:22:26,801 --> 01:22:27,461
+[SPEAKER_09]: ¿Brilldom qué es?
+
+956
+01:22:28,362 --> 01:22:31,304
+[Sebasti n Ariel Torsisi]: Un grupo de música en el que estoy.
+
+957
+01:22:32,504 --> 01:22:33,385
+[Sebasti n Ariel Torsisi]: ¿Qué clase de música es?
+
+958
+01:22:33,865 --> 01:22:35,466
+[Sebasti n Ariel Torsisi]: Black metal, digamos, el género.
+
+959
+01:22:36,967 --> 01:22:40,789
+[SPEAKER_09]: ¿Puede ser que sea black metal nacional socialista?
+
+960
+01:22:41,790 --> 01:22:44,972
+[Sebasti n Ariel Torsisi]: No, esa es una definición que ponen algunas personas, pero no.
+
+961
+01:22:46,732 --> 01:22:51,373
+[SPEAKER_09]: ¿Y puede ser que usted tenga un tatuaje en el codo de un sol negro?
+
+962
+01:22:51,393 --> 01:22:51,433
+[SPEAKER_09]: Sí.
+
+963
+01:22:51,453 --> 01:22:51,813
+[SPEAKER_09]: ¿Qué significa?
+
+964
+01:22:51,853 --> 01:22:52,794
+[Sebasti n Ariel Torsisi]: Desde hace muchos años.
+
+965
+01:22:52,814 --> 01:22:53,314
+[Sebasti n Ariel Torsisi]: ¿Qué significa?
+
+966
+01:22:53,714 --> 01:22:58,615
+[Sebasti n Ariel Torsisi]: Un símbolo pagano esotérico que me interesaba en algún momento de mi vida, a mis 20 y pico de años.
+
+967
+01:22:58,635 --> 01:23:00,476
+[SPEAKER_09]: ¿Y qué significa concretamente?
+
+968
+01:23:01,856 --> 01:23:05,837
+[Sebasti n Ariel Torsisi]: Yo lo asociaba con la cultura nórdica, europea, digamos.
+
+969
+01:23:06,218 --> 01:23:08,798
+[Sebasti n Ariel Torsisi]: Tenía que ver con algo de tipo antimateria.
+
+970
+01:23:08,818 --> 01:23:10,859
+[Sebasti n Ariel Torsisi]: Yo en ese momento me interesaba en esos temas.
+
+971
+01:23:11,713 --> 01:23:16,014
+[SPEAKER_09]: ¿No tiene ninguna vinculación con alguna cuestión política o ideológica?
+
+972
+01:23:16,034 --> 01:23:16,895
+[Sebasti n Ariel Torsisi]: En mi caso, no.
+
+973
+01:23:17,715 --> 01:23:21,376
+[Sebasti n Ariel Torsisi]: Más bien de tipo de orden espiritual, por decirlo de alguna manera, religioso.
+
+974
+01:23:22,616 --> 01:23:23,957
+[SPEAKER_09]: ¿Y el mail que antes le mencioné?
+
+975
+01:23:24,257 --> 01:23:25,817
+[SPEAKER_09]: ¿Cuándo dejó de usarlo?
+
+976
+01:23:25,877 --> 01:23:33,420
+[Sebasti n Ariel Torsisi]: Ese es un email que abrí momentáneamente, en algún momento, para usarlo con la banda, pero después no lo utilicé.
+
+977
+01:23:34,080 --> 01:23:35,020
+[Sebasti n Ariel Torsisi]: No, no fue utilizado.
+
+978
+01:23:36,721 --> 01:23:39,682
+[Sebasti n Ariel Torsisi]: Ni siquiera recuerdo haber enviado alguna vez un email con esa dirección.
+
+979
+01:23:39,882 --> 01:23:40,482
+[SPEAKER_09]: Pero usted lo creó.
+
+980
+01:23:41,867 --> 01:23:43,028
+[Sebasti n Ariel Torsisi]: Entiendo que lo cree yo, sí.
+
+981
+01:23:43,948 --> 01:23:47,930
+[SPEAKER_09]: ¿Y sabe por qué motivo puede ser que esté asociado a ese mail el teléfono que acabo de decirle?
+
+982
+01:23:49,291 --> 01:23:49,411
+[Sebasti n Ariel Torsisi]: No.
+
+983
+01:23:49,551 --> 01:23:53,573
+[SPEAKER_09]: A ver, ¿me repite el número igualmente?
+
+984
+01:23:53,593 --> 01:23:53,613
+[SPEAKER_09]: 2297-5787.
+
+985
+01:23:54,033 --> 01:23:54,153
+[SPEAKER_09]: No.
+
+986
+01:23:59,256 --> 01:24:00,556
+[Sebasti n Ariel Torsisi]: No es ni siquiera mi ex número.
+
+987
+01:24:00,796 --> 01:24:07,620
+[SPEAKER_09]: No, o sea, le cuento que ese teléfono que está asociado a ese mail...
+
+988
+01:24:08,447 --> 01:24:09,628
+[SPEAKER_09]: Era el teléfono del imputado.
+
+989
+01:24:10,248 --> 01:24:12,829
+[SPEAKER_09]: Por ese motivo estamos llamándolo a declarar.
+
+990
+01:24:13,790 --> 01:24:17,592
+[Sebasti n Ariel Torsisi]: Ahora entiendo el motivo, porque yo no entendía realmente el motivo por el que había sido llamado a declarar.
+
+991
+01:24:18,472 --> 01:24:20,693
+[SPEAKER_09]: ¿Usted no sé si le vio la cara al imputado?
+
+992
+01:24:21,213 --> 01:24:23,414
+[SPEAKER_09]: ¿O si lo reconoce algún medio de comunicación de haberlo visto?
+
+993
+01:24:23,474 --> 01:24:25,155
+[Sebasti n Ariel Torsisi]: El de los medios de comunicación, sí.
+
+994
+01:24:25,415 --> 01:24:26,216
+[Sebasti n Ariel Torsisi]: ¿Y no lo conoce usted?
+
+995
+01:24:26,356 --> 01:24:26,456
+[Sebasti n Ariel Torsisi]: No.
+
+996
+01:24:28,077 --> 01:24:29,918
+[Sebasti n Ariel Torsisi]: Ni virtual, ni realmente, además.
+
+997
+01:24:30,018 --> 01:24:30,498
+[Sebasti n Ariel Torsisi]: Quiero aclarar.
+
+998
+01:24:30,518 --> 01:24:36,721
+[SPEAKER_20]: ¿Es el teléfono del imputado?
+
+999
+01:24:38,191 --> 01:24:47,535
+[SPEAKER_09]: Preguntarle si abren... Y ya sea virtual o realmente, al margen de Sark Montiel, abren Dubliarte, a Gabriel Nicolás Carrizo.
+
+1000
+01:24:48,255 --> 01:24:48,936
+[Sebasti n Ariel Torsisi]: Perdón porque no los veo.
+
+1001
+01:24:49,016 --> 01:24:49,316
+[Sebasti n Ariel Torsisi]: Ah.
+
+1002
+01:24:50,677 --> 01:24:50,857
+[SPEAKER_09]: No.
+
+1003
+01:24:51,317 --> 01:24:51,917
+[Sebasti n Ariel Torsisi]: Tampoco los reconozco.
+
+1004
+01:24:51,937 --> 01:24:52,557
+[Sebasti n Ariel Torsisi]: No, no, no los conozco.
+
+1005
+01:24:52,617 --> 01:24:54,238
+[Sebasti n Ariel Torsisi]: O sea, los conozco porque los vi en la televisión.
+
+1006
+01:24:54,258 --> 01:24:59,440
+[Sebasti n Ariel Torsisi]: Yo me enteré del hecho del ataque este por la televisión, por los noticieros.
+
+1007
+01:24:59,480 --> 01:24:59,901
+[SPEAKER_09]: ¿Suban?
+
+1008
+01:24:59,941 --> 01:25:00,021
+[SPEAKER_09]: Sí.
+
+1009
+01:25:00,041 --> 01:25:02,862
+[SPEAKER_17]: Vamos.
+
+1010
+01:25:05,262 --> 01:25:15,086
+[SPEAKER_09]: ¿Su banda tocó alguna vez en Requiem, Arkham, algún boliche de esos?
+
+1011
+01:25:15,126 --> 01:25:16,867
+[SPEAKER_08]: ¿Dónde solía tocar con su banda?
+
+1012
+01:25:17,567 --> 01:25:24,130
+[Sebasti n Ariel Torsisi]: No tocamos en vivo porque mi banda es una banda de estudio, más bien de grabar y editamos material en Europa, un sello europeo.
+
+1013
+01:25:24,150 --> 01:25:27,852
+[SPEAKER_08]: ¿Y qué hacen vivos cuando tocan?
+
+1014
+01:25:29,353 --> 01:25:29,913
+[Sebasti n Ariel Torsisi]: ¿Cómo vivos?
+
+1015
+01:25:30,393 --> 01:25:32,834
+[SPEAKER_08]: Si hacen vivos en Instagram, ¿dónde tocan?
+
+1016
+01:25:33,094 --> 01:25:34,575
+[SPEAKER_08]: No, no, no, grabamos discos.
+
+1017
+01:25:35,505 --> 01:25:36,705
+[SPEAKER_08]: Ah, graban discos.
+
+1018
+01:25:37,385 --> 01:25:38,486
+[SPEAKER_08]: ¿Y no hacen recitales?
+
+1019
+01:25:38,906 --> 01:25:39,026
+[Sebasti n Ariel Torsisi]: No.
+
+1020
+01:25:39,506 --> 01:25:44,327
+[Sebasti n Ariel Torsisi]: Se hizo una vez un recital en el año 2019 que tuvimos una breve participación.
+
+1021
+01:25:45,727 --> 01:25:46,648
+[Sebasti n Ariel Torsisi]: Fuimos invitados, sí.
+
+1022
+01:25:47,268 --> 01:25:47,688
+[Sebasti n Ariel Torsisi]: La única vez.
+
+1023
+01:25:50,849 --> 01:25:59,911
+[SPEAKER_08]: ¿Y nunca le llegaron a ese mail que usted dice que creó mensajes o cosas que no fueran dirigidas a usted?
+
+1024
+01:26:00,645 --> 01:26:04,427
+[Sebasti n Ariel Torsisi]: En principio quiero decir que yo ni siquiera tengo registro de haber utilizado el mail.
+
+1025
+01:26:04,587 --> 01:26:09,970
+[Sebasti n Ariel Torsisi]: Entiendo que lo creé yo porque son palabras que yo puedo utilizar para una cuenta de mail.
+
+1026
+01:26:09,990 --> 01:26:11,531
+[Sebasti n Ariel Torsisi]: Si bastean el nombre de mi banda, sí.
+
+1027
+01:26:12,292 --> 01:26:14,733
+[Sebasti n Ariel Torsisi]: Pero creo que nunca siquiera revisé la cuenta.
+
+1028
+01:26:15,153 --> 01:26:17,094
+[Sebasti n Ariel Torsisi]: O sea, ese es el tema.
+
+1029
+01:26:17,895 --> 01:26:20,937
+[Sebasti n Ariel Torsisi]: No es una cuenta que yo usaba asiduamente ni siquiera para la banda.
+
+1030
+01:26:20,977 --> 01:26:24,899
+[SPEAKER_08]: ¿Quiénes integraman la banda?
+
+1031
+01:26:26,358 --> 01:26:30,440
+[Sebasti n Ariel Torsisi]: Y en ese momento, perdón, ¿ahora o en qué año?
+
+1032
+01:26:30,640 --> 01:26:32,161
+[Sebasti n Ariel Torsisi]: Porque cambió de formación.
+
+1033
+01:26:32,241 --> 01:26:34,803
+[SPEAKER_08]: ¿Cuándo la crearon?
+
+1034
+01:26:34,843 --> 01:26:38,885
+[Sebasti n Ariel Torsisi]: Fue creada en el año 2018 y actualmente sigue activa.
+
+1035
+01:26:38,905 --> 01:26:41,166
+[SPEAKER_08]: ¿Con los mismos integrantes?
+
+1036
+01:26:41,186 --> 01:26:41,827
+[Sebasti n Ariel Torsisi]: Sí, que somos dos.
+
+1037
+01:26:42,367 --> 01:26:48,050
+[Sebasti n Ariel Torsisi]: O sea, el primer guitarrista que fue Ariel, no recuerdo el apellido.
+
+1038
+01:26:49,951 --> 01:26:51,272
+[Sebasti n Ariel Torsisi]: Bueno, si recuerdo el apellido se lo digo.
+
+1039
+01:26:52,143 --> 01:26:56,164
+[Sebasti n Ariel Torsisi]: Y actualmente Hernán Rico es el que toca la guitarra.
+
+1040
+01:26:56,184 --> 01:27:06,927
+[Sabrina Namer]: Bueno, ninguna pregunta más.
+
+1041
+01:27:06,947 --> 01:27:12,729
+[Sabrina Namer]: ¿Alguna otra pregunta para el testigo?
+
+1042
+01:27:12,749 --> 01:27:12,949
+[SPEAKER_12]: ¿Alguna?
+
+1043
+01:27:12,969 --> 01:27:13,349
+[SPEAKER_12]: Ninguna.
+
+1044
+01:27:13,369 --> 01:27:17,350
+[SPEAKER_12]: Señor, en el año 2022, ¿usted recuerda haber cambiado de aparato celular?
+
+1045
+01:27:18,809 --> 01:27:21,152
+[Sebasti n Ariel Torsisi]: No, cambié de aparato celular este año.
+
+1046
+01:27:21,533 --> 01:27:21,933
+[SPEAKER_12]: ¿Este año?
+
+1047
+01:27:22,013 --> 01:27:22,194
+[Sebasti n Ariel Torsisi]: Sí.
+
+1048
+01:27:22,494 --> 01:27:22,915
+[SPEAKER_12]: ¿Antes del 2022?
+
+1049
+01:27:22,955 --> 01:27:23,295
+[SPEAKER_12]: No.
+
+1050
+01:27:23,435 --> 01:27:27,280
+[Sebasti n Ariel Torsisi]: No, tenía el mismo celular que lo tuve seis años.
+
+1051
+01:27:27,681 --> 01:27:29,263
+[SPEAKER_12]: Bueno, el aparato me refiero.
+
+1052
+01:27:29,303 --> 01:27:32,247
+[Sebasti n Ariel Torsisi]: No, no, el celular lo cambié recién este año después de seis años.
+
+1053
+01:27:32,788 --> 01:27:33,028
+[SPEAKER_12]: Gracias.
+
+1054
+01:27:59,071 --> 01:27:59,231
+[SPEAKER_13]: Sí.
+
+1055
+01:27:59,271 --> 01:27:59,571
+[SPEAKER_13]: ¿Qué tal?
+
+1056
+01:28:00,111 --> 01:28:00,491
+[SPEAKER_13]: Buenos días.
+
+1057
+01:28:01,112 --> 01:28:07,734
+[SPEAKER_13]: Usted ya dijo que ese número de teléfono que le dijeron no lo reconoce, el que termina con 5787, ¿no recuerda?
+
+1058
+01:28:07,814 --> 01:28:07,934
+[SPEAKER_13]: No.
+
+1059
+01:28:08,074 --> 01:28:08,314
+[SPEAKER_13]: Bien.
+
+1060
+01:28:08,334 --> 01:28:12,035
+[SPEAKER_13]: Le hago una pregunta.
+
+1061
+01:28:12,355 --> 01:28:14,436
+[SPEAKER_13]: Usted trabaja en la UNSAM, dijo.
+
+1062
+01:28:14,496 --> 01:28:14,716
+[SPEAKER_13]: Sí.
+
+1063
+01:28:14,816 --> 01:28:16,036
+[Sebasti n Ariel Torsisi]: ¿Qué tareas desarrolla ahí?
+
+1064
+01:28:16,496 --> 01:28:23,198
+[Sebasti n Ariel Torsisi]: Yo soy empleado administrativo en un instituto de ciencia y tecnología que está ubicado en la Comisión Nacional de Energía Atómica.
+
+1065
+01:28:23,218 --> 01:28:24,059
+[Sebasti n Ariel Torsisi]: ¿Para el año 2022?
+
+1066
+01:28:24,099 --> 01:28:24,659
+[Sebasti n Ariel Torsisi]: Y desde el año 2007 trabajo ahí.
+
+1067
+01:28:24,679 --> 01:28:24,759
+[Sebasti n Ariel Torsisi]: Ajá.
+
+1068
+01:28:29,090 --> 01:28:33,291
+[SPEAKER_13]: Usted sabe si otras personas, supongo que no es la única persona que trabaja en eso, ¿verdad?
+
+1069
+01:28:34,052 --> 01:28:34,652
+[SPEAKER_13]: ¿Cómo, cómo?
+
+1070
+01:28:34,672 --> 01:28:36,612
+[SPEAKER_13]: ¿No es la única persona en su área que trabaja?
+
+1071
+01:28:36,632 --> 01:28:37,373
+[Sebastin Ariel Torsisi]: No, no, no.
+
+1072
+01:28:38,333 --> 01:28:38,493
+[SPEAKER_13]: Bien.
+
+1073
+01:28:39,513 --> 01:28:50,317
+[SPEAKER_13]: Usted sabe si perteneciente a la USAM puede haber distintas líneas de teléfono, tipo conmutador o distintas líneas que se utilicen generalmente para el año 2022, pregunto, ¿no?
+
+1074
+01:28:53,442 --> 01:28:55,323
+[Sebasti n Ariel Torsisi]: Sí, hay varias líneas de teléfono.
+
+1075
+01:28:55,483 --> 01:29:02,787
+[SPEAKER_13]: ¿Usted sabe o le consta si de varios números telefónicos de la UNSAM han salido llamadas al número que antes se le indicó?
+
+1076
+01:29:02,867 --> 01:29:04,948
+[SPEAKER_13]: No, no porque no registro el número tampoco.
+
+1077
+01:29:04,988 --> 01:29:05,909
+[SPEAKER_13]: ¿No tiene conocimiento?
+
+1078
+01:29:05,949 --> 01:29:07,049
+[SPEAKER_13]: No podría afirmar eso, no.
+
+1079
+01:29:07,970 --> 01:29:09,831
+[SPEAKER_13]: ¿Por ahí de oídas o algún comentario?
+
+1080
+01:29:09,911 --> 01:29:10,451
+[SPEAKER_13]: No, no, para nada.
+
+1081
+01:29:11,592 --> 01:29:11,712
+[SPEAKER_13]: Bien.
+
+1082
+01:29:12,402 --> 01:29:19,304
+[SPEAKER_13]: ¿Y alguna persona que usted conozca de la UNSAM, ya sea de su trabajo o de otra área, que haya tenido relación con Zabag Montiel?
+
+1083
+01:29:19,324 --> 01:29:20,845
+[SPEAKER_13]: ¿Usted sabe, ha escuchado?
+
+1084
+01:29:20,865 --> 01:29:24,626
+[Sebasti n Ariel Torsisi]: No, no conozco una sola persona en mi entorno que conozca a Zabag Montiel.
+
+1085
+01:29:25,807 --> 01:29:26,807
+[SPEAKER_13]: Bueno, muchas gracias.
+
+1086
+01:29:32,533 --> 01:29:35,634
+[Sabrina Namer]: Bueno, ahora sí, entonces, su testimonio ha concluido.
+
+1087
+01:29:35,654 --> 01:29:40,255
+[Sabrina Namer]: Le agradecemos su presencia y si necesita una constancia para su trabajo, se lo damos en secretaría.
+
+1088
+01:29:40,676 --> 01:29:41,216
+[Sabrina Namer]: Bueno.
+
+1089
+01:29:41,236 --> 01:29:41,816
+[Sabrina Namer]: Que le vaya bien.
+
+1090
+01:29:41,836 --> 01:29:42,016
+[Sabrina Namer]: Gracias.
+
+1091
+01:29:42,036 --> 01:29:54,260
+[Sabrina Namer]: Hacemos pasar a Agustín Álvarez.
+
+1092
+01:29:54,340 --> 01:29:54,640
+[Doctora Namer]: ¿Este qué es?
+
+1093
+01:29:54,660 --> 01:29:55,020
+[Doctora Namer]: ¿Este qué es?
+
+1094
+01:30:32,515 --> 01:30:32,655
+[Sebastin Ariel Torsisi]: Gracias.
+
+1095
+01:31:03,620 --> 01:31:04,681
+[Sabrina Namer]: Bueno, buen día, señor Álvarez.
+
+1096
+01:31:05,481 --> 01:31:07,582
+[Agustín Álvarez]: ¿Cómo está?
+
+1097
+01:31:08,723 --> 01:31:09,843
+[Agustín Álvarez]: Buen día, ¿qué tal?
+
+1098
+01:31:09,863 --> 01:31:10,284
+[Sabrina Namer]: Perdón, es ahí.
+
+1099
+01:31:10,504 --> 01:31:23,451
+[Sabrina Namer]: Bueno, mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal Número 6, que está llevando delante este juicio de orden público al que usted está siendo convocado, ha sido convocado como testigo.
+
+1100
+01:31:23,771 --> 01:31:23,871
+[Sabrina Namer]: Ok.
+
+1101
+01:31:24,551 --> 01:31:42,095
+[Sabrina Namer]: Antes de comenzar con su declaración, le hago saber que la ley establece penas hasta 10 años de prisión para el delito de falso testimonio, que se comete tanto cuando un testigo miente como cuando un testigo es reticente, que significa que no diga todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+1102
+01:31:42,175 --> 01:31:45,735
+[Sabrina Namer]: Asimismo, la ley establece que le recibamos juramento de si es verdad.
+
+1103
+01:31:46,296 --> 01:31:52,457
+[Sabrina Namer]: Le voy a preguntar entonces si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiere y le fuera preguntado.
+
+1104
+01:31:52,857 --> 01:31:53,237
+[Agustín Álvarez]: Sí, jura.
+
+1105
+01:31:54,433 --> 01:31:56,034
+[Sabrina Namer]: Dígame su nombre y apellido completo, por favor.
+
+1106
+01:31:56,054 --> 01:31:57,514
+[Agustín Álvarez]: Agustín Álvarez.
+
+1107
+01:31:58,715 --> 01:32:00,255
+[Agustín Álvarez]: ¿Qué edad tiene?
+
+1108
+01:32:00,275 --> 01:32:00,515
+[Agustín Álvarez]: 30 años.
+
+1109
+01:32:02,576 --> 01:32:03,436
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+1110
+01:32:04,477 --> 01:32:07,958
+[Agustín Álvarez]: Secundario y hice una tecnicatura.
+
+1111
+01:32:10,219 --> 01:32:11,039
+[Sabrina Namer]: ¿A qué se dedica?
+
+1112
+01:32:11,079 --> 01:32:11,759
+[Sabrina Namer]: ¿Cuál es su ocupación?
+
+1113
+01:32:11,939 --> 01:32:14,280
+[Agustín Álvarez]: Yo soy administrativo de una empresa de servicios logísticos.
+
+1114
+01:32:20,997 --> 01:32:25,680
+[Sabrina Namer]: Cuando usted llegó, el personal del tribunal le manifestó, le hizo saber quiénes son las partes en este debate.
+
+1115
+01:32:26,280 --> 01:32:32,724
+[Sabrina Namer]: Les pregunto si las conoce, si tienen con ellos alguna relación de amistad, enemistades, deudor acreedor o algo que le impida decir la verdad.
+
+1116
+01:32:34,125 --> 01:32:38,027
+[Agustín Álvarez]: No, no tengo ningún tipo de relación.
+
+1117
+01:32:38,047 --> 01:32:38,848
+[Sabrina Namer]: Muy bien.
+
+1118
+01:32:38,868 --> 01:32:41,069
+[Sabrina Namer]: Su testimonio fue requerido por la Fiscalía.
+
+1119
+01:32:41,089 --> 01:32:43,831
+[Sabrina Namer]: Le voy a hacer la palabra al Ministerio Público para que haga las preguntas.
+
+1120
+01:32:44,191 --> 01:32:44,231
+[SPEAKER_08]: Ok.
+
+1121
+01:32:44,251 --> 01:32:46,853
+[SPEAKER_08]: Buen día, señor.
+
+1122
+01:32:46,873 --> 01:32:47,513
+[SPEAKER_08]: Buen día, ¿qué tal?
+
+1123
+01:32:48,390 --> 01:32:49,991
+[SPEAKER_08]: ¿Conoce a Zabat Montiel?
+
+1124
+01:32:50,731 --> 01:32:51,511
+[SPEAKER_08]: No por ese nombre.
+
+1125
+01:32:51,531 --> 01:32:59,954
+[Agustín Álvarez]: Yo lo conocí por WhatsApp bajo un apodo.
+
+1126
+01:33:00,614 --> 01:33:03,535
+[SPEAKER_08]: ¿Lo vio personalmente alguna vez o solo por WhatsApp?
+
+1127
+01:33:03,555 --> 01:33:05,596
+[Agustín Álvarez]: WhatsApp, todas conversaciones en línea, nada más.
+
+1128
+01:33:06,636 --> 01:33:08,217
+[SPEAKER_08]: ¿Y por qué nombre lo conoció?
+
+1129
+01:33:08,277 --> 01:33:11,878
+[Agustín Álvarez]: Tiene un apodo que la verdad que no me acuerdo, no recuerdo.
+
+1130
+01:33:12,391 --> 01:33:16,637
+[Agustín Álvarez]: Desconozco, eso fue hace como dos o tres años, no recuerdo cómo era el apodo.
+
+1131
+01:33:16,657 --> 01:33:21,904
+[SPEAKER_08]: ¿Y cómo sabe usted que ese apodo corresponde a Sabat Montiel si nunca lo vio?
+
+1132
+01:33:22,324 --> 01:33:23,265
+[SPEAKER_08]: Por la foto de perfil.
+
+1133
+01:33:24,607 --> 01:33:29,093
+[Agustín Álvarez]: Tenía la foto de perfil que después cuando se hizo público el caso yo me enteré que se llamaba así.
+
+1134
+01:33:31,904 --> 01:33:43,353
+[Agustín Álvarez]: dice que integraba con él un grupo de whatsapp sí, sí el grupo de whatsapp era un grupo de gente desconocida para hacer sociales, nada más ¿cómo se llamaba el grupo?
+
+1135
+01:33:43,373 --> 01:33:54,002
+[SPEAKER_08]: no recuerdo, era un grupo que cambiaba permanentemente de nombre, no recuerdo ¿en algún momento puede haberse llamado los girosos?
+
+1136
+01:33:54,062 --> 01:33:59,047
+[Agustín Álvarez]: no lo reconozco con ese nombre ¿tu kingdom?
+
+1137
+01:33:59,087 --> 01:33:59,367
+[Agustín Álvarez]: tampoco
+
+1138
+01:34:03,638 --> 01:34:04,178
+[SPEAKER_08]: ¿Qué es mi nombre?
+
+1139
+01:34:08,502 --> 01:34:09,963
+[SPEAKER_08]: ¿Los Caballeros Santos?
+
+1140
+01:34:10,003 --> 01:34:14,066
+[Agustín Álvarez]: Tampoco.
+
+1141
+01:34:14,126 --> 01:34:18,090
+[SPEAKER_08]: ¿Puede ser un grupo sin nombre con varias personas?
+
+1142
+01:34:20,411 --> 01:34:23,914
+[Agustín Álvarez]: No, sé que tenía nombre, sé que tenía nombre, pero no recuerdo específicamente cuál.
+
+1143
+01:34:23,934 --> 01:34:24,955
+[SPEAKER_08]: ¿Tiene actualmente el grupo?
+
+1144
+01:34:25,335 --> 01:34:26,436
+[Agustín Álvarez]: No, no, no, no lo tengo.
+
+1145
+01:34:27,057 --> 01:34:31,020
+[Agustín Álvarez]: Eso fue hace dos, tres años y yo ese tipo de conversaciones yo no...
+
+1146
+01:34:32,487 --> 01:34:33,228
+[Agustín Álvarez]: No las conservo.
+
+1147
+01:34:33,468 --> 01:34:34,089
+[SPEAKER_00]: ¿Qué quiere decir?
+
+1148
+01:34:34,109 --> 01:34:35,710
+[SPEAKER_00]: ¿Que lo borró?
+
+1149
+01:34:35,750 --> 01:34:44,820
+[Agustín Álvarez]: Claro, yo por tema de borrar, por tema de almacenamiento, yo suelo borrar ese tipo de cosas, ¿no?
+
+1150
+01:34:45,200 --> 01:34:48,343
+[Agustín Álvarez]: O sea, no conservo conversaciones tan distantes en tiempo.
+
+1151
+01:34:55,346 --> 01:34:57,987
+[SPEAKER_08]: En lo particular, en lo bien particular.
+
+1152
+01:34:58,628 --> 01:35:02,149
+[SPEAKER_08]: ¿Con la persona cuyo apodo me lo dio ya?
+
+1153
+01:35:02,189 --> 01:35:04,530
+[Agustín Álvarez]: No, porque no me acuerdo cuál era.
+
+1154
+01:35:04,550 --> 01:35:08,552
+[Agustín Álvarez]: Pero que responde a... Sí, sé que respondía porque tenía la misma foto.
+
+1155
+01:35:08,912 --> 01:35:09,292
+[SPEAKER_08]: Muy bien.
+
+1156
+01:35:09,673 --> 01:35:13,294
+[SPEAKER_08]: ¿Recuerda haber mantenido alguna conversación con él?
+
+1157
+01:35:13,334 --> 01:35:14,915
+[SPEAKER_08]: Porque en el grupo es con el grupo.
+
+1158
+01:35:15,475 --> 01:35:16,536
+[SPEAKER_08]: Con él le digo.
+
+1159
+01:35:16,556 --> 01:35:17,396
+[Agustín Álvarez]: Sí, sí, sí.
+
+1160
+01:35:18,397 --> 01:35:23,719
+[SPEAKER_08]: ¿Puede tratar de recordar qué conversación tuvo con él?
+
+1161
+01:35:24,838 --> 01:35:40,507
+[Agustín Álvarez]: Sí, bueno, yo con él hablé respecto a cosas que se relacionaban con informática, sistemas, todo eso, o sea, eso es lo que yo hablé con él.
+
+1162
+01:35:41,627 --> 01:35:43,068
+[Agustín Álvarez]: ¿Usted se dedicaba a sistemas?
+
+1163
+01:35:43,148 --> 01:35:44,349
+[Agustín Álvarez]: No, yo no me dedico a sistemas.
+
+1164
+01:35:45,412 --> 01:36:07,347
+[Agustín Álvarez]: yo no me dedico a sistemas, pero en ese momento yo estaba, hice un curso, estaba estudiando, después del curso lo abandoné, y en ese periodo yo tenía un interés por ese tema y justo él en ese grupo preguntó algo al respecto y así es como fuimos hablando, nada más, así se inició la conversación con él.
+
+1165
+01:36:08,918 --> 01:36:12,659
+[SPEAKER_08]: ¿Con qué personas recuerda haber hablado en ese grupo?
+
+1166
+01:36:12,679 --> 01:36:15,260
+[Agustín Álvarez]: En ese grupo no recuerdo haber hablado con nadie más que él.
+
+1167
+01:36:16,661 --> 01:36:17,341
+[Agustín Álvarez]: ¿Solo con él?
+
+1168
+01:36:17,401 --> 01:36:24,384
+[Agustín Álvarez]: Sí, porque yo no era muy participativo en el grupo, no hablaba, lo tenía como archivado, silenciado, no participaba mucho.
+
+1169
+01:36:24,524 --> 01:36:25,204
+[Agustín Álvarez]: ¿Con Bren?
+
+1170
+01:36:25,924 --> 01:36:27,125
+[Agustín Álvarez]: No, no sé quién es.
+
+1171
+01:36:31,563 --> 01:36:43,348
+[SPEAKER_08]: ¿Hizo en ese grupo alguna vez, en el Estado o dentro del grupo, hizo alguna afirmación Zabag de carácter ideológico, político?
+
+1172
+01:36:43,368 --> 01:36:46,130
+[Agustín Álvarez]: No que yo recuerde, la verdad.
+
+1173
+01:36:46,150 --> 01:36:46,930
+[Agustín Álvarez]: No que yo recuerda.
+
+1174
+01:36:47,610 --> 01:36:52,913
+[Agustín Álvarez]: ¿Cuándo se enteró usted del atentado contra Cristina Kirchner?
+
+1175
+01:36:53,553 --> 01:36:58,235
+[Agustín Álvarez]: Cuando se hizo conocida por las noticias y hace un momento era como todo el mundo.
+
+1176
+01:36:59,582 --> 01:37:10,516
+[SPEAKER_08]: Y en las noticias, cuando hablaron del nombre de Shabak Montiel, del único detenido ese primer día, ¿usted enseguida hizo relación con él?
+
+1177
+01:37:11,137 --> 01:37:16,083
+[Agustín Álvarez]: No, para mí siempre fue un desconocido de internet, nunca tuve una relación cercana ni nada.
+
+1178
+01:37:16,792 --> 01:37:22,254
+[SPEAKER_08]: No, lo que le digo es si lo vinculó a esa cara que usted tenía en el grupo.
+
+1179
+01:37:22,474 --> 01:37:28,816
+[Agustín Álvarez]: Tenía la misma foto de perfil, o sea, la tenía pública la foto de su WhatsApp.
+
+1180
+01:37:28,856 --> 01:37:30,257
+[Agustín Álvarez]: Entonces, obviamente sí lo vinculé.
+
+1181
+01:37:31,197 --> 01:37:34,339
+[Agustín Álvarez]: Dije, ah, mirá lo que pasó, es este.
+
+1182
+01:37:35,179 --> 01:37:35,479
+[Agustín Álvarez]: Nada más.
+
+1183
+01:37:37,190 --> 01:37:47,253
+[SPEAKER_08]: ¿Y recuerda que en ese grupo él haya hecho alguna manifestación respecto a sus intenciones o respecto a lo que sentía por Cristina?
+
+1184
+01:37:48,353 --> 01:37:54,635
+[Agustín Álvarez]: No, jamás habló de ese tema, que yo recuerdo que jamás se habló de ese tema.
+
+1185
+01:37:56,394 --> 01:38:00,097
+[SPEAKER_08]: Usted lo tenía en el chat también, además de estar en el grupo.
+
+1186
+01:38:00,117 --> 01:38:02,118
+[SPEAKER_08]: ¿Usted tenía un chat con él?
+
+1187
+01:38:02,579 --> 01:38:04,520
+[SPEAKER_08]: Sí, he conversado con él.
+
+1188
+01:38:05,000 --> 01:38:05,641
+[SPEAKER_08]: Perfecto.
+
+1189
+01:38:05,861 --> 01:38:13,206
+[SPEAKER_08]: En esos estados del chat, ¿alguna vez vio un estado especial de Zabag?
+
+1190
+01:38:14,847 --> 01:38:16,449
+[Agustín Álvarez]: O sea, se refiere a los estados de WhatsApp, ¿no?
+
+1191
+01:38:16,989 --> 01:38:18,150
+[Agustín Álvarez]: Los estados de WhatsApp.
+
+1192
+01:38:18,230 --> 01:38:20,612
+[Agustín Álvarez]: No, no que yo recuerde, la verdad que no.
+
+1193
+01:38:21,012 --> 01:38:22,313
+[Agustín Álvarez]: No, no, no.
+
+1194
+01:38:23,093 --> 01:38:23,554
+[Agustín Álvarez]: Ningún estado.
+
+1195
+01:38:24,338 --> 01:38:26,280
+[Agustín Álvarez]: ¿Nada referido a Cristina Fernández Kirchner?
+
+1196
+01:38:26,801 --> 01:38:27,622
+[Agustín Álvarez]: No, no, no.
+
+1197
+01:38:27,662 --> 01:38:31,706
+[Agustín Álvarez]: Es más, en el grupo nunca se habló de ese tema.
+
+1198
+01:38:32,567 --> 01:38:35,851
+[Agustín Álvarez]: O sea, era un grupo donde se hablaban banalidades, digamos.
+
+1199
+01:38:36,371 --> 01:38:40,075
+[Agustín Álvarez]: Nada referente a ningún partido político ni nada.
+
+1200
+01:38:40,115 --> 01:38:44,660
+[Agustín Álvarez]: Era un grupo, parecía, de cada quien hablaba de sus pasatiempos y nada más.
+
+1201
+01:38:47,461 --> 01:38:55,251
+[SPEAKER_08]: Y a Zabag Montiel, ya sabemos que estaba en ese grupo, ya sabemos que tenía un chat, ¿usted lo seguía en alguna red?
+
+1202
+01:38:55,832 --> 01:39:01,399
+[Agustín Álvarez]: No, la única conversación que yo tenía con él era por WhatsApp, no tenía ningún otro tipo de relación con él.
+
+1203
+01:39:01,479 --> 01:39:06,124
+[SPEAKER_08]: Y por WhatsApp privado, no en el grupo, ¿qué tipo de conversación recuerda haber tenido con él?
+
+1204
+01:39:08,112 --> 01:39:32,920
+[Agustín Álvarez]: Bueno, él siempre me hablaba sobre cosas referentes a, tenía dudas sobre, no sé, algún tipo de, como decirlo, de sistemas, de seguridad virtual, de ese tipo de cosas, y yo como en ese tiempo estaba estudiando eso, me pareció curioso hablar con él respecto a eso, nada más.
+
+1205
+01:39:34,100 --> 01:39:34,980
+[Agustín Álvarez]: Eso fue todo lo que pasó.
+
+1206
+01:39:52,977 --> 01:40:07,310
+[SPEAKER_08]: además de los requerimientos de las preguntas que le hacía sobre el funcionamiento y la seguridad de los teléfonos y las redes sociales le hizo algún requerimiento
+
+1207
+01:40:08,505 --> 01:40:10,286
+[SPEAKER_08]: ¿De armas, de proyectiles?
+
+1208
+01:40:10,686 --> 01:40:11,747
+[Agustín Álvarez]: No, no, jamás.
+
+1209
+01:40:11,767 --> 01:40:14,988
+[Agustín Álvarez]: O sea, ¿a qué se refiere?
+
+1210
+01:40:15,048 --> 01:40:16,049
+[Agustín Álvarez]: Perdón, con requerimiento.
+
+1211
+01:40:16,889 --> 01:40:18,430
+[Agustín Álvarez]: ¿Requerimiento es solicitud?
+
+1212
+01:40:18,730 --> 01:40:19,911
+[Agustín Álvarez]: No, no, jamás, jamás.
+
+1213
+01:40:28,075 --> 01:40:31,337
+[SPEAKER_08]: No tengo más preguntas.
+
+1214
+01:40:31,357 --> 01:40:33,278
+[Sabrina Namer]: Muy bien, arresto las partes a una pregunta para el testigo.
+
+1215
+01:40:35,294 --> 01:40:35,795
+[Sabrina Namer]: Doctor Marano.
+
+1216
+01:40:36,015 --> 01:40:41,479
+[Doctor Marano]: Sí, no, solamente si lo llegó a contestar me disculpa, pero ¿tuvo algún contacto virtual con Brenda Uliarte?
+
+1217
+01:40:42,299 --> 01:40:43,160
+[Agustín Álvarez]: No que yo recuerde.
+
+1218
+01:40:43,480 --> 01:40:44,201
+[Agustín Álvarez]: No que yo recuerde.
+
+1219
+01:40:46,062 --> 01:40:46,442
+[Doctor Marano]: Muy bien.
+
+1220
+01:40:48,004 --> 01:40:48,764
+[Sebasti n Ariel Torsisi]: No, no tengo más preguntas.
+
+1221
+01:40:51,706 --> 01:40:52,707
+[Sabrina Namer]: Bien.
+
+1222
+01:40:52,947 --> 01:40:55,389
+[Sebasti n Ariel Torsisi]: Perdóneme, una sola pregunta antes que se vaya el testigo.
+
+1223
+01:40:55,869 --> 01:40:58,091
+[Sebasti n Ariel Torsisi]: ¿A usted este señor el presto Felipo lo ubica?
+
+1224
+01:40:58,371 --> 01:40:58,912
+[Sebasti n Ariel Torsisi]: ¿Lo conoce?
+
+1225
+01:40:59,052 --> 01:40:59,572
+[Sebasti n Ariel Torsisi]: ¿Cómo, perdón?
+
+1226
+01:40:59,692 --> 01:41:00,493
+[Sebasti n Ariel Torsisi]: Presto Felipo.
+
+1227
+01:41:00,673 --> 01:41:01,654
+[Agustín Álvarez]: No, ni idea quién es.
+
+1228
+01:41:02,114 --> 01:41:02,734
+[Sebasti n Ariel Torsisi]: Bien, gracias.
+
+1229
+01:41:02,754 --> 01:41:02,855
+[Sebasti n Ariel Torsisi]: Nada.
+
+1230
+01:41:03,961 --> 01:41:05,923
+[Sabrina Namer]: Bueno, ahora sí, su testimonio ha concluido.
+
+1231
+01:41:05,943 --> 01:41:11,568
+[Sabrina Namer]: Le agradecemos su presencia y si necesita alguna constancia para su trabajo, se la entregamos a la Secretaría.
+
+1232
+01:41:11,628 --> 01:41:12,289
+[Sabrina Namer]: Bueno, muchas gracias.
+
+1233
+01:41:12,309 --> 01:41:12,749
+[Sabrina Namer]: La agradezco.
+
+1234
+01:41:12,789 --> 01:41:13,090
+[Sabrina Namer]: Que bien.
+
+1235
+01:41:13,150 --> 01:41:16,012
+[Sabrina Namer]: Ahora pase por la Secretaría y se la extendemos.
+
+1236
+01:41:16,032 --> 01:41:16,793
+[Sabrina Namer]: Bueno, gracias.
+
+1237
+01:41:16,833 --> 01:41:18,234
+[Sabrina Namer]: Bueno, hacemos pasar al próximo testimonio.
+
+1238
+01:41:18,274 --> 01:41:19,996
+[Doctor Marano]: Señora Presidente, ¿podríamos hacer un cuarto intermedio?
+
+1239
+01:41:20,016 --> 01:41:21,858
+[Sabrina Namer]: Sí, vamos a hacer un cuarto intermedio de 10 minutos.
+
+1240
+01:43:47,323 --> 01:43:47,943
+[SPEAKER_23]: Sí, están todos.
+
+1241
+01:43:50,144 --> 01:43:50,905
+[SPEAKER_08]: Perdón, doctora.
+
+1242
+01:43:51,185 --> 01:44:02,831
+[SPEAKER_08]: Antes de pensar con el testigo, ¿puedo presentar una documentación respecto de un testigo que me acaba de llegar justamente para que el tribunal, las partes, lo evalúe?
+
+1243
+01:44:03,351 --> 01:44:11,315
+[SPEAKER_08]: Porque necesito pedir la incorporación de la declaración de la misma por... Apáganmelo.
+
+1244
+01:44:12,278 --> 01:44:21,283
+[SPEAKER_08]: por el supuesto previsto en el artículo 391, inciso tercero, la persona está internada en un psiquiátrico.
+
+1245
+01:44:22,483 --> 01:44:24,924
+[Sabrina Namer]: ¿En relación a los testigos que tenemos ahora?
+
+1246
+01:44:25,325 --> 01:44:26,545
+[SPEAKER_08]: No ahora, pero sí.
+
+1247
+01:44:28,086 --> 01:44:30,567
+[Sabrina Namer]: ¿Pero hacen algo las declaraciones que vamos a tomar ahora?
+
+1248
+01:44:30,927 --> 01:44:32,508
+[SPEAKER_08]: No, pero ya lo dejo presentado.
+
+1249
+01:44:32,828 --> 01:44:35,009
+[Sabrina Namer]: Bueno, doctora, déjeme terminar con las testimoniales de hoy.
+
+1250
+01:44:35,049 --> 01:44:39,612
+[Sabrina Namer]: Cuando terminamos, hace planteo, así lo podemos hacer y saber bien y dedicarle el tiempo.
+
+1251
+01:44:40,172 --> 01:44:40,352
+[Sabrina Namer]: Bueno.
+
+1252
+01:44:41,667 --> 01:45:07,554
+[Sabrina Namer]: Hacemos pasar el testigo, por favor.
+
+1253
+01:45:07,654 --> 01:45:08,254
+[SPEAKER_29]: Gracias.
+
+1254
+01:45:17,065 --> 01:45:18,767
+[Sebastin Ariel Torsisi]: No, no, no, que no haga el tono.
+
+1255
+01:45:19,327 --> 01:45:30,515
+[SPEAKER_29]: Está preparado el grano.
+
+1256
+01:45:41,600 --> 01:45:42,301
+[Sabrina Namer]: Buenos días, ¿cómo están?
+
+1257
+01:45:42,321 --> 01:45:42,861
+[Sabrina Namer]: ¿Me escucha bien?
+
+1258
+01:45:43,422 --> 01:45:44,082
+[Sabrina Namer]: Sí, buenos días.
+
+1259
+01:45:44,262 --> 01:45:45,083
+[Sabrina Namer]: ¿Qué tal?
+
+1260
+01:45:45,123 --> 01:45:55,291
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal Nº 6, que está llevando adelante este juicio oral y público al que ha sido convocado en calidad de testigo.
+
+1261
+01:45:55,311 --> 01:46:06,000
+[Sabrina Namer]: Le hago saber, antes de comenzar con su declaración, que la ley establece penas de presión de hasta 10 años para delito de falso testimonio, que es un delito que se comete cuando el testigo miente o no dice todo lo que sabe.
+
+1262
+01:46:06,760 --> 01:46:09,182
+[Sabrina Namer]: Asimismo, establece que le recibamos juramento de si es verdad.
+
+1263
+01:46:09,202 --> 01:46:15,107
+[Sabrina Namer]: En consecuencia, le pregunto si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+1264
+01:46:15,767 --> 01:46:16,208
+[María Laura Longobuco]: Sí, juro.
+
+1265
+01:46:16,568 --> 01:46:16,728
+[Sabrina Namer]: Bien.
+
+1266
+01:46:16,888 --> 01:46:18,590
+[Sabrina Namer]: Dígame, por favor, su nombre y apellido completo.
+
+1267
+01:46:19,050 --> 01:46:20,531
+[María Laura Longobuco]: María Laura Longobuco.
+
+1268
+01:46:20,952 --> 01:46:22,493
+[Sabrina Namer]: ¿Qué edad tiene?
+
+1269
+01:46:22,513 --> 01:46:22,733
+[María Laura Longobuco]: 37 años.
+
+1270
+01:46:22,753 --> 01:46:24,294
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+1271
+01:46:24,695 --> 01:46:26,196
+[María Laura Longobuco]: Licenciada en Criminalística.
+
+1272
+01:46:28,918 --> 01:46:30,940
+[Sabrina Namer]: ¿Su profesión o ocupación actual?
+
+1273
+01:46:31,881 --> 01:46:34,663
+[María Laura Longobuco]: Perito de la División Rastros de Policía Científica.
+
+1274
+01:46:40,772 --> 01:46:43,993
+[Sabrina Namer]: El personal del tribunal le ha informado quiénes son las partes en este debate.
+
+1275
+01:46:44,013 --> 01:46:51,195
+[Sabrina Namer]: Le pregunto si las conoce, si tienen con eso alguna relación de amistad, enemistad, deudor, acreedor o alguna circunstancia que le impida decir la verdad.
+
+1276
+01:46:51,355 --> 01:46:52,395
+[Sabrina Namer]: No, señora.
+
+1277
+01:46:52,915 --> 01:46:53,275
+[Sabrina Namer]: Muy bien.
+
+1278
+01:46:54,036 --> 01:46:57,277
+[Sabrina Namer]: Su testimonio fue requerido por distintas partes de este debate.
+
+1279
+01:46:57,297 --> 01:46:59,497
+[Sabrina Namer]: Va a empezar a hacerle preguntas al Ministerio Público Fiscal.
+
+1280
+01:46:59,777 --> 01:47:00,477
+[Sabrina Namer]: Adelante, por favor.
+
+1281
+01:47:01,518 --> 01:47:02,878
+[Sabrina Namer]: Buen día, ¿cómo está?
+
+1282
+01:47:02,898 --> 01:47:05,319
+[SPEAKER_08]: Buenos días.
+
+1283
+01:47:05,379 --> 01:47:09,640
+[SPEAKER_08]: ¿Recuerda el día que se atentó contra la vida de la ex vicepresidenta
+
+1284
+01:47:10,640 --> 01:47:12,201
+[SPEAKER_08]: Cristina Fernández de Kirchner.
+
+1285
+01:47:12,702 --> 01:47:13,242
+[SPEAKER_08]: Sí, recuerdo.
+
+1286
+01:47:14,403 --> 01:47:18,607
+[SPEAKER_08]: ¿Recuerda haber sido convocada en el lugar del hecho por alguna razón?
+
+1287
+01:47:18,627 --> 01:47:28,555
+[María Laura Longobuco]: Sí, señora, pertenezco a lo que es la Unidivisión Rastros y como perito de rastros concurro al lugar derecho el día que estoy de guardia y me convocan.
+
+1288
+01:47:29,376 --> 01:47:36,242
+[SPEAKER_08]: ¿Recuerda que lo actuado por los peritos de rastros haya sido filmado?
+
+1289
+01:47:38,697 --> 01:47:43,218
+[María Laura Longobuco]: Recuerdo que sí, estaba el videooperador y también lo que son las vistas fotográficas.
+
+1290
+01:47:44,138 --> 01:47:44,658
+[SPEAKER_08]: Perfecto.
+
+1291
+01:47:44,839 --> 01:47:54,601
+[SPEAKER_08]: Yo voy a pedir que se le exhiba el video de obra que lo tiene Nicolás separado, que es el video realizado ese día.
+
+1292
+01:48:00,802 --> 01:48:04,703
+[Sabrina Namer]: Bueno, vamos a exhibirle el video así la testigo se expide directamente sobre ese material.
+
+1293
+01:48:12,867 --> 01:48:14,008
+[SPEAKER_09]: Es el video 0004.
+
+1294
+01:48:21,373 --> 01:48:22,554
+[Sabrina Namer]: ¿Lo está compartiendo la Fiscalía?
+
+1295
+01:48:22,574 --> 01:48:23,775
+[Sabrina Namer]: ¿La persona de la Fiscalía?
+
+1296
+01:48:32,921 --> 01:48:34,682
+[Sebastin Ariel Torsisi]: ¿La persona de la Fiscalía?
+
+1297
+01:48:42,886 --> 01:48:45,427
+[Sabrina Namer]: Si hay algún inconveniente, nosotros lo podemos compartir de acá también, ¿eh?
+
+1298
+01:48:45,447 --> 01:48:46,767
+[Sabrina Namer]: No sé qué está pasando.
+
+1299
+01:48:46,787 --> 01:48:51,668
+[Sabrina Namer]: Ahí está.
+
+1300
+01:48:52,769 --> 01:48:53,389
+[SPEAKER_08]: ¿Lo puede ver bien?
+
+1301
+01:48:53,409 --> 01:48:53,469
+[SPEAKER_08]: Sí.
+
+1302
+01:48:53,509 --> 01:48:55,749
+[SPEAKER_29]: Cuando tenga después un monograma, la visita y se lo comprobamos.
+
+1303
+01:48:55,769 --> 01:48:56,489
+[SPEAKER_08]: Cuando tenga feo.
+
+1304
+01:48:56,509 --> 01:48:57,510
+[SPEAKER_08]: Cuando tenga feo, la visita.
+
+1305
+01:49:03,477 --> 01:49:03,677
+[SPEAKER_29]: Gracias.
+
+1306
+01:49:16,859 --> 01:49:17,059
+[SPEAKER_29]: Gracias.
+
+1307
+01:50:05,311 --> 01:50:06,532
+[SPEAKER_29]: Bueno, voy a retirar los elementos que hay acá.
+
+1308
+01:50:06,552 --> 01:50:07,993
+[SPEAKER_29]: Idealizamos todos los elementos acá como número uno.
+
+1309
+01:50:08,013 --> 01:50:08,053
+[SPEAKER_00]: Sí.
+
+1310
+01:50:31,582 --> 01:50:45,834
+[Nicolás]: Cuidado que nos va a manipular Sí, está bien, dale, manipula tranquilo, hombre Tiene municiones No tenía el recámara ¿Tenía el recámara?
+
+1311
+01:50:46,415 --> 01:50:50,959
+[SPEAKER_17]: No tenía el recámara A ver, contame cuántas municiones tiene No tenía el recámara ¿Podemos destanar?
+
+1312
+01:51:01,233 --> 01:51:02,994
+[SPEAKER_08]: ¿Recuerda haber estado en ese momento?
+
+1313
+01:51:03,974 --> 01:51:04,134
+[SPEAKER_08]: Sí.
+
+1314
+01:51:05,094 --> 01:51:11,637
+[SPEAKER_08]: ¿Recuerda la voz de la persona que hablaba, que decía manipular tranquilo, que daba algunas indicaciones, me parece?
+
+1315
+01:51:11,757 --> 01:51:12,117
+[SPEAKER_08]: ¿Quién es?
+
+1316
+01:51:12,677 --> 01:51:13,177
+[María Laura Longobuco]: No recuerdo.
+
+1317
+01:51:13,598 --> 01:51:15,138
+[SPEAKER_08]: No recuerda.
+
+1318
+01:51:15,298 --> 01:51:20,020
+[SPEAKER_08]: ¿Usted la experticia de su especialidad la hizo después de esto?
+
+1319
+01:51:20,760 --> 01:51:25,862
+[María Laura Longobuco]: Trabajó primero el perito malístico, luego el perito biológico y luego finalización.
+
+1320
+01:51:26,883 --> 01:51:27,923
+[SPEAKER_08]: ¿Usted recuerda?
+
+1321
+01:51:28,503 --> 01:51:36,067
+[SPEAKER_08]: cuando empezó a manipular el arma, el perito balístico, si el cargador estaba bien o mal colocado?
+
+1322
+01:51:36,087 --> 01:51:40,850
+[María Laura Longobuco]: No sabría decírselo porque la manipulación la hace el balístico.
+
+1323
+01:51:42,030 --> 01:51:43,011
+[María Laura Longobuco]: Estaba como se ve en el video.
+
+1324
+01:51:43,771 --> 01:51:44,792
+[SPEAKER_08]: Como se ve en el video.
+
+1325
+01:51:45,172 --> 01:51:46,973
+[SPEAKER_08]: ¿Podemos retroceder, por favor?
+
+1326
+01:51:49,635 --> 01:51:50,115
+[SPEAKER_08]: Nicolás.
+
+1327
+01:51:53,097 --> 01:51:55,538
+[Nicolás]: Sí, cuidado que no va a manipular el arma.
+
+1328
+01:51:55,598 --> 01:51:57,239
+[Nicolás]: Sí, está bien, dale, manipula tranquilo, hombre.
+
+1329
+01:52:03,435 --> 01:52:09,280
+[SPEAKER_17]: ¿Quiere municiones?
+
+1330
+01:52:09,980 --> 01:52:10,500
+[SPEAKER_08]: ¿Cómo lo ve?
+
+1331
+01:52:12,042 --> 01:52:14,123
+[María Laura Longobuco]: Al no manipularla yo no sabría decirle.
+
+1332
+01:52:15,084 --> 01:52:18,526
+[María Laura Longobuco]: El cargador estaba aparentemente inserto en el arma.
+
+1333
+01:52:19,447 --> 01:52:19,887
+[SPEAKER_08]: Gracias.
+
+1334
+01:52:21,788 --> 01:52:23,370
+[SPEAKER_08]: ¿Cuál es la tarea que hace usted?
+
+1335
+01:52:24,467 --> 01:52:28,970
+[María Laura Longobuco]: Mi especialización es el levantamiento de rastros en el lugar del hecho.
+
+1336
+01:52:30,031 --> 01:52:31,271
+[María Laura Longobuco]: ¿Usted lo hizo en el lugar?
+
+1337
+01:52:31,792 --> 01:52:32,232
+[María Laura Longobuco]: Sí, señora.
+
+1338
+01:52:33,513 --> 01:52:37,315
+[María Laura Longobuco]: ¿Rastros de qué sacó?
+
+1339
+01:52:37,355 --> 01:52:40,217
+[María Laura Longobuco]: Son rastros papilares, es la búsqueda de rastros papilares.
+
+1340
+01:52:40,718 --> 01:52:45,781
+[María Laura Longobuco]: En este caso, el resultado de mi estudio dio negativo, no se hallaron rastros papilares.
+
+1341
+01:52:46,748 --> 01:52:51,071
+[SPEAKER_08]: Bueno, ¿cómo hizo usted la toma de rastros?
+
+1342
+01:52:51,592 --> 01:53:04,541
+[María Laura Longobuco]: Coloqué reactivos físicos, color verde fluo, que tienen muy buena adherencia con lo que es las armas, y la ayuda de una fuente lumínica UV para realzar el color verde.
+
+1343
+01:53:04,802 --> 01:53:06,523
+[SPEAKER_08]: ¿Y en qué lugares del arma lo hacen?
+
+1344
+01:53:07,291 --> 01:53:11,114
+[María Laura Longobuco]: Lo hago en la totalidad del arma, al igual que en el cargador.
+
+1345
+01:53:11,535 --> 01:53:23,584
+[María Laura Longobuco]: Siempre hay que tener en cuenta que lo que es la empuñadura no es tan apta para lo que es el dejar rastros, cuestión de las rugosidades y las porosidades.
+
+1346
+01:53:23,965 --> 01:53:29,289
+[María Laura Longobuco]: Tenemos lo que es la corredera o lo que es el cargador, que son superficies más...
+
+1347
+01:53:30,630 --> 01:53:33,011
+[María Laura Longobuco]: aptas en este caso para que sean lejanas.
+
+1348
+01:53:33,051 --> 01:53:37,714
+[SPEAKER_08]: ¿Y el cargador cuando usted le tomó las muestras estaba salido del arma o adentro del arma?
+
+1349
+01:53:38,415 --> 01:53:39,816
+[María Laura Longobuco]: No, ya estaba afuera del arma.
+
+1350
+01:53:40,356 --> 01:53:41,337
+[SPEAKER_08]: Perfecto.
+
+1351
+01:53:41,377 --> 01:53:51,684
+[SPEAKER_08]: Le puedo hacer una pregunta que tal vez no sepa usted, pero ¿usted sabía que el resultado de ADN dio positivo?
+
+1352
+01:53:52,344 --> 01:53:58,829
+[SPEAKER_08]: ¿Puede ser compatible un resultado de ADN positivo con un dactiloscópico negativo?
+
+1353
+01:54:01,052 --> 01:54:02,513
+[María Laura Longobuco]: Son diferentes especialidades.
+
+1354
+01:54:05,374 --> 01:54:07,875
+[María Laura Longobuco]: Puede dar ADN positivo y rastro negativo.
+
+1355
+01:54:07,895 --> 01:54:10,817
+[María Laura Longobuco]: Va a depender también de los factores que influyen.
+
+1356
+01:54:11,617 --> 01:54:15,299
+[María Laura Longobuco]: El tema de lo que es la sudoración, la transpiración, la manipulación.
+
+1357
+01:54:16,960 --> 01:54:20,302
+[SPEAKER_08]: ¿Usted vio algo irregular en ese procedimiento?
+
+1358
+01:54:21,802 --> 01:54:22,182
+[María Laura Longobuco]: No, señora.
+
+1359
+01:54:22,202 --> 01:54:24,484
+[SPEAKER_08]: Muchas gracias.
+
+1360
+01:54:24,524 --> 01:54:25,264
+[SPEAKER_08]: No tengo más preguntas.
+
+1361
+01:54:27,251 --> 01:54:28,732
+[SPEAKER_05]: El resto de las partes a una pregunta.
+
+1362
+01:54:28,892 --> 01:54:35,155
+[SPEAKER_05]: La querella, las defensas, ¿alguna pregunta?
+
+1363
+01:54:35,735 --> 01:54:35,935
+[Doctor Marano]: ¿Qué tal?
+
+1364
+01:54:36,015 --> 01:54:36,616
+[Doctor Marano]: Buenos días, ¿cómo está?
+
+1365
+01:54:36,636 --> 01:54:37,396
+[Doctor Marano]: Buenos días.
+
+1366
+01:54:37,616 --> 01:54:41,798
+[Doctor Marano]: Le quería preguntar si usted observó alguna de las declaraciones de este juicio a través de internet.
+
+1367
+01:54:42,639 --> 01:54:43,079
+[María Laura Longobuco]: No, señor.
+
+1368
+01:54:43,339 --> 01:54:43,739
+[Doctor Marano]: Muchas gracias.
+
+1369
+01:54:43,779 --> 01:54:44,120
+[Doctor Marano]: Nada más.
+
+1370
+01:54:44,140 --> 01:54:44,680
+[Doctor Marano]: ¿Alguna otra pregunta?
+
+1371
+01:54:45,981 --> 01:54:48,442
+[Sabrina Namer]: Sí, gracias, señora presidenta.
+
+1372
+01:54:49,954 --> 01:54:58,158
+[SPEAKER_07]: ¿Recuerda a qué hora llegaron y en todo caso, usted dijo que integra al equipo de policía científica, llegó acompañada por quién?
+
+1373
+01:54:58,338 --> 01:55:00,579
+[SPEAKER_07]: Cuéntenos un poquito al lugar del hecho, ¿no?
+
+1374
+01:55:01,019 --> 01:55:16,726
+[María Laura Longobuco]: Sí, fui convocada con la unidad completa, la unidad de búsqueda de evidencia completa, generalmente, bueno, el chofer, el coordinador a cargo, perito balístico, perito de rastro que soy yo, perito químico, fotos, videos.
+
+1375
+01:55:16,746 --> 01:55:19,167
+[María Laura Longobuco]: Y recuerdo, creo que también estaba el médico.
+
+1376
+01:55:21,099 --> 01:55:23,861
+[SPEAKER_07]: ¿Recuerda la hora?
+
+1377
+01:55:23,921 --> 01:55:24,582
+[María Laura Longobuco]: No con exactitud.
+
+1378
+01:55:24,602 --> 01:55:29,086
+[María Laura Longobuco]: Bueno, gracias.
+
+1379
+01:55:29,126 --> 01:55:32,209
+[Sabrina Namer]: Bueno.
+
+1380
+01:55:33,670 --> 01:55:35,651
+[Sabrina Namer]: Bueno, su testimonio entonces ha concluido.
+
+1381
+01:55:35,671 --> 01:55:40,756
+[Sabrina Namer]: Por poquito puede continuar con su jornada y si precisa una constancia se la entregamos a la Secretaría.
+
+1382
+01:55:41,116 --> 01:55:41,877
+[Sabrina Namer]: Muy amable, permiso.
+
+1383
+01:55:42,197 --> 01:55:43,198
+[Sabrina Namer]: Gracias, que le vaya muy bien.
+
+1384
+01:55:44,039 --> 01:55:46,621
+[Sabrina Namer]: Hacemos pasar al testigo Vera.
+
+1385
+01:55:47,261 --> 01:55:47,962
+[Sabrina Namer]: Hola, testigo Vera.
+
+1386
+01:56:51,244 --> 01:56:52,084
+[Sabrina Namer]: Buen día, ¿cómo está?
+
+1387
+01:56:52,484 --> 01:56:53,305
+[Sabrina Namer]: Buenos días.
+
+1388
+01:56:53,345 --> 01:57:02,987
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Federal Número 6, que está llevando adelante este juicio oral y público al que ha sido convocada como testigo.
+
+1389
+01:57:03,867 --> 01:57:13,750
+[Sabrina Namer]: Antes de comenzar con su declaración, le hacemos saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio y también establece que le recibamos juramento de decir verdad.
+
+1390
+01:57:14,951 --> 01:57:19,952
+[Sabrina Namer]: Le pregunto entonces si jura o promete, acuerdo sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+1391
+01:57:20,803 --> 01:57:21,204
+[Sabrina Namer]: Sí, juro.
+
+1392
+01:57:21,764 --> 01:57:23,526
+[Sabrina Namer]: Dígame su nombre y apellido completo, por favor.
+
+1393
+01:57:23,967 --> 01:57:24,908
+[Sabrina Namer]: Carla Gabriela Vera.
+
+1394
+01:57:27,811 --> 01:57:28,411
+[Sabrina Namer]: ¿Qué edad tiene?
+
+1395
+01:57:28,772 --> 01:57:29,252
+[SPEAKER_24]: Treinta y tres.
+
+1396
+01:57:30,914 --> 01:57:31,695
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+1397
+01:57:33,136 --> 01:57:40,244
+[SPEAKER_24]: Técnica en investigación de la escena del crimen.
+
+1398
+01:57:40,344 --> 01:57:41,225
+[Sabrina Namer]: ¿Su ocupación actual?
+
+1399
+01:57:41,706 --> 01:57:42,787
+[SPEAKER_24]: Trabajo para Policía Federal.
+
+1400
+01:57:46,489 --> 01:57:49,510
+[Sabrina Namer]: Cuando fue recibida en secretaría le informaron quiénes son las partes en este debate.
+
+1401
+01:57:49,830 --> 01:57:56,332
+[Sabrina Namer]: Les pregunto si las conoce, si tiene con eso alguna relación de amistad, enemistad deudora creedora o alguna situación que le impida decir la verdad.
+
+1402
+01:57:56,352 --> 01:58:01,153
+[SPEAKER_25]: No.
+
+1403
+01:58:01,193 --> 01:58:03,793
+[Sabrina Namer]: Su testimonio fue requerido por distintas partes de este debate.
+
+1404
+01:58:04,133 --> 01:58:05,774
+[Sabrina Namer]: Va a empezar haciéndole preguntas a la Fiscalía.
+
+1405
+01:58:06,034 --> 01:58:06,714
+[Sabrina Namer]: Adelante, por favor.
+
+1406
+01:58:08,354 --> 01:58:09,475
+[SPEAKER_08]: Buenos días, ¿qué tal?
+
+1407
+01:58:09,875 --> 01:58:10,475
+[Sabrina Namer]: Buenos días, doctora.
+
+1408
+01:58:11,761 --> 01:58:20,568
+[SPEAKER_08]: Recuerda haber sido convocada el día que atentaran contra la vida de la expresidenta Cristina Fernández de Kirchner.
+
+1409
+01:58:20,928 --> 01:58:21,128
+[SPEAKER_08]: Sí.
+
+1410
+01:58:23,090 --> 01:58:23,931
+[SPEAKER_08]: ¿En qué carácter?
+
+1411
+01:58:25,112 --> 01:58:27,934
+[SPEAKER_25]: Formo parte de la unidad criminalística y mi función es tomar fotografías.
+
+1412
+01:58:28,154 --> 01:58:28,394
+[SPEAKER_08]: ¿De?
+
+1413
+01:58:28,915 --> 01:58:29,715
+[SPEAKER_25]: Tomar fotografías.
+
+1414
+01:58:29,896 --> 01:58:30,636
+[SPEAKER_08]: ¿Fotografías?
+
+1415
+01:58:30,756 --> 01:58:30,936
+[SPEAKER_08]: Sí.
+
+1416
+01:58:31,257 --> 01:58:32,438
+[SPEAKER_08]: ¿Y usted es oficial?
+
+1417
+01:58:32,738 --> 01:58:32,798
+[SPEAKER_25]: No.
+
+1418
+01:58:34,311 --> 01:58:38,833
+[SPEAKER_08]: Quiere decir que utilizan también fotógrafos que no son oficiales.
+
+1419
+01:58:38,853 --> 01:58:41,295
+[SPEAKER_25]: Yo soy personal civil, soy auxiliar.
+
+1420
+01:58:41,575 --> 01:58:43,356
+[SPEAKER_08]: Personal civil, auxiliar.
+
+1421
+01:58:43,476 --> 01:58:44,036
+[SPEAKER_08]: Perfecto.
+
+1422
+01:58:44,897 --> 01:58:48,478
+[SPEAKER_08]: ¿Recuerda de qué cosas tomó fotografía?
+
+1423
+01:58:49,639 --> 01:58:53,601
+[SPEAKER_25]: Sí, hice la ficación del perímetro.
+
+1424
+01:58:53,661 --> 01:58:55,962
+[SPEAKER_08]: Ay, sabe que... Perdón, pero no la escucho.
+
+1425
+01:58:56,042 --> 01:58:59,344
+[SPEAKER_08]: Yo tengo dificultad para escuchar, pero si puede hablar un poco más fuerte...
+
+1426
+01:58:59,822 --> 01:59:03,904
+[SPEAKER_25]: La fijación del lugar del hecho y los elementos que me fueron indicando.
+
+1427
+01:59:04,724 --> 01:59:06,525
+[SPEAKER_08]: ¿Recuerda haber fotografiado el arma?
+
+1428
+01:59:06,945 --> 01:59:07,145
+[SPEAKER_25]: Sí.
+
+1429
+01:59:08,506 --> 01:59:08,926
+[SPEAKER_08]: ¿Cuándo?
+
+1430
+01:59:09,266 --> 01:59:13,248
+[SPEAKER_08]: ¿Antes de que sea manipulada por el personal balístico o después?
+
+1431
+01:59:15,349 --> 01:59:15,889
+[SPEAKER_25]: No recuerdo.
+
+1432
+01:59:17,250 --> 01:59:17,870
+[SPEAKER_08]: ¿No recuerda?
+
+1433
+01:59:18,030 --> 01:59:18,490
+[SPEAKER_25]: No recuerdo.
+
+1434
+01:59:19,931 --> 01:59:28,895
+[SPEAKER_08]: ¿Recuerda si el arma, el cargador del arma, conoce de armas como personal civil?
+
+1435
+01:59:31,685 --> 01:59:31,805
+[SPEAKER_08]: No.
+
+1436
+01:59:31,825 --> 01:59:33,345
+[SPEAKER_08]: Entonces no le voy a preguntar.
+
+1437
+01:59:33,365 --> 01:59:35,966
+[SPEAKER_08]: ¿Vio algo que le llamara la atención?
+
+1438
+01:59:36,406 --> 01:59:36,526
+[SPEAKER_25]: No.
+
+1439
+01:59:37,927 --> 01:59:38,647
+[SPEAKER_08]: Muchas gracias.
+
+1440
+01:59:41,348 --> 01:59:42,709
+[SPEAKER_05]: ¿Alguna otra pregunta de nuestras partes?
+
+1441
+01:59:44,149 --> 01:59:44,689
+[Sabrina Namer]: ¿Las defensas?
+
+1442
+01:59:44,729 --> 01:59:45,349
+[Sabrina Namer]: ¿Alguna pregunta?
+
+1443
+01:59:45,750 --> 01:59:46,210
+[SPEAKER_07]: Gracias.
+
+1444
+01:59:46,390 --> 01:59:47,310
+[Sabrina Namer]: Adelante, doctora.
+
+1445
+01:59:47,330 --> 01:59:47,770
+[SPEAKER_07]: Buen día.
+
+1446
+01:59:48,010 --> 01:59:48,451
+[SPEAKER_07]: ¿Cómo le va?
+
+1447
+01:59:48,611 --> 01:59:48,951
+[SPEAKER_07]: Acá.
+
+1448
+01:59:49,371 --> 01:59:50,051
+[SPEAKER_07]: Buenos días.
+
+1449
+01:59:50,071 --> 01:59:52,452
+[SPEAKER_07]: ¿Qué tal?
+
+1450
+01:59:52,472 --> 01:59:53,952
+[SPEAKER_07]: A ver si recuerda.
+
+1451
+01:59:54,713 --> 01:59:57,414
+[SPEAKER_07]: Si recuerda, sería bueno escuchar su respuesta.
+
+1452
+01:59:59,223 --> 02:00:04,204
+[SPEAKER_07]: cuando fotografió el momento en el cual se descubre el arma, ¿no?
+
+1453
+02:00:04,624 --> 02:00:07,064
+[SPEAKER_07]: ¿Recuerda si el arma estaba tapada o no estaba tapada?
+
+1454
+02:00:07,444 --> 02:00:08,965
+[SPEAKER_25]: Estaba cubierta con una bolsa plástica.
+
+1455
+02:00:09,125 --> 02:00:10,185
+[SPEAKER_07]: Perfecto.
+
+1456
+02:00:10,245 --> 02:00:27,508
+[SPEAKER_07]: Ese momento, ¿usted mantuvo siempre su posición respecto al arma o dio 360 grados, digamos, la fotografía de toda la vuelta o la fotografía de determinada posición?
+
+1457
+02:00:27,848 --> 02:00:28,368
+[SPEAKER_25]: No recuerdo.
+
+1458
+02:00:29,554 --> 02:00:33,598
+[SPEAKER_07]: Bueno, muchas gracias.
+
+1459
+02:00:33,618 --> 02:00:38,882
+[SPEAKER_08]: Perdón, le vamos a exigir el uso de la palabra, perdón.
+
+1460
+02:00:38,922 --> 02:00:39,263
+[SPEAKER_07]: Gracias.
+
+1461
+02:00:40,243 --> 02:00:45,989
+[SPEAKER_07]: ¿Recuerda en qué horario llegó usted al lugar del hecho?
+
+1462
+02:00:48,971 --> 02:00:50,933
+[SPEAKER_25]: Aproximadamente a las 21.30 horas.
+
+1463
+02:00:52,434 --> 02:00:52,715
+[SPEAKER_07]: Bien.
+
+1464
+02:00:53,155 --> 02:00:56,138
+[SPEAKER_07]: ¿Recuerda si había medios periodísticos?
+
+1465
+02:00:56,298 --> 02:00:56,378
+[SPEAKER_07]: Sí.
+
+1466
+02:00:58,442 --> 02:01:00,263
+[SPEAKER_25]: No recuerdo si al momento de la riva había.
+
+1467
+02:01:00,543 --> 02:01:00,943
+[SPEAKER_25]: No recuerdo.
+
+1468
+02:01:01,783 --> 02:01:04,604
+[SPEAKER_07]: ¿Recuerda haber llenado una planilla de cadena de custodia?
+
+1469
+02:01:04,764 --> 02:01:04,925
+[SPEAKER_07]: Sí.
+
+1470
+02:01:06,805 --> 02:01:14,928
+[SPEAKER_07]: Bueno, muchas gracias.
+
+1471
+02:01:14,968 --> 02:01:16,449
+[Sabrina Namer]: ¿Le quiere exhibir algo al testigo?
+
+1472
+02:01:17,449 --> 02:01:19,850
+[SPEAKER_29]: Sí, estoy viendo.
+
+1473
+02:01:19,870 --> 02:01:20,910
+[SPEAKER_29]: Vamos a exhibírselas.
+
+1474
+02:01:21,411 --> 02:01:23,371
+[Sabrina Namer]: Bueno, a ver qué le quiere exhibir.
+
+1475
+02:01:23,411 --> 02:01:24,772
+[Sabrina Namer]: Las tiene en el causante.
+
+1476
+02:01:26,785 --> 02:01:28,048
+[SPEAKER_09]: Son las fotografías del arma de fuego.
+
+1477
+02:01:28,830 --> 02:01:30,053
+[SPEAKER_09]: Ahora le decimos dónde están ubicadas.
+
+1478
+02:01:57,091 --> 02:02:01,794
+[SPEAKER_09]: Obran el disco 5, caja 1, sobre 1.1, folio negro, Juncal y Uruguay, número Cooperación 139.
+
+1479
+02:02:01,834 --> 02:02:03,935
+[SPEAKER_09]: Y son los archivos IMG 7709 y subsiguientes.
+
+1480
+02:02:03,956 --> 02:02:07,718
+[SPEAKER_09]: Los va a reproducir la Fiscalía, ¿no?
+
+1481
+02:02:07,778 --> 02:02:07,838
+[SPEAKER_09]: Sí.
+
+1482
+02:02:48,097 --> 02:02:52,678
+[SPEAKER_08]: Si no alcanza a verlas bien, por favor, se pueden acercar, ¿no?
+
+1483
+02:02:53,739 --> 02:02:54,379
+[SPEAKER_08]: ¿Tienen zoom?
+
+1484
+02:02:56,779 --> 02:02:56,980
+[SPEAKER_08]: Sí.
+
+1485
+02:03:03,121 --> 02:03:04,802
+[SPEAKER_08]: ¿Eso recuerda haberlo fotografiado?
+
+1486
+02:03:05,242 --> 02:03:05,462
+[SPEAKER_20]: Sí.
+
+1487
+02:03:07,142 --> 02:03:07,843
+[SPEAKER_08]: ¿Podemos seguir?
+
+1488
+02:03:11,784 --> 02:03:12,084
+[SPEAKER_08]: Eso.
+
+1489
+02:03:12,304 --> 02:03:12,484
+[SPEAKER_24]: También.
+
+1490
+02:03:12,504 --> 02:03:12,764
+[SPEAKER_24]: También.
+
+1491
+02:03:21,874 --> 02:03:22,654
+[SPEAKER_08]: Yo no veo peces.
+
+1492
+02:03:25,956 --> 02:03:27,136
+[SPEAKER_08]: Seguí, Niki, por favor.
+
+1493
+02:03:36,440 --> 02:03:36,801
+[SPEAKER_29]: Seguí.
+
+1494
+02:03:43,163 --> 02:03:45,064
+[SPEAKER_08]: ¿Eso recuerda haberlo fotografiado?
+
+1495
+02:03:45,484 --> 02:03:45,705
+[SPEAKER_08]: Sí.
+
+1496
+02:03:47,745 --> 02:03:48,766
+[SPEAKER_08]: ¿Cuán cerca estaba?
+
+1497
+02:03:48,846 --> 02:03:48,886
+[SPEAKER_08]: Sí.
+
+1498
+02:03:50,838 --> 02:03:51,919
+[SPEAKER_08]: para fotografiar eso.
+
+1499
+02:03:53,200 --> 02:03:53,740
+[SPEAKER_24]: No recuerdo.
+
+1500
+02:03:57,142 --> 02:03:58,043
+[SPEAKER_08]: Pero estaba lejos.
+
+1501
+02:03:59,443 --> 02:04:04,186
+[SPEAKER_08]: Digo, normalmente, ¿desde qué distancia se toman las fotografías?
+
+1502
+02:04:06,288 --> 02:04:15,633
+[SPEAKER_25]: Porque... Probablemente estaba al lado del perito balístico para poder tomar fotos en detalle, cercano al arma.
+
+1503
+02:04:16,634 --> 02:04:17,955
+[SPEAKER_08]: Cercano al arma.
+
+1504
+02:04:19,352 --> 02:04:21,013
+[SPEAKER_08]: ¿Entiende algo de cargador?
+
+1505
+02:04:21,033 --> 02:04:22,874
+[SPEAKER_08]: ¿El arma sabe cuál es?
+
+1506
+02:04:23,715 --> 02:04:23,835
+[SPEAKER_25]: No.
+
+1507
+02:04:25,376 --> 02:04:25,576
+[SPEAKER_08]: ¿No?
+
+1508
+02:04:27,458 --> 02:04:31,080
+[SPEAKER_08]: A ver, ¿está cuando el perito lo saca?
+
+1509
+02:04:37,545 --> 02:04:39,927
+[SPEAKER_08]: Bueno, está bien, no más preguntas, gracias.
+
+1510
+02:04:43,199 --> 02:04:44,740
+[SPEAKER_07]: Sí, gracias señora presidenta.
+
+1511
+02:04:45,080 --> 02:04:49,864
+[SPEAKER_07]: No, ya que reconoció el acta, me gustaría que se le muestre a los fines de reconocimiento de la firma.
+
+1512
+02:04:52,325 --> 02:04:56,788
+[SPEAKER_07]: Hojas 3242, registro de cadena de custodia, polio 16, 16 vueltas.
+
+1513
+02:05:20,995 --> 02:05:21,215
+[SPEAKER_20]: Es 1242.
+
+1514
+02:05:21,636 --> 02:05:29,019
+[SPEAKER_20]: A ver si reconoce su firma.
+
+1515
+02:05:29,139 --> 02:05:29,779
+[SPEAKER_20]: Sí, es mi firma.
+
+1516
+02:05:35,702 --> 02:05:38,963
+[SPEAKER_07]: Le pregunto, no, no, por favor, en la foja vuelta.
+
+1517
+02:05:41,884 --> 02:05:43,125
+[SPEAKER_07]: Ahí en observaciones.
+
+1518
+02:05:45,085 --> 02:05:45,565
+[SPEAKER_07]: ¿Esa es su letra?
+
+1519
+02:05:49,668 --> 02:05:50,008
+[SPEAKER_25]: Sí.
+
+1520
+02:05:50,108 --> 02:05:52,809
+[SPEAKER_25]: ¿Nos puede decir lo que escribió, por favor?
+
+1521
+02:05:52,849 --> 02:05:53,069
+[SPEAKER_25]: Sí, cómo no.
+
+1522
+02:05:53,089 --> 02:05:56,451
+[SPEAKER_25]: Me retiré de la dependencia 21 a 30 horas, regresando a la misma 0 a 10 a.m.
+
+1523
+02:05:56,471 --> 02:05:56,771
+[SPEAKER_25]: horas.
+
+1524
+02:05:57,752 --> 02:06:02,855
+[SPEAKER_25]: Informo que debido a un error técnico no coincide la fecha de las imágenes obtenidas con la fecha actual.
+
+1525
+02:06:03,435 --> 02:06:05,616
+[SPEAKER_25]: En el lugar había medios periodísticos.
+
+1526
+02:06:05,936 --> 02:06:07,257
+[SPEAKER_25]: Fotografías para imprimir 100-7700 y 100-7708.
+
+1527
+02:06:07,277 --> 02:06:07,737
+[SPEAKER_25]: Muchas gracias.
+
+1528
+02:06:27,345 --> 02:06:29,606
+[SPEAKER_08]: Ya la defensora terminó, ¿puedo preguntarle algo más?
+
+1529
+02:06:30,226 --> 02:06:31,126
+[Sabrina Namer]: Doctora, ¿terminó?
+
+1530
+02:06:31,646 --> 02:06:33,547
+[Sabrina Namer]: Bueno, adelante doctora.
+
+1531
+02:06:33,607 --> 02:06:36,207
+[SPEAKER_08]: ¿Puedo pedirle que me explique qué significa eso?
+
+1532
+02:06:38,748 --> 02:06:39,328
+[SPEAKER_08]: Lo acabo de leer.
+
+1533
+02:06:41,025 --> 02:06:42,286
+[SPEAKER_08]: Lo que la doctora le dijo.
+
+1534
+02:06:42,346 --> 02:06:44,527
+[SPEAKER_08]: No, lo que le dijo que le hiciera a usted.
+
+1535
+02:06:44,867 --> 02:06:51,130
+[SPEAKER_25]: Sí, son las observaciones que anoté en la cadena de custodia que realizó en cada cooperación que hago.
+
+1536
+02:06:51,170 --> 02:06:53,131
+[SPEAKER_08]: Bueno, ¿y qué significa lo que hizo?
+
+1537
+02:06:53,191 --> 02:06:55,572
+[SPEAKER_25]: Que me fui 21.30 de mi división.
+
+1538
+02:06:55,592 --> 02:06:57,893
+[SPEAKER_25]: Llegué a las 2 de la mañana.
+
+1539
+02:06:59,413 --> 02:07:11,941
+[SPEAKER_25]: por un error técnico, la fecha de las imágenes tomadas ese día no coinciden con esa fecha y que en el lugar había medios periodísticos y que se solicitaron la impresión de dos fotografías.
+
+1540
+02:07:13,702 --> 02:07:28,030
+[SPEAKER_08]: Quiere decir que lo que no coincide es, a ver si me explica para no ser indicativa yo, lo que no coincide es la fecha del hecho con la fecha que figura en la cámara.
+
+1541
+02:07:28,758 --> 02:07:29,858
+[SPEAKER_08]: ¿Y eso a qué obedece?
+
+1542
+02:07:30,759 --> 02:07:32,399
+[SPEAKER_25]: Es un error técnico de la Cámara.
+
+1543
+02:07:33,119 --> 02:07:34,620
+[SPEAKER_08]: ¿Es un error técnico de la Cámara?
+
+1544
+02:07:34,660 --> 02:07:34,700
+[SPEAKER_08]: Sí.
+
+1545
+02:07:34,720 --> 02:07:36,480
+[SPEAKER_08]: Perfecto, muchas gracias.
+
+1546
+02:07:38,681 --> 02:07:41,342
+[Sabrina Namer]: Bueno, muy bien, entonces veo que no hay más preguntas.
+
+1547
+02:07:41,362 --> 02:07:43,902
+[Sabrina Namer]: Su testimonio ha concluido, le agradecemos su presencia.
+
+1548
+02:07:43,922 --> 02:07:48,083
+[Sabrina Namer]: Y si necesita una constancia de que estuvo acá, se la entregamos por secretaría.
+
+1549
+02:07:48,123 --> 02:07:48,844
+[Sabrina Namer]: Muchas gracias.
+
+1550
+02:07:48,864 --> 02:07:49,984
+[Sabrina Namer]: Gracias a usted, creo, ya muy bien.
+
+1551
+02:07:51,404 --> 02:07:53,545
+[Sabrina Namer]: Hacemos pasar al atestigo Gómez.
+
+1552
+02:07:58,708 --> 02:07:59,049
+[SPEAKER_20]: ¿Qué?
+
+1553
+02:08:03,458 --> 02:08:03,739
+[SPEAKER_29]: No sé.
+
+1554
+02:08:03,779 --> 02:08:03,959
+[SPEAKER_29]: Mira.
+
+1555
+02:08:54,729 --> 02:08:54,810
+[SPEAKER_29]: No.
+
+1556
+02:08:54,830 --> 02:08:54,890
+[SPEAKER_29]: No.
+
+1557
+02:08:59,479 --> 02:09:00,480
+[Sabrina Namer]: Buen día, señora Gómez.
+
+1558
+02:09:00,620 --> 02:09:01,900
+[Sabrina Namer]: Mi nombre es Sabrina Namer.
+
+1559
+02:09:02,000 --> 02:09:12,366
+[Sabrina Namer]: Junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Oral Federal Nº 6, que está llevando adelante este juicio oral y público al que ha sido convocada en calidad de testigo.
+
+1560
+02:09:13,166 --> 02:09:18,909
+[Sabrina Namer]: Antes de recibir la declaración, la gozaba que la ley establece penas hasta 10 años de prisión para el delito de falso testimonio.
+
+1561
+02:09:19,569 --> 02:09:21,871
+[Sabrina Namer]: Establece a sí mismo que le hacíamos juramento de decir verdad.
+
+1562
+02:09:22,451 --> 02:09:27,654
+[Sabrina Namer]: Le pregunto entonces si jura o promete, acuerdo sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+1563
+02:09:27,934 --> 02:09:28,294
+[Nadia Florencia Ferreira Gómez]: Sí, juro.
+
+1564
+02:09:28,960 --> 02:09:30,721
+[Sabrina Namer]: Dígame su nombre y apellido completo, por favor.
+
+1565
+02:09:30,941 --> 02:09:32,362
+[Nadia Florencia Ferreira Gómez]: Nadia Florencia Ferreira Gómez.
+
+1566
+02:09:32,662 --> 02:09:33,523
+[Nadia Florencia Ferreira Gómez]: ¿Qué edad tiene?
+
+1567
+02:09:33,543 --> 02:09:33,863
+[Nadia Florencia Ferreira Gómez]: Treinta.
+
+1568
+02:09:34,944 --> 02:09:35,704
+[Nadia Florencia Ferreira Gómez]: ¿Qué estudios tiene?
+
+1569
+02:09:36,545 --> 02:09:37,345
+[Nadia Florencia Ferreira Gómez]: Universitario completo.
+
+1570
+02:09:37,806 --> 02:09:38,366
+[Nadia Florencia Ferreira Gómez]: ¿Qué carrera?
+
+1571
+02:09:38,826 --> 02:09:39,887
+[Nadia Florencia Ferreira Gómez]: Calígrafo público nacional.
+
+1572
+02:09:45,911 --> 02:09:47,912
+[Nadia Florencia Ferreira Gómez]: ¿Cuál es su función actualmente?
+
+1573
+02:09:47,932 --> 02:09:49,613
+[Sabrina Namer]: ¿Dónde trabaja?
+
+1574
+02:09:49,793 --> 02:09:54,156
+[Nadia Florencia Ferreira Gómez]: En la división escopometría, perito calígrafo, policía federal argentina.
+
+1575
+02:09:59,862 --> 02:10:02,624
+[Sabrina Namer]: El personal del tribunal dice saber quiénes son las partes en este debate.
+
+1576
+02:10:02,965 --> 02:10:09,330
+[Sabrina Namer]: Les pregunto si las conoce, si tienen alguna relación de amistad en amistad deudora-creadora o alguna situación que le impida decir la verdad.
+
+1577
+02:10:09,651 --> 02:10:11,953
+[Sabrina Namer]: No.
+
+1578
+02:10:11,973 --> 02:10:15,276
+[Sabrina Namer]: Su testimonio ha sido requerido por distintas partes de este debate.
+
+1579
+02:10:15,736 --> 02:10:18,399
+[Sabrina Namer]: Va a hacerle preguntas en un comienzo al Ministerio Público Fiscal.
+
+1580
+02:10:18,699 --> 02:10:19,359
+[Sabrina Namer]: Adelante, por favor.
+
+1581
+02:10:20,227 --> 02:10:20,808
+[Sabrina Namer]: ¿Cómo está?
+
+1582
+02:10:20,848 --> 02:10:21,268
+[SPEAKER_08]: Buen día.
+
+1583
+02:10:21,469 --> 02:10:22,130
+[SPEAKER_08]: Buen día.
+
+1584
+02:10:22,170 --> 02:10:31,262
+[SPEAKER_08]: ¿Recuerda haber sido convocada para realizar tareas de su especialidad el día que intentaron atentar contra la vida de la expresidenta de la nación?
+
+1585
+02:10:31,483 --> 02:10:31,723
+[SPEAKER_08]: Sí.
+
+1586
+02:10:33,806 --> 02:10:34,707
+[SPEAKER_08]: Su especialidad es...
+
+1587
+02:10:35,987 --> 02:10:39,249
+[Nadia Florencia Ferreira Gómez]: perito callírafo, en ese momento me desempeñaba como perito planista.
+
+1588
+02:10:40,650 --> 02:10:44,112
+[Nadia Florencia Ferreira Gómez]: ¿Y en qué consiste la tarea del perito planista?
+
+1589
+02:10:44,252 --> 02:10:44,732
+[SPEAKER_08]: ¿Puedes explicar?
+
+1590
+02:10:44,752 --> 02:10:46,673
+[Nadia Florencia Ferreira Gómez]: Es parte de la fijación del lugar derecho.
+
+1591
+02:10:47,133 --> 02:10:51,396
+[Nadia Florencia Ferreira Gómez]: Se hacen planos para poder fijar lo que pasó en ese momento.
+
+1592
+02:10:52,436 --> 02:10:54,317
+[SPEAKER_08]: ¿Recuerda haber hecho ese plano?
+
+1593
+02:10:54,517 --> 02:10:54,677
+[SPEAKER_08]: Sí.
+
+1594
+02:10:55,998 --> 02:11:00,361
+[SPEAKER_08]: ¿Se puede exhibir por video o tenemos que exhibírselo?
+
+1595
+02:11:01,521 --> 02:11:02,802
+[SPEAKER_08]: ¿Lo tienen separado?
+
+1596
+02:11:02,822 --> 02:11:02,862
+[SPEAKER_08]: Sí.
+
+1597
+02:11:06,482 --> 02:11:11,325
+[SPEAKER_08]: Niki, por favor, el plano de fojas 3233, 3234.
+
+1598
+02:11:11,425 --> 02:11:18,169
+[SPEAKER_08]: Voy a pedir que se permita la exhibición para que diga la perito si lo reconoce o no lo reconoce.
+
+1599
+02:11:19,990 --> 02:11:27,434
+[SPEAKER_08]: Adelante, por favor, lo exhibimos.
+
+1600
+02:11:27,774 --> 02:11:31,276
+[SPEAKER_08]: ¿Me recuerda la foja, por favor?
+
+1601
+02:11:31,296 --> 02:11:31,836
+[SPEAKER_08]: 3233 y 3234.
+
+1602
+02:11:31,896 --> 02:11:33,357
+[SPEAKER_08]: Lo que pasa es que debe estar en un...
+
+1603
+02:11:36,795 --> 02:11:38,655
+[SPEAKER_29]: Esta es la principal, no era un incidente.
+
+1604
+02:11:52,798 --> 02:11:53,838
+[Nadia Florencia Ferreira Gómez]: Ahí está, ahí está.
+
+1605
+02:11:56,359 --> 02:11:58,179
+[Nadia Florencia Ferreira Gómez]: Si puede ser en papel, ahí lo puedo ver igual.
+
+1606
+02:12:00,520 --> 02:12:02,240
+[Sabrina Namer]: Le acercamos una impresa, así lo puedo ver mejor.
+
+1607
+02:12:08,750 --> 02:12:08,910
+[Doctora Namer]: Gracias.
+
+1608
+02:12:08,930 --> 02:12:14,291
+[SPEAKER_08]: Perfecto, gracias.
+
+1609
+02:12:14,331 --> 02:12:17,092
+[SPEAKER_08]: ¿Hay algo en particular que haya citado en el plano?
+
+1610
+02:12:18,632 --> 02:12:28,195
+[Nadia Florencia Ferreira Gómez]: Está referenciado en este caso el arma, las cámaras de seguridad, las cintas perimetrales.
+
+1611
+02:12:33,836 --> 02:12:37,577
+[SPEAKER_08]: Y podemos exhibirle el informe de fojas...
+
+1612
+02:12:41,253 --> 02:13:08,852
+[SPEAKER_08]: 3232 está firmado por usted yo se lo puedo dar en papel si quieren para que diga si lo reconozcan si bueno ninguna pregunta más gracias el resto de las partes alguna pregunta doctora gracias buen día acá atrás
+
+1613
+02:13:09,972 --> 02:13:10,432
+[SPEAKER_07]: Sí.
+
+1614
+02:13:10,452 --> 02:13:11,893
+[SPEAKER_07]: Señorita, buen día.
+
+1615
+02:13:11,914 --> 02:13:14,235
+[SPEAKER_07]: Buen día.
+
+1616
+02:13:15,116 --> 02:13:17,298
+[SPEAKER_07]: ¿Recuerda la hora que llegó al lugar del hecho?
+
+1617
+02:13:17,958 --> 02:13:18,819
+[Nadia Florencia Ferreira Gómez]: No, no exactamente.
+
+1618
+02:13:20,080 --> 02:13:20,360
+[SPEAKER_07]: Bien.
+
+1619
+02:13:22,262 --> 02:13:31,909
+[SPEAKER_07]: ¿En base a qué criterios realizó la extensión, digamos, marcando la zona donde ya no podía ingresar cualquier transeúnte?
+
+1620
+02:13:32,710 --> 02:13:36,092
+[Nadia Florencia Ferreira Gómez]: Es lo que estaba delimitado en un lugar y el que me indica el coordinador.
+
+1621
+02:13:37,133 --> 02:13:39,075
+[SPEAKER_07]: Es decir, lo decide el coordinador.
+
+1622
+02:13:39,255 --> 02:13:39,315
+[SPEAKER_07]: Sí.
+
+1623
+02:13:41,371 --> 02:13:45,094
+[SPEAKER_07]: ¿Recuerda haber ampliado lo que había originalmente cuando usted vio?
+
+1624
+02:13:45,854 --> 02:13:45,994
+[SPEAKER_07]: No.
+
+1625
+02:13:47,615 --> 02:13:48,956
+[SPEAKER_07]: Bueno, no hay más preguntas.
+
+1626
+02:13:52,339 --> 02:13:55,321
+[SPEAKER_29]: No, doctora, gracias.
+
+1627
+02:13:55,381 --> 02:13:56,642
+[Sabrina Namer]: Muy bien, su testimonio ha concluido.
+
+1628
+02:13:56,722 --> 02:14:00,124
+[Sabrina Namer]: Le agradecemos su presencia y si necesita una constante se la damos en secretaría.
+
+1629
+02:14:00,464 --> 02:14:01,225
+[Sabrina Namer]: Muchas gracias.
+
+1630
+02:14:01,245 --> 02:14:02,426
+[Sabrina Namer]: Gracias a usted, que vaya muy bien.
+
+1631
+02:14:03,266 --> 02:14:07,949
+[Sabrina Namer]: Hacemos pasar al último testigo del día de la fecha, señor Muriale.
+
+1632
+02:14:10,151 --> 02:14:10,291
+[Doctora Namer]: Bien.
+
+1633
+02:14:10,823 --> 02:14:19,409
+[Sebasti n Ariel Torsisi]: Doctora Namer, antes que levante la audiencia, tenemos que hacer una manifestación breve.
+
+1634
+02:14:19,889 --> 02:14:20,930
+[Sebasti n Ariel Torsisi]: Sí, sí, sí.
+
+1635
+02:14:21,330 --> 02:14:28,595
+[Sabrina Namer]: Igual también nos queda pendiente de lo que quería decir la doctora Baigún, así que luego que terminamos con las testimoniales, si hay manifestaciones para hacer, escuchamos.
+
+1636
+02:14:28,875 --> 02:14:30,136
+[SPEAKER_29]: Muchas gracias.
+
+1637
+02:14:54,918 --> 02:14:55,080
+[Doctora Namer]: Gracias.
+
+1638
+02:15:12,861 --> 02:15:15,843
+[Sabrina Namer]: Buen día, señor Muriale, ¿cómo está?
+
+1639
+02:15:16,083 --> 02:15:16,523
+[Sabrina Namer]: Buen día.
+
+1640
+02:15:16,983 --> 02:15:27,149
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Oral Federal Nº 6, que está llevando adelante este juicio oral y público al que ha sido convocado en calidad de testigo.
+
+1641
+02:15:27,975 --> 02:15:33,558
+[Sabrina Namer]: Previo a recibir la declaración, le hago saber que le establece pena de hasta 10 años de prisión por el delito de falso testimonio.
+
+1642
+02:15:34,218 --> 02:15:36,920
+[Sabrina Namer]: Asimismo establece que le tomamos juramento de decir verdad.
+
+1643
+02:15:37,540 --> 02:15:42,563
+[Sabrina Namer]: Le pregunto entonces si jura o promete, de acuerdo a sus creencias, decirle abrazo a aquello que supiera y le fuera preguntado.
+
+1644
+02:15:42,583 --> 02:15:45,164
+[Muriel Matías Alejandro]: Sí, juro.
+
+1645
+02:15:45,184 --> 02:15:48,686
+[Sabrina Namer]: Dígame, por favor, su nombre y apellido completos.
+
+1646
+02:15:48,706 --> 02:15:51,047
+[Sabrina Namer]: Muriel Matías Alejandro.
+
+1647
+02:15:51,107 --> 02:15:53,088
+[Sabrina Namer]: Abre un poquito más acá el micrófono porque no lo escucho muy bien.
+
+1648
+02:15:53,389 --> 02:15:54,349
+[Muriel Matías Alejandro]: Muriel Matías Alejandro.
+
+1649
+02:15:54,369 --> 02:15:57,211
+[Sabrina Namer]: ¿Qué edad tiene?
+
+1650
+02:15:57,251 --> 02:15:57,671
+[Muriel Matías Alejandro]: Veintiséis.
+
+1651
+02:15:58,739 --> 02:15:59,500
+[Sabrina Namer]: ¿Qué estudios tiene?
+
+1652
+02:16:00,221 --> 02:16:01,122
+[Muriel Matías Alejandro]: Secundario completo.
+
+1653
+02:16:03,544 --> 02:16:05,006
+[Sabrina Namer]: ¿Cuál es su profesión o ocupación?
+
+1654
+02:16:05,026 --> 02:16:06,968
+[Muriel Matías Alejandro]: Agente de policía.
+
+1655
+02:16:07,729 --> 02:16:09,010
+[Sabrina Namer]: ¿Dónde se desempeña?
+
+1656
+02:16:10,411 --> 02:16:12,474
+[Muriel Matías Alejandro]: División Central Operativa de Video.
+
+1657
+02:16:18,020 --> 02:16:19,441
+[Sabrina Namer]: División Central Operativa de Video.
+
+1658
+02:16:24,323 --> 02:16:27,245
+[Sabrina Namer]: Bueno, el personal del tribunal le informó quiénes son las partes en este debate.
+
+1659
+02:16:27,265 --> 02:16:33,150
+[Sabrina Namer]: Les pregunto si conoce a alguna de ellas, si es deudora, creedor, o tiene alguna asociación especial que le impida decir la verdad.
+
+1660
+02:16:33,650 --> 02:16:33,810
+[Muriel Matías Alejandro]: No.
+
+1661
+02:16:35,591 --> 02:16:38,714
+[Sabrina Namer]: Su testimonio fue requerido en este caso por el Ministerio Público Fiscal.
+
+1662
+02:16:38,974 --> 02:16:40,735
+[Sabrina Namer]: Le va a hacer directamente preguntas a la Fiscalía.
+
+1663
+02:16:41,396 --> 02:16:42,056
+[Sabrina Namer]: Adelante, por favor.
+
+1664
+02:16:45,999 --> 02:16:46,419
+[SPEAKER_09]: Hola, ¿cómo le va?
+
+1665
+02:16:47,040 --> 02:16:49,802
+[SPEAKER_09]: En el año 2022, ¿usted formaba parte de la unidad de búsqueda de evidencia?
+
+1666
+02:16:49,822 --> 02:16:49,862
+[SPEAKER_09]: Sí.
+
+1667
+02:16:51,406 --> 02:16:51,546
+[Muriel Matías Alejandro]: Sí.
+
+1668
+02:16:52,387 --> 02:16:53,668
+[SPEAKER_09]: ¿Actualmente también o ya no?
+
+1669
+02:16:54,108 --> 02:16:54,788
+[Muriel Matías Alejandro]: Actualmente también.
+
+1670
+02:16:55,409 --> 02:17:01,293
+[SPEAKER_09]: El 1 de septiembre de 2022, ¿recuerda haber concurrido a Juncal y Uruguay por el atentado a Cristina Fernández de Kirchner?
+
+1671
+02:17:01,853 --> 02:17:02,433
+[Muriel Matías Alejandro]: Sí, recuerdo.
+
+1672
+02:17:02,954 --> 02:17:05,175
+[SPEAKER_09]: ¿Qué tarea cumplió en ese momento, en ese lugar?
+
+1673
+02:17:05,475 --> 02:17:11,680
+[Muriel Matías Alejandro]: Yo soy el videooperador, todo documento, todo lo que sucede en el momento y cómo trabajan los peritos.
+
+1674
+02:17:12,800 --> 02:17:14,862
+[SPEAKER_09]: ¿Le podemos exhibir el video que filmó?
+
+1675
+02:17:17,404 --> 02:17:19,265
+[SPEAKER_07]: Sí, la totalidad es largo, me parece.
+
+1676
+02:17:19,345 --> 02:17:20,726
+[SPEAKER_07]: No, la primera vamos a ver.
+
+1677
+02:17:40,380 --> 02:17:40,580
+[SPEAKER_29]: Gracias.
+
+1678
+02:17:40,620 --> 02:17:40,820
+[SPEAKER_29]: Gracias.
+
+1679
+02:18:35,238 --> 02:18:35,598
+[SPEAKER_29]: ¿Quieren municiones?
+
+1680
+02:19:06,283 --> 02:19:07,304
+[SPEAKER_17]: No tenía el recámara.
+
+1681
+02:19:07,864 --> 02:19:09,544
+[SPEAKER_17]: ¿Tenía el recámara?
+
+1682
+02:19:10,405 --> 02:19:11,385
+[SPEAKER_17]: No tenía el recámara.
+
+1683
+02:19:12,466 --> 02:19:13,986
+[SPEAKER_17]: A ver, contame cuántas municiones tiene.
+
+1684
+02:19:16,887 --> 02:19:17,908
+[SPEAKER_09]: ¿Reconoce haber filmado ese video?
+
+1685
+02:19:17,928 --> 02:19:20,049
+[Muriel Matías Alejandro]: No, lo entendí.
+
+1686
+02:19:20,069 --> 02:19:21,409
+[SPEAKER_09]: Sí, reconoce haber filmado ese video.
+
+1687
+02:19:21,749 --> 02:19:22,530
+[SPEAKER_09]: O sea, es el que usted filmó.
+
+1688
+02:19:22,670 --> 02:19:23,710
+[Muriel Matías Alejandro]: Sí, yo filmé ese video.
+
+1689
+02:19:24,230 --> 02:19:26,191
+[SPEAKER_09]: ¿Recuerda haber visto el arma en esas condiciones?
+
+1690
+02:19:26,211 --> 02:19:28,552
+[SPEAKER_09]: O sea, al margen de lo que veo en el video, ¿lo recuerda?
+
+1691
+02:19:32,490 --> 02:19:33,131
+[Muriel Matías Alejandro]: No recuerdo.
+
+1692
+02:19:33,951 --> 02:19:40,557
+[SPEAKER_09]: ¿Recuerda concretamente si el cargador estaba bien colocado o no cuando el perito balístico recoge el arma del suelo?
+
+1693
+02:19:40,577 --> 02:19:41,698
+[Muriel Matías Alejandro]: No, no recuerdo.
+
+1694
+02:19:42,839 --> 02:19:45,742
+[SPEAKER_09]: ¿Recuerda que hubiera hecho alguna manifestación el perito balístico al respecto?
+
+1695
+02:19:45,762 --> 02:19:47,784
+[Muriel Matías Alejandro]: No me acuerdo.
+
+1696
+02:19:49,825 --> 02:19:50,386
+[SPEAKER_20]: Bueno, nada más.
+
+1697
+02:19:56,651 --> 02:19:59,514
+[Sabrina Namer]: Bueno, veo que no hay más preguntas para... Ah, doctor, adelante.
+
+1698
+02:19:59,969 --> 02:20:00,209
+[Doctor Marano]: ¿Qué tal?
+
+1699
+02:20:00,229 --> 02:20:01,510
+[Doctor Marano]: Buen día, ¿cómo está?
+
+1700
+02:20:01,550 --> 02:20:03,131
+[Doctor Marano]: ¿Cómo es la cámara que utiliza?
+
+1701
+02:20:03,191 --> 02:20:04,171
+[Doctor Marano]: ¿Se coloca en el ojo?
+
+1702
+02:20:04,291 --> 02:20:05,512
+[Doctor Marano]: ¿Es una cámara de mano?
+
+1703
+02:20:05,672 --> 02:20:06,453
+[Doctor Marano]: Es una cámara de mano.
+
+1704
+02:20:06,633 --> 02:20:08,114
+[Doctor Marano]: ¿La que utilizó ese día en particular?
+
+1705
+02:20:08,374 --> 02:20:09,614
+[Doctor Marano]: ¿Recuerda la marca y modelo?
+
+1706
+02:20:12,276 --> 02:20:12,716
+[Muriel Matías Alejandro]: No.
+
+1707
+02:20:12,756 --> 02:20:14,457
+[Doctor Marano]: Bueno, no tengo preguntas, señora Presidenta.
+
+1708
+02:20:18,219 --> 02:20:20,781
+[Sabrina Namer]: Bueno, no hay más preguntas entonces para el testigo.
+
+1709
+02:20:20,841 --> 02:20:24,923
+[Sabrina Namer]: Le agradecemos su presencia y si predice una constancia para el trabajo se la damos en secretaría.
+
+1710
+02:20:25,543 --> 02:20:25,943
+[Muriel Matías Alejandro]: Bueno.
+
+1711
+02:20:25,963 --> 02:20:28,525
+[Sabrina Namer]: Que le vaya muy bien.
+
+1712
+02:20:28,545 --> 02:20:28,765
+[Sabrina Namer]: Gracias.
+
+1713
+02:20:34,533 --> 02:20:44,899
+[Sabrina Namer]: Bueno, tenemos varias cuestiones, pedidos de las partes.
+
+1714
+02:20:44,959 --> 02:20:46,279
+[Sabrina Namer]: Sí, ya está, se puede retirar.
+
+1715
+02:20:46,500 --> 02:20:54,724
+[SPEAKER_29]: Gracias.
+
+1716
+02:20:54,744 --> 02:20:57,165
+[Sabrina Namer]: Bueno, doctora Baigún tenía un pedido para hacernos.
+
+1717
+02:20:57,185 --> 02:20:58,586
+[Sabrina Namer]: Adelante, la escuchamos.
+
+1718
+02:20:58,706 --> 02:21:02,028
+[SPEAKER_08]: Sí, oportunamente esta parte...
+
+1719
+02:21:03,467 --> 02:21:13,873
+[SPEAKER_08]: como mínimo, no sé si fue compartida la testigo por otras de las partes, solicitó la declaración testimonial de la señora Mara de Siré Mendieta.
+
+1720
+02:21:15,013 --> 02:21:21,217
+[SPEAKER_08]: La declaración testimonial de ella, obra en la causa, fue recepcionada durante la instrucción.
+
+1721
+02:21:26,043 --> 02:21:41,251
+[Sabrina Namer]: Un segundo, porque usted adelantó algo, dado que se trata de una persona y esta audiencia está siendo reproducida abiertamente, si hay alguna cuestión que esté vinculada a la situación de salud específicamente de la testigo,
+
+1722
+02:21:41,991 --> 02:21:53,451
+[Sabrina Namer]: preferiría que no sea ventilada públicamente en todo caso si se quieren acercar las partes para que la doctora pueda compartir la documentación lo que nos quiere decir
+
+1723
+02:23:31,824 --> 02:23:47,849
+[Sabrina Namer]: Bueno, entonces la señora fiscal nos acercó unas constancias relativas a un testigo, lo vamos a incorporar por secretaría y queda a disposición la información para que las partes puedan expedirse a la próxima audiencia sobre una posible incorporación por lectura en este caso.
+
+1724
+02:23:49,669 --> 02:23:50,409
+[Sabrina Namer]: Doctor Ubeira.
+
+1725
+02:23:54,611 --> 02:23:59,012
+[Sebasti n Ariel Torsisi]: Señora Presidenta, una consideración absolutamente breve.
+
+1726
+02:23:59,605 --> 02:24:07,011
+[Sebasti n Ariel Torsisi]: pero que nosotros tenemos interés, en nombre de mi mandante, que quede constancia en el registro de este tribunal en forma pública.
+
+1727
+02:24:09,013 --> 02:24:24,767
+[Sebasti n Ariel Torsisi]: Como todos sabemos, nuestra mandante es una persona que, aparte de haber sido dos veces Presidenta de la República y Vicepresidente de la Nación, sigue siendo hoy una persona políticamente relevante y sobre...
+
+1728
+02:24:26,194 --> 02:24:39,766
+[Sebasti n Ariel Torsisi]: la que tenemos claramente dentro de esta sala de audiencias y dentro del limitado de nuestras acciones, el deber de exponer cualquier cuestión que afecte su seguridad personal.
+
+1729
+02:24:41,887 --> 02:24:49,174
+[Sebasti n Ariel Torsisi]: La doctora Fernanda Kirchner expresó cuáles fueron las actividades previas
+
+1730
+02:24:50,638 --> 02:24:55,763
+[Sebasti n Ariel Torsisi]: que de alguna manera se generaron y que vinieron en esto que se está ventilando acá.
+
+1731
+02:24:56,844 --> 02:25:13,941
+[Sebasti n Ariel Torsisi]: Nosotros sostenemos que esa violencia no ha cesado, sino que se ha generado una situación de violencia todavía aún más grave por la persona que ha emitido esa acción, que es el actual presidente de la República.
+
+1732
+02:25:15,542 --> 02:25:26,244
+[Sebasti n Ariel Torsisi]: Él ha manifestado en estos días, me encantaría meterle el último clavo al cajón del kirchnerismo con Cristina Kirchner adentro.
+
+1733
+02:25:28,324 --> 02:25:34,926
+[Sebasti n Ariel Torsisi]: Luego, para emparejar las cosas, se sostuvo en una metáfora.
+
+1734
+02:25:37,026 --> 02:25:42,167
+[Sebasti n Ariel Torsisi]: El presidente de la República es el que está a cargo de la seguridad de todos los habitantes de la nación.
+
+1735
+02:25:44,155 --> 02:25:52,365
+[Sebasti n Ariel Torsisi]: De él depende el Ministerio de Seguridad de la Nación, la Policía Federal, los organismos de custodia que tiene nuestra cliente.
+
+1736
+02:25:53,146 --> 02:25:59,694
+[Sebasti n Ariel Torsisi]: Una afirmación de este tipo es una afirmación que excede cualquier ámbito de metáfora.
+
+1737
+02:26:03,272 --> 02:26:26,245
+[Sebasti n Ariel Torsisi]: Entonces, lo único que podemos hacer saber, más allá de las acciones personales que podemos llegar a tomar con respecto al actual presidente de la Nación, es que en este juicio lo que se ventila fundamentalmente es un hecho de violencia que se desencadenó como consecuencia de una serie de acciones políticas que se desarrollaron en el ámbito público.
+
+1738
+02:26:29,046 --> 02:26:32,088
+[Sebasti n Ariel Torsisi]: Y ahora el que las encabeza es el presidente de la República.
+
+1739
+02:26:33,752 --> 02:27:01,194
+[Sebasti n Ariel Torsisi]: Por lo tanto, lo que nosotros queremos hacer saber, no para que los señores jueces decidan nada, pero sí para que quede constancia en el registro de este debate, que la vida de mi cliente y la de las personas que son sus allegados y, como dijo ella, los militantes, también están sujetos a esta violencia que se genera del máximo responsable de la primera magistratura de este país.
+
+1740
+02:27:01,214 --> 02:27:02,515
+[Sebasti n Ariel Torsisi]: Nada más.
+
+1741
+02:27:06,702 --> 02:27:07,402
+[Sabrina Namer]: Muy bien, doctor.
+
+1742
+02:27:07,842 --> 02:27:09,603
+[Sabrina Namer]: Se tienen presentes sus manifestaciones.
+
+1743
+02:27:11,523 --> 02:27:14,144
+[Sabrina Namer]: Vamos entonces a proceder con el cierre de la audiencia.
+
+1744
+02:27:16,084 --> 02:27:29,487
+[Sabrina Namer]: Sencillamente, para cerrar, tenemos que determinar cómo vamos a seguir el miércoles que viene, porque aparentemente habría un paro general de transportes al que se adheriría también la UTA.
+
+1745
+02:27:30,682 --> 02:27:56,027
+[Sabrina Namer]: Entonces, una posibilidad es llevar adelante la audiencia de modo virtual, o eventualmente no tener audiencia ese día, o estar a la espera de lo que decidan los gremios y si va a haber paro total, o sencillamente, si no, si todos tienen posibilidades de llegar a la sala de audiencia con transporte personal, continuamos como todas las audiencias.
+
+1746
+02:27:56,587 --> 02:28:00,288
+[Sabrina Namer]: Pero bueno, lo iremos hablando a lo largo de la semana.
+
+1747
+02:28:02,529 --> 02:28:14,572
+[Sabrina Namer]: La semana que viene entonces tenemos los testigos y otra parte de la audiencia estará dedicada a sustanciar lo que la defensa sostenga y la fiscalía en cuanto a la ampliación de la acusación.
+
+1748
+02:28:14,912 --> 02:28:21,213
+[Sabrina Namer]: Más allá de la modalidad, tenemos ese programa.
+
+1749
+02:28:21,853 --> 02:28:24,394
+[Sabrina Namer]: Bueno, que estén todos muy bien y nos vemos la semana que viene.

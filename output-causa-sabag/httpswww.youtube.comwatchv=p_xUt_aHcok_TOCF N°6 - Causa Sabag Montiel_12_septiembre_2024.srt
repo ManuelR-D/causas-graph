@@ -1,0 +1,4447 @@
+1
+00:00:00,211 --> 00:00:08,115
+[SPEAKER_00]: Guillermo Sebastián Tiseira, tampoco se lo cita, y que se incorporaría por lectura su declaración testimonial de FOJA 114.
+
+2
+00:00:08,675 --> 00:00:20,320
+[SPEAKER_00]: Y finalmente, respecto a los testigos, que serían el cabo Franco y el señor Cristian Iván Castro, no declararon en autos, con lo cual, a partir del desistimiento, directamente no se lo citaría.
+
+3
+00:00:20,340 --> 00:00:22,161
+[Sabrina Namer]: Muy bien, en el presente, doctor.
+
+4
+00:00:22,181 --> 00:00:28,164
+[Sabrina Namer]: Entonces, hacemos pasar al primer testigo del día de hoy, al señor Soria, por favor.
+
+5
+00:01:26,870 --> 00:01:26,950
+[Soria]: Bien.
+
+6
+00:01:36,156 --> 00:01:37,077
+[Sabrina Namer]: Buen día, señor Osoria.
+
+7
+00:01:37,297 --> 00:01:37,877
+[Sabrina Namer]: ¿Me escucha bien?
+
+8
+00:01:38,097 --> 00:01:39,118
+[Julio César Soria]: Buen día.
+
+9
+00:01:39,138 --> 00:01:39,438
+[Sabrina Namer]: ¿Qué tal?
+
+10
+00:01:39,498 --> 00:01:43,220
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg.
+
+11
+00:01:43,801 --> 00:01:51,065
+[Sabrina Namer]: Integramos en esta ocasión el Tribunal Oral Federal Número 6, que está llevando adelante este juicio oral y público al que usted ha sido convocado en calidad de testigo.
+
+12
+00:01:51,806 --> 00:02:02,652
+[Sabrina Namer]: Le hago saber, antes de recibirle declaración, que la ley establece penas de hasta 10 años de prisión para el delito de falso testimonio, que es un delito que se configura cuando el testigo miente o no dice todo lo que sabe.
+
+13
+00:02:03,153 --> 00:02:03,213
+[Sabrina Namer]: ¿Sí?
+
+14
+00:02:04,133 --> 00:02:06,775
+[Sabrina Namer]: Asimismo, la ley establece que le tomemos juramento.
+
+15
+00:02:07,096 --> 00:02:12,060
+[Sabrina Namer]: Le pregunto si jura o promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+16
+00:02:12,800 --> 00:02:13,801
+[Julio César Soria]: Sí, juro.
+
+17
+00:02:14,782 --> 00:02:16,643
+[Sabrina Namer]: Dígame su nombre y apellido completo, por favor.
+
+18
+00:02:17,043 --> 00:02:17,984
+[Julio César Soria]: Julio César Soria.
+
+19
+00:02:21,567 --> 00:02:23,088
+[Sabrina Namer]: ¿Qué edad tiene?
+
+20
+00:02:23,128 --> 00:02:23,569
+[Sabrina Namer]: 49 años.
+
+21
+00:02:25,730 --> 00:02:26,751
+[Sabrina Namer]: ¿Su profesión o ocupación?
+
+22
+00:02:26,771 --> 00:02:28,833
+[Sabrina Namer]: Soy comisario inspector de Policía Federal.
+
+23
+00:02:34,728 --> 00:02:35,549
+[Sabrina Namer]: ¿Dónde prestaba servicios?
+
+24
+00:02:35,589 --> 00:02:36,289
+[Sabrina Namer]: ¿En qué dependencia?
+
+25
+00:02:37,910 --> 00:02:43,373
+[Julio César Soria]: Actualmente estoy en delitos ambientales y al momento de los hechos en la División Intervenciones Judiciales.
+
+26
+00:02:49,016 --> 00:03:00,142
+[Sabrina Namer]: Señor Soria, el personal de tribunal le leyó quiénes son las partes en este debate, le pregunto si las conoce, si tiene con eso alguna relación de amistad, enemistad, es deudor, acreedor o alguna situación que le impida decir la verdad.
+
+27
+00:03:00,682 --> 00:03:01,283
+[Julio César Soria]: No, ninguna.
+
+28
+00:03:01,743 --> 00:03:02,003
+[Sabrina Namer]: Muy bien.
+
+29
+00:03:02,787 --> 00:03:06,890
+[Sabrina Namer]: Su testimonio, señor Sori, ha sido requerido por distintas partes en este debate.
+
+30
+00:03:06,970 --> 00:03:09,252
+[Sabrina Namer]: Va a comenzar a hacerle preguntas al Ministerio Público Fiscal.
+
+31
+00:03:09,813 --> 00:03:10,593
+[Sabrina Namer]: Adelante, doctora.
+
+32
+00:03:11,274 --> 00:03:12,315
+[Dra. López-Puleya]: Muy bien.
+
+33
+00:03:12,335 --> 00:03:13,195
+[Dra. López-Puleya]: Buen día, comisario.
+
+34
+00:03:13,295 --> 00:03:13,736
+[Dra. López-Puleya]: ¿Cómo está?
+
+35
+00:03:13,876 --> 00:03:15,958
+[Dra. López-Puleya]: Buen día, señora.
+
+36
+00:03:16,018 --> 00:03:25,205
+[Dra. López-Puleya]: El día del atentado contra la ex vicepresidenta de la Nación, ¿concurre usted el lugar del hecho?
+
+37
+00:03:25,225 --> 00:03:26,026
+[Dra. López-Puleya]: ¿A qué hora?
+
+38
+00:03:26,046 --> 00:03:27,287
+[Dra. López-Puleya]: ¿Y por pedido de quién?
+
+39
+00:03:29,409 --> 00:03:49,405
+[Julio César Soria]: alrededor de las 21 horas del día de los hechos fuimos desplazados por frecuencia radial por la Dirección General de Operaciones nos convocan al lugar de los hechos en virtud de que se encontró una persona detenida con un arma de fuego que había intentado perpetrar un ilícito
+
+40
+00:03:50,666 --> 00:04:06,959
+[Julio César Soria]: nosotros estábamos distantes del lugar de los hechos alrededor de 30 minutos en vehículo y cuando arribamos al lugar ya tomamos conocimiento de lo que había sucedido y ahí iniciamos las actuaciones ¿Usted abre un acta en esa ocasión?
+
+41
+00:04:07,599 --> 00:04:19,368
+[Dra. López-Puleya]: Sí El acta es el que obra incorporada por lectura 125-126 por lo que habré de remitirme a la misma para ser más
+
+42
+00:04:21,117 --> 00:04:22,878
+[Dra. López-Puleya]: Cortita, en el interrogatorio.
+
+43
+00:04:25,901 --> 00:04:27,582
+[Dra. López-Puleya]: ¿Usted concurre con quién, Soria?
+
+44
+00:04:28,763 --> 00:04:31,285
+[Julio César Soria]: Con el oficial de servicios, que es mi secretario.
+
+45
+00:04:32,666 --> 00:04:37,110
+[Julio César Soria]: En esa oportunidad es el ayudante de Valverde, secundaria de guardia.
+
+46
+00:04:40,393 --> 00:04:42,274
+[Dra. López-Puleya]: Díganos, ¿qué organiza?
+
+47
+00:04:42,394 --> 00:04:43,075
+[Dra. López-Puleya]: ¿Cómo hace?
+
+48
+00:04:43,095 --> 00:04:44,616
+[Dra. López-Puleya]: ¿Estaba ya armada la carpa?
+
+49
+00:04:44,636 --> 00:04:45,517
+[Dra. López-Puleya]: ¿La arma usted?
+
+50
+00:04:45,537 --> 00:04:45,717
+[Dra. López-Puleya]: Sí.
+
+51
+00:04:48,210 --> 00:04:54,872
+[Julio César Soria]: En primera instancia, nosotros cuando tomamos conocimiento, nos desplazamos en el lugar con un vehículo que oficia de oficina móvil.
+
+52
+00:04:57,273 --> 00:05:11,096
+[Julio César Soria]: Arribamos en el lugar, ya estaba la zona estaba resguardada con un dispositivo de seguridad que había sido implementado ya días anteriores al ingreso de la ex vicepresidenta.
+
+53
+00:05:14,017 --> 00:05:15,297
+[Julio César Soria]: Estaba así crujito el lugar.
+
+54
+00:05:16,998 --> 00:05:25,807
+[Julio César Soria]: Si bien había personas policías del servicio, había también concurrido personal que fue en apoyo, dada la magnitud del evento.
+
+55
+00:05:29,351 --> 00:05:32,755
+[Julio César Soria]: El detenido ya se encontraba con personal afectado del servicio.
+
+56
+00:05:33,415 --> 00:05:37,360
+[Dra. López-Puleya]: ¿Quiere decir que cuando usted llega, toma contacto con el detenido?
+
+57
+00:05:37,400 --> 00:05:37,460
+[Dra. López-Puleya]: No.
+
+58
+00:05:38,234 --> 00:05:42,885
+[Julio César Soria]: En primera instancia con el que estaba a cargo del dispositivo de seguridad en el lugar.
+
+59
+00:05:43,166 --> 00:05:43,927
+[Julio César Soria]: ¿Quién era?
+
+60
+00:05:44,869 --> 00:05:47,796
+[Julio César Soria]: En esa oportunidad estaba el principal Fumega.
+
+61
+00:05:50,332 --> 00:06:08,200
+[Julio César Soria]: Bueno, tomo contacto con él, me relata lo que había sucedido, o mejor dicho, lo que tomó conocimiento él del evento que sucedió, y en base a eso iniciamos las operaciones de estilo, se pone en conocimiento del juzgado federal en turno y da las directivas.
+
+62
+00:06:08,521 --> 00:06:11,042
+[Dra. López-Puleya]: ¿Usted es el que pone en conocimiento del juzgado federal de turno?
+
+63
+00:06:11,062 --> 00:06:11,322
+[Dra. López-Puleya]: Sí, sí, sí.
+
+64
+00:06:11,742 --> 00:06:12,342
+[Dra. López-Puleya]: ¿Habla con quién?
+
+65
+00:06:12,382 --> 00:06:13,243
+[Dra. López-Puleya]: ¿Con el secretario?
+
+66
+00:06:13,263 --> 00:06:15,364
+[Julio César Soria]: Con el secretario en primera instancia.
+
+67
+00:06:15,945 --> 00:06:18,046
+[Dra. López-Puleya]: Bueno, ¿qué le ordena el secretario?
+
+68
+00:06:19,367 --> 00:06:22,809
+[Julio César Soria]: Toda la diligencia de rigor respecto del detenido.
+
+69
+00:06:24,009 --> 00:06:25,650
+[Julio César Soria]: Se le hizo saber la existencia de un arma de fuego.
+
+70
+00:06:27,631 --> 00:06:34,455
+[Julio César Soria]: Dispuso la concurrencia de la unidad criminalística, que es de la misma institución.
+
+71
+00:06:37,617 --> 00:06:47,262
+[Julio César Soria]: Y respecto del detenido, bueno, todo el estilo, actúa de derechos, verificar antecedentes, verificar si tiene algún elemento entre sus ropas.
+
+72
+00:06:47,722 --> 00:06:48,982
+[Dra. López-Puleya]: ¿Le leyeron los derechos?
+
+73
+00:06:49,343 --> 00:07:03,449
+[Julio César Soria]: Fue notificado de derechos, se le abrió el acta de estilo, se procedió después a la requisa, mediante la presencia de testigos, y se secuestraron elementos que él poseía entre sus ropas.
+
+74
+00:07:04,270 --> 00:07:06,791
+[Dra. López-Puleya]: Le pregunto algo, la requisa de él,
+
+75
+00:07:07,490 --> 00:07:11,455
+[Dra. López-Puleya]: ¿Ya estaba hecha cuando usted llegó o se hizo en presencia suya?
+
+76
+00:07:11,856 --> 00:07:20,287
+[Julio César Soria]: No, no, cuando cuando yo arribo al lugar, el detenido no se encontraba ahí, estaba a unos metros estaba resguardado
+
+77
+00:07:21,173 --> 00:07:26,277
+[Julio César Soria]: por personal que previamente estaba en servicio de seguridad, ¿sí?
+
+78
+00:07:26,698 --> 00:07:27,819
+[Julio César Soria]: Dada la magnitud del hecho, ¿no?
+
+79
+00:07:28,379 --> 00:07:36,366
+[Julio César Soria]: Bueno, le indico al personal que estaba a cargo del dispositivo, que traigan al detenido.
+
+80
+00:07:36,706 --> 00:07:37,527
+[Julio César Soria]: ¿Quién era, Fumega?
+
+81
+00:07:38,208 --> 00:07:41,891
+[Julio César Soria]: Yo, no, yo le indico a él que lo acerque al lugar de la sede.
+
+82
+00:07:41,911 --> 00:07:43,672
+[Dra. López-Puleya]: Fumega, que se lo acerque a usted, sí.
+
+83
+00:07:43,692 --> 00:07:43,853
+[Julio César Soria]: Sí, sí.
+
+84
+00:07:44,583 --> 00:07:54,588
+[Julio César Soria]: Estaba en un móvil, lo traen en un móvil y ya estando en el móvil ya convocamos a los testigos de actas y ahí se inicia bajo todas las formalidades la requisa.
+
+85
+00:07:55,608 --> 00:08:03,232
+[Dra. López-Puleya]: ¿Ante usted o lo delegó en algún personal de los que estaban policial o bien de investigaciones?
+
+86
+00:08:04,051 --> 00:08:26,178
+[Julio César Soria]: Sí, había, yo estaba con mi secretario, que la ayudante de Valverde tiene esa oportunidad, estaba él detenido, lo dijimos descender del móvil, se armó un gazebo para resguardar el lugar y
+
+87
+00:08:27,730 --> 00:08:43,997
+[Julio César Soria]: y todo el procedimiento, y junto con mi secretario, él iba tomando nota de los elementos de la requisa, con los testigos, y después también convocamos a personal de cibercrimen, porque se encontró un teléfono celular.
+
+88
+00:08:44,457 --> 00:08:48,218
+[Dra. López-Puleya]: Perfecto.
+
+89
+00:08:48,258 --> 00:08:50,399
+[Dra. López-Puleya]: Pregunto, los testigos, ¿quién los convocó?
+
+90
+00:08:50,419 --> 00:08:52,880
+[Julio César Soria]: Fue por nosotros, los testigos.
+
+91
+00:08:53,238 --> 00:09:02,220
+[Dra. López-Puleya]: Claro, lo que le voy a pedir es, como yo sé que usted trabaja en persona o por delegación, si los buscó usted, si mandó a algún otro policía a buscarlos.
+
+92
+00:09:02,661 --> 00:09:03,601
+[Julio César Soria]: No, yo no los busqué.
+
+93
+00:09:03,821 --> 00:09:09,042
+[Julio César Soria]: Seguramente le habré indicado a mi secretario como personal secundante de que convoquen dos testigos hábiles.
+
+94
+00:09:09,442 --> 00:09:11,883
+[Dra. López-Puleya]: ¿Usted sabe de dónde salieron los testigos?
+
+95
+00:09:11,903 --> 00:09:17,985
+[Julio César Soria]: Seguramente de ahí, del lugar.
+
+96
+00:09:18,705 --> 00:09:19,925
+[Julio César Soria]: Fueron tomados de ahí, del lugar.
+
+97
+00:09:20,145 --> 00:09:22,526
+[Dra. López-Puleya]: Bueno, entonces eso se lo tengo que preguntar a Valverde.
+
+98
+00:09:29,150 --> 00:09:32,111
+[Dra. López-Puleya]: ¿Qué recuerda que se secuestró en poder?
+
+99
+00:09:32,331 --> 00:09:33,231
+[Dra. López-Puleya]: ¿Lo vio al detenido?
+
+100
+00:09:33,651 --> 00:09:35,152
+[Julio César Soria]: Sí.
+
+101
+00:09:35,172 --> 00:09:36,233
+[Dra. López-Puleya]: ¿Estaba vestido?
+
+102
+00:09:36,253 --> 00:09:37,413
+[Julio César Soria]: Estaba vestido.
+
+103
+00:09:37,633 --> 00:09:38,314
+[Dra. López-Puleya]: ¿O desvestido?
+
+104
+00:09:38,734 --> 00:09:39,054
+[Julio César Soria]: Vestido.
+
+105
+00:09:40,154 --> 00:09:41,695
+[Dra. López-Puleya]: ¿Ustedes lo mandaron a desvestir?
+
+106
+00:09:43,256 --> 00:09:43,416
+[Julio César Soria]: No.
+
+107
+00:09:44,716 --> 00:09:46,017
+[Dra. López-Puleya]: ¿Alguien lo mandó a desvestir?
+
+108
+00:09:46,037 --> 00:09:50,499
+[Julio César Soria]: En el momento del procedimiento que se realizó ahí en el lugar, siempre estuvo vestido.
+
+109
+00:09:51,971 --> 00:10:02,759
+[Dra. López-Puleya]: Bueno, entonces lo que usted me quiere decir es que hubo como dos momentos dentro del procedimiento, el que hicieron ustedes y el que después hizo investigaciones.
+
+110
+00:10:02,779 --> 00:10:08,284
+[Julio César Soria]: En el lugar del hecho se revisó la lectura de derechos y la requisa.
+
+111
+00:10:09,184 --> 00:10:10,986
+[Dra. López-Puleya]: Solo lectura del hecho y requisa.
+
+112
+00:10:11,046 --> 00:10:11,806
+[Julio César Soria]: Y requisa.
+
+113
+00:10:11,846 --> 00:10:14,469
+[Dra. López-Puleya]: ¿Usted en ningún momento lo vio al detenido en calzoncillos?
+
+114
+00:10:15,109 --> 00:10:15,209
+[Julio César Soria]: No.
+
+115
+00:10:16,230 --> 00:10:16,310
+[Dra. López-Puleya]: No.
+
+116
+00:10:17,934 --> 00:10:19,216
+[Dra. López-Puleya]: ¿Vino investigaciones?
+
+117
+00:10:19,236 --> 00:10:20,977
+[Julio César Soria]: Yo pertenezco a investigaciones.
+
+118
+00:10:20,997 --> 00:10:23,640
+[Dra. López-Puleya]: Ay, no.
+
+119
+00:10:23,700 --> 00:10:24,561
+[Dra. López-Puleya]: Policía científica.
+
+120
+00:10:25,282 --> 00:10:26,964
+[Julio César Soria]: Policía científica concurrió.
+
+121
+00:10:27,604 --> 00:10:29,466
+[Dra. López-Puleya]: Te ves llegar a policía científica.
+
+122
+00:10:29,847 --> 00:10:30,007
+[Julio César Soria]: Sí, sí.
+
+123
+00:10:31,870 --> 00:10:32,751
+[Dra. López-Puleya]: ¿Ve quién llega?
+
+124
+00:10:33,151 --> 00:10:33,692
+[Dra. López-Puleya]: ¿Qué peritos?
+
+125
+00:10:33,752 --> 00:10:34,693
+[Dra. López-Puleya]: No hace falta el nombre.
+
+126
+00:10:34,713 --> 00:10:35,614
+[Dra. López-Puleya]: ¿Qué especialidad?
+
+127
+00:10:38,737 --> 00:10:43,022
+[Julio César Soria]: La unidad criminalística concurre a cargo de un oficial.
+
+128
+00:10:44,123 --> 00:10:48,928
+[Julio César Soria]: Y también es secundado por diferente personal de diversas especialidades.
+
+129
+00:10:50,870 --> 00:10:52,932
+[Julio César Soria]: La unidad criminalística tiene un médico elegista.
+
+130
+00:10:54,053 --> 00:11:03,516
+[Julio César Soria]: también, y tiene peritos de otras especialidades, llámese balística, rastro, química, rastro, todos los que lo integran.
+
+131
+00:11:03,596 --> 00:11:11,018
+[Dra. López-Puleya]: Ahora, cuando trabaja criminalística, ¿usted estaba presente o seguía?
+
+132
+00:11:11,298 --> 00:11:12,619
+[Julio César Soria]: No, no, no.
+
+133
+00:11:12,659 --> 00:11:12,939
+[Dra. López-Puleya]: ¿Se va?
+
+134
+00:11:13,819 --> 00:11:17,000
+[Julio César Soria]: No, o sea, estoy en el lugar de los hechos, pero no presencia.
+
+135
+00:11:17,020 --> 00:11:18,500
+[Dra. López-Puleya]: No presencia a lo que pasa.
+
+136
+00:11:19,081 --> 00:11:22,762
+[Dra. López-Puleya]: Y lo que vuelca en el acta, que está incorporada por lectura, tiene
+
+137
+00:11:24,920 --> 00:11:25,880
+[Dra. López-Puleya]: ¿Quién se lo dice?
+
+138
+00:11:27,881 --> 00:11:29,481
+[Julio César Soria]: ¿En mi acta o en el acta de...?
+
+139
+00:11:29,561 --> 00:11:36,142
+[Dra. López-Puleya]: No, usted tiene un acta en la que hace constar un montón de circunstancias del procedimiento.
+
+140
+00:11:36,602 --> 00:11:51,345
+[Dra. López-Puleya]: Entre ellas, algunos testigos que aparecen y que dicen ser testigos del hecho, y lo que se secuestra, los que llegan de criminalística...
+
+141
+00:11:52,931 --> 00:11:57,434
+[Julio César Soria]: Sí, lo que consta en el acta, sí fue tomada por mi secretario, por el ayuntamiento de Valverde.
+
+142
+00:11:57,955 --> 00:11:58,815
+[Julio César Soria]: Él iba anotando.
+
+143
+00:11:59,356 --> 00:12:00,016
+[Julio César Soria]: Él iba anotando.
+
+144
+00:12:00,076 --> 00:12:02,798
+[Julio César Soria]: Iba anotando en un borrador y después se volcaba el acta.
+
+145
+00:12:03,619 --> 00:12:09,483
+[Julio César Soria]: Y después se volca en el acta que se... El acta definitiva, el acta de circunstancia que... Que se tipea.
+
+146
+00:12:10,163 --> 00:12:11,184
+[Julio César Soria]: Se tipea en el computador.
+
+147
+00:12:11,845 --> 00:12:14,446
+[Dra. López-Puleya]: ¿Desde una computadora ya en dependencia policial o ahí?
+
+148
+00:12:15,146 --> 00:12:16,727
+[Dra. López-Puleya]: En el lugar.
+
+149
+00:12:17,367 --> 00:12:18,147
+[Julio César Soria]: Ah, en el lugar.
+
+150
+00:12:18,767 --> 00:12:20,928
+[Julio César Soria]: Es una oficina judicial móvil.
+
+151
+00:12:21,588 --> 00:12:22,288
+[Julio César Soria]: Sí.
+
+152
+00:12:22,468 --> 00:12:26,990
+[Julio César Soria]: Que tiene suministro de electricidad.
+
+153
+00:12:27,630 --> 00:12:29,570
+[Julio César Soria]: Se va con una notebook y se tipea ahí.
+
+154
+00:12:30,851 --> 00:12:41,174
+[Julio César Soria]: Las anotaciones las hacen a mano en una tablilla para tener detalles de todos los elementos que son necesarios después de volcarlo en el acta.
+
+155
+00:12:45,854 --> 00:12:51,096
+[Dra. López-Puleya]: ¿qué recuerda significativo para usted?
+
+156
+00:12:51,116 --> 00:13:04,239
+[Dra. López-Puleya]: ya sabemos que científica trabaja por su cuenta usted está en otro lado los testigos del hecho que están insertos en el acta ¿los recoge usted o los recoge su ayudante?
+
+157
+00:13:04,339 --> 00:13:10,721
+[Julio César Soria]: no, los recojo yo teniendo un panorama del lugar
+
+158
+00:13:11,538 --> 00:13:16,021
+[Julio César Soria]: Una de las delictivas que me dan por parte del juzgado es la obtención de testigos.
+
+159
+00:13:18,143 --> 00:13:23,967
+[Julio César Soria]: Yo primero tomo contacto con uno, me refiero a cómo fue la mecánica de los eventos,
+
+160
+00:13:25,152 --> 00:13:35,635
+[Julio César Soria]: Indago a varias personas más, y creo que eran en total de cinco personas en ese momento, las que refirieron a haber presenciado el... Y esas son las que insertan el acta.
+
+161
+00:13:35,775 --> 00:13:39,817
+[Dra. López-Puleya]: Las que están insertadas en el acta.
+
+162
+00:13:39,877 --> 00:13:45,238
+[Dra. López-Puleya]: Después, la gente de Científica, ¿fue a contarle conclusiones o no?
+
+163
+00:13:45,759 --> 00:13:50,280
+[Dra. López-Puleya]: Independientemente del acta que hizo Científica, que también está incorporada por Lectura Fojas...
+
+164
+00:13:52,474 --> 00:13:54,375
+[Dra. López-Puleya]: No, yo para avisar a las partes.
+
+165
+00:13:56,896 --> 00:14:00,158
+[Dra. López-Puleya]: ¿Le fueron y le comentaron cuáles fueron las conclusiones?
+
+166
+00:14:00,178 --> 00:14:02,079
+[Dra. López-Puleya]: ¿Usted recuerda lo que le dijeron?
+
+167
+00:14:02,099 --> 00:14:06,041
+[Julio César Soria]: En ese momento, la descripción del arma de fuego.
+
+168
+00:14:06,882 --> 00:14:09,203
+[Julio César Soria]: Pero ya cuestiones técnicas o científicas, no.
+
+169
+00:14:09,443 --> 00:14:15,086
+[Julio César Soria]: Ellos, yo sé que utilizan términos, pero los vuelcan de acuerdo a su expertise en su propia acta.
+
+170
+00:14:15,686 --> 00:14:16,807
+[Dra. López-Puleya]: Se los pregunto a ellos.
+
+171
+00:14:17,267 --> 00:14:17,827
+[Julio César Soria]: Sí.
+
+172
+00:14:17,847 --> 00:14:18,028
+[Dra. López-Puleya]: Bueno.
+
+173
+00:14:18,708 --> 00:14:18,728
+[Dra. López-Puleya]: Y...
+
+174
+00:14:19,995 --> 00:14:25,376
+[Dra. López-Puleya]: Otra cosa hizo usted de... ¿Le hizo firmar usted a los testigos?
+
+175
+00:14:26,276 --> 00:14:28,977
+[Julio César Soria]: Sí.
+
+176
+00:14:29,037 --> 00:14:36,279
+[Dra. López-Puleya]: ¿Le puedo exhibir el acta que está incorporada para que diga si reconoce su firma y la de los dos testigos del hecho?
+
+177
+00:14:36,299 --> 00:14:40,460
+[Dra. López-Puleya]: Sí, doctora.
+
+178
+00:14:41,580 --> 00:14:42,080
+[Dra. López-Puleya]: ¿Puedo hacerlo?
+
+179
+00:14:42,140 --> 00:14:42,200
+[Dra. López-Puleya]: Sí.
+
+180
+00:14:46,740 --> 00:14:48,382
+[Sabrina Namer]: Lo tenemos disponible por secretario.
+
+181
+00:14:48,482 --> 00:14:49,002
+[Dra. López-Puleya]: Está mencionado, ¿no?
+
+182
+00:14:49,022 --> 00:14:49,483
+[Dra. López-Puleya]: Está su firma ahí.
+
+183
+00:14:49,503 --> 00:14:49,703
+[Dra. López-Puleya]: Perfecto.
+
+184
+00:14:49,763 --> 00:14:50,063
+[Dra. López-Puleya]: Perfecto.
+
+185
+00:15:17,193 --> 00:15:17,794
+[Dra. López-Puleya]: Reconoció.
+
+186
+00:15:20,175 --> 00:15:22,416
+[Dra. López-Puleya]: ¿Usted recuerda haber hablado algo con el detenido?
+
+187
+00:15:22,436 --> 00:15:27,538
+[Julio César Soria]: Los datos de la afiliación, para identificarlo.
+
+188
+00:15:28,338 --> 00:15:32,320
+[Dra. López-Puleya]: ¿Recuerda haber observado alguna lesión en su cara?
+
+189
+00:15:32,380 --> 00:15:32,480
+[Dra. López-Puleya]: No.
+
+190
+00:15:33,557 --> 00:15:56,061
+[Julio César Soria]: Sí, en el rostro, porque cuando nosotros llegamos, uno de los detalles que me fumega es que había sido, en el momento de que se produjo esto, había sido tomado por mismos civiles que estaban ahí en el lugar.
+
+191
+00:15:56,681 --> 00:15:59,301
+[Dra. López-Puleya]: Bueno, pero usted recuerda haberle visto las lesiones.
+
+192
+00:15:59,681 --> 00:16:00,322
+[Julio César Soria]: Sí, en el rostro.
+
+193
+00:16:01,402 --> 00:16:01,842
+[Dra. López-Puleya]: ¿Recuerda...?
+
+194
+00:16:03,011 --> 00:16:04,071
+[Dra. López-Puleya]: Si habló algo con él.
+
+195
+00:16:07,392 --> 00:16:09,912
+[Julio César Soria]: Las preguntas que se le hicieron es para identificarlo, nada más.
+
+196
+00:16:10,392 --> 00:16:10,913
+[Dra. López-Puleya]: Nada más.
+
+197
+00:16:11,553 --> 00:16:17,434
+[Dra. López-Puleya]: ¿Él manifestó alguna cosa en relación al hecho o no?
+
+198
+00:16:17,494 --> 00:16:17,814
+[Dra. López-Puleya]: Nada.
+
+199
+00:16:19,274 --> 00:16:23,295
+[Dra. López-Puleya]: Entre los datos que le preguntaron, ¿le preguntaron su domicilio particular?
+
+200
+00:16:24,055 --> 00:16:25,295
+[Julio César Soria]: Sí, sí.
+
+201
+00:16:25,355 --> 00:16:27,456
+[Dra. López-Puleya]: ¿Recuerda cuál fue el domicilio que él dio?
+
+202
+00:16:27,476 --> 00:16:27,536
+[Dra. López-Puleya]: Eh...
+
+203
+00:16:34,053 --> 00:17:00,367
+[Dra. López-Puleya]: concretamente no le voy a leer el acta y usted me dice si recuerda que era ese domicilio Terrada 2315 el nombre si, Terrada era Terrada recuerda haber informado este domicilio a la autoridad judicial si recuerda a no ser que le haya tocado a usted si la autoridad judicial ordenó un allanamiento en este domicilio
+
+204
+00:17:01,937 --> 00:17:04,198
+[Dra. López-Puleya]: ¿sabe qué resultado dio ese allanamiento?
+
+205
+00:17:05,438 --> 00:17:27,863
+[Julio César Soria]: resultado fue negativo porque ahí recibían era una vivienda con dos plantas y recibían creo que era un local comercial en una planta baja y planta alta una familia recibía pero este es el domicilio que dio que informó él, sí bueno, ¿recuerda haber visto un aparato celular?
+
+206
+00:17:28,623 --> 00:17:28,703
+[Julio César Soria]: sí
+
+207
+00:17:30,832 --> 00:17:33,514
+[Dra. López-Puleya]: ¿Recuerda que haya tenido alguna parte dañada?
+
+208
+00:17:35,136 --> 00:17:35,256
+[Julio César Soria]: No.
+
+209
+00:17:39,119 --> 00:17:41,901
+[Dra. López-Puleya]: ¿Se ocuparon los peritos de la especialidad?
+
+210
+00:17:41,961 --> 00:17:42,882
+[Julio César Soria]: Sí, sí, sí.
+
+211
+00:17:42,922 --> 00:17:47,706
+[Julio César Soria]: Se fueron convocados al efecto personal del Departamento de Ciberclima.
+
+212
+00:17:47,786 --> 00:17:48,227
+[Dra. López-Puleya]: Sí, sí.
+
+213
+00:17:49,648 --> 00:17:49,788
+[Dra. López-Puleya]: Bueno.
+
+214
+00:17:58,383 --> 00:18:03,373
+[Dra. López-Puleya]: ese mismo día en ese momento tomó conocimiento de otro domicilio del detenido
+
+215
+00:18:04,089 --> 00:18:33,082
+[Julio César Soria]: Sí, en el desarrollo de las actuaciones ingresa un llamado telefónico a Gepatura originario de la Policía de la Provincia la localidad creo que era San Martín donde informaba de que en una dependencia de la Policía de la Provincia se apersonó el inquilino creo el propietario de una vivienda en provincia
+
+216
+00:18:34,360 --> 00:18:39,902
+[Julio César Soria]: que informó de que le estaba alquilando al detenido.
+
+217
+00:18:40,382 --> 00:18:41,743
+[Julio César Soria]: ¿Eso quién se lo comunica a usted?
+
+218
+00:18:43,463 --> 00:18:45,144
+[Julio César Soria]: Un llamado telefónico en ingreso de jefatura.
+
+219
+00:18:58,769 --> 00:19:00,990
+[Dra. López-Puleya]: ¿Cuando usted llegó, vio el arma o no?
+
+220
+00:19:03,510 --> 00:19:12,193
+[Julio César Soria]: sí, pude observar que se encontraba el arma en la vereda ¿estaba resguardada?
+
+221
+00:19:13,334 --> 00:19:20,976
+[Julio César Soria]: por la persona policial que estaba en el dispositivo de seguridad antes del arribo de nuestro ¿se podía ver o estaba tapada?
+
+222
+00:19:21,856 --> 00:19:32,240
+[Dra. López-Puleya]: se podía observar yo observé que se estaba un arma de fuego era una pistola era una pistola, perfecto pero recuerda que haya habido algún nylon que la tapaba por arriba o no
+
+223
+00:19:33,241 --> 00:19:33,341
+[Mesa Juan Ramón]: No.
+
+224
+00:19:33,381 --> 00:19:33,421
+[Mesa Juan Ramón]: No.
+
+225
+00:19:33,441 --> 00:19:46,726
+[Dra. López-Puleya]: Es todo, vuestra señoría.
+
+226
+00:19:47,066 --> 00:19:49,647
+[Dra. López-Puleya]: No voy a preguntar más.
+
+227
+00:19:49,687 --> 00:19:49,987
+[Sabrina Namer]: Muy bien.
+
+228
+00:19:50,367 --> 00:19:51,207
+[Sabrina Namer]: El resto de las partes.
+
+229
+00:19:51,227 --> 00:19:52,428
+[Sabrina Namer]: Doctor Hubeira.
+
+230
+00:19:53,248 --> 00:19:53,768
+[Sabrina Namer]: Doctora.
+
+231
+00:19:54,428 --> 00:19:55,589
+[SPEAKER_10]: Gracias, señora presidenta.
+
+232
+00:19:56,049 --> 00:19:58,170
+[SPEAKER_10]: No, simplemente que me llamó la atención, ya que
+
+233
+00:20:00,000 --> 00:20:03,741
+[SPEAKER_10]: Reconoce la firma en el acta de FOJA 125.
+
+234
+00:20:03,781 --> 00:20:17,406
+[SPEAKER_10]: La fiscal, ante un olvido de la dirección, le leyó la parte pertinente, pero ante la pregunta concreta respecto a si el celular secuestrado se encontraba dañado, usted afirmó no.
+
+235
+00:20:18,146 --> 00:20:27,910
+[SPEAKER_10]: Entonces quiero leer, señora presidenta, FOJA 126, tres últimos renglones comenzando desde abajo.
+
+236
+00:20:29,286 --> 00:20:35,728
+[SPEAKER_10]: Se procedió al secuestro de un teléfono celular Samsung SMA50, chip de la empresa Movistar.
+
+237
+00:20:35,868 --> 00:20:36,768
+[SPEAKER_10]: Espéreme un segundo, doctora.
+
+238
+00:20:36,788 --> 00:20:46,411
+[Soria]: Sí, doctora, adelante.
+
+239
+00:20:56,373 --> 00:21:05,959
+[SPEAKER_10]: Se procedió entonces al secuestro del teléfono celular Samsung, indica exactamente memoria Scandic, chip de la empresa Movistar, con su pantalla dañada.
+
+240
+00:21:07,581 --> 00:21:08,401
+[SPEAKER_10]: ¿Lo recuerda ahora?
+
+241
+00:21:09,422 --> 00:21:09,902
+[SPEAKER_10]: Bueno, muchas gracias.
+
+242
+00:21:09,922 --> 00:21:10,883
+[SPEAKER_10]: No hay más preguntas.
+
+243
+00:21:12,424 --> 00:21:18,288
+[Doctor Marano]: Sí, señor presidente.
+
+244
+00:21:20,950 --> 00:21:21,450
+[Julio César Soria]: Buen día, ¿cómo está?
+
+245
+00:21:22,043 --> 00:21:25,525
+[Doctor Marano]: Bien, me quisiera preguntar sobre su llegada a la escena.
+
+246
+00:21:25,686 --> 00:21:29,488
+[Doctor Marano]: ¿Recuerda si estaba presente algún otro oficial superior de la Policía Federal?
+
+247
+00:21:33,211 --> 00:21:40,276
+[Julio César Soria]: Fue un hecho de características muy particulares y había más personal policial.
+
+248
+00:21:41,076 --> 00:21:46,820
+[Doctor Marano]: Yo me refiero específicamente a algún oficial superior, comisario, comisario mayor, comisario inspector.
+
+249
+00:21:47,401 --> 00:21:48,361
+[Julio César Soria]: Sí, sí, estaban.
+
+250
+00:21:48,421 --> 00:21:48,662
+[Doctor Marano]: ¿Quiénes?
+
+251
+00:21:49,597 --> 00:22:00,403
+[Julio César Soria]: y varios que tomaron conocimiento y se acercaron para hacer la disposición de las diferentes especialidades que puedan llegar a ser convocadas.
+
+252
+00:22:01,023 --> 00:22:01,744
+[Doctor Marano]: ¿Recuerda los nombres?
+
+253
+00:22:01,764 --> 00:22:07,167
+[Julio César Soria]: Estaba el subjefe, el subjefe del presente.
+
+254
+00:22:08,147 --> 00:22:10,689
+[Doctor Marano]: ¿Recuerda cómo se llama el subjefe o cómo se llamaba en ese momento?
+
+255
+00:22:10,709 --> 00:22:13,190
+[Doctor Marano]: Si es que ya lo ves.
+
+256
+00:22:13,710 --> 00:22:16,352
+[Doctor Marano]: Dígame, ¿había alguien más?
+
+257
+00:22:17,383 --> 00:22:45,635
+[Julio César Soria]: que estaba el superintendente de investigaciones el señor Añamando y después personal de la supervivencia urbana que eran los que tenían a su cargo el dispositivo de seguridad y de la contención no recuerda los nombres de ninguno de ellos de los oficiales superiores al menos comisario Espíritu Rinaldi uno de ellos
+
+258
+00:22:48,680 --> 00:22:50,501
+[Doctor Marano]: ¿Recuerda si estaba presente el comisario Carbone?
+
+259
+00:22:51,442 --> 00:22:51,862
+[Julio César Soria]: ¿Perdón, cómo?
+
+260
+00:22:52,262 --> 00:22:54,864
+[Doctor Marano]: El comisario Carbone, ¿recuerda si estaba presente?
+
+261
+00:22:54,884 --> 00:22:58,086
+[Julio César Soria]: Yo sé que después concurrió.
+
+262
+00:22:58,826 --> 00:23:00,587
+[Doctor Marano]: Pero usted no lo vio concretamente, quiero decir.
+
+263
+00:23:00,747 --> 00:23:03,049
+[Julio César Soria]: Lo vi después, pero no estaba al momento de la intervención.
+
+264
+00:23:04,149 --> 00:23:04,970
+[Doctor Marano]: ¿En qué momento lo vio?
+
+265
+00:23:06,571 --> 00:23:09,192
+[Julio César Soria]: El procedimiento se prolongó por varias horas.
+
+266
+00:23:09,993 --> 00:23:13,895
+[Julio César Soria]: Concretamente, el horario en particular no recuerdo, pero sí fue a posteriori.
+
+267
+00:23:14,819 --> 00:23:15,159
+[Doctor Marano]: Entiendo.
+
+268
+00:23:15,339 --> 00:23:22,261
+[Doctor Marano]: En el momento del traslado del detenido, como usted nos explicó, desde el móvil hacia, entiendo, la carpa, ¿lo vio presente?
+
+269
+00:23:24,281 --> 00:23:24,561
+[Julio César Soria]: ¿A quién?
+
+270
+00:23:24,921 --> 00:23:25,402
+[Doctor Marano]: A Carbone.
+
+271
+00:23:26,262 --> 00:23:27,082
+[Julio César Soria]: Sí, estaba.
+
+272
+00:23:27,102 --> 00:23:28,142
+[Doctor Marano]: ¿Estaba presente en ese momento?
+
+273
+00:23:28,542 --> 00:23:30,743
+[Doctor Marano]: ¿Lo vio interactuar con el detenido en algún momento?
+
+274
+00:23:30,963 --> 00:23:31,503
+[Julio César Soria]: No.
+
+275
+00:23:31,543 --> 00:23:31,843
+[Doctor Marano]: Muy bien.
+
+276
+00:23:32,183 --> 00:23:32,923
+[Doctor Marano]: No tengo más preguntas.
+
+277
+00:23:32,943 --> 00:23:39,145
+[Sabrina Namer]: Doctora, si me permite.
+
+278
+00:23:39,165 --> 00:23:39,505
+[Dra. López-Puleya]: Adelante, doctora.
+
+279
+00:23:42,609 --> 00:23:52,737
+[Dra. López-Puleya]: A preguntas de la defensora, que le leyó bien, evidentemente sí, se puso eso en el acta, yo le quiero preguntar sobre una aclaración que usted me dijo.
+
+280
+00:23:53,438 --> 00:24:03,566
+[Dra. López-Puleya]: ¿Esto corresponde a lo que usted vio o a lo que los peritos de Cibercrimen le dijeron?
+
+281
+00:24:04,187 --> 00:24:05,008
+[Julio César Soria]: A lo que se indicaron.
+
+282
+00:24:05,789 --> 00:24:07,550
+[Dra. López-Puleya]: a lo que ellos indicaron.
+
+283
+00:24:07,590 --> 00:24:15,216
+[Dra. López-Puleya]: Entonces, usted no vio el teléfono roto, sino que el periódico... No lo tuve en mis manos.
+
+284
+00:24:16,397 --> 00:24:24,864
+[Julio César Soria]: Las cosas que yo vuelco son para tener una idea de los elementos que se van anexando a las actuaciones.
+
+285
+00:24:25,184 --> 00:24:32,330
+[Julio César Soria]: En este caso, el que tuvo contacto es el personal de Cibercrimen, el que me dio las indicaciones y que estuvo manipulado fue el personal idóneo.
+
+286
+00:24:32,766 --> 00:24:33,426
+[Dra. López-Puleya]: Perfecto.
+
+287
+00:24:35,047 --> 00:24:46,275
+[Dra. López-Puleya]: Otra preguntita, respecto de los comisarios o de más trayectoria que usted o de más jerarquía que estaban en el lugar del hecho, ¿tuvieron alguna intervención?
+
+288
+00:24:46,295 --> 00:24:47,796
+[Julio César Soria]: No, ninguna.
+
+289
+00:24:47,836 --> 00:24:52,799
+[Julio César Soria]: Se pusieron de posición para brindarme los servicios que sean necesarios.
+
+290
+00:24:53,840 --> 00:24:54,180
+[Dra. López-Puleya]: ¿Nada más?
+
+291
+00:24:54,360 --> 00:24:54,680
+[Julio César Soria]: Nada más.
+
+292
+00:24:55,461 --> 00:24:57,442
+[Dra. López-Puleya]: Ok, muchas gracias.
+
+293
+00:25:01,180 --> 00:25:03,181
+[Sabrina Namer]: ¿Querés hacer una pregunta?
+
+294
+00:25:04,322 --> 00:25:04,982
+[SPEAKER_12]: Sí, doctora.
+
+295
+00:25:05,002 --> 00:25:05,382
+[Sabrina Namer]: Adelante.
+
+296
+00:25:06,563 --> 00:25:06,763
+[SPEAKER_12]: ¿Qué tal?
+
+297
+00:25:06,783 --> 00:25:07,023
+[SPEAKER_12]: Buen día.
+
+298
+00:25:07,344 --> 00:25:07,684
+[SPEAKER_12]: ¿Cómo anda?
+
+299
+00:25:07,804 --> 00:25:08,884
+[SPEAKER_12]: ¿Cuánto tiempo?
+
+300
+00:25:08,924 --> 00:25:09,485
+[SPEAKER_12]: Consulta.
+
+301
+00:25:09,585 --> 00:25:11,646
+[SPEAKER_12]: ¿Desde qué hora hasta qué hora estuvo en el lugar del hecho?
+
+302
+00:25:12,587 --> 00:25:13,287
+[SPEAKER_12]: Aproximadamente.
+
+303
+00:25:14,468 --> 00:25:18,050
+[Julio César Soria]: Estuvimos hasta entrar a la madrugada.
+
+304
+00:25:19,470 --> 00:25:20,231
+[SPEAKER_12]: ¿Aproximadamente?
+
+305
+00:25:21,552 --> 00:25:25,614
+[Julio César Soria]: En el acta de figurar del cierre.
+
+306
+00:25:25,874 --> 00:25:28,436
+[SPEAKER_12]: Y yo calculo... ¿Un horario estimativo?
+
+307
+00:25:29,596 --> 00:25:30,397
+[Julio César Soria]: Y fue...
+
+308
+00:25:33,940 --> 00:25:39,442
+[Julio César Soria]: El procedimiento se habrá desarrollado alrededor de 5 horas, de las 21 hasta las 2, 3 de la mañana seguramente.
+
+309
+00:25:40,703 --> 00:25:42,543
+[Julio César Soria]: Igual continúa el procedimiento.
+
+310
+00:25:42,563 --> 00:25:49,486
+[Julio César Soria]: Ahí nosotros levantamos las actuaciones y nos trasladamos hasta la dependencia y se siguió trabajando.
+
+311
+00:25:51,087 --> 00:25:53,868
+[Julio César Soria]: Con la digerencia propia del sumario policial.
+
+312
+00:25:55,368 --> 00:25:57,289
+[Julio César Soria]: Los reglamentos, todo, se siguió trabajando.
+
+313
+00:26:00,509 --> 00:26:05,471
+[Julio César Soria]: En el lugar también se siguió trabajando, con reglamento de cámaras, testigos, al día siguiente también se siguió.
+
+314
+00:26:08,553 --> 00:26:12,035
+[SPEAKER_12]: ¿El día del hecho, usted en ese horario se retiró en algún momento del gazebo?
+
+315
+00:26:12,855 --> 00:26:12,995
+[Julio César Soria]: No.
+
+316
+00:26:15,076 --> 00:26:17,198
+[SPEAKER_12]: ¿Recuerda cuántas personas ingresaron a ese lugar?
+
+317
+00:26:17,878 --> 00:26:18,418
+[Julio César Soria]: ¿Al gazebo?
+
+318
+00:26:18,558 --> 00:26:18,758
+[SPEAKER_12]: Sí.
+
+319
+00:26:19,319 --> 00:26:20,759
+[Julio César Soria]: ¿Y los técnicos, los testigos?
+
+320
+00:26:20,779 --> 00:26:22,841
+[Julio César Soria]: ¿Estaba mi secretario?
+
+321
+00:26:26,222 --> 00:26:27,483
+[SPEAKER_12]: Aproximadamente cuántas personas.
+
+322
+00:26:28,517 --> 00:26:38,524
+[Julio César Soria]: No tengo, a ciencia cierta, la cantidad de personas del cibercrimen, pero los dos testigos, mi secretario... ¿Un número estimativo?
+
+323
+00:26:41,907 --> 00:26:45,189
+[Julio César Soria]: No, no, no, era menos de 10 personas.
+
+324
+00:26:45,590 --> 00:26:46,530
+[SPEAKER_12]: ¿Menos de 10 personas?
+
+325
+00:26:50,433 --> 00:26:53,916
+[SPEAKER_12]: ¿Quién era la persona que estaba a cargo del ingreso al gaseo?
+
+326
+00:26:55,016 --> 00:26:55,537
+[SPEAKER_12]: ¿Del ingreso?
+
+327
+00:26:55,677 --> 00:26:55,757
+[SPEAKER_12]: Sí.
+
+328
+00:26:57,371 --> 00:26:58,492
+[Julio César Soria]: No, no había ninguna persona a cargo.
+
+329
+00:26:58,752 --> 00:26:59,493
+[SPEAKER_12]: ¿No había ninguna persona?
+
+330
+00:27:00,014 --> 00:27:03,017
+[SPEAKER_12]: O sea que cualquier persona podía... No, no, no, no, no.
+
+331
+00:27:03,377 --> 00:27:13,228
+[Julio César Soria]: Estaba mi secretario que estaba tomando nota y yo tenía personal que estaba de apoyo, en la seguridad del dispositivo, que no permitía el ingreso de otra persona que no fuera de las autorizadas.
+
+332
+00:27:13,248 --> 00:27:16,911
+[Julio César Soria]: O sea, personal específico del cibercrimen, testigos y mi secretario de actuación.
+
+333
+00:27:18,233 --> 00:27:19,354
+[SPEAKER_12]: ¿Y quién autorizaba el ingreso?
+
+334
+00:27:20,702 --> 00:27:21,422
+[Julio César Soria]: El personal de seguridad.
+
+335
+00:27:22,063 --> 00:27:24,464
+[Julio César Soria]: Consultaba, siempre consultaba si se podía ingresar.
+
+336
+00:27:25,585 --> 00:27:28,907
+[Julio César Soria]: Los únicos autorizados eran el personal abocado a las diligencias que se realizaban en el lugar.
+
+337
+00:27:30,988 --> 00:27:35,050
+[SPEAKER_12]: ¿Recuerda la lesión que tenía la persona detenida ese día?
+
+338
+00:27:36,812 --> 00:27:37,472
+[Julio César Soria]: En el rostro era ella.
+
+339
+00:27:40,154 --> 00:27:50,477
+[Dra. López-Puleya]: dijo que tenía una lesión, va a venir el perito médico y el defensor de Brenda va a poder... ¿Se opone a que haga la pregunta o a la forma en que está haciendo la pregunta?
+
+340
+00:27:50,817 --> 00:27:52,318
+[Dra. López-Puleya]: ¿Se acuerda qué tipo de lesión?
+
+341
+00:27:52,338 --> 00:27:54,799
+[Dra. López-Puleya]: Ya dijo qué lesión era.
+
+342
+00:27:54,879 --> 00:28:01,161
+[Sabrina Namer]: Bueno, está bien, pero haga la pregunta que no sea tan indicativa, por favor.
+
+343
+00:28:01,181 --> 00:28:05,502
+[SPEAKER_12]: Desisto de la pregunta, señora presidenta.
+
+344
+00:28:08,143 --> 00:28:09,203
+[Sabrina Namer]: ¿Alguna otra pregunta, doctora?
+
+345
+00:28:10,906 --> 00:28:11,166
+[Doctor Odeira]: Doctora, sí.
+
+346
+00:28:11,186 --> 00:28:16,590
+[Sabrina Namer]: Bueno, adelante, doctor Odeira.
+
+347
+00:28:17,070 --> 00:28:18,111
+[Doctor Odeira]: Sí, una pregunta, señor.
+
+348
+00:28:18,171 --> 00:28:20,313
+[Doctor Odeira]: Por ahí lo dijo, pero yo la verdad que no tomé nota.
+
+349
+00:28:21,574 --> 00:28:28,919
+[Doctor Odeira]: A usted, para que me quede claro, a ustedes lo de cibercrimen le dicen concretamente que el teléfono tenía la pantalla rota, ¿no es cierto?
+
+350
+00:28:29,539 --> 00:28:29,820
+[Doctor Odeira]: Sí, yo...
+
+351
+00:28:31,009 --> 00:28:35,274
+[Julio César Soria]: Yo volco datos para identificar el aparato.
+
+352
+00:28:36,355 --> 00:28:39,759
+[Julio César Soria]: Si estaba volcando el acta es por las indicaciones que dieron personal de Ciber.
+
+353
+00:28:40,600 --> 00:28:46,566
+[Julio César Soria]: Pero un acta más certera es la que ellos labran en el lugar.
+
+354
+00:28:47,087 --> 00:28:49,309
+[Julio César Soria]: Ellos labran un acta independientemente de la que yo hago.
+
+355
+00:28:49,950 --> 00:28:52,373
+[Julio César Soria]: La mía es un acta circunstancial para volcar ciertos hechos.
+
+356
+00:28:53,669 --> 00:28:56,191
+[Doctor Odeira]: Ahora, la pregunta que le quiero hacer es la siguiente.
+
+357
+00:28:56,331 --> 00:29:05,639
+[Doctor Odeira]: ¿Usted recuerda quién es la persona o quién es el oficial de policía que le dio la, digamos, de cibercrimen, le dio el dato de que el teléfono estaba dañado?
+
+358
+00:29:08,282 --> 00:29:08,382
+[Doctor Odeira]: No, no.
+
+359
+00:29:08,402 --> 00:29:09,443
+[Doctor Odeira]: Gracias.
+
+360
+00:29:12,633 --> 00:29:39,944
+[Dra. López-Puleya]: Como pueden surgir preguntas respecto al teléfono, la persona de cibercrimen está el nombre, se llama Ruiz, pero nosotros, como definimos, de acuerdo a lo que fuera sugerido por el tribunal, un canal temático, por día está el teléfono y ahí viene desde la persona que lo vio en el lugar del hecho y todos los sucesivos peritos que lo fueron viendo.
+
+361
+00:29:41,538 --> 00:29:43,624
+[Sabrina Namer]: Muy bien, doctora López-Puleya.
+
+362
+00:29:47,093 --> 00:29:49,119
+[SPEAKER_10]: Una pregunta en virtud de...
+
+363
+00:29:50,791 --> 00:30:05,599
+[SPEAKER_10]: el tiempo que usted estuvo en contacto visual o incluso preguntando datos filiatorios al detenido, en general, ¿cómo podría definir la actitud de él respecto a las consultas?
+
+364
+00:30:05,739 --> 00:30:07,240
+[SPEAKER_10]: ¿Era de colaboración?
+
+365
+00:30:07,260 --> 00:30:09,241
+[SPEAKER_10]: ¿Era refractaria?
+
+366
+00:30:09,681 --> 00:30:11,922
+[SPEAKER_10]: En general, ¿qué nos puede decir?
+
+367
+00:30:12,403 --> 00:30:15,184
+[Julio César Soria]: El dato que se contaba es muy básico, la filiación.
+
+368
+00:30:16,745 --> 00:30:18,466
+[Julio César Soria]: A las preguntas que se realizaban respondía.
+
+369
+00:30:20,127 --> 00:30:20,467
+[SPEAKER_10]: Por eso.
+
+370
+00:30:21,951 --> 00:30:24,072
+[Julio César Soria]: Sí, sí, normales.
+
+371
+00:30:24,092 --> 00:30:24,393
+[SPEAKER_10]: Gracias.
+
+372
+00:30:33,458 --> 00:30:35,499
+[SPEAKER_12]: Doctora, tengo otra consulta.
+
+373
+00:30:36,659 --> 00:30:37,300
+[Sabrina Namer]: A ver, ¿dónde?
+
+374
+00:30:38,380 --> 00:30:40,641
+[SPEAKER_12]: Gloria, consulta.
+
+375
+00:30:40,661 --> 00:30:41,862
+[SPEAKER_12]: Tengo la voz todavía, doctor.
+
+376
+00:30:42,122 --> 00:30:42,462
+[SPEAKER_12]: No, está bien.
+
+377
+00:30:44,619 --> 00:30:53,402
+[SPEAKER_12]: ¿Recuerda si estuvo visualmente dentro de su órbita el celular secuestrado desde el momento que ingresó hasta que egresó?
+
+378
+00:30:54,102 --> 00:30:56,683
+[Dra. López-Puleya]: Perdón, me parece que ya lo contestó, fue claro.
+
+379
+00:30:57,063 --> 00:31:00,384
+[Sabrina Namer]: Sí, ya doctor, ya esos temas me parece que ya los abordó.
+
+380
+00:31:00,404 --> 00:31:02,925
+[Sabrina Namer]: No sé si quiere alguna precisión, pero ya lo dijo.
+
+381
+00:31:04,846 --> 00:31:05,486
+[Sabrina Namer]: ¿Algo más doctor?
+
+382
+00:31:07,586 --> 00:31:08,727
+[Sabrina Namer]: Doctor, ¿fue en salida algo más?
+
+383
+00:31:10,042 --> 00:31:12,965
+[Sabrina Namer]: Bueno, muy bien, entonces, señor Soria, su testimonio ha concluido.
+
+384
+00:31:12,985 --> 00:31:15,248
+[Sabrina Namer]: Le agradecemos su presencia en esta audiencia.
+
+385
+00:31:15,689 --> 00:31:17,631
+[Sabrina Namer]: Muchas gracias.
+
+386
+00:31:20,073 --> 00:31:24,699
+[Sabrina Namer]: Hacemos pasar al próximo testigo, el señor Valverde.
+
+387
+00:32:18,205 --> 00:32:19,987
+[Sabrina Namer]: Buen día, señor Valverde, ¿me escucha bien?
+
+388
+00:32:20,007 --> 00:32:20,087
+[Sabrina Namer]: Bien.
+
+389
+00:32:20,791 --> 00:32:21,851
+[Facundo Héctor Nahuel Valverde]: Buenos días, ¿se escucha bien?
+
+390
+00:32:21,871 --> 00:32:22,071
+[Sabrina Namer]: ¿Qué tal?
+
+391
+00:32:22,091 --> 00:32:26,033
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg.
+
+392
+00:32:26,593 --> 00:32:33,395
+[Sabrina Namer]: Integramos en esta ocasión al Tribunal Federal Nº 6, que está llevando adelante este juicio oral y público al que usted ha sido convocado en calidad de testigo.
+
+393
+00:32:34,035 --> 00:32:43,078
+[Sabrina Namer]: Antes de recibir la declaración, le hago saber que la ley establece penas hasta 10 años de prisión para el delito de falso testimonio, que se configura cuando un testigo miente o no dice todo lo que sabe.
+
+394
+00:32:44,060 --> 00:32:46,801
+[Sabrina Namer]: Asimismo, le voy a recibir juramento de decir verdad.
+
+395
+00:32:46,861 --> 00:32:51,762
+[Sabrina Namer]: Le pregunto si jurado promete, de acuerdo a sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+396
+00:32:52,102 --> 00:32:52,923
+[Facundo Héctor Nahuel Valverde]: Lo juro.
+
+397
+00:32:52,943 --> 00:32:53,663
+[Sabrina Namer]: Bien.
+
+398
+00:32:53,683 --> 00:32:55,423
+[Sabrina Namer]: Dígame, por favor, su nombre y apellido completos.
+
+399
+00:32:55,943 --> 00:32:57,804
+[Facundo Héctor Nahuel Valverde]: Facundo Héctor Nahuel Valverde.
+
+400
+00:33:01,465 --> 00:33:03,085
+[Sabrina Namer]: ¿Qué edad tiene?
+
+401
+00:33:05,306 --> 00:33:06,486
+[Sabrina Namer]: ¿Su profesión u ocupación?
+
+402
+00:33:07,046 --> 00:33:07,587
+[Facundo Héctor Nahuel Valverde]: Policía Federal.
+
+403
+00:33:08,907 --> 00:33:09,947
+[Sabrina Namer]: ¿Dónde presta servicios?
+
+404
+00:33:10,287 --> 00:33:12,248
+[Facundo Héctor Nahuel Valverde]: División Intervenciones Judiciales.
+
+405
+00:33:13,593 --> 00:33:19,195
+[Facundo Héctor Nahuel Valverde]: Cito en Madariaga 6976.
+
+406
+00:33:19,255 --> 00:33:22,736
+[Sabrina Namer]: El personal de tribunal le informó quiénes son las partes en este debate.
+
+407
+00:33:22,756 --> 00:33:30,058
+[Sabrina Namer]: Le pregunto si tiene con él alguna relación de amistad, enemistades, deudor o creedor o alguna situación que comprometa su obligación de decir verdad.
+
+408
+00:33:30,078 --> 00:33:33,899
+[Facundo Héctor Nahuel Valverde]: No, ningún tipo de relación.
+
+409
+00:33:33,939 --> 00:33:37,380
+[Sabrina Namer]: Su testimonio ha sido requerido por distintas partes de este debate.
+
+410
+00:33:37,760 --> 00:33:41,441
+[Sabrina Namer]: Debe hacer la palabra al Ministerio Público Fiscal para que haga las preguntas.
+
+411
+00:33:41,561 --> 00:33:42,521
+[Sabrina Namer]: Adelante, doctora.
+
+412
+00:33:43,153 --> 00:33:43,453
+[Dra. López-Puleya]: ¿Qué tal?
+
+413
+00:33:43,493 --> 00:33:43,934
+[Dra. López-Puleya]: ¿Cómo está?
+
+414
+00:33:43,974 --> 00:33:45,195
+[Dra. López-Puleya]: Buen día, Valverdí.
+
+415
+00:33:45,475 --> 00:33:46,295
+[Facundo Héctor Nahuel Valverde]: Doctora, buen día.
+
+416
+00:33:48,677 --> 00:33:53,260
+[Dra. López-Puleya]: Tuvo Soria recién, hay un acta que da cuenta de su labor.
+
+417
+00:33:53,280 --> 00:34:04,909
+[Dra. López-Puleya]: Le pregunto, el día que atentaran contra la vicepresidenta de la Nación, ¿qué es lo que usted hizo?
+
+418
+00:34:05,787 --> 00:34:14,370
+[Dra. López-Puleya]: con quién fue, que ya sabemos, trate de darnos un panorama más o menos, y yo sobre lo que creo que hay que repreguntar, después repregunto.
+
+419
+00:34:15,151 --> 00:34:34,679
+[Facundo Héctor Nahuel Valverde]: Sí, a nosotros nos convocan en cooperación por frecuencia policial, la sala de operaciones, a constituirnos en el domicilio donde se residía la doctora Cristina Fernández de Kirchner, por un hecho en el que una persona masculina habría atentado contra la integridad física de ella utilizando un arma de fuego, la cual la apuntó contra su persona.
+
+420
+00:34:35,859 --> 00:34:38,622
+[Facundo Héctor Nahuel Valverde]: En el lugar, ya nosotros cuando fuimos, yo fui secundario.
+
+421
+00:34:38,642 --> 00:34:42,126
+[Dra. López-Puleya]: Le puedo preguntar algo que no le pregunté a Soria y me quedé con las ganas.
+
+422
+00:34:42,627 --> 00:34:44,148
+[Dra. López-Puleya]: ¿Por qué intervenciones judiciales?
+
+423
+00:34:44,208 --> 00:34:45,550
+[Dra. López-Puleya]: ¿Por qué los convocan a ustedes?
+
+424
+00:34:47,043 --> 00:35:14,528
+[Facundo Héctor Nahuel Valverde]: nosotros nos convocaron por frecuencia usualmente en este hecho no lo escribimos por primera vez la realidad un hecho de tanta gravedad pero bueno al ver tantas dependencias en el lugar se tomó la decisión ahí entre jefes directamente fue por orden superior de la policía federal que lo escribamos nosotros nosotros nos opusimos directamente fuimos en cooperación bueno pero usted comparte conmigo que es raro yo comparto que es raro yo nunca escribí un hecho de tanta gravedad
+
+425
+00:35:16,848 --> 00:35:20,750
+[Dra. López-Puleya]: Cuéntenos entonces.
+
+426
+00:35:20,770 --> 00:35:29,674
+[Sabrina Namer]: Perdóneme para tener idea concretamente qué tipo de actividad hacen o en qué tipo de investigaciones es habitual que ustedes colaboren.
+
+427
+00:35:29,974 --> 00:35:36,977
+[Facundo Héctor Nahuel Valverde]: Usualmente nuestra dependencia nos convoca como fuerza imparcial o fuerza neutral en todo el ámbito de la capital.
+
+428
+00:35:37,597 --> 00:35:40,038
+[Facundo Héctor Nahuel Valverde]: para tomar intervención en medio de otra fuerza.
+
+429
+00:35:40,478 --> 00:35:49,341
+[Facundo Héctor Nahuel Valverde]: Donde se cree que haya duda, el accionar policial de otra fuerza, en este caso Policía de la Ciudad, entonces convocan como fuerza neutral a la Policía Federal, en cualquier tipo de hecho en el que se vincule otro efectivo.
+
+430
+00:35:50,002 --> 00:35:53,323
+[Facundo Héctor Nahuel Valverde]: Usualmente esa es la tarea de labor que hacemos cotidianamente.
+
+431
+00:35:54,809 --> 00:36:12,362
+[Facundo Héctor Nahuel Valverde]: Pero bueno, esto fue un hecho excepcional que nos convocan varias dependencias y varias brigadas que estaban en servicio, en cooperación, y bueno, en el lugar, como le había reiterado la doctora, entre jefes superiores de la Policía Federal, determinaron que la división nuestra de intervenciones judiciales se haga cargo del procedimiento.
+
+432
+00:36:12,402 --> 00:36:16,625
+[Facundo Héctor Nahuel Valverde]: Nosotros dimos cumplimiento a las tareas en el lugar.
+
+433
+00:36:16,645 --> 00:36:17,065
+[Sabrina Namer]: Bien, adelante doctora.
+
+434
+00:36:17,085 --> 00:36:17,946
+[Facundo Héctor Nahuel Valverde]: Simplemente fue por eso.
+
+435
+00:36:19,610 --> 00:36:22,373
+[Facundo Héctor Nahuel Valverde]: No tengo un porqué exacto de por qué.
+
+436
+00:36:23,133 --> 00:36:26,476
+[Facundo Héctor Nahuel Valverde]: A mí me se me dio la directiva de que procedamos a intervenir y bueno, simplemente hicimos.
+
+437
+00:36:27,677 --> 00:36:30,820
+[Dra. López-Puleya]: Bueno, cuéntenos.
+
+438
+00:36:30,840 --> 00:36:35,404
+[Facundo Héctor Nahuel Valverde]: Llega... Sí, yo fui secundante de mi jefe, en ese entonces comisario Julio Soria.
+
+439
+00:36:36,465 --> 00:36:39,347
+[Facundo Héctor Nahuel Valverde]: Bueno, había muchas brigadas en el lugar y muchos jefes de la Policía Federal.
+
+440
+00:36:40,088 --> 00:36:41,249
+[Facundo Héctor Nahuel Valverde]: Había mucho tumulto de gente.
+
+441
+00:36:42,030 --> 00:36:46,814
+[Facundo Héctor Nahuel Valverde]: Nos encontramos con una persona prendida, el imputado en cuestión, el personal Zabak Montiel.
+
+442
+00:36:47,702 --> 00:36:49,911
+[Dra. López-Puleya]: Perdón, ¿estaba la carpa o no estaba la carpa?
+
+443
+00:36:49,951 --> 00:36:52,581
+[Dra. López-Puleya]: Yo insisto con la carpa porque no sé quién armó la carpa.
+
+444
+00:36:53,366 --> 00:37:00,509
+[Facundo Héctor Nahuel Valverde]: La carpa, no recuerdo, no recuerdo si estaba, cuando nosotros llegamos ya estaba armada o en el interín que nosotros llegamos, no tengo un horario exacto para blanquearle.
+
+445
+00:37:00,669 --> 00:37:07,012
+[Dra. López-Puleya]: ¿No es función de la división suya o dentro de las facultades la de armar la carpa?
+
+446
+00:37:07,052 --> 00:37:18,337
+[Facundo Héctor Nahuel Valverde]: No, nosotros no contamos con esas carpas, hay una unidad específica, pero nosotros directamente tenemos el lugar con los recursos que tenemos, carecemos de la carpa esa de privacidad.
+
+447
+00:37:19,006 --> 00:37:19,626
+[Facundo Héctor Nahuel Valverde]: Perfecto.
+
+448
+00:37:19,907 --> 00:37:23,169
+[Dra. López-Puleya]: Llega y ve al detenido.
+
+449
+00:37:23,189 --> 00:37:24,950
+[Facundo Héctor Nahuel Valverde]: Sí, había varios efectivos.
+
+450
+00:37:24,970 --> 00:37:39,541
+[Facundo Héctor Nahuel Valverde]: Un interventor, que era el principal Fumega en ese entonces, nos indica el masculino en cuestión y un armamento que se encontraba en inmediación en el lugar, la cual había sido custodiada hasta la espera del personal interviniente.
+
+451
+00:37:39,561 --> 00:37:42,062
+[Dra. López-Puleya]: ¿Ve esa arma custodiada?
+
+452
+00:37:42,263 --> 00:37:43,463
+[Dra. López-Puleya]: ¿Me dice que estaba custodiada?
+
+453
+00:37:43,483 --> 00:37:43,984
+[Dra. López-Puleya]: ¿La vio?
+
+454
+00:37:44,144 --> 00:37:44,884
+[Facundo Héctor Nahuel Valverde]: Sí, vi el arma.
+
+455
+00:37:46,205 --> 00:37:47,967
+[Facundo Héctor Nahuel Valverde]: Sé que era una pistola, pero no recuerdo...
+
+456
+00:37:51,779 --> 00:37:57,221
+[Dra. López-Puleya]: Pero sí recuerda que estaba custodiada.
+
+457
+00:37:57,301 --> 00:37:59,362
+[Dra. López-Puleya]: ¿Usted tiene contacto con el detenido?
+
+458
+00:37:59,382 --> 00:38:07,945
+[Facundo Héctor Nahuel Valverde]: No, al detenido simplemente yo le tomé datos, personal nuestro nos dividimos las tareas en el lugar como había bastantes cosas que hacer.
+
+459
+00:38:09,984 --> 00:38:23,157
+[Facundo Héctor Nahuel Valverde]: Ya estaba el detenido custodiado también y simplemente preguntas de rutina, datos filiatorios como para que mi jefe efectúe la nueva consulta en el lugar con todos los pormenores y le diera las directivas para ya realizar en el lugar.
+
+460
+00:38:23,177 --> 00:38:24,238
+[Dra. López-Puleya]: ¿Qué más le preguntó?
+
+461
+00:38:24,358 --> 00:38:26,180
+[Dra. López-Puleya]: ¿Le dio domicilio?
+
+462
+00:38:26,200 --> 00:38:33,167
+[Facundo Héctor Nahuel Valverde]: Sí, nombre, apellido completo, nacionalidad, años de que trabajaba, domicilio, teléfono.
+
+463
+00:38:34,209 --> 00:38:36,230
+[Dra. López-Puleya]: ¿Recuerda haber visto su cara golpeada?
+
+464
+00:38:36,270 --> 00:38:39,972
+[Facundo Héctor Nahuel Valverde]: Tenía una lesión en la cara, no recuerdo bien, si era en un ojo, pero sí.
+
+465
+00:38:40,873 --> 00:38:44,195
+[Facundo Héctor Nahuel Valverde]: Eso ya nos habían adelantado antes de que nosotros lo hayamos convocado.
+
+466
+00:38:44,215 --> 00:38:45,296
+[Dra. López-Puleya]: ¿Qué les habían adelantado?
+
+467
+00:38:45,796 --> 00:38:57,745
+[Facundo Héctor Nahuel Valverde]: Que tenía una lesión en el rostro, producto de que varios manifestantes que se encontraban en el lugar lo habrían separado del tumulto y lo habrían agredido por esta cuestión de que, bueno, atentó contra la...
+
+468
+00:38:58,745 --> 00:39:02,407
+[Dra. López-Puleya]: ¿Él hizo alguna manifestación respecto del hecho?
+
+469
+00:39:02,468 --> 00:39:06,930
+[Dra. López-Puleya]: Me refiero a las llamadas manifestaciones espontáneas ¿Cómo doctora?
+
+470
+00:39:06,950 --> 00:39:11,993
+[Dra. López-Puleya]: No lo escuché ¿Él hizo alguna manifestación espontánea en relación al hecho?
+
+471
+00:39:12,093 --> 00:39:20,038
+[Dra. López-Puleya]: No ¿Usted dice que le tomó los datos personales?
+
+472
+00:39:20,058 --> 00:39:22,800
+[Dra. López-Puleya]: Sí ¿No le leyó los derechos?
+
+473
+00:39:22,820 --> 00:39:22,860
+[Dra. López-Puleya]: No
+
+474
+00:39:24,910 --> 00:39:28,492
+[Facundo Héctor Nahuel Valverde]: La detención la determinó el juzgado que hicimos consulta.
+
+475
+00:39:28,892 --> 00:39:30,813
+[Facundo Héctor Nahuel Valverde]: Antes de eso nosotros no efectuamos ninguna detención.
+
+476
+00:39:31,233 --> 00:39:33,994
+[Facundo Héctor Nahuel Valverde]: Cuando mi jefe hizo la consulta le determinó todas las medidas.
+
+477
+00:39:34,014 --> 00:39:37,755
+[Facundo Héctor Nahuel Valverde]: Ahí recién efectivizamos la detención que ya no se habían autorizado.
+
+478
+00:39:38,135 --> 00:39:39,556
+[Dra. López-Puleya]: ¿Y quién leyó los derechos?
+
+479
+00:39:39,616 --> 00:39:41,937
+[Facundo Héctor Nahuel Valverde]: Yo hice el acta de detención y notificamos los derechos.
+
+480
+00:39:42,457 --> 00:39:43,517
+[Dra. López-Puleya]: ¿Usted la notificó?
+
+481
+00:39:43,537 --> 00:39:45,638
+[Facundo Héctor Nahuel Valverde]: Sí, el acta de detención estaba en nombre mío que yo lo había hecho.
+
+482
+00:39:45,778 --> 00:39:49,439
+[Dra. López-Puleya]: Se la podemos exhibir.
+
+483
+00:39:49,519 --> 00:39:51,420
+[Dra. López-Puleya]: Está incorporada
+
+484
+00:39:52,673 --> 00:39:57,255
+[Dra. López-Puleya]: A fojas ciento treinta y cinco para que reconozca la firma.
+
+485
+00:40:00,197 --> 00:40:00,697
+[Dra. López-Puleya]: Esta es, ¿no?
+
+486
+00:40:00,797 --> 00:40:00,857
+[Dra. López-Puleya]: Sí.
+
+487
+00:40:00,877 --> 00:40:00,957
+[Dra. López-Puleya]: Sí.
+
+488
+00:40:04,559 --> 00:40:16,445
+[SPEAKER_01]: Ciento treinta y cinco.
+
+489
+00:40:16,906 --> 00:40:17,706
+[Facundo Héctor Nahuel Valverde]: Ciento treinta y cinco.
+
+490
+00:40:20,080 --> 00:40:23,641
+[Facundo Héctor Nahuel Valverde]: Así es, sí.
+
+491
+00:40:49,812 --> 00:40:51,033
+[Sabrina Namer]: Adelante, doctora.
+
+492
+00:40:51,093 --> 00:40:51,714
+[Sabrina Namer]: ¿Está identificado?
+
+493
+00:40:52,475 --> 00:40:52,595
+[Sabrina Namer]: Sí.
+
+494
+00:40:52,935 --> 00:40:53,456
+[Sabrina Namer]: Bueno.
+
+495
+00:40:53,496 --> 00:41:00,043
+[SPEAKER_11]: Es el video que obra en el disco 5, caja 1, sobre 1.1, carpeta de averiguación de delito 0109-2022, CD22, archivo 00014.mts.
+
+496
+00:41:00,063 --> 00:41:00,243
+[SPEAKER_11]: Perfecto.
+
+497
+00:41:11,381 --> 00:41:17,595
+[Valverde]: ¿Qué puede obtenerse de declarar sin que su silencio implique una presunción de su culpabilidad?
+
+498
+00:41:18,056 --> 00:41:21,404
+[Valverde]: Si el imputado se negara a declarar, ello se hará contar en el acto.
+
+499
+00:41:22,158 --> 00:41:26,579
+[Valverde]: Si rehusarse de suscribirla, se consignará el voto.
+
+500
+00:41:26,639 --> 00:41:30,520
+[Valverde]: Acto seguido, se le pregunta sobre su identidad, manifestando llamarse.
+
+501
+00:41:30,540 --> 00:41:30,941
+[Valverde]: ¿Nacionalidad?
+
+502
+00:41:31,001 --> 00:41:31,141
+[Valverde]: D.N.I.
+
+503
+00:41:31,201 --> 00:41:32,101
+[Valverde]: ¿Año de existencia en el país?
+
+504
+00:41:32,121 --> 00:41:32,901
+[Valverde]: ¿Cuántos años vivió acá en el país?
+
+505
+00:41:33,301 --> 00:41:33,361
+[Valverde]: El 89.
+
+506
+00:41:47,221 --> 00:41:51,102
+[Valverde]: Nacido en el ochenta y siete, ochenta y nueve, noventa, treinta y tres años.
+
+507
+00:41:51,162 --> 00:41:52,083
+[Valverde]: Estado civil.
+
+508
+00:41:52,103 --> 00:41:52,343
+[Valverde]: Ocupación.
+
+509
+00:41:52,363 --> 00:41:52,923
+[Valverde]: Nacido con fecha.
+
+510
+00:41:52,943 --> 00:41:53,183
+[Valverde]: Hijo de.
+
+511
+00:41:53,203 --> 00:41:53,363
+[Valverde]: Hijo de.
+
+512
+00:42:32,040 --> 00:42:59,082
+[Valverde]: imputado por averiguación de delito, con intervención del juzgado nacional de los criminales, con seccional federal número cinco, a cargo de la doctora María Eugenia, por la secretaría número nueve, con relación a publicar la presente, el mismo se pide que sí, no desea firmar la misma, va a firmar, terminó el acto y leía la presente, se publican todas las partes firmadas por ante mí, para constar que sí.
+
+513
+00:42:59,102 --> 00:43:00,363
+[Valverde]: Gracias, señor presidente.
+
+514
+00:43:02,859 --> 00:43:20,948
+[Dra. López-Puleya]: Bueno, yo lo estoy viendo, pero para que usted nos diga si sentía que cuando contestaba todas estas preguntas, el detenido estaba ubicado temporoespacialmente, sabía lo que contestaba o no.
+
+515
+00:43:21,715 --> 00:43:26,041
+[Facundo Héctor Nahuel Valverde]: En base a las preguntas que yo le hice filatorias y cuando se le leyó, yo lo notaba en tiempo y espacio.
+
+516
+00:43:27,603 --> 00:43:32,610
+[Facundo Héctor Nahuel Valverde]: Y no puso reparo a ninguna pregunta que yo le haya hecho, me respondió siempre certeramente.
+
+517
+00:43:33,050 --> 00:43:38,317
+[Dra. López-Puleya]: Bueno, ¿usted sabe si el domicilio que le dio ese que se escuchó de la calle Terrada era verdadero o no?
+
+518
+00:43:39,273 --> 00:43:40,373
+[Facundo Héctor Nahuel Valverde]: Ese es el que nos habían aportado.
+
+519
+00:43:40,653 --> 00:44:00,757
+[Facundo Héctor Nahuel Valverde]: Después, en las actuaciones, nosotros nos llegó una comunicación de jefatura de que en la comisaría de San Martín, no recuerdo si la 8, no quiero dar número, había recibido un inquilino, perdón, un propietario, se había apersonado por ver los medios periodísticos, de que esa persona era un inquilino de él y residía en otro domicilio.
+
+520
+00:44:00,777 --> 00:44:02,457
+[Facundo Héctor Nahuel Valverde]: Así que esa enterrada es un domicilio vivo.
+
+521
+00:44:03,237 --> 00:44:03,977
+[Dra. López-Puleya]: ¿Un domicilio?
+
+522
+00:44:03,997 --> 00:44:05,417
+[Facundo Héctor Nahuel Valverde]: Un domicilio que él no residía.
+
+523
+00:44:05,777 --> 00:44:08,398
+[Dra. López-Puleya]: No residía ahí.
+
+524
+00:44:08,518 --> 00:44:08,758
+[Dra. López-Puleya]: No.
+
+525
+00:44:11,565 --> 00:44:14,767
+[Dra. López-Puleya]: ¿Usted vio la llegada de policía científica al lugar?
+
+526
+00:44:15,247 --> 00:44:17,208
+[Facundo Héctor Nahuel Valverde]: Sí, sí.
+
+527
+00:44:17,809 --> 00:44:18,989
+[Facundo Héctor Nahuel Valverde]: La unidad criminalística completa.
+
+528
+00:44:19,250 --> 00:44:20,450
+[Dra. López-Puleya]: La unidad criminalística.
+
+529
+00:44:21,791 --> 00:44:24,993
+[Dra. López-Puleya]: ¿Usted estaba cuando criminalística trabajaba en el lugar?
+
+530
+00:44:25,493 --> 00:44:28,315
+[Facundo Héctor Nahuel Valverde]: Sí, estaba visualizando de cómo trabajaba en el lugar.
+
+531
+00:44:29,929 --> 00:44:52,604
+[Dra. López-Puleya]: Respecto de las conclusiones, independientemente de las pericias que se escriben en el acta, ¿usted las anotaba porque usted entendía que eran así o recibía las indicaciones de cada perito para ver lo que tenía que poner?
+
+532
+00:44:52,962 --> 00:44:58,786
+[Facundo Héctor Nahuel Valverde]: No, nosotros recibimos las indicaciones del personal, pero nosotros hicimos una síntesis en el acta nuestra.
+
+533
+00:44:59,206 --> 00:45:14,736
+[Facundo Héctor Nahuel Valverde]: Si bien la unidad criminalística hace un acta más compleja en base a su experiencia y su idoneidad, nosotros simplemente ponemos un pantallazo, por así decirlo, burdo de lo que se hizo, no más que eso.
+
+534
+00:45:14,776 --> 00:45:18,778
+[Facundo Héctor Nahuel Valverde]: Palabras más técnicas y cosas que hayan hecho ellos lo volcaron en sus actas correspondientes.
+
+535
+00:45:18,798 --> 00:45:21,260
+[Dra. López-Puleya]: ¿Ustedes buscaron los peritos?
+
+536
+00:45:21,926 --> 00:45:22,827
+[Facundo Héctor Nahuel Valverde]: Nosotros lo convocamos.
+
+537
+00:45:22,847 --> 00:45:24,168
+[Facundo Héctor Nahuel Valverde]: ¿Usted lo convocó?
+
+538
+00:45:24,348 --> 00:45:32,735
+[Facundo Héctor Nahuel Valverde]: Nosotros se convoca la unidad criminalística completa, que se llama unidad de búsqueda de evidencias, y ellos, en una dotación completa, arriba al lugar y se hace cargo de las pericias en el lugar que haya que hacer.
+
+539
+00:45:32,795 --> 00:45:35,678
+[Dra. López-Puleya]: No, no, no, pero de los testigos le estoy hablando.
+
+540
+00:45:35,878 --> 00:45:36,659
+[Facundo Héctor Nahuel Valverde]: Perdón.
+
+541
+00:45:36,679 --> 00:45:37,499
+[Facundo Héctor Nahuel Valverde]: ¿Los testigos?
+
+542
+00:45:38,240 --> 00:45:38,941
+[Facundo Héctor Nahuel Valverde]: ¿Quién los buscó?
+
+543
+00:45:39,461 --> 00:45:40,162
+[Facundo Héctor Nahuel Valverde]: No recuerdo, doctor.
+
+544
+00:45:40,682 --> 00:45:46,427
+[Facundo Héctor Nahuel Valverde]: Sí, convocamos dos testigos para que presencien el acto, pero no recordamos bien quién puntualmente los ubicó.
+
+545
+00:45:46,867 --> 00:45:47,388
+[Facundo Héctor Nahuel Valverde]: Los ubicó.
+
+546
+00:45:47,788 --> 00:45:48,268
+[Dra. López-Puleya]: Eh...
+
+547
+00:45:51,812 --> 00:45:55,654
+[Dra. López-Puleya]: ¿Recuerda haber visto algún celular en el procedimiento?
+
+548
+00:45:55,674 --> 00:46:04,158
+[Facundo Héctor Nahuel Valverde]: Recuerdo que convocamos al Departamento de Cibercrimen, había un suspector, no me acuerdo si Ruiz.
+
+549
+00:46:04,778 --> 00:46:05,899
+[Facundo Héctor Nahuel Valverde]: Ruiz, exactamente.
+
+550
+00:46:06,139 --> 00:46:06,579
+[Facundo Héctor Nahuel Valverde]: No me acuerdo.
+
+551
+00:46:07,180 --> 00:46:11,702
+[Facundo Héctor Nahuel Valverde]: Él se había hecho cargo del secuestro de un teléfono que, bueno...
+
+552
+00:46:12,368 --> 00:46:14,089
+[Dra. López-Puleya]: ¿Recuerda haber visto el teléfono usted?
+
+553
+00:46:14,109 --> 00:46:18,973
+[Facundo Héctor Nahuel Valverde]: Yo vi el teléfono, no recuerdo marca, modelo, sí, creo que tenía, no sé si la pantalla dañada, algo así.
+
+554
+00:46:19,493 --> 00:46:20,714
+[Dra. López-Puleya]: ¿Que vio la pantalla dañada?
+
+555
+00:46:20,734 --> 00:46:26,938
+[Facundo Héctor Nahuel Valverde]: Sí, pero no más que eso, no recuerdo si estaba prendido o apagado, le soy sincero, si no se lo respondo.
+
+556
+00:46:26,958 --> 00:46:27,298
+[Dra. López-Puleya]: Muy bien.
+
+557
+00:46:32,062 --> 00:46:40,327
+[Dra. López-Puleya]: Hay un documento que también está incorporado, que correspondería a la cadena de custodia del teléfono, está a fojas 5,
+
+558
+00:46:42,117 --> 00:46:55,785
+[Dra. López-Puleya]: Y a mí me gustaría exhibirle al testigo para que lo vea, porque firma, y para que vea y para que explique, nos explique, por qué se hace esto.
+
+559
+00:46:57,366 --> 00:47:01,309
+[Sabrina Namer]: Vamos a exhibirle su firma entonces, para que reconozca la firma primero.
+
+560
+00:47:03,430 --> 00:47:03,830
+[Sabrina Namer]: Toma.
+
+561
+00:47:03,890 --> 00:47:05,271
+[Sabrina Namer]: Ah, no estaba, bueno.
+
+562
+00:47:54,586 --> 00:48:01,068
+[SPEAKER_01]: Sí, doctora, reconoce su firma en el formulario de cadena de custodia de Coja 5, vuelta en dos partes.
+
+563
+00:48:01,088 --> 00:48:01,368
+[SPEAKER_01]: Vuelta.
+
+564
+00:48:31,745 --> 00:48:37,611
+[SPEAKER_10]: Señora Presidenta, ¿puedo hacer una pregunta ligada a esto mientras le exhiben el acta?
+
+565
+00:48:37,671 --> 00:48:38,793
+[SPEAKER_10]: Porque tiene que ver con eso.
+
+566
+00:48:39,153 --> 00:48:44,118
+[SPEAKER_10]: Sí, doctora, adelante.
+
+567
+00:48:44,138 --> 00:48:44,498
+[SPEAKER_10]: Gracias.
+
+568
+00:48:44,598 --> 00:48:45,900
+[SPEAKER_10]: Señor Valverde, buen día.
+
+569
+00:48:45,920 --> 00:48:46,901
+[Facundo Héctor Nahuel Valverde]: Doctora, buen día, un gusto.
+
+570
+00:48:48,132 --> 00:48:55,154
+[SPEAKER_10]: Ahí en la primera página, lugar físico, calle Juncal y Uruguay, yo estoy leyendo lo que usted tiene adelante, ¿no?
+
+571
+00:48:55,194 --> 00:49:08,457
+[SPEAKER_10]: Descripción de los efectos, un celular marca Samsung, modelo tal, con una memoria tal, 64 GB de capacidad, con el logo de empresa Movistar.
+
+572
+00:49:10,114 --> 00:49:12,296
+[SPEAKER_10]: Y luego pasa la descripción del envase.
+
+573
+00:49:12,376 --> 00:49:23,565
+[SPEAKER_10]: La pregunta concreta, siguiendo la tónica de lo que usted le dijo a la fiscal que recordaba la pantalla dañada, ¿no le pareció importante ponerlo en la descripción?
+
+574
+00:49:23,585 --> 00:49:28,469
+[Facundo Héctor Nahuel Valverde]: Es importante.
+
+575
+00:49:28,529 --> 00:49:32,572
+[Facundo Héctor Nahuel Valverde]: Pero bueno, no lo recuerdo bien, como le dije a la doctora, no recordaba bien si estaba dañado o no.
+
+576
+00:49:33,233 --> 00:49:39,178
+[Facundo Héctor Nahuel Valverde]: Es un detalle mío que tengo presente, pero si estuviese dañado, sí es un detalle que se tendría que poner.
+
+577
+00:49:40,918 --> 00:49:44,641
+[Sabrina Namer]: Eble, por favor, más cerca del micrófono porque no lo pudimos escuchar bien.
+
+578
+00:49:44,822 --> 00:49:46,983
+[Sabrina Namer]: ¿Me puede repetir, por favor, esto último que dijo?
+
+579
+00:49:47,444 --> 00:50:02,898
+[Facundo Héctor Nahuel Valverde]: No, doctora, que es un recuerdo mío, le dije a la doctora, a mi derecha, no recordaba bien si estaba dañada o no, como le dije, que si estuviese dañada, efectivamente sí se debería de poner porque es un hecho, es un dato importante.
+
+580
+00:50:05,973 --> 00:50:09,177
+[Dra. López-Puleya]: Pero, perdón, ¿puedo seguir con el interrogatorio?
+
+581
+00:50:09,257 --> 00:50:12,120
+[Sabrina Namer]: Sí, sí, adelante.
+
+582
+00:50:12,501 --> 00:50:14,924
+[Sabrina Namer]: Le dejé hacer la pregunta a la doctora y ahora adelante usted.
+
+583
+00:50:15,484 --> 00:50:22,793
+[Dra. López-Puleya]: La descripción del teléfono que está en este documento de la cadena de custodia, ¿quién la hizo?
+
+584
+00:50:23,013 --> 00:50:25,997
+[Dra. López-Puleya]: ¿Usted o Ruiz, que era el perito de cibercrimen?
+
+585
+00:50:26,595 --> 00:50:29,177
+[Facundo Héctor Nahuel Valverde]: No, acá dice el inspector Ruiz.
+
+586
+00:50:29,717 --> 00:50:31,218
+[Dra. López-Puleya]: El inspector Ruiz, es usted.
+
+587
+00:50:31,238 --> 00:50:33,139
+[Facundo Héctor Nahuel Valverde]: Porque es el funcionario que levanta la muestra.
+
+588
+00:50:33,459 --> 00:50:35,840
+[Facundo Héctor Nahuel Valverde]: Entonces, ¿qué le corresponde describir lo que ve o cómo está el Estado?
+
+589
+00:50:40,533 --> 00:50:43,814
+[Facundo Héctor Nahuel Valverde]: Y a él porque es el primer eslabón que hace el secuestro.
+
+590
+00:50:44,514 --> 00:50:56,437
+[Facundo Héctor Nahuel Valverde]: Después, los siguientes eslabones que van nombrando, o personal que va nombrando, son los que se hacen cargo del elemento, ya sea por transporte del elemento a cierto lugar o se haya que remitir a algún lugar.
+
+591
+00:50:57,418 --> 00:51:00,398
+[Facundo Héctor Nahuel Valverde]: Entonces es el responsable el que figura en cada eslabón.
+
+592
+00:51:00,638 --> 00:51:06,120
+[Dra. López-Puleya]: Bueno, finalmente, porque se lo pedí, ¿para qué se hace esto?
+
+593
+00:51:09,075 --> 00:51:14,717
+[Facundo Héctor Nahuel Valverde]: Simplemente, doctora, a grandes rasgos, el elemento llega a perderse, el elemento siempre tiene que haber responsable.
+
+594
+00:51:16,777 --> 00:51:20,839
+[Facundo Héctor Nahuel Valverde]: El último labón, figuro yo, el elemento se pierde, el responsable quién es.
+
+595
+00:51:21,039 --> 00:51:22,159
+[Facundo Héctor Nahuel Valverde]: En este caso sería mi persona.
+
+596
+00:51:23,279 --> 00:51:25,600
+[Dra. López-Puleya]: Es para entonces deslindar responsabilidades.
+
+597
+00:51:25,680 --> 00:51:25,820
+[Dra. López-Puleya]: Así es.
+
+598
+00:51:26,660 --> 00:51:36,743
+[Dra. López-Puleya]: Pero por lo que veo yo, no sé, por lo que puedo ver, usted se lo entrega, ¿usted lo tiene ahí para mirarlo o no?
+
+599
+00:51:36,783 --> 00:51:37,264
+[Facundo Héctor Nahuel Valverde]: Sí, acá lo tengo.
+
+600
+00:51:38,504 --> 00:51:38,704
+[Dra. López-Puleya]: Bueno,
+
+601
+00:51:40,756 --> 00:51:41,197
+[Dra. López-Puleya]: Claro.
+
+602
+00:51:41,617 --> 00:51:45,401
+[Dra. López-Puleya]: Usted se lo entrega... No, Ruiz lo agarra.
+
+603
+00:51:45,481 --> 00:51:46,642
+[Facundo Héctor Nahuel Valverde]: Lo secuestra.
+
+604
+00:51:47,223 --> 00:51:53,589
+[Dra. López-Puleya]: Se lo entrega a usted a las 0.30.
+
+605
+00:51:53,649 --> 00:51:55,070
+[Dra. López-Puleya]: Usted recibe
+
+606
+00:51:58,379 --> 00:51:59,419
+[Dra. López-Puleya]: Y a la cero, cero.
+
+607
+00:51:59,639 --> 00:52:05,061
+[Sabrina Namer]: Esperen, doctora, porque el problema es que yo no la puedo seguir porque no estaba entre la documentación que se iba a exhibir hoy.
+
+608
+00:52:05,241 --> 00:52:08,662
+[Sabrina Namer]: Entonces está, no, me resulta difícil entender.
+
+609
+00:52:08,682 --> 00:52:09,362
+[Dra. López-Puleya]: Se la doy, se la doy.
+
+610
+00:52:09,382 --> 00:52:14,283
+[Sabrina Namer]: Si usted la tiene digitalizada y yo la puedo seguir papel, aunque sea, o si no pido.
+
+611
+00:52:14,323 --> 00:52:15,443
+[Sabrina Namer]: La tienen digitalizada.
+
+612
+00:52:15,463 --> 00:52:15,723
+[Sabrina Namer]: Ah, ya está.
+
+613
+00:52:15,824 --> 00:52:17,084
+[Sabrina Namer]: Acá me la consideran digitalizada.
+
+614
+00:52:17,304 --> 00:52:17,564
+[Sabrina Namer]: Ah, bueno.
+
+615
+00:52:21,902 --> 00:52:23,285
+[Dra. López-Puleya]: ¿Usted la tiene ahí para fijarse?
+
+616
+00:52:23,405 --> 00:52:24,387
+[Facundo Héctor Nahuel Valverde]: Sí, doctora.
+
+617
+00:52:24,467 --> 00:52:25,429
+[Dra. López-Puleya]: Ah, ¿la sigue teniendo ahí?
+
+618
+00:52:25,489 --> 00:52:25,609
+[Dra. López-Puleya]: Sí, sí.
+
+619
+00:52:26,090 --> 00:52:26,711
+[Dra. López-Puleya]: Ah, bueno.
+
+620
+00:52:27,172 --> 00:52:27,613
+[Dra. López-Puleya]: Perfecto.
+
+621
+00:52:27,673 --> 00:52:29,756
+[Dra. López-Puleya]: Explique, por favor, el pase de manos
+
+622
+00:53:18,712 --> 00:53:29,482
+[Dra. López-Puleya]: Sí, vio que hay un traspaso, por favor señálelo el horario, a quién y a quién, para que el tribunal entienda lo que no está viendo.
+
+623
+00:53:30,483 --> 00:53:39,571
+[Facundo Héctor Nahuel Valverde]: Bien, en el reverso, figura mis datos, 0030 yo le hago entrega, recibo el material y 0040, eso es lo que me hizo usted, ¿no?
+
+624
+00:53:39,591 --> 00:53:44,035
+[Facundo Héctor Nahuel Valverde]: 0040 yo le entrego nuevamente al suspector Ruiz, esos lapso de 10 minutos que lo tuve yo.
+
+625
+00:53:46,047 --> 00:53:47,668
+[Dra. López-Puleya]: ¿Y Ruiz después qué hace?
+
+626
+00:53:48,509 --> 00:53:50,550
+[Dra. López-Puleya]: No figura qué hace Ruiz con esto.
+
+627
+00:53:51,110 --> 00:53:55,673
+[Facundo Héctor Nahuel Valverde]: Usualmente, doctora, para que sepa, nosotros tenemos otro modelo de cadena de custodia.
+
+628
+00:53:55,713 --> 00:54:02,898
+[Facundo Héctor Nahuel Valverde]: Este es un modelo que nos facilitó, como dice, el Departamento de Unidad de Investigación Antiterrorista, que es una de las brigadas también que está en el lugar.
+
+629
+00:54:03,877 --> 00:54:12,444
+[Facundo Héctor Nahuel Valverde]: Nuestra cadena de custodia tiene un eslabón aparte en cada ítem que es observaciones, que permite para mayor facilidad entender el traslado al material.
+
+630
+00:54:12,944 --> 00:54:15,266
+[Facundo Héctor Nahuel Valverde]: Acá en este formulario no hay observaciones.
+
+631
+00:54:16,787 --> 00:54:21,010
+[Facundo Héctor Nahuel Valverde]: En las observaciones se puede poner personal que secuestró el elemento.
+
+632
+00:54:21,230 --> 00:54:23,092
+[Facundo Héctor Nahuel Valverde]: El otro eslabón puede poner traslado a dependencia.
+
+633
+00:54:23,752 --> 00:54:28,833
+[Facundo Héctor Nahuel Valverde]: En el otro eslabón puede decir traslado a sede judicial o remisión a departamento de cibercrimen.
+
+634
+00:54:29,273 --> 00:54:35,614
+[Facundo Héctor Nahuel Valverde]: Acá justamente ese eslabón de observaciones carece, por lo que se presta la duda o la confusión de ver qué se hizo con el elemento.
+
+635
+00:54:36,034 --> 00:54:45,716
+[Dra. López-Puleya]: Claro, pero si mal no recuerdo, por lo que viene a causar, Ruiz fue uno de los peritos balísticos que intervino en la pericia.
+
+636
+00:54:45,796 --> 00:54:47,757
+[Facundo Héctor Nahuel Valverde]: Ruiz, sí, el departamento de cibercrimen.
+
+637
+00:54:47,837 --> 00:54:48,637
+[Facundo Héctor Nahuel Valverde]: Cibercrimen.
+
+638
+00:54:50,348 --> 00:54:58,120
+[Facundo Héctor Nahuel Valverde]: así que doctor acá lo tengo presente tengo que preguntar a Ruiz entonces yo no le quiero decir una cosa porque la verdad no recuerdo
+
+639
+00:54:58,988 --> 00:55:07,772
+[Sabrina Namer]: No, discúlpame doctora, pero a ver, para que me quede claro, entiendo que esto es justamente para resguardo de quien entrega un efecto secuestrado hacia otro y recae en el custodio.
+
+640
+00:55:08,513 --> 00:55:19,998
+[Sabrina Namer]: Entonces, tomando lo que pregunta la doctora López-Puleyo, usted, si no entiendo mal, está recibiendo o está entregándole al señor Ruiz, quien recibe, el teléfono.
+
+641
+00:55:21,298 --> 00:55:28,461
+[Sabrina Namer]: Este teléfono está descrito, digamos, usted me dice que Ruiz es el que describió cómo está el teléfono, pero el que lo entrega es usted.
+
+642
+00:55:29,141 --> 00:55:33,203
+[Sabrina Namer]: No entiendo cómo Ruiz describe eso en el teléfono que usted entrega.
+
+643
+00:55:34,083 --> 00:55:49,470
+[Facundo Héctor Nahuel Valverde]: Claro, Ruiz secuestra el teléfono, ya me da el sobre cerrado con la bolsa de Faraday para conservarlo, y ese sobre ya cerrado, franjado, yo se lo entrego a él, yo interpreto que es para su remisión para pericia en el lugar.
+
+644
+00:55:50,466 --> 00:55:56,189
+[Sabrina Namer]: O sea, usted recibe esto que está describiendo, es lo que le dicen que hay, porque esto nunca lo vio el teléfono.
+
+645
+00:55:56,669 --> 00:56:08,475
+[Facundo Héctor Nahuel Valverde]: Nosotros vimos el teléfono, porque estaba ahí en mediaciones, no lo tuve presente en mis manos como para visualizarlo de cerca, porque siempre había un perímetro, recordando el personal técnico que tenía que secuestrarlo.
+
+646
+00:56:09,043 --> 00:56:25,208
+[Sabrina Namer]: Está bien, pero cómo usted, justamente, si se está resguardando, entregando este acta a quien recibe el efecto, no vio nunca el efecto y escribe o da cuenta de, en este caso, un teléfono que no da cuenta de ningún daño.
+
+647
+00:56:26,288 --> 00:56:38,132
+[Sabrina Namer]: Me pregunto cómo usted se resguarda, entonces, con este acta, entregando algo que no vio o de lo que usted no está dando cuenta de sus características y después si alguien reclama, le van a reclamar a usted porque usted no entrega.
+
+648
+00:56:39,228 --> 00:56:39,668
+[Facundo Héctor Nahuel Valverde]: Yo le explico.
+
+649
+00:56:40,869 --> 00:56:50,394
+[Facundo Héctor Nahuel Valverde]: El primer eslabón, acá como figura en el anverso, el suspecto Ruiz, él es el que describe el elemento y lo secuestra y lo resguarda.
+
+650
+00:56:51,234 --> 00:57:02,880
+[Facundo Héctor Nahuel Valverde]: Ese elemento pasa por mí, me lo hace entrega a mí, del sobre ya secuestrado, yo obtengo ese sobre, como estaba secuestrado, y yo se lo entrego nuevamente al sujeto Ruiz, yo interpreto.
+
+651
+00:57:05,406 --> 00:57:06,787
+[Facundo Héctor Nahuel Valverde]: que es para su remisión y pericia.
+
+652
+00:57:07,807 --> 00:57:09,708
+[Facundo Héctor Nahuel Valverde]: El primer eslabón sería él.
+
+653
+00:57:10,349 --> 00:57:14,091
+[Facundo Héctor Nahuel Valverde]: Yo recibo el sobre ya secuestrado, el elemento ya secuestrado y adecuado.
+
+654
+00:57:15,612 --> 00:57:24,418
+[Facundo Héctor Nahuel Valverde]: No recibo el teléfono, como dice usted, no recibo el teléfono, hablando burdo, suelto, el teléfono suelto, y yo lo entrego sin percatarme que estaba dañado o no.
+
+655
+00:57:24,898 --> 00:57:30,662
+[Sabrina Namer]: Está bien, como es confuso justamente que usted entrega, que Ruiz, o sea, Ruiz entrega,
+
+656
+00:57:31,402 --> 00:57:39,844
+[Facundo Héctor Nahuel Valverde]: El elemento ya condicionado, ya cerrado, ya después guardado en un sobre, interpreto en un sobre, bolsa de Faraday, y me lo entrega a mí el sobre ya secuestrado con el acta de secuestro.
+
+657
+00:57:40,284 --> 00:57:40,424
+[Sabrina Namer]: Bien.
+
+658
+00:57:40,824 --> 00:57:44,705
+[Facundo Héctor Nahuel Valverde]: Todo eso yo lo vuelvo a entregar.
+
+659
+00:57:44,745 --> 00:57:44,985
+[Dra. López-Puleya]: Bien.
+
+660
+00:57:45,985 --> 00:57:46,565
+[Sabrina Namer]: Adelante, doctora.
+
+661
+00:57:47,665 --> 00:57:51,526
+[Dra. López-Puleya]: Perdón, para dejar este asunto bien claro respecto al formulario.
+
+662
+00:57:52,506 --> 00:57:57,227
+[Dra. López-Puleya]: Vamos a la columna de la izquierda, ¿no?
+
+663
+00:58:01,388 --> 00:58:04,890
+[Dra. López-Puleya]: Dice, lugar, descripción de los efectos.
+
+664
+00:58:04,910 --> 00:58:07,851
+[Dra. López-Puleya]: ¿Me sigue?
+
+665
+00:58:07,971 --> 00:58:08,231
+[Facundo Héctor Nahuel Valverde]: Sí.
+
+666
+00:58:09,412 --> 00:58:12,814
+[Dra. López-Puleya]: Descripción del envase o envoltorio para traslado.
+
+667
+00:58:14,775 --> 00:58:19,237
+[Dra. López-Puleya]: Funcionario que levanta, secuestra, traslada.
+
+668
+00:58:20,818 --> 00:58:22,098
+[Dra. López-Puleya]: ¿Quién está escrito ahí?
+
+669
+00:58:22,599 --> 00:58:23,639
+[Facundo Héctor Nahuel Valverde]: El suspecto Ruiz.
+
+670
+00:58:23,719 --> 00:58:25,840
+[Dra. López-Puleya]: Ruiz Gerard.
+
+671
+00:58:25,920 --> 00:58:27,921
+[Facundo Héctor Nahuel Valverde]: Ruiz Gonzalo.
+
+672
+00:58:28,001 --> 00:58:29,262
+[Dra. López-Puleya]: Testigo presente.
+
+673
+00:58:31,561 --> 00:58:33,402
+[Dra. López-Puleya]: Ríos Rubén Marcelo.
+
+674
+00:58:34,523 --> 00:58:37,985
+[Dra. López-Puleya]: Dependencia Interviniente, Departamento Técnico de Cibercrimen.
+
+675
+00:58:38,085 --> 00:58:43,289
+[Dra. López-Puleya]: Quiere decir que el que secuestra, según esta acta, el teléfono es Ruiz.
+
+676
+00:58:43,309 --> 00:58:43,429
+[Dra. López-Puleya]: Así es.
+
+677
+00:58:43,589 --> 00:58:44,089
+[Facundo Héctor Nahuel Valverde]: Muchas gracias.
+
+678
+00:58:44,830 --> 00:58:49,093
+[Dra. López-Puleya]: No, por favor.
+
+679
+00:58:49,133 --> 00:58:51,995
+[Sabrina Namer]: ¿Alguna otra pregunta sobre este tema?
+
+680
+00:58:52,595 --> 00:58:54,416
+[Sabrina Namer]: ¿Alguna otra pregunta al testigo de las otras partes?
+
+681
+00:58:56,477 --> 00:58:56,918
+[Doctor Odeira]: Doctor Udeira.
+
+682
+00:58:58,190 --> 00:59:04,452
+[Doctor Odeira]: Nosotros lo que queremos es que el testigo quede en condiciones de volver a ser citado después de que declare este señor Ruiz.
+
+683
+00:59:05,252 --> 00:59:09,473
+[Sabrina Namer]: Bueno, se tiene presente eventualmente en caso de ser necesario, lo tomamos en cuenta.
+
+684
+00:59:09,793 --> 00:59:11,273
+[Sabrina Namer]: El resto de las partes, ¿alguna pregunta?
+
+685
+00:59:12,134 --> 00:59:13,114
+[Sabrina Namer]: Doctor Marano, adelante.
+
+686
+00:59:13,134 --> 00:59:16,675
+[Doctor Marano]: Sí, muchas gracias, señora Presidente.
+
+687
+00:59:17,475 --> 00:59:18,535
+[Doctor Marano]: Señor Valverde.
+
+688
+00:59:19,715 --> 00:59:20,356
+[Valverde]: Doctor, buen día.
+
+689
+00:59:20,576 --> 00:59:20,916
+[Doctor Marano]: ¿Cómo está?
+
+690
+00:59:20,956 --> 00:59:21,376
+[Doctor Marano]: Buen día.
+
+691
+00:59:23,556 --> 00:59:25,757
+[Doctor Marano]: Yo me voy a remitir al comienzo de su declaración
+
+692
+00:59:26,858 --> 00:59:35,503
+[Doctor Marano]: cuando a preguntas de la fiscal explicó, nos contó, que le llamaba la atención que hubiesen citado a su división por la magnitud del hecho.
+
+693
+00:59:35,823 --> 00:59:45,888
+[Doctor Marano]: Se ubica... Y entiendo, o así entendí, que esto tenía que ver con que hubiera dudas sobre el proceder de otra fuerza e individualizó a la policía de la ciudad.
+
+694
+00:59:46,108 --> 00:59:47,008
+[Doctor Marano]: ¿Entendí bien eso?
+
+695
+00:59:47,369 --> 00:59:48,169
+[Doctor Marano]: ¿Fue así lo que relató?
+
+696
+00:59:48,189 --> 00:59:55,473
+[Doctor Marano]: No, doctor, lo que yo... Bueno, entonces, ¿me puede contar en qué contexto mencionó la policía de la ciudad en este caso?
+
+697
+00:59:56,448 --> 00:59:57,349
+[Dra. López-Puleya]: decir porque lo dijo.
+
+698
+00:59:58,030 --> 01:00:00,552
+[Sabrina Namer]: Bueno, preferiría que el testigo me conteste.
+
+699
+01:00:00,592 --> 01:00:02,313
+[Sabrina Namer]: Lo declara el testigo si tiene alguna duda.
+
+700
+01:00:03,334 --> 01:00:03,754
+[Sabrina Namer]: Adelante.
+
+701
+01:00:04,175 --> 01:00:14,003
+[Doctor Marano]: Claro, la pregunta es en qué contexto, simplemente porque no lo entendí, usted mencionó a la policía de la ciudad en conexión con el motivo por el cual fueron citados.
+
+702
+01:00:14,918 --> 01:00:17,819
+[Facundo Héctor Nahuel Valverde]: No, doctor, le explico para que sea más legible.
+
+703
+01:00:17,839 --> 01:00:23,742
+[Facundo Héctor Nahuel Valverde]: Nuestra dependencia usualmente escribe cualquier tipo de hecho o delito en la que se vincula otra fuerza, en este caso policía de la ciudad.
+
+704
+01:00:24,282 --> 01:00:34,007
+[Facundo Héctor Nahuel Valverde]: Nosotros nos convocan usualmente para tomar intervención de cualquier hecho como fuerza imparcial o fuerza neutral en la que se ponga en duda el accionar policial o se ponga en tela de juicio el accionar de otra fuerza.
+
+705
+01:00:34,607 --> 01:00:35,708
+[Facundo Héctor Nahuel Valverde]: Somos como una fuerza imparcial.
+
+706
+01:00:36,083 --> 01:00:36,463
+[Doctor Marano]: Comprendo.
+
+707
+01:00:36,603 --> 01:00:39,145
+[Doctor Marano]: ¿Y en este caso se había puesto en tela de juicio el accionar?
+
+708
+01:00:39,525 --> 01:00:40,806
+[Facundo Héctor Nahuel Valverde]: No, en este caso no, doctor.
+
+709
+01:00:40,886 --> 01:00:47,651
+[Facundo Héctor Nahuel Valverde]: En este caso simplemente se nos fue convocado en cooperación y se determinó por jefatura de Policía Federal que nosotros tomamos intervención directamente.
+
+710
+01:00:48,252 --> 01:00:51,294
+[Facundo Héctor Nahuel Valverde]: No había otra fuerza neutral o otra fuerza que se ponga en duda.
+
+711
+01:00:51,614 --> 01:00:52,475
+[Doctor Marano]: Entiendo, ahí me quedó claro.
+
+712
+01:00:52,535 --> 01:00:57,078
+[Doctor Marano]: Es porque como había dicho que en general iban cuando había dudas, no sabía si lo habían hecho.
+
+713
+01:00:57,703 --> 01:01:02,385
+[Doctor Marano]: Luego, se le ha exhibido un video en donde se estaba leyendo un acta, entiendo que al imputado.
+
+714
+01:01:02,545 --> 01:01:04,045
+[Doctor Marano]: ¿Usted era el que leía en ese video?
+
+715
+01:01:04,526 --> 01:01:05,526
+[Doctor Marano]: ¿Era otro funcionario?
+
+716
+01:01:06,146 --> 01:01:07,567
+[Doctor Marano]: La lectura de los derechos, me refiero.
+
+717
+01:01:08,847 --> 01:01:10,048
+[Facundo Héctor Nahuel Valverde]: No recuerdo, doctor.
+
+718
+01:01:10,068 --> 01:01:12,529
+[Doctor Marano]: ¿No recuerda si usted fue el que le leyó los derechos al imputado?
+
+719
+01:01:12,669 --> 01:01:15,230
+[Facundo Héctor Nahuel Valverde]: Yo sí efectué, como le dijo la doctora, efectuamos el acta.
+
+720
+01:01:15,430 --> 01:01:16,510
+[Facundo Héctor Nahuel Valverde]: Yo efectué porque figuro.
+
+721
+01:01:16,530 --> 01:01:18,451
+[Facundo Héctor Nahuel Valverde]: Yo recuerdo y hice todo el acta.
+
+722
+01:01:18,791 --> 01:01:26,994
+[Facundo Héctor Nahuel Valverde]: Pero bueno, como en un túmulo de gente, uno puede delegar al personal que esté ahí en colaboración para que le dicte, pero bueno, yo soy el que firma y el que hizo el acta.
+
+723
+01:01:27,326 --> 01:01:30,410
+[Doctor Marano]: Pero en concreto el video, ¿recuerda el video que exhibieron?
+
+724
+01:01:30,870 --> 01:01:32,733
+[Doctor Marano]: Hay una persona haciendo una lectura de un acta.
+
+725
+01:01:33,453 --> 01:01:34,855
+[Facundo Héctor Nahuel Valverde]: Sí, esa persona no es mi voz.
+
+726
+01:01:35,556 --> 01:01:37,398
+[Facundo Héctor Nahuel Valverde]: Pero sí, yo estuve en inmediaciones del lugar.
+
+727
+01:01:37,458 --> 01:01:39,821
+[Facundo Héctor Nahuel Valverde]: Yo estuve ahí en el gazebo y estuve viendo el acta.
+
+728
+01:01:40,151 --> 01:01:41,792
+[Doctor Marano]: Pero usted no se reconoce como el que lee el acta.
+
+729
+01:01:41,872 --> 01:01:48,056
+[Facundo Héctor Nahuel Valverde]: No, no recuerdo, sí, la delegué a alguien para que lo lea, pero sí, yo soy el titular del que hizo el acta, el que rubricó el acta.
+
+730
+01:01:48,076 --> 01:01:52,479
+[Doctor Marano]: El que rubricó el acta me queda claro, yo quería saber si además coincidía con la persona que leía el acta, entiendo que no.
+
+731
+01:01:54,260 --> 01:02:00,144
+[Doctor Marano]: Esto se lo pregunto porque de la visualización del video yo no lo escuché, no sé si porque no estaba o por los bombos de fondo, lo que fuera.
+
+732
+01:02:00,384 --> 01:02:08,930
+[Facundo Héctor Nahuel Valverde]: Igual sí, doctor, fue mucha gente, mucha jefatura de Policía Federal, mucha gente, mucha manifestación, hubo bastante...
+
+733
+01:02:09,711 --> 01:02:11,953
+[Facundo Héctor Nahuel Valverde]: Complejidad para trabajar en el lugar, se nos dificultó bastante.
+
+734
+01:02:12,313 --> 01:02:15,016
+[Doctor Marano]: Le pregunto, nos contó que le pidió los datos filiatorios.
+
+735
+01:02:15,376 --> 01:02:17,839
+[Doctor Marano]: ¿Recuerda si le consultó sobre la nacionalidad?
+
+736
+01:02:17,859 --> 01:02:17,899
+[Doctor Marano]: Sí.
+
+737
+01:02:19,380 --> 01:02:20,101
+[Doctor Marano]: ¿Y qué le contestó?
+
+738
+01:02:20,161 --> 01:02:23,585
+[Facundo Héctor Nahuel Valverde]: De nacionalidad brasileña era lo que me había referido.
+
+739
+01:02:25,166 --> 01:02:28,590
+[Doctor Marano]: ¿Recuerda si en la lectura de los derechos se le hizo alguna referencia
+
+740
+01:02:30,053 --> 01:02:36,436
+[Doctor Marano]: al artículo 36 de la Convención de Viena sobre relaciones consulares, o sea, la posibilidad de que consulte con su consulado.
+
+741
+01:02:36,776 --> 01:02:40,017
+[Facundo Héctor Nahuel Valverde]: Sí, doctor, eso lo efectuamos en dependencia.
+
+742
+01:02:40,398 --> 01:02:48,241
+[Facundo Héctor Nahuel Valverde]: Yo me acuerdo que el personal nuestro de dependencia efectuó la Convención de Viena y diferentes comunicaciones de rigor para cuando una persona es extranjera.
+
+743
+01:02:48,963 --> 01:02:49,243
+[Doctor Marano]: Perfecto.
+
+744
+01:02:49,403 --> 01:02:51,665
+[Doctor Marano]: ¿Qué me quiere decir cuando me dice que se hizo en dependencia?
+
+745
+01:02:51,725 --> 01:02:54,727
+[Doctor Marano]: ¿Que no se hizo en el lugar, sino en otra parte?
+
+746
+01:02:54,787 --> 01:02:56,028
+[Facundo Héctor Nahuel Valverde]: Claro, así es, doctor.
+
+747
+01:02:56,308 --> 01:02:57,309
+[Doctor Marano]: ¿Y en qué parte se hizo?
+
+748
+01:02:58,089 --> 01:03:11,458
+[Facundo Héctor Nahuel Valverde]: En la dependencia, porque como le digo, se dificultó bastante trabajar en el lugar, así que lo más urgente que se pudo hacer en el lugar se lo hizo y el restante se remitió a toda dependencia como para trabajar más tranquilos.
+
+749
+01:03:11,957 --> 01:03:12,377
+[Doctor Marano]: Perfecto.
+
+750
+01:03:12,838 --> 01:03:20,563
+[Doctor Marano]: Y Valverde, le pregunto, ¿en este caso recuerda cuál fue la dependencia, dónde estaba ubicada físicamente, era la suya, era de otra... No lo recuerdo, doctor.
+
+751
+01:03:21,343 --> 01:03:32,391
+[Facundo Héctor Nahuel Valverde]: Recuerdo que tengo judiciales nuestros de mi dependencia, nos hace entrega ya confeccionado el articulado de Convención de Viena y todas las dirigencias pertinentes, como ser búsqueda de Interpol y demás restricciones del diputado.
+
+752
+01:03:32,951 --> 01:03:33,451
+[Doctor Marano]: Muchas gracias.
+
+753
+01:03:33,611 --> 01:03:34,992
+[Doctor Marano]: Yo no tengo más preguntas, señora Presidenta.
+
+754
+01:03:35,392 --> 01:03:39,015
+[SPEAKER_10]: Doctor Apuleyo, gracias.
+
+755
+01:03:39,035 --> 01:03:39,195
+[SPEAKER_10]: Valverde...
+
+756
+01:03:40,847 --> 01:03:54,733
+[SPEAKER_10]: Cuando usted refirió ante una pregunta de la fiscal sobre el domicilio y él contestó terrada, esto fue lo que usted dijo, ¿usted sabe ese domicilio de terrada si es propiedad de la persona o no?
+
+757
+01:03:57,354 --> 01:04:12,538
+[Facundo Héctor Nahuel Valverde]: Habíamos encomendado otra dependencia en colaboración para que efectúe, creo que, si no mal recuerdo, allanamientos que habían dispuesto en su momento el juzgado, en que uno de esos domicilios, no me acuerdo si era el de Rada, que era el figurado como propietario.
+
+758
+01:04:13,218 --> 01:04:15,659
+[Facundo Héctor Nahuel Valverde]: Ah, porque no lo escuché decir.
+
+759
+01:04:15,679 --> 01:04:20,740
+[Facundo Héctor Nahuel Valverde]: Creo que habían inquilinos venezolanos, yo si mal no recuerdo, que tenían una barbería en ese domicilio.
+
+760
+01:04:20,960 --> 01:04:23,201
+[SPEAKER_10]: En todo caso, una diferencia entre domicilio y residencia.
+
+761
+01:04:23,261 --> 01:04:23,621
+[Facundo Héctor Nahuel Valverde]: Así es.
+
+762
+01:04:23,721 --> 01:04:23,841
+[SPEAKER_10]: Ah.
+
+763
+01:04:24,891 --> 01:04:25,811
+[SPEAKER_10]: Valga la aclaración.
+
+764
+01:04:27,052 --> 01:04:42,417
+[SPEAKER_10]: Respecto al acta de FOJA 125, no recuerdo si la fiscal le hizo reconocer firma, en todo caso, ¿usted recuerda haber hecho un acta acerca de todo lo que le venían contando?
+
+765
+01:04:42,437 --> 01:04:48,399
+[Facundo Héctor Nahuel Valverde]: Si me la puede exhibir, doctora, encantadísimo de responder.
+
+766
+01:04:48,419 --> 01:04:48,859
+[SPEAKER_01]: Se la exhibimos.
+
+767
+01:05:02,981 --> 01:05:05,183
+[SPEAKER_10]: Fíjese al final que aparece una firma.
+
+768
+01:05:05,883 --> 01:05:08,866
+[Facundo Héctor Nahuel Valverde]: La mía sería el lado derecho.
+
+769
+01:05:10,588 --> 01:05:22,258
+[SPEAKER_10]: La pregunta concreta es, todo lo que aparece relatado en este acta, ¿quién la redacta concretamente en primer lugar?
+
+770
+01:05:23,113 --> 01:05:27,116
+[Facundo Héctor Nahuel Valverde]: El acta en conjunto la hizo mi comisario conmigo, los dos.
+
+771
+01:05:27,617 --> 01:05:32,000
+[SPEAKER_10]: Ustedes dos, pero ¿quién físicamente vuelca el contenido?
+
+772
+01:05:32,020 --> 01:05:35,743
+[Facundo Héctor Nahuel Valverde]: Yo, el que estaba instruyendo, cuando acabo el acta.
+
+773
+01:05:35,863 --> 01:05:42,568
+[SPEAKER_10]: Perfecto, y ¿lo que va volcando a usted le consta directamente o por vía referencial?
+
+774
+01:05:44,073 --> 01:05:56,781
+[Facundo Héctor Nahuel Valverde]: Habían cosas que las pudimos constatar en el lugar y otras vía referencia del personal interventor en su momento, que figura como principal fumega, que él es el que nos advierte de la situación en el lugar y nos pone en conocimiento del hecho acaecido.
+
+775
+01:05:58,770 --> 01:06:04,393
+[Facundo Héctor Nahuel Valverde]: Muchas cosas no pudimos constatarlo porque ya el hecho estaba consumado ya hace tiempo.
+
+776
+01:06:04,793 --> 01:06:05,934
+[SPEAKER_10]: Entiendo.
+
+777
+01:06:06,094 --> 01:06:24,144
+[SPEAKER_10]: Respecto a lo que tiene que ver con el subinspector Gonzalo Ruiz del Departamento de Cibercrimen y el teléfono secuestrado, ¿usted recuerda si se lo refirió o usted, como dijo hace un momento, lo tuvo a una distancia que no podía observar?
+
+778
+01:06:25,111 --> 01:06:33,294
+[Facundo Héctor Nahuel Valverde]: No, nosotros lo tuvimos a una distancia, se veía el teléfono, no muy cerca, y dejamos al personal, en este caso al sujeto Ruiz, que trabajara en el lugar.
+
+779
+01:06:33,934 --> 01:06:39,396
+[Facundo Héctor Nahuel Valverde]: Y él después nos informaba el método de secuestro y los detalles que veía del teléfono.
+
+780
+01:06:39,576 --> 01:06:41,376
+[SPEAKER_10]: Los detalles se los comenta exactamente.
+
+781
+01:06:41,476 --> 01:06:41,816
+[Facundo Héctor Nahuel Valverde]: Así es.
+
+782
+01:06:42,236 --> 01:06:43,157
+[SPEAKER_10]: Bueno, muchas gracias.
+
+783
+01:06:43,297 --> 01:06:43,977
+[Facundo Héctor Nahuel Valverde]: No, por favor, doctora.
+
+784
+01:06:48,779 --> 01:06:50,099
+[Doctor Odeira]: Una pregunta más, señor.
+
+785
+01:06:50,479 --> 01:06:51,079
+[Facundo Héctor Nahuel Valverde]: Doctor, ¿cómo le va?
+
+786
+01:06:51,519 --> 01:06:51,779
+[Doctor Odeira]: ¿Qué tal?
+
+787
+01:06:51,839 --> 01:06:52,200
+[Doctor Odeira]: Buen día.
+
+788
+01:06:54,157 --> 01:06:59,680
+[Doctor Odeira]: Con respecto al tema este, la verdad que no sabía que existía una fuerza neutral entre Policía Federal.
+
+789
+01:07:00,460 --> 01:07:09,986
+[Doctor Odeira]: Pero, digamos, cuando usted concurre al lugar, ¿sabe si en algún momento determinado se presentó algún funcionario, algún policía de la Ciudad de Buenos Aires?
+
+790
+01:07:10,006 --> 01:07:10,726
+[Doctor Odeira]: No, doctor.
+
+791
+01:07:10,746 --> 01:07:16,889
+[Facundo Héctor Nahuel Valverde]: En este caso concreto que estamos llevando a cabo, no recuerdo yo a algún policía de la ciudad.
+
+792
+01:07:16,949 --> 01:07:18,310
+[Doctor Odeira]: ¿Y eso es común, le extraña?
+
+793
+01:07:19,290 --> 01:07:23,773
+[Doctor Odeira]: Porque un hecho de esta naturaleza debe haber, imagino que debe haber generado algún tipo de conmoción, ¿no?
+
+794
+01:07:24,550 --> 01:07:31,054
+[Doctor Odeira]: Entonces la pregunta es, ¿le pareció normal que no hubiera ningún funcionario de la Policía de la Ciudad de Buenos Aires?
+
+795
+01:07:31,294 --> 01:07:33,495
+[Facundo Héctor Nahuel Valverde]: No, no me pareció normal.
+
+796
+01:07:33,536 --> 01:07:38,779
+[Facundo Héctor Nahuel Valverde]: Incluso cuando nos llevamos al lugar, todo el anillo, el primer anillo de seguridad que era nuestro, todo era de Policía Federal.
+
+797
+01:07:39,319 --> 01:07:47,624
+[Facundo Héctor Nahuel Valverde]: Sí, el segundo anillo, que ya era, creo que una cuadra o dos cuadras, sí estaba Policía de la Ciudad, pero no recuerdo el motivo por el cual nos lo dejaron intervenir en el lugar.
+
+798
+01:07:47,644 --> 01:07:49,085
+[Facundo Héctor Nahuel Valverde]: O aproximarse al lugar con nosotros.
+
+799
+01:07:49,285 --> 01:07:50,126
+[Facundo Héctor Nahuel Valverde]: ¿No les dejaron quién?
+
+800
+01:07:50,992 --> 01:07:52,013
+[Facundo Héctor Nahuel Valverde]: Eso es lo que yo le quería decir, doctor.
+
+801
+01:07:52,193 --> 01:07:54,735
+[Facundo Héctor Nahuel Valverde]: No recuerdo por qué Policía de Ciudadanos estaba en el lugar con nosotros.
+
+802
+01:07:55,075 --> 01:07:59,678
+[Facundo Héctor Nahuel Valverde]: Sí estaba, creo, en el segundo anillo de seguridad, que es más o menos a una cuara a la redonda.
+
+803
+01:08:00,238 --> 01:08:01,459
+[Facundo Héctor Nahuel Valverde]: No estaba involucrado en el lugar.
+
+804
+01:08:02,199 --> 01:08:05,301
+[Doctor Odeira]: ¿Y eso quién lo determina, la conformación de los anillos?
+
+805
+01:08:05,822 --> 01:08:09,444
+[Facundo Héctor Nahuel Valverde]: Eso, doctor, desconozco esa pregunta.
+
+806
+01:08:09,484 --> 01:08:10,345
+[Facundo Héctor Nahuel Valverde]: No le podría responder.
+
+807
+01:08:10,885 --> 01:08:12,226
+[Facundo Héctor Nahuel Valverde]: Doctora, quería hacer una pregunta.
+
+808
+01:08:18,452 --> 01:08:47,810
+[Dra. López-Puleya]: el doctor Marano para el tribunal y para el doctor Marano la constancia de notificación del detenido de la convención se encuentra a fojas ciento cuarenta y uno del expediente incorporada por lectura por cierto bien alguna otra pregunta para el testigo muy bien o sea entonces su testigo señora presidenta tengo una última pregunta disculpe si doctor
+
+809
+01:08:49,105 --> 01:08:51,788
+[SPEAKER_12]: Según sus dichos, muchas cosas no pudimos contatar.
+
+810
+01:08:51,808 --> 01:08:52,568
+[SPEAKER_12]: ¿A qué se refiere?
+
+811
+01:08:55,111 --> 01:08:56,913
+[Facundo Héctor Nahuel Valverde]: Detalles que en el acta, discúlpeme, ¿no?
+
+812
+01:08:57,414 --> 01:08:59,456
+[Facundo Héctor Nahuel Valverde]: Lo que volcamos en el acta es lo que pudimos constatar.
+
+813
+01:09:00,317 --> 01:09:04,282
+[Facundo Héctor Nahuel Valverde]: Más allá de cosas ajenas, no más que eso puedo referirle.
+
+814
+01:09:05,823 --> 01:09:07,205
+[SPEAKER_12]: Ok, no más preguntas.
+
+815
+01:09:08,862 --> 01:09:10,904
+[Sabrina Namer]: Bueno, ahora sí puede retirarse.
+
+816
+01:09:10,944 --> 01:09:12,224
+[Sabrina Namer]: Entonces ha concluido su declaración.
+
+817
+01:09:12,244 --> 01:09:13,786
+[Sabrina Namer]: Le agradezco mucho su presencia.
+
+818
+01:09:13,806 --> 01:09:15,086
+[Facundo Héctor Nahuel Valverde]: Le agradezco un montón.
+
+819
+01:09:15,127 --> 01:09:15,747
+[Facundo Héctor Nahuel Valverde]: Muchas gracias.
+
+820
+01:09:15,767 --> 01:09:18,229
+[Sabrina Namer]: Si precisa alguna constancia o algo, se la entregamos por secretaría.
+
+821
+01:09:18,609 --> 01:09:18,969
+[Facundo Héctor Nahuel Valverde]: Por favor.
+
+822
+01:09:19,650 --> 01:09:20,750
+[Facundo Héctor Nahuel Valverde]: Muchas gracias, doctora.
+
+823
+01:09:20,770 --> 01:09:21,371
+[Facundo Héctor Nahuel Valverde]: Muchas gracias a todos.
+
+824
+01:09:21,411 --> 01:09:21,991
+[Facundo Héctor Nahuel Valverde]: Hasta luego.
+
+825
+01:09:23,032 --> 01:09:23,392
+[Sabrina Namer]: De nada.
+
+826
+01:09:26,875 --> 01:09:28,516
+[Sabrina Namer]: Hacemos pasar al testigo Mesa.
+
+827
+01:09:38,673 --> 01:09:59,914
+[Dra. López-Puleya]: Nos vamos a recibir juntos para evitar, en coloquio digamos, lo que se llama comúnmente en coloquio, para evitar que se reiteren los testimonios que son idénticos, que son los peritos de laboratorio químico.
+
+828
+01:10:00,435 --> 01:10:00,635
+[Sabrina Namer]: Bueno.
+
+829
+01:10:04,973 --> 01:10:08,135
+[Sabrina Namer]: Ahora cuando llegamos a ese momento lo vemos bien.
+
+830
+01:10:08,655 --> 01:10:08,835
+[Dra. López-Puleya]: Bárbaro.
+
+831
+01:10:08,875 --> 01:10:09,095
+[Dra. López-Puleya]: Buen día.
+
+832
+01:10:09,115 --> 01:10:24,644
+[SPEAKER_01]: Buen día.
+
+833
+01:10:24,664 --> 01:10:28,566
+[Sabrina Namer]: Bueno, después del testigo a mesa hacemos un pequeño cuarto intermedio para que se organicen.
+
+834
+01:10:30,026 --> 01:10:31,287
+[Sabrina Namer]: No, no, está bien.
+
+835
+01:10:31,307 --> 01:10:32,428
+[Sabrina Namer]: Buen día, señor Mesa, ¿me escucha bien?
+
+836
+01:10:32,448 --> 01:10:32,988
+[Sabrina Namer]: ¿Me escucha bien?
+
+837
+01:10:33,952 --> 01:10:35,854
+[Mesa Juan Ramón]: Buen día a todos, sí, sí, sí, buen día.
+
+838
+01:10:35,874 --> 01:10:45,923
+[Sabrina Namer]: Mi nombre es Sabrina Namer, junto a los doctores Ignacio Fornari y Adrián Grunberg, integramos el Tribunal Federal Nº 6, que está llevando adelante este juicio de ley público al que usted ha sido convocado en calidad de testigo.
+
+839
+01:10:46,183 --> 01:10:46,903
+[Mesa Juan Ramón]: Sí, señora.
+
+840
+01:10:46,984 --> 01:10:59,915
+[Sabrina Namer]: Antes de comenzar con su declaración, le hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se configura cuando un testigo miente o no dice todo lo que sabe sobre el hecho por el cual está siendo interrogado.
+
+841
+01:11:00,155 --> 01:11:00,796
+[Mesa Juan Ramón]: Sí, lo comprendo.
+
+842
+01:11:01,392 --> 01:11:04,873
+[Sabrina Namer]: Asimismo, establece que le recibamos juramento de decir verdad.
+
+843
+01:11:05,934 --> 01:11:10,915
+[Sabrina Namer]: Le pregunto si cura o promete, acuerdo sus creencias, decir la verdad sobre aquello que supiera y le fuera preguntado.
+
+844
+01:11:11,475 --> 01:11:12,556
+[Mesa Juan Ramón]: Perfecto, sí, señora.
+
+845
+01:11:12,976 --> 01:11:14,436
+[Sabrina Namer]: ¿Cura o promete?
+
+846
+01:11:14,456 --> 01:11:15,777
+[Sabrina Namer]: Sí, sí, cura.
+
+847
+01:11:15,797 --> 01:11:17,677
+[Sabrina Namer]: Dígame, por favor, su nombre, apellido completo.
+
+848
+01:11:17,697 --> 01:11:19,018
+[Mesa Juan Ramón]: Mesa Juan Ramón.
+
+849
+01:11:21,699 --> 01:11:22,279
+[Sabrina Namer]: ¿Qué edad tiene?
+
+850
+01:11:23,119 --> 01:11:23,699
+[Mesa Juan Ramón]: Treinta y cinco.
+
+851
+01:11:26,060 --> 01:11:27,101
+[Sabrina Namer]: ¿Su profesión o ocupación?
+
+852
+01:11:27,481 --> 01:11:28,381
+[Mesa Juan Ramón]: Encargado de edificio.
+
+853
+01:11:30,253 --> 01:11:31,520
+[Mesa Juan Ramón]: Y tengo una hija de tres años.
+
+854
+01:11:34,313 --> 01:11:39,676
+[Mesa Juan Ramón]: Bueno, si nos quiere contar de su hija.
+
+855
+01:11:39,696 --> 01:11:42,137
+[Sabrina Namer]: Vamos a liberarlo rápido, entonces, si se encuentra con su hija.
+
+856
+01:11:42,317 --> 01:11:54,363
+[Sabrina Namer]: Bueno, dígame, señor Mesa, la gente del tribunal le informó quiénes son las partes en este debate, le pregunto si las conoce, si tiene con ellos alguna relación de amistad, enemistades, deudor, acreedor.
+
+857
+01:11:54,383 --> 01:12:03,347
+[Mesa Juan Ramón]: Solamente, no, solamente, como le dije a mi señora, salí ahí y bueno, por chuma, me llevaron para testigo, solamente.
+
+858
+01:12:04,148 --> 01:12:06,630
+[Sabrina Namer]: Ah, por chusma le pasó eso, muy bien, bueno.
+
+859
+01:12:06,650 --> 01:12:11,514
+[Sabrina Namer]: Perdón, no, pero ya le prometo que... No, está bien, para la próxima ya sabe que no tiene que salir a ningún lado.
+
+860
+01:12:11,554 --> 01:12:19,280
+[Sabrina Namer]: Bueno, el testimonio suyo ha sido requerido por distintas partes, a ver, sí.
+
+861
+01:12:19,320 --> 01:12:21,062
+[Sabrina Namer]: Doctora Baigún, adelante.
+
+862
+01:12:22,243 --> 01:12:23,944
+[Dra. López-Puleya]: Buenos días, señor Mesas.
+
+863
+01:12:24,024 --> 01:12:29,308
+[Dra. López-Puleya]: Ya dijo que usted es encargado de departamentos, encargado de una casa de departamentos, ¿ubicada dónde?
+
+864
+01:12:29,328 --> 01:12:30,229
+[Mesa Juan Ramón]: En Juncal, 1360.
+
+865
+01:12:32,376 --> 01:12:35,859
+[Dra. López-Puleya]: ¿sabe dónde vivía la ex vicepresidenta Kirchner?
+
+866
+01:12:36,099 --> 01:12:56,277
+[Mesa Juan Ramón]: a una cuadra en la esquina entre Uruguay y Juncal exactamente exactamente a qué distancia de su edificio estamos poniendo de acá a una cuadra más o menos el día que salió a chusmearse ¿por qué fue?
+
+867
+01:12:57,201 --> 01:13:05,056
+[Mesa Juan Ramón]: Porque había muchas patrullas en frente de mi edificio y bueno, una multitud de patrullas.
+
+868
+01:13:07,739 --> 01:13:11,663
+[Dra. López-Puleya]: ¿Usted había escuchado algo en la televisión o en algún otro medio lo que había pasado?
+
+869
+01:13:12,944 --> 01:13:18,469
+[Mesa Juan Ramón]: Sí, vi en la tele, pero después como se cortó todo, salí a ver eso.
+
+870
+01:13:18,890 --> 01:13:20,391
+[Dra. López-Puleya]: Dígame, ¿qué vio en la tele?
+
+871
+01:13:20,952 --> 01:13:27,138
+[Mesa Juan Ramón]: Sí, cuando el tema de cómo es cuando la iban a disparar a la bici.
+
+872
+01:13:28,111 --> 01:13:29,772
+[Dra. López-Puleya]: ¿Quiere decir que usted bajó a chusmear?
+
+873
+01:13:29,912 --> 01:13:32,133
+[Mesa Juan Ramón]: Sí, salí a chusmear, sí.
+
+874
+01:13:32,554 --> 01:13:46,282
+[Mesa Juan Ramón]: Y ahí se acercaron dos oficiales bien, y le dije que no, me dice, dale, porque no conseguíamos testigos, y dije, bueno, listo, ya está, voy, le digo yo.
+
+875
+01:13:46,522 --> 01:13:54,007
+[Mesa Juan Ramón]: Pero es un ratito, le dije yo, le dije, sí, sí, sí, un ratito, cuando me dio la hora, las once, y después cuando me dio la hora, no, eran las seis, casi seis de la mañana.
+
+876
+01:13:54,292 --> 01:13:55,932
+[Dra. López-Puleya]: ¿De 11 a 6 de la mañana?
+
+877
+01:13:55,952 --> 01:14:16,536
+[Mesa Juan Ramón]: Sí, sí, porque me llevaron ahí, ahí dentro de la carpa, para ver la requisa del detenido, nos llevaron a un patrullero grande, y después ahí teníamos que esperar, y después ahí en el patrullero grande nos llevaron a su... ¿Dónde están ellos?
+
+878
+01:14:17,296 --> 01:14:18,196
+[Dra. López-Puleya]: ¿A Comodoro Pi acá?
+
+879
+01:14:18,696 --> 01:14:19,096
+[Mesa Juan Ramón]: No, no, no.
+
+880
+01:14:19,416 --> 01:14:20,056
+[Dra. López-Puleya]: ¿A la comisaría?
+
+881
+01:14:20,316 --> 01:14:21,757
+[Mesa Juan Ramón]: Sí, pero lejísima.
+
+882
+01:14:22,577 --> 01:14:23,377
+[Dra. López-Puleya]: Bueno, díganme
+
+883
+01:14:24,216 --> 01:14:38,153
+[Mesa Juan Ramón]: entre todo lo que le hicieron ver qué fue lo que efectivamente yo le decía tal como me hicieron por Zoom y vine acá también presencialmente que lamentablemente fui y me puse a
+
+884
+01:14:40,919 --> 01:14:47,565
+[Mesa Juan Ramón]: Ayudar por la presión que había, ¿sabe que no lo entiendo por alguna razón?
+
+885
+01:14:47,585 --> 01:15:06,301
+[Mesa Juan Ramón]: No, es que cuando yo vine a presentarme acá en el tribunal número 2, cuando me hicieron que diga todo lo que vi, todo, me sentí presionado por todo eso de que se decía falso testimonio, me comía 10 años y se me cruzaba mi hija, mi trabajo y muchas cosas más como ahora, ¿no?
+
+886
+01:15:07,765 --> 01:15:09,546
+[Dra. López-Puleya]: Pero declare tranquilo.
+
+887
+01:15:10,407 --> 01:15:14,330
+[Sabrina Namer]: No se sienta presionado, declare tranquilo, que no hay problema.
+
+888
+01:15:15,851 --> 01:15:17,672
+[Sabrina Namer]: Si no entiende algo, nos lo pregunta.
+
+889
+01:15:18,513 --> 01:15:20,874
+[Mesa Juan Ramón]: Si me quiere volver, no vamos a preguntar.
+
+890
+01:15:21,495 --> 01:15:23,476
+[Sabrina Namer]: Bueno, ahora sí, doctora, despacito.
+
+891
+01:15:23,496 --> 01:15:28,680
+[Sabrina Namer]: Escúcheme, para que nosotros lo podamos entender, porque también para nosotros a veces es difícil.
+
+892
+01:15:29,680 --> 01:15:33,163
+[Sabrina Namer]: Ábrenos despacito, así podemos también seguirlo bien.
+
+893
+01:15:33,283 --> 01:15:39,027
+[Sabrina Namer]: Y si tenemos alguna duda, pero la idea es que usted esté tranquilo y que nosotros podamos entenderlo, ¿sí?
+
+894
+01:15:39,207 --> 01:15:39,587
+[Mesa Juan Ramón]: Perfecto.
+
+895
+01:15:39,727 --> 01:15:40,428
+[Sabrina Namer]: Bueno, adelante.
+
+896
+01:15:40,868 --> 01:15:41,609
+[Mesa Juan Ramón]: Disculpe, doctora.
+
+897
+01:15:41,789 --> 01:15:43,850
+[Dra. López-Puleya]: Bueno, ¿al detenido lo vio?
+
+898
+01:15:44,911 --> 01:15:45,832
+[Mesa Juan Ramón]: Sí, dentro de la cárcel.
+
+899
+01:15:46,052 --> 01:15:46,612
+[Mesa Juan Ramón]: Sí, sí.
+
+900
+01:15:46,772 --> 01:15:50,995
+[Mesa Juan Ramón]: Perdón, lo vi cuando lo sacaron del patrullero y lo metieron dentro de la cárcel.
+
+901
+01:15:51,676 --> 01:15:52,716
+[Mesa Juan Ramón]: Perfecto.
+
+902
+01:15:52,736 --> 01:15:53,557
+[Dra. López-Puleya]: ¿Vio ese momento?
+
+903
+01:15:53,797 --> 01:15:55,198
+[Mesa Juan Ramón]: Sí, señora.
+
+904
+01:15:55,218 --> 01:15:56,559
+[Dra. López-Puleya]: ¿Le vio la cara al detenido?
+
+905
+01:15:57,119 --> 01:15:57,940
+[Mesa Juan Ramón]: Sí, sí, sí.
+
+906
+01:15:58,407 --> 01:16:00,868
+[Dra. López-Puleya]: ¿Lo vio en ropa o sin ropa?
+
+907
+01:16:01,048 --> 01:16:07,091
+[Mesa Juan Ramón]: No, vestido, todo vestido, sí, con el lastimado y chorreando la sangre.
+
+908
+01:16:08,672 --> 01:16:08,892
+[Dra. López-Puleya]: ¿Lo que...?
+
+909
+01:16:09,453 --> 01:16:10,873
+[Mesa Juan Ramón]: Sí, arriba de las cejas.
+
+910
+01:16:10,953 --> 01:16:20,418
+[Mesa Juan Ramón]: Sí, acá arriba tenía la... lastimado, que se... por el... ¿Decía algo el detenido?
+
+911
+01:16:21,319 --> 01:16:27,002
+[Mesa Juan Ramón]: No, que... como es que se lo podían curar, o se lo podían curar porque le molestaba la...
+
+912
+01:16:28,480 --> 01:16:29,821
+[Mesa Juan Ramón]: La chorrada de la sangre, ¿no?
+
+913
+01:16:30,621 --> 01:16:30,861
+[Dra. López-Puleya]: Bueno.
+
+914
+01:16:31,341 --> 01:16:31,961
+[Mesa Juan Ramón]: Y lo atendieron.
+
+915
+01:16:32,762 --> 01:16:33,602
+[Dra. López-Puleya]: Y lo atendieron.
+
+916
+01:16:34,022 --> 01:16:34,702
+[Dra. López-Puleya]: ¿Y qué más vio?
+
+917
+01:16:35,623 --> 01:16:57,351
+[Mesa Juan Ramón]: Y cuando le sacaban, cuando le pedían que se saquen la ropa, lo que es la remera, la campera, bueno, dije, coge ya también que está ahí agregado, las pulseras, los anillos, y bueno, un par de cosas más que tenía en el bolsillo que no vi bien qué era.
+
+918
+01:16:59,073 --> 01:17:00,714
+[Mesa Juan Ramón]: ¿Un celular?
+
+919
+01:17:00,874 --> 01:17:24,086
+[Mesa Juan Ramón]: No, el celular lo trajeron después, lo trajeron el celular, que no sé qué marca era, y que bueno, que lo prendieron y lo apagaron, lo prendieron y lo apagaron, y nos mostraron cómo lo fueron desarmando pieza por pieza, guardando en un sobre sellado, y después lo pusieron en un maletín negro, y lo llevaron directamente al móvil.
+
+920
+01:17:25,963 --> 01:17:30,424
+[Dra. López-Puleya]: Bueno, concretamente... Estaban los científicos también.
+
+921
+01:17:30,644 --> 01:17:32,204
+[Dra. López-Puleya]: ¿De dónde lo trajeron el celular?
+
+922
+01:17:33,084 --> 01:17:35,765
+[Mesa Juan Ramón]: No, lo trajeron detrás de la carpa, sí.
+
+923
+01:17:36,005 --> 01:17:39,845
+[Dra. López-Puleya]: Lo trajeron y... Claro, pero diga, ¿desde dónde?
+
+924
+01:17:39,885 --> 01:17:41,546
+[Dra. López-Puleya]: ¿A cuántos metros de la carpa?
+
+925
+01:17:42,166 --> 01:17:46,287
+[Mesa Juan Ramón]: Porque solamente vi cuando trajeron el móvil para mostrarnos.
+
+926
+01:17:48,647 --> 01:17:50,547
+[Dra. López-Puleya]: El móvil me dice el teléfono.
+
+927
+01:17:50,567 --> 01:17:52,008
+[Dra. López-Puleya]: El teléfono, exactamente.
+
+928
+01:17:52,048 --> 01:17:54,468
+[Dra. López-Puleya]: Bueno, el teléfono policial se lo llevaron
+
+929
+01:17:55,233 --> 01:17:57,695
+[Dra. López-Puleya]: hasta sus ojos ¿quién?
+
+930
+01:17:57,775 --> 01:17:58,736
+[Dra. López-Puleya]: ¿un policía?
+
+931
+01:17:59,176 --> 01:18:00,517
+[Dra. López-Puleya]: ¿quién?
+
+932
+01:18:00,557 --> 01:18:13,627
+[Mesa Juan Ramón]: no tengo bien de vista pero no lo vi bien pero sí creo que era un policía porque no lo mostró y lo apagó el celular no hizo más que eso lo prendió creo que lo prendió y lo apagaron
+
+933
+01:18:16,244 --> 01:18:20,109
+[Mesa Juan Ramón]: Y lo sacaron el chip, la batería y lo pusieron dentro de un celular.
+
+934
+01:18:20,129 --> 01:18:26,197
+[Dra. López-Puleya]: Bueno, es muy importante para mí que recuerde cómo estaba el celular, si es encendido o apagado.
+
+935
+01:18:26,217 --> 01:18:31,925
+[Dra. López-Puleya]: ¿Usted vio que hicieron alguna maniobra con el celular?
+
+936
+01:18:31,965 --> 01:18:32,305
+[Dra. López-Puleya]: No, no, no.
+
+937
+01:18:33,065 --> 01:18:36,146
+[Mesa Juan Ramón]: No, no solamente eso, nada más que lo apagaron y lo desarmaron.
+
+938
+01:18:36,186 --> 01:18:38,506
+[Dra. López-Puleya]: ¿Cómo sabe usted que estaba prendido?
+
+939
+01:18:39,307 --> 01:18:42,608
+[Mesa Juan Ramón]: Que vio que se nota la luz del celular cuando está prendido.
+
+940
+01:18:44,148 --> 01:18:52,150
+[Mesa Juan Ramón]: Cuando prende el celular se aparece la pantalla encendida.
+
+941
+01:18:52,190 --> 01:18:53,130
+[Dra. López-Puleya]: ¿Usted tiene celular?
+
+942
+01:18:53,851 --> 01:18:54,811
+[Mesa Juan Ramón]: Sí.
+
+943
+01:18:54,831 --> 01:18:55,791
+[Dra. López-Puleya]: ¿Qué celular tiene?
+
+944
+01:18:57,652 --> 01:18:59,072
+[Mesa Juan Ramón]: El que tengo es un Samsung.
+
+945
+01:19:00,892 --> 01:19:07,916
+[Dra. López-Puleya]: A ver, póngame en su celular, por favor, si es tan amable, ¿cómo vio ese celular?
+
+946
+01:19:08,396 --> 01:19:16,060
+[Mesa Juan Ramón]: Así, así, apagado, ahí encendido, y luego se lo apagaron.
+
+947
+01:19:16,100 --> 01:19:21,983
+[Dra. López-Puleya]: No, pero vio que hay un proceso para apagarlo, por eso, ¿qué tan prendido lo vio?
+
+948
+01:19:22,143 --> 01:19:23,964
+[Dra. López-Puleya]: Yo quiero saber qué tan prendido lo vio.
+
+949
+01:19:24,324 --> 01:19:26,105
+[Mesa Juan Ramón]: No, no recuerdo, sé que lo apagaron,
+
+950
+01:19:29,985 --> 01:19:32,787
+[Mesa Juan Ramón]: Y como ahí se puso negro la pantalla y lo sacaron el chip.
+
+951
+01:19:34,487 --> 01:19:48,915
+[Sabrina Namer]: Lo apagaron por el... A ver, para que sea autosuficiente, vamos a pedir por favor que la cámara apunte al celular del testigo, que cámara, sí, sí.
+
+952
+01:19:50,798 --> 01:19:55,682
+[Sabrina Namer]: A ver, doctora, vamos a hacer de nuevo las preguntas, a ver cómo, o que muestre el testigo.
+
+953
+01:19:55,702 --> 01:19:57,883
+[Dra. López-Puleya]: Pero vamos a hacerlo con su celular.
+
+954
+01:19:58,324 --> 01:19:58,564
+[Dra. López-Puleya]: Sí.
+
+955
+01:19:59,324 --> 01:20:05,109
+[Dra. López-Puleya]: No con el mío, yo le prestaría el mío, pero... Con su celular.
+
+956
+01:20:05,789 --> 01:20:07,611
+[Dra. López-Puleya]: ¿Recuerda de qué marca era el celular?
+
+957
+01:20:08,051 --> 01:20:10,673
+[Mesa Juan Ramón]: No, no, no, sinceramente no.
+
+958
+01:20:10,713 --> 01:20:12,995
+[Dra. López-Puleya]: ¿Recuerda si tenía el vidrio roto o no?
+
+959
+01:20:13,055 --> 01:20:13,135
+[Dra. López-Puleya]: No.
+
+960
+01:20:14,393 --> 01:20:19,576
+[Mesa Juan Ramón]: tenía golpeado en la esquina, tenía golpeado.
+
+961
+01:20:19,697 --> 01:20:20,337
+[Dra. López-Puleya]: ¿En qué esquina?
+
+962
+01:20:20,417 --> 01:20:21,618
+[Mesa Juan Ramón]: De este lado.
+
+963
+01:20:22,518 --> 01:20:24,680
+[Mesa Juan Ramón]: ¿Arriba?
+
+964
+01:20:25,520 --> 01:20:27,942
+[Dra. López-Puleya]: Sí.
+
+965
+01:20:31,925 --> 01:20:37,388
+[Dra. López-Puleya]: Ponga, por favor, en su celular y cerca para que lo vean todos.
+
+966
+01:20:38,389 --> 01:20:39,570
+[Dra. López-Puleya]: ¿Se lo puede enfocar ahí?
+
+967
+01:20:41,151 --> 01:20:42,672
+[Dra. López-Puleya]: Ah, perdón, yo no veo por eso.
+
+968
+01:20:42,712 --> 01:20:42,892
+[Dra. López-Puleya]: Bueno.
+
+969
+01:20:44,677 --> 01:20:47,698
+[Dra. López-Puleya]: ¿Que estaba así prendido cuando lo apagaron?
+
+970
+01:20:47,718 --> 01:20:50,959
+[Mesa Juan Ramón]: Sí, estaba prendido así y lo apagaron.
+
+971
+01:20:51,459 --> 01:20:53,200
+[Dra. López-Puleya]: ¿Pudo ver alguna figura usted?
+
+972
+01:20:53,220 --> 01:20:54,500
+[Mesa Juan Ramón]: No, nada, nada, nada.
+
+973
+01:20:54,600 --> 01:20:55,320
+[Mesa Juan Ramón]: No se veía nada.
+
+974
+01:20:55,901 --> 01:20:56,701
+[Mesa Juan Ramón]: Nada, nada, nada.
+
+975
+01:20:57,821 --> 01:21:01,082
+[Mesa Juan Ramón]: Nada, todo en azul, todo así.
+
+976
+01:21:02,503 --> 01:21:03,203
+[Mesa Juan Ramón]: No se veía nada.
+
+977
+01:21:03,683 --> 01:21:07,104
+[Dra. López-Puleya]: Le pregunto entonces, ¿cómo sabe que estaba encendido si estaba en azul?
+
+978
+01:21:08,985 --> 01:21:09,465
+[Dra. López-Puleya]: Bueno, es lo que...
+
+979
+01:21:10,857 --> 01:21:16,741
+[Sabrina Namer]: Pero a ver, era una luz, o sea, si es una luz azul, o sea, no veía una imagen, veía algo azul, ¿qué es lo que...?
+
+980
+01:21:16,761 --> 01:21:28,269
+[Sabrina Namer]: Sí, no, no, solamente azul, hermano, la verdad que con toda la cosa, pasaron dos años, vio y... Espera, espera, espera, tranquilo, tranquilo, la doctora le está pidiendo que recuerde detalles, no se ponga nervioso.
+
+981
+01:21:28,309 --> 01:21:35,034
+[Sabrina Namer]: Cuando usted dice que estaba azul, veía una luz azul, o veía, o no sé, ¿qué se refiere cuando estaba azul?
+
+982
+01:21:35,054 --> 01:21:36,275
+[Sabrina Namer]: ¿Estaba apagado y azul?
+
+983
+01:21:37,847 --> 01:21:40,028
+[Mesa Juan Ramón]: Sí, estaba así, como es, así, vio.
+
+984
+01:21:40,048 --> 01:21:50,530
+[Mesa Juan Ramón]: Y después, bueno, como que ya se prendió más el celular y bueno, le sacaron lo que es el... Pero cuando usted me muestra si estaba así, yo lo veo apagado.
+
+985
+01:21:50,950 --> 01:21:51,290
+[Mesa Juan Ramón]: Sí, sí, así.
+
+986
+01:21:51,310 --> 01:21:51,811
+[Sabrina Namer]: Así como está.
+
+987
+01:21:52,571 --> 01:21:56,492
+[Mesa Juan Ramón]: Entonces... La verdad que viene como con los nervios, todo...
+
+988
+01:21:57,372 --> 01:22:00,313
+[Mesa Juan Ramón]: Dirige eso, doctora.
+
+989
+01:22:00,913 --> 01:22:06,816
+[Sabrina Namer]: Bueno, pero ahora le estamos, escúcheme, la doctora le está preguntando, ¿usted qué recuerda?
+
+990
+01:22:06,936 --> 01:22:15,399
+[Sabrina Namer]: El teléfono, porque yo acá entendí como dos cosas, por ahí entendí más yo, le pido que nos aclare, entendí como dos cosas diferentes, que usted lo vio,
+
+991
+01:22:16,277 --> 01:22:21,399
+[Sabrina Namer]: prendido cuando le mostraban que estaba prendido, y ahora apagado cuando me lo está mostrando.
+
+992
+01:22:21,519 --> 01:22:31,261
+[Mesa Juan Ramón]: Entonces, concretamente, con sus palabras... Con los nervios pasaron dos años, pasaron dos años.
+
+993
+01:22:31,281 --> 01:22:39,864
+[Mesa Juan Ramón]: Yo con todos los quilombos de mi trabajo, con todo lo que pasó...
+
+994
+01:22:41,714 --> 01:22:43,876
+[Mesa Juan Ramón]: Dije eso y bueno, le pido mi disculpa.
+
+995
+01:22:44,456 --> 01:22:47,738
+[Mesa Juan Ramón]: Yo sé que el celular estaba así, estaba dañado.
+
+996
+01:22:48,259 --> 01:22:48,719
+[Sabrina Namer]: ¿Cómo sabe?
+
+997
+01:22:48,779 --> 01:22:50,460
+[Sabrina Namer]: A ver, por ahí yo no me acuerdo.
+
+998
+01:22:50,500 --> 01:22:55,263
+[Mesa Juan Ramón]: Lo que dijo... Debe estar a un video, digo yo, cómo estaba el celular.
+
+999
+01:22:55,364 --> 01:23:02,108
+[Sabrina Namer]: Bueno, cuénteme lo que, concretamente entonces, cuando usted dice azul, ¿es azul apagado, prendido?
+
+1000
+01:23:02,829 --> 01:23:04,330
+[Sabrina Namer]: Dígame lo que recuerda ahora.
+
+1001
+01:23:04,610 --> 01:23:05,811
+[Sabrina Namer]: No importa lo que haya dicho antes.
+
+1002
+01:23:05,851 --> 01:23:06,631
+[Sabrina Namer]: ¿Qué recuerda ahora?
+
+1003
+01:23:06,892 --> 01:23:07,252
+[Mesa Juan Ramón]: No, mire...
+
+1004
+01:23:08,412 --> 01:23:11,854
+[Mesa Juan Ramón]: Vuelvo a repetir, le pido mi disculpa con los nervios.
+
+1005
+01:23:13,254 --> 01:23:15,795
+[Mesa Juan Ramón]: El celular estaba así.
+
+1006
+01:23:17,096 --> 01:23:19,176
+[Sabrina Namer]: ¿Eso para usted es apagado o es prendido?
+
+1007
+01:23:20,017 --> 01:23:20,877
+[Mesa Juan Ramón]: Es apagado.
+
+1008
+01:23:21,377 --> 01:23:22,578
+[Sabrina Namer]: ¿Usted lo vio así?
+
+1009
+01:23:23,138 --> 01:23:28,180
+[Mesa Juan Ramón]: Sí, y golpeado.
+
+1010
+01:23:28,720 --> 01:23:31,261
+[Mesa Juan Ramón]: ¿Lo sacaron lo que es el chip?
+
+1011
+01:23:31,421 --> 01:23:32,262
+[Sabrina Namer]: Antes del chip.
+
+1012
+01:23:33,802 --> 01:23:35,823
+[Sabrina Namer]: ¿Cómo es para usted encendido el celular?
+
+1013
+01:23:36,271 --> 01:23:36,972
+[Mesa Juan Ramón]: Encendido es así.
+
+1014
+01:23:37,412 --> 01:23:38,493
+[Mesa Juan Ramón]: Bueno.
+
+1015
+01:23:38,553 --> 01:23:39,714
+[Mesa Juan Ramón]: ¿Cómo lo voy a repetir?
+
+1016
+01:23:39,834 --> 01:23:40,875
+[Mesa Juan Ramón]: Está bien, está bien.
+
+1017
+01:23:41,115 --> 01:23:43,477
+[Sabrina Namer]: ¿Usted en algún momento lo vio encendido?
+
+1018
+01:23:45,458 --> 01:23:46,859
+[Sabrina Namer]: ¿Usted lo que vio?
+
+1019
+01:23:47,140 --> 01:23:48,781
+[Sabrina Namer]: ¿Usted lo vio encendido en algún momento?
+
+1020
+01:23:49,902 --> 01:23:50,802
+[Mesa Juan Ramón]: Lo voy a repetir.
+
+1021
+01:23:56,066 --> 01:23:56,907
+[Mesa Juan Ramón]: No, lo vi así.
+
+1022
+01:23:57,528 --> 01:23:58,228
+[Mesa Juan Ramón]: Y golpeado.
+
+1023
+01:23:58,748 --> 01:23:59,589
+[Sabrina Namer]: Siempre lo vi así.
+
+1024
+01:23:59,849 --> 01:24:00,890
+[Mesa Juan Ramón]: Así y golpeado.
+
+1025
+01:24:00,950 --> 01:24:02,872
+[Mesa Juan Ramón]: Sí, por eso le pido disculpas a lo que dije.
+
+1026
+01:24:03,332 --> 01:24:04,533
+[Mesa Juan Ramón]: Por los nervios y todo eso.
+
+1027
+01:24:07,959 --> 01:24:35,540
+[Mesa Juan Ramón]: a lo que voy se me cruzaron todos cuando yo vine a declarar acá se me cruzaron porque no era el único celular que había muchos celulares yo cuando vine a declarar acá se me cruzó mi hija se me cruzaron muchas cosas perdón doctora hacerle una pregunta el señor ya ha declarado acá en Comodoro Pí cuando usted dice que vino a declarar acá donde declaró
+
+1028
+01:24:36,388 --> 01:24:58,178
+[Dra. López-Puleya]: en el tribunal número dos yo tengo acá la hoja tengo la hoja yo acá no pida yo no soy Dios a Dios hay que pedirle disculpas su hija no va a tener problema está acá su hija
+
+1029
+01:25:04,498 --> 01:25:04,938
+[Dra. López-Puleya]: Ah, no.
+
+1030
+01:25:05,358 --> 01:25:07,580
+[Dra. López-Puleya]: Yo para que usted esté tranquilo y la hagamos pasar.
+
+1031
+01:25:11,742 --> 01:25:21,246
+[Dra. López-Puleya]: Me disculpo por el tema del celular, la verdad que... ¿Usted declaró hace poco?
+
+1032
+01:25:21,266 --> 01:25:25,408
+[Dra. López-Puleya]: Ah, entonces fue ante el juzgado de la doctora Servini de Cubría.
+
+1033
+01:25:25,809 --> 01:25:26,069
+[Soria]: Sí.
+
+1034
+01:25:28,610 --> 01:25:28,810
+[Dra. López-Puleya]: Perfecto.
+
+1035
+01:25:33,226 --> 01:25:37,520
+[Sabrina Namer]: hay otra investigación media parecida en algunas cosas pero usted declaró
+
+1036
+01:25:38,656 --> 01:25:39,496
+[Sabrina Namer]: A nosotros no nos escuchamos.
+
+1037
+01:25:39,536 --> 01:25:43,638
+[Sabrina Namer]: Escúcheme, escúcheme.
+
+1038
+01:25:43,678 --> 01:25:44,598
+[Sabrina Namer]: No me pida más disculpas.
+
+1039
+01:25:44,658 --> 01:25:51,460
+[Sabrina Namer]: Yo sé que esto es un acto a veces para las personas que no están acostumbradas a los tribunales, se ponen nerviosos, se confunden.
+
+1040
+01:25:51,540 --> 01:25:53,681
+[Sabrina Namer]: Así que no hace falta que nos pida disculpas.
+
+1041
+01:25:54,201 --> 01:25:55,161
+[Sabrina Namer]: Nosotros estamos acostumbrados.
+
+1042
+01:25:55,361 --> 01:25:59,202
+[Sabrina Namer]: No, no, no, no se me ponga a llorar que lo está mirando su hija por la tele.
+
+1043
+01:25:59,282 --> 01:26:00,543
+[Sabrina Namer]: No, no se me ponga a llorar.
+
+1044
+01:26:01,043 --> 01:26:01,463
+[Sabrina Namer]: Escúcheme.
+
+1045
+01:26:03,536 --> 01:26:07,718
+[Sabrina Namer]: No importa lo que haya declarado en otro lado, porque nosotros no conocemos lo que usted ha declarado en otro lado.
+
+1046
+01:26:10,280 --> 01:26:21,027
+[Mesa Juan Ramón]: Quería, como me dijeron, declarar cómo está la hoja, y bueno, ahí le creo cómo está la hoja, pero no, le pido mi disculpa, no recuerdo si estaba encendido, yo sé que el celular estaba así, y que estaba...
+
+1047
+01:26:23,288 --> 01:26:52,432
+[Sabrina Namer]: golpeado y que luego lo desarmaron y lo presionaron bueno eso es lo que usted recuerda nosotros acá no nos interesa lo que usted declaró en otro lado es otra causa donde se analiza otra cosa acá lo único que nos importa es que nos diga lo que usted se acuerda entonces lo que usted se acuerda es que doctora a ver si lo que usted se acuerda es que el celular entonces nunca estuvo prendido la verdad es que no sé estaba con los nervios no sabe no se acuerda está confundido estaba así
+
+1048
+01:26:54,792 --> 01:27:03,696
+[Mesa Juan Ramón]: digamos, rajado, golpeado y que lo desarmaron en un sobre y lo llevaron.
+
+1049
+01:27:04,057 --> 01:27:12,020
+[Mesa Juan Ramón]: Los policías tienen todo firmado como fue el tema para que ellos también tengan su... Bueno, muy bien.
+
+1050
+01:27:12,281 --> 01:27:14,642
+[Dra. López-Puleya]: Doctora, alguna... Con su permiso.
+
+1051
+01:27:14,702 --> 01:27:17,283
+[Dra. López-Puleya]: Yo creo que el señor no está en condiciones de declarar.
+
+1052
+01:27:18,040 --> 01:27:19,942
+[Dra. López-Puleya]: que puede irse a su casa.
+
+1053
+01:27:20,102 --> 01:27:26,788
+[Mesa Juan Ramón]: Señora, quiero tomar un poquito de agua y seguir, porque quiero terminar con el asunto.
+
+1054
+01:27:26,928 --> 01:27:33,173
+[Mesa Juan Ramón]: Tengo mi trabajo, mi familia.
+
+1055
+01:27:33,213 --> 01:27:33,974
+[Sabrina Namer]: Ya declaró usted.
+
+1056
+01:27:34,134 --> 01:27:36,256
+[Sabrina Namer]: ¿Alguna pregunta más se le quiere hacer al testigo?
+
+1057
+01:27:36,276 --> 01:27:40,780
+[Mesa Juan Ramón]: Le pido mil disculpas por el tema del celular.
+
+1058
+01:27:41,160 --> 01:27:42,741
+[Sabrina Namer]: Bueno, no se preocupe.
+
+1059
+01:27:42,761 --> 01:27:44,383
+[Sabrina Namer]: Doctor Ubeira, ¿le quiere hacer alguna pregunta?
+
+1060
+01:27:46,882 --> 01:27:47,383
+[Doctor Odeira]: Gracias, doctora.
+
+1061
+01:27:47,403 --> 01:27:50,665
+[Doctor Odeira]: Yo ya le pregunté en el 1, así que tuvimos el mismo problema.
+
+1062
+01:27:50,685 --> 01:27:51,105
+[Doctor Odeira]: Ah, bueno.
+
+1063
+01:27:51,326 --> 01:27:53,067
+[Sabrina Namer]: Ya no se conocen entonces.
+
+1064
+01:27:53,127 --> 01:27:53,748
+[Sabrina Namer]: Muy bien.
+
+1065
+01:27:53,908 --> 01:27:56,770
+[Sabrina Namer]: Bueno, ¿alguna defensa?
+
+1066
+01:27:56,810 --> 01:27:58,451
+[Sabrina Namer]: ¿Quiere hacer alguna pregunta al testigo?
+
+1067
+01:27:58,471 --> 01:28:00,573
+[Sabrina Namer]: Lo dejamos para otro bloque.
+
+1068
+01:28:01,133 --> 01:28:03,595
+[Sabrina Namer]: Doctora López Puleyo, que la veo que no la quiere hacer.
+
+1069
+01:28:03,655 --> 01:28:05,117
+[Sabrina Namer]: Doctor Marano, tampoco.
+
+1070
+01:28:05,297 --> 01:28:05,737
+[Sabrina Namer]: Muy bien.
+
+1071
+01:28:06,638 --> 01:28:08,359
+[Sabrina Namer]: El tribunal entiendo que tampoco.
+
+1072
+01:28:08,820 --> 01:28:10,461
+[Sabrina Namer]: Bueno.
+
+1073
+01:28:10,481 --> 01:28:13,924
+[Mesa Juan Ramón]: Lo que vi, salía afuera, yo salía afuera,
+
+1074
+01:28:15,623 --> 01:28:16,944
+[Mesa Juan Ramón]: Me piden si podía salir testigo.
+
+1075
+01:28:17,224 --> 01:28:21,447
+[Mesa Juan Ramón]: Le dije, mire, yo hacía, había mucha gente que dije sí.
+
+1076
+01:28:21,507 --> 01:28:29,692
+[Mesa Juan Ramón]: Voy, lo vi al detenido, dije todo lo que le sacaron, todo el tema del celular, lo vuelvo a repetir, le pido mil disculpas.
+
+1077
+01:28:30,212 --> 01:28:32,013
+[Sabrina Namer]: Bueno, bueno, no se preocupe.
+
+1078
+01:28:32,033 --> 01:28:40,638
+[Sabrina Namer]: A ver, su declaración se analiza con todo lo demás que hay, así que no se preocupe, ella puede volverse a su casa, a su trabajo, con su hija, puede retirarse.
+
+1079
+01:28:41,198 --> 01:28:43,360
+[Mesa Juan Ramón]: Le pido mil disculpas por todo.
+
+1080
+01:28:43,400 --> 01:28:43,720
+[Mesa Juan Ramón]: Disculpen.
+
+1081
+01:28:44,746 --> 01:28:51,196
+[Sabrina Namer]: A ver, doctor, las partes han sido contemplativas en no preguntar por la situación del testigo.
+
+1082
+01:28:51,297 --> 01:28:54,962
+[Sabrina Namer]: ¿Tiene alguna pregunta que considere sumamente relevante para hacer al testigo?
+
+1083
+01:28:56,051 --> 01:28:57,151
+[SPEAKER_12]: El tema es el siguiente, doctora.
+
+1084
+01:28:57,412 --> 01:29:01,553
+[SPEAKER_12]: El testigo en su declaración dice una cosa, manifiesta otra.
+
+1085
+01:29:02,753 --> 01:29:03,554
+[Sabrina Namer]: ¿En qué declaración?
+
+1086
+01:29:03,594 --> 01:29:04,154
+[Sabrina Namer]: ¿En esta?
+
+1087
+01:29:04,234 --> 01:29:06,855
+[Sabrina Namer]: Sí, ya lo hemos escuchado y aclarado.
+
+1088
+01:29:07,875 --> 01:29:16,318
+[SPEAKER_12]: Desde un humilde punto de vista, doctora, entiendo que la persona, y si me permite generar la pregunta, ¿puedo hacer la pregunta directamente?
+
+1089
+01:29:17,293 --> 01:29:19,094
+[Sabrina Namer]: Y haga la pregunta.
+
+1090
+01:29:19,994 --> 01:29:23,876
+[Sabrina Namer]: Bueno, quiero saber si el testigo... Espera, espera, que no sabe qué pregunta va a hacer, doctora.
+
+1091
+01:29:23,916 --> 01:29:33,739
+[Dra. López-Puleya]: La teléfono a la que le interesa es a la doctora... Bueno, bueno, a ver... Por sobre todo, que este señor, que no sé si le echó la causa... Doctora, doctora, doctora, haga la pregunta, por favor.
+
+1092
+01:29:34,379 --> 01:29:35,320
+[Sabrina Namer]: Doctora, haga la pregunta.
+
+1093
+01:29:36,560 --> 01:29:41,202
+[SPEAKER_12]: Si mantuvo algún tipo de comunicación o si alguien se contactó ajeno al tribunal.
+
+1094
+01:29:41,362 --> 01:29:45,804
+[Mesa Juan Ramón]: Mire, le voy a decir, mire, yo la única comunicación que tuve...
+
+1095
+01:29:47,579 --> 01:30:01,731
+[Mesa Juan Ramón]: antes de estar acá, sentado, en frente de todos ustedes, solamente me llamó por Zoom, por Zoom, me llamaron por Zoom, para hacer Zoom, y luego lo que es presencial acá.
+
+1096
+01:30:01,771 --> 01:30:03,292
+[Mesa Juan Ramón]: Con un jugador.
+
+1097
+01:30:03,313 --> 01:30:05,094
+[Mesa Juan Ramón]: Sí, en el lugar donde estaba el señor, que estaba ahí.
+
+1098
+01:30:05,114 --> 01:30:05,494
+[Mesa Juan Ramón]: Muy bien.
+
+1099
+01:30:05,614 --> 01:30:10,439
+[Sabrina Namer]: Ese señor es el querellante en la causa.
+
+1100
+01:30:10,459 --> 01:30:11,259
+[Sabrina Namer]: Muy bien.
+
+1101
+01:30:11,299 --> 01:30:12,300
+[Sabrina Namer]: ¿Alguna pregunta más, doctor?
+
+1102
+01:30:12,821 --> 01:30:14,282
+[SPEAKER_12]: Sí, sí, fue amenazado.
+
+1103
+01:30:15,265 --> 01:30:16,987
+[Mesa Juan Ramón]: No, sinceramente no, no, no, no.
+
+1104
+01:30:17,907 --> 01:30:20,850
+[Mesa Juan Ramón]: Lo único que me llamaron fue para el tema para hacer el Zoom.
+
+1105
+01:30:20,870 --> 01:30:22,471
+[Mesa Juan Ramón]: Nada más que eso.
+
+1106
+01:30:22,491 --> 01:30:22,792
+[Sabrina Namer]: Muy bien.
+
+1107
+01:30:22,972 --> 01:30:23,552
+[SPEAKER_12]: No más preguntas.
+
+1108
+01:30:23,852 --> 01:30:24,533
+[Sabrina Namer]: Muy bien, doctor.
+
+1109
+01:30:24,553 --> 01:30:25,134
+[Sabrina Namer]: Ya está.
+
+1110
+01:30:25,194 --> 01:30:26,915
+[Sabrina Namer]: Entonces, ahora sí puede volverse a su casa.
+
+1111
+01:30:26,935 --> 01:30:28,456
+[Sabrina Namer]: Que le vaya muy bien.
+
+1112
+01:30:28,476 --> 01:30:32,080
+[Sabrina Namer]: Hacemos un pequeño cuarto intermedio de 10 minutos y continuamos.

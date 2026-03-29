@@ -1,0 +1,3951 @@
+1
+00:00:14,495 --> 00:00:15,837
+[SPEAKER_11]: Bueno, buenos días a todos.
+
+2
+00:00:16,117 --> 00:00:18,060
+[SPEAKER_11]: Vamos a dar inicio a la audiencia del día de hoy.
+
+3
+00:00:18,080 --> 00:00:22,627
+[SPEAKER_11]: Señor secretario, por favor, si me informa la presencia de las partes y los testigos citados.
+
+4
+00:00:24,437 --> 00:00:25,377
+[SPEAKER_00]: Buen día a todos.
+
+5
+00:00:25,417 --> 00:00:29,899
+[SPEAKER_00]: Sí, ya se encuentran presentes todas las partes, estamos en condición de comenzar.
+
+6
+00:00:30,239 --> 00:00:44,745
+[SPEAKER_00]: Los testigos que se encuentran citados en el día de la fecha, que participaron en un informe del artículo 77 de la señora Brenda Uliarte, son, voy a decir todos y los voy a nombrar a todos y voy a informar respecto de dos que no vinieron.
+
+7
+00:00:45,386 --> 00:00:47,927
+[SPEAKER_00]: Estaban citados para hoy la doctora Laura Vermollen,
+
+8
+00:00:48,812 --> 00:01:11,193
+[SPEAKER_00]: que está presente, el licenciado Carlos Carini, el licenciado Carlos Carini no va a venir hoy porque está con licencia por enfermedad hasta el 13 de junio, que por ahí puede llegar a prorrogarse, el señor Walter Oscar Indercumer, está presente, la licenciada Esther Valero, está presente, el doctor Carlos González Moreno, está presente, el licenciado Adelky Oscar del Doe,
+
+9
+00:01:12,997 --> 00:01:23,261
+[SPEAKER_00]: la doctora Paula Fique-Prom, que también está presente, y finalmente la licenciada Melina Siderakis, nos informaron que está licenciada, por eso no vino.
+
+10
+00:01:23,281 --> 00:01:27,762
+[SPEAKER_00]: Están todos en condiciones los que nombré para declarar en forma de coloquio.
+
+11
+00:01:29,143 --> 00:01:36,525
+[SPEAKER_11]: Muy bien, le pregunto, ¿adoptamos la forma de coloquio para recibir a todos juntos en razón de que fue el mismo informe?
+
+12
+00:01:36,545 --> 00:01:41,287
+[SPEAKER_11]: No sé si tiene alguna otra diferencia en cuanto a modalidad o está de acuerdo.
+
+13
+00:01:42,190 --> 00:01:43,752
+[SPEAKER_11]: Bien, hacemos pasar a los testigos.
+
+14
+00:03:02,970 --> 00:03:05,391
+[SPEAKER_06]: Buen día, buen día.
+
+15
+00:03:55,260 --> 00:03:57,243
+[SPEAKER_11]: Bueno, buen día a todos, ¿cómo están?
+
+16
+00:03:57,644 --> 00:03:59,186
+[SPEAKER_11]: Buen día.
+
+17
+00:03:59,206 --> 00:04:10,943
+[SPEAKER_11]: Mi nombre es Sabrina Namer, junto a los doctores Adrián Grunberg e Ignacio Fornari, integramos el Tribunal Oral Federal Número 6, que es el juicio oral y público al que ustedes han sido convocados en calidad de testigos.
+
+18
+00:04:12,217 --> 00:04:27,065
+[SPEAKER_11]: Antes de comenzar a recibirles declaración, les hago saber que la ley establece penas de prisión de hasta 10 años para el delito de falso testimonio, que es un delito que se comete cuando un testigo miente o no dice todo lo que sabe por el hecho por el cual está siendo interrogado.
+
+19
+00:04:27,846 --> 00:04:30,828
+[SPEAKER_11]: Asimismo, la ley establece que les reciba juramento de decir verdad.
+
+20
+00:04:31,488 --> 00:04:40,613
+[SPEAKER_11]: Les voy a preguntar, los voy a nombrar y les pido a cada uno que me digan si juran o prometen, de acuerdo a sus creencias, decir la verdad sobre aquello que supieran y les fuera preguntado.
+
+21
+00:04:41,353 --> 00:04:44,375
+[SPEAKER_11]: Empiezo por la doctora Laura Vermollen.
+
+22
+00:04:44,796 --> 00:04:45,296
+[SPEAKER_11]: Sí, juro.
+
+23
+00:04:45,716 --> 00:04:47,578
+[SPEAKER_11]: Bueno.
+
+24
+00:04:47,638 --> 00:04:50,260
+[SPEAKER_11]: Doctor Walter Oscar Inder Kummer.
+
+25
+00:04:50,560 --> 00:04:51,080
+[Walter Omar Inderkummer]: Walter Omar.
+
+26
+00:04:51,941 --> 00:04:53,622
+[SPEAKER_11]: Ah, lo tenía mal.
+
+27
+00:04:54,003 --> 00:04:54,243
+[SPEAKER_11]: Bueno.
+
+28
+00:04:54,923 --> 00:04:55,324
+[SPEAKER_11]: Doctor.
+
+29
+00:04:55,964 --> 00:04:57,045
+[Walter Omar Inderkummer]: Sí, juro.
+
+30
+00:04:58,546 --> 00:04:59,827
+[SPEAKER_11]: Licenciada Esther Valero.
+
+31
+00:04:59,847 --> 00:05:02,869
+[SPEAKER_11]: Sí, juro.
+
+32
+00:05:03,830 --> 00:05:05,952
+[SPEAKER_11]: Doctor Carlos González Moreno.
+
+33
+00:05:09,054 --> 00:05:09,895
+[SPEAKER_11]: Licenciado...
+
+34
+00:05:11,322 --> 00:05:13,664
+[SPEAKER_11]: Oscar Adelqui, Oscar del Do.
+
+35
+00:05:14,384 --> 00:05:14,844
+[Oscar Adelqui]: Sí, juro.
+
+36
+00:05:16,585 --> 00:05:19,306
+[SPEAKER_11]: Y doctora Paula Fiqueprón.
+
+37
+00:05:20,807 --> 00:05:22,488
+[SPEAKER_11]: Sí, juro.
+
+38
+00:05:22,508 --> 00:05:22,748
+[SPEAKER_11]: Bien.
+
+39
+00:05:25,589 --> 00:05:32,913
+[SPEAKER_11]: Ahora voy a pasar a recibirles sus datos personales, más allá de que ya están registrados, les voy a preguntar simplemente para que quede registrado en la audiencia.
+
+40
+00:05:34,254 --> 00:05:38,496
+[SPEAKER_11]: Doctora Laura Bermolen, dígame por favor su nombre y apellido completo.
+
+41
+00:05:38,996 --> 00:05:40,857
+[Laura Soledad Bermolen]: Laura Soledad Bermolen.
+
+42
+00:05:43,097 --> 00:05:44,898
+[Laura Soledad Bermolen]: ¿Qué edad tiene?
+
+43
+00:05:44,918 --> 00:05:45,218
+[Laura Soledad Bermolen]: 49 años.
+
+44
+00:05:45,238 --> 00:05:47,879
+[SPEAKER_11]: ¿Su profesión o ocupación?
+
+45
+00:05:48,279 --> 00:05:53,201
+[Laura Soledad Bermolen]: Médica.
+
+46
+00:05:53,241 --> 00:05:55,402
+[SPEAKER_11]: ¿Presta funciones en alguna dependencia pública?
+
+47
+00:05:55,642 --> 00:05:58,423
+[Laura Soledad Bermolen]: Cuerpo médico forense, Corte Suprema de la Justicia.
+
+48
+00:06:02,033 --> 00:06:06,635
+[SPEAKER_11]: Doctor Walter Inderkummer, dígame por favor su nombre de apellido completo.
+
+49
+00:06:07,175 --> 00:06:08,276
+[Walter Omar Inderkummer]: Walter Omar Inderkummer.
+
+50
+00:06:09,917 --> 00:06:11,698
+[SPEAKER_11]: ¿Qué edad tiene?
+
+51
+00:06:11,718 --> 00:06:11,998
+[SPEAKER_11]: 37 años.
+
+52
+00:06:16,220 --> 00:06:17,800
+[SPEAKER_11]: ¿Su profesión, ocupación?
+
+53
+00:06:17,820 --> 00:06:20,882
+[Walter Omar Inderkummer]: Soy médico psiquiatra y especialista en medicina legal.
+
+54
+00:06:23,123 --> 00:06:24,043
+[SPEAKER_11]: ¿Especialista en medicina?
+
+55
+00:06:24,364 --> 00:06:24,644
+[Walter Omar Inderkummer]: Legal.
+
+56
+00:06:26,244 --> 00:06:27,905
+[SPEAKER_11]: ¿Presta funciones en algún organismo?
+
+57
+00:06:27,925 --> 00:06:31,707
+[Walter Omar Inderkummer]: Sí, en la DATIP del Ministerio Público Fiscal.
+
+58
+00:06:38,817 --> 00:06:42,039
+[SPEAKER_11]: Licenciada Valero, dígame por favor también su nombre y apellido completo.
+
+59
+00:06:42,619 --> 00:06:44,260
+[Esther Liz Valero Pochka]: Esther Liz Valero Pochka.
+
+60
+00:06:47,502 --> 00:06:48,983
+[SPEAKER_11]: ¿Qué edad tiene?
+
+61
+00:06:49,003 --> 00:06:49,303
+[SPEAKER_11]: 43 años.
+
+62
+00:06:52,785 --> 00:06:53,506
+[SPEAKER_11]: ¿Su profesión?
+
+63
+00:06:53,526 --> 00:06:54,766
+[SPEAKER_11]: Soy psicóloga.
+
+64
+00:06:57,388 --> 00:06:58,669
+[SPEAKER_11]: ¿Y dónde presta funciones?
+
+65
+00:06:58,689 --> 00:07:01,010
+[Esther Liz Valero Pochka]: En el DATIP, Ministerio Público Fiscal.
+
+66
+00:07:05,593 --> 00:07:07,314
+[SPEAKER_11]: Doctor Carlos González Moreno.
+
+67
+00:07:10,223 --> 00:07:12,104
+[Carlos Francisco González Moreno]: Carlos Francisco González Moreno.
+
+68
+00:07:12,944 --> 00:07:13,564
+[SPEAKER_11]: ¿Qué edad tiene?
+
+69
+00:07:13,584 --> 00:07:15,325
+[Carlos Francisco González Moreno]: 64 años.
+
+70
+00:07:15,345 --> 00:07:18,125
+[SPEAKER_11]: ¿Su profesión?
+
+71
+00:07:18,806 --> 00:07:19,686
+[Carlos Francisco González Moreno]: Médico psiquiatra.
+
+72
+00:07:22,147 --> 00:07:25,047
+[SPEAKER_11]: ¿Presta servicios en algún organismo público?
+
+73
+00:07:25,347 --> 00:07:34,790
+[Carlos Francisco González Moreno]: Sí, en la Subsecretaría de Salud Mental, Violencias y Consumos Problemáticos del Ministerio de Salud de la provincia de Buenos Aires.
+
+74
+00:07:42,481 --> 00:07:47,543
+[SPEAKER_11]: Licenciado Oscar, es Oscar Adelqui, ¿no es cierto?
+
+75
+00:07:48,263 --> 00:07:49,023
+[SPEAKER_11]: Adelqui Oscar, del 2.
+
+76
+00:07:49,303 --> 00:07:51,124
+[SPEAKER_11]: Adelqui Oscar, del 2, perfecto.
+
+77
+00:07:51,164 --> 00:07:54,905
+[SPEAKER_11]: No sabía si era el nombre, bueno, ese es entonces su nombre de apellido completo.
+
+78
+00:07:54,925 --> 00:07:55,846
+[Oscar Adelqui]: Adelqui Oscar.
+
+79
+00:07:57,426 --> 00:07:58,987
+[SPEAKER_11]: ¿Qué edad tiene?
+
+80
+00:08:00,728 --> 00:08:02,028
+[SPEAKER_11]: ¿Su profesión, ocupación?
+
+81
+00:08:02,048 --> 00:08:02,929
+[Oscar Adelqui]: Psicólogo.
+
+82
+00:08:05,029 --> 00:08:07,490
+[SPEAKER_11]: ¿Presta funciones en algún organismo público?
+
+83
+00:08:07,510 --> 00:08:07,810
+[SPEAKER_11]: Lacto.
+
+84
+00:08:08,811 --> 00:08:09,151
+[SPEAKER_11]: Privado.
+
+85
+00:08:13,266 --> 00:08:18,248
+[SPEAKER_11]: Y doctora Paula Fiqueprón, dígame si es un nombre apellido completo.
+
+86
+00:08:18,568 --> 00:08:20,189
+[Paula Noemí Fiqueprón]: Paula Noemí Fiqueprón.
+
+87
+00:08:21,069 --> 00:08:22,770
+[Paula Noemí Fiqueprón]: ¿Qué edad tiene?
+
+88
+00:08:22,790 --> 00:08:23,150
+[Paula Noemí Fiqueprón]: 45 años.
+
+89
+00:08:23,170 --> 00:08:26,591
+[Paula Noemí Fiqueprón]: ¿Su profesión?
+
+90
+00:08:27,371 --> 00:08:30,252
+[Paula Noemí Fiqueprón]: Médica psiquiatra y médica legista.
+
+91
+00:08:35,034 --> 00:08:36,555
+[SPEAKER_11]: ¿Presta funciones en algún organismo?
+
+92
+00:08:36,575 --> 00:08:40,316
+[Paula Noemí Fiqueprón]: Soy perito de la Defensoría General de la Nación.
+
+93
+00:08:45,927 --> 00:08:46,387
+[SPEAKER_11]: Muy bien.
+
+94
+00:08:47,287 --> 00:09:01,012
+[SPEAKER_11]: Cuando se registraron en el tribunal, se le informó quiénes son las partes en este debate y le pregunto a cada uno de ustedes si tiene con ellos alguna relación de amistad, enemistad, son deudores, acreedores o alguna situación que comprometa su obligación de decir verdad.
+
+95
+00:09:02,892 --> 00:09:03,273
+[SPEAKER_11]: Ninguno.
+
+96
+00:09:04,073 --> 00:09:04,373
+[SPEAKER_11]: Muy bien.
+
+97
+00:09:06,033 --> 00:09:08,574
+[SPEAKER_11]: Como vean, esta es una modalidad de coloquio.
+
+98
+00:09:08,934 --> 00:09:13,476
+[SPEAKER_11]: En este caso es un coloquio con bastantes integrantes, con lo que puede ser
+
+99
+00:09:14,751 --> 00:09:20,180
+[SPEAKER_11]: complejo dirigirlo ponerse de acuerdo para quien toma la palabra a la hora de responder
+
+100
+00:09:21,233 --> 00:09:32,161
+[SPEAKER_11]: En líneas generales, la modalidad es que la parte que pidió esta prueba, el resto de las partes o eventualmente nosotros, podamos hacerle preguntas de manera general o particular a cada uno de ustedes.
+
+101
+00:09:32,181 --> 00:09:40,828
+[SPEAKER_11]: Les pido que si hay algún tema que uno se sienta en mejores condiciones de escribir o generalidades que otro, eso lo resuelvan entre ustedes.
+
+102
+00:09:40,848 --> 00:09:48,093
+[SPEAKER_11]: Traten de no superponerse en el uso de la palabra y cualquier cosa, cualquier situación, obviamente se irá manejando.
+
+103
+00:09:49,152 --> 00:09:53,236
+[SPEAKER_11]: Le cedo la palabra a la parte que pidió estas testimoniales.
+
+104
+00:09:53,436 --> 00:09:55,938
+[SPEAKER_11]: Empieza entonces la querella por preguntar.
+
+105
+00:09:56,178 --> 00:09:56,579
+[SPEAKER_06]: Adelante.
+
+106
+00:09:57,319 --> 00:09:58,720
+[SPEAKER_06]: Perdón, señora presidenta.
+
+107
+00:10:00,802 --> 00:10:06,607
+[SPEAKER_06]: La querella me ha permitido, yo le he solicitado y me ha permitido empezar con el uso de la palabra a mí.
+
+108
+00:10:07,588 --> 00:10:11,231
+[SPEAKER_06]: En definitiva, somos ambas acusadoras, así que.
+
+109
+00:10:12,393 --> 00:10:15,435
+[SPEAKER_06]: Bueno, buenos días a todos y gracias por venir.
+
+110
+00:10:16,776 --> 00:10:40,030
+[SPEAKER_06]: Como esto se trata de un informe que ha sido incorporado en la causa y en principio, salvo que ahora digan lo contrario, sería consensuado entre todos ustedes, yo la primer pregunta que voy a hacer, que me la conteste quien quiere, es cuál era el objeto de este informe pericial que tenían que hacer ustedes.
+
+111
+00:10:49,027 --> 00:10:49,807
+[Paula Noemí Fiqueprón]: Buenos días.
+
+112
+00:10:51,348 --> 00:11:03,956
+[Paula Noemí Fiqueprón]: El objetivo de realizar este informe pericial fue en términos de contestar el punto de pericia en relación al artículo 77 del Código Penal.
+
+113
+00:11:07,579 --> 00:11:17,505
+[SPEAKER_06]: Para ser más preciso, el tribunal cuando lo ordenó dispuso objeto de pericia, elementos objeto de pericia, ¿cuál era el objeto a peritar?
+
+114
+00:11:18,935 --> 00:11:28,517
+[Paula Noemí Fiqueprón]: El objeto apenital era ver si la señora Brenda Elizabeth Uliarte se encontraba en condiciones de estar sujeta a proceso.
+
+115
+00:11:29,537 --> 00:11:38,759
+[SPEAKER_06]: Claro, pero el tribunal hizo referencia a varios puntos, independientemente que, como usted dice, se refería al artículo 77.
+
+116
+00:11:38,979 --> 00:11:42,820
+[SPEAKER_06]: El tribunal estableció una serie de puntos.
+
+117
+00:11:42,900 --> 00:11:45,220
+[SPEAKER_06]: Me gustaría saber cuáles son.
+
+118
+00:11:47,541 --> 00:11:47,601
+[Walter Omar Inderkummer]: Sí.
+
+119
+00:11:51,027 --> 00:12:07,726
+[Walter Omar Inderkummer]: era para la evaluación anterior en la que participé, y decía, si registra actualmente una incapacidad mental que le impida al tribunal continuar con el juicio oral y público que se está realizando en las presentes actuaciones...
+
+120
+00:12:08,667 --> 00:12:20,271
+[Walter Omar Inderkummer]: Realizar un completo análisis de la personalidad de la encausada, administrando para ello las técnicas proyectivas y psicométricas que correspondan a los fines de determinar el estado mental actual de sus funciones psíquicas.
+
+121
+00:12:21,291 --> 00:12:28,614
+[Walter Omar Inderkummer]: Determinar si registra una patología psiquiátrica de consideración en curso, debiendo en caso afirmativo indicar su inicio, síntomas y necesidad mental.
+
+122
+00:12:29,174 --> 00:12:38,959
+[Walter Omar Inderkummer]: o no de tratamiento, como así también su adherencia, y efectuar una evaluación integral de la encausada a los fines de descartar simulación y o sobresimulación.
+
+123
+00:12:39,019 --> 00:12:46,142
+[SPEAKER_06]: Quiere decir, ¿están todos de acuerdo en que estos eran los puntos de pericia ordenados por el tribunal y sobre los que debían trabajar?
+
+124
+00:12:46,162 --> 00:12:48,403
+[SPEAKER_06]: ¿Están todos de acuerdo?
+
+125
+00:12:49,324 --> 00:12:50,704
+[SPEAKER_06]: Perfecto.
+
+126
+00:12:51,605 --> 00:12:55,667
+[SPEAKER_06]: Una pregunta que la conteste quien quiere, obviamente, ¿por qué
+
+127
+00:12:57,110 --> 00:13:25,807
+[SPEAKER_06]: si justamente uno de los puntos que ordenaba el tribunal era efectuar una evaluación integral, me estoy refiriendo al punto 4 del tribunal, efectuar una evaluación integral de la encauzada a los fines de descartar simulación y o sobresimulación, no veo que se haya realizado
+
+128
+00:13:26,509 --> 00:13:40,934
+[SPEAKER_06]: ninguna evaluación integral, me lo dirán ustedes, porque tal vez con la evaluación clínica bastaba, pero nosotros estamos acostumbrados a la aplicación de técnicas de testeo o técnicas proyectivas.
+
+129
+00:13:41,615 --> 00:13:43,535
+[SPEAKER_06]: ¿Le practicaron o no le practicaron?
+
+130
+00:13:43,615 --> 00:13:46,056
+[SPEAKER_06]: Que conteste quien quiere, porque esto es un coloquio.
+
+131
+00:13:46,076 --> 00:13:55,800
+[Laura Soledad Bermolen]: Nosotros generalmente en el cuerpo médico forense se toma una metodología de entrevista que es las evaluaciones clínicas que se hacen, que es leer
+
+132
+00:13:58,093 --> 00:14:01,355
+[Laura Soledad Bermolen]: pudiendo realizar una serie de preguntas para ver las funciones psíquicas.
+
+133
+00:14:02,075 --> 00:14:03,756
+[Laura Soledad Bermolen]: Tuvimos que mantener dos entrevistas.
+
+134
+00:14:04,036 --> 00:14:08,798
+[Laura Soledad Bermolen]: La primera entrevista no fue posible, dada la falta de colaboración que presentaba.
+
+135
+00:14:09,519 --> 00:14:15,162
+[Laura Soledad Bermolen]: Se pudo realizar una segunda entrevista, que aquí participaron el resto de los profesionales que están acá.
+
+136
+00:14:16,142 --> 00:14:41,955
+[Laura Soledad Bermolen]: que con la segunda entrevista no fue necesario realizar otro estudio, otra metodología más, más que la entrevista, dado que se pudo seguir un serio de protocolos que hacemos, que tiene que ver con las respuestas, las respuestas que tenía cada una de las preguntas que se realizaba, cómo se enfocaba, de qué manera estaba, diferentes funciones que se van determinando a medida que se va evaluando.
+
+137
+00:14:42,875 --> 00:15:03,376
+[Laura Soledad Bermolen]: En el caso que cuando terminamos de hacer la evaluación, hacemos generalmente una discusión, y en todo caso no fue necesario, dado que seguía la falta de colaboración, para las entrevistas se necesita la respuesta, si no, no se puede hacer, entonces con la clínica que teníamos era más que suficiente.
+
+138
+00:15:04,901 --> 00:15:07,183
+[SPEAKER_06]: Gracias, doctora Bermolén.
+
+139
+00:15:07,283 --> 00:15:10,885
+[SPEAKER_06]: Debo deducir entonces que usted tuvo dos entrevistas.
+
+140
+00:15:11,105 --> 00:15:12,386
+[Laura Soledad Bermolen]: Tuvimos dos entrevistas.
+
+141
+00:15:12,486 --> 00:15:20,231
+[Laura Soledad Bermolen]: La primera fue el 16 de diciembre, donde en el momento que terminamos de evaluar pudimos...
+
+142
+00:15:21,664 --> 00:15:35,254
+[Laura Soledad Bermolen]: ver que no pudimos concluir con las preguntas, la falta de colaboración que era extrema, y para la psiquiatría se necesita una colaboración, si no, no hay respuesta, a diferencia de otras patologías o otras especialidades.
+
+143
+00:15:36,115 --> 00:15:48,804
+[Laura Soledad Bermolen]: Entonces se hizo la segunda entrevista, que acá participaron también los doctores que están acá presentes, donde también en esa segunda entrevista pudimos tomar otros datos que en la primera no pudimos, y ahí pudimos concluir.
+
+144
+00:15:49,907 --> 00:15:59,300
+[SPEAKER_06]: Escúcheme doctora, ¿tuvieron para hacer todo ese análisis o conclusión a la vista, además de la entrevista clínica?
+
+145
+00:16:01,302 --> 00:16:02,443
+[SPEAKER_06]: ¿Historias clínicas de la paciente?
+
+146
+00:16:02,463 --> 00:16:06,485
+[Laura Soledad Bermolen]: Nosotros tuvimos en cuenta la historia clínica de la paciente.
+
+147
+00:16:06,625 --> 00:16:17,592
+[Laura Soledad Bermolen]: También en febrero pudimos tenerlas más actualizadas porque no siempre nos llegan las historias clínicas actualizadas, sino extractos de historias clínicas y a veces no son legibles también.
+
+148
+00:16:18,293 --> 00:16:22,756
+[Laura Soledad Bermolen]: En febrero nos llegaron más actualizados y con mucho más material que teníamos en diciembre.
+
+149
+00:16:23,456 --> 00:16:31,203
+[Laura Soledad Bermolen]: más la clínica que pudimos ver, observar en toda la evaluación, pudimos ahí concluir lo que está en el informe.
+
+150
+00:16:33,505 --> 00:16:37,968
+[SPEAKER_06]: Le sigo preguntando a usted porque veo que es la más proactiva para contestar.
+
+151
+00:16:38,088 --> 00:16:43,393
+[SPEAKER_06]: Si no puede contestar cualquiera de ustedes, ya lo saben, esto es un coloquio.
+
+152
+00:16:44,953 --> 00:16:56,361
+[SPEAKER_06]: ¿Usted vio en la historia clínica de la paciente asientos que se refirieran a supuestos o simulas, como dicen ustedes?
+
+153
+00:16:56,701 --> 00:16:58,042
+[SPEAKER_06]: ¿Cuál es la palabra que usan los médicos?
+
+154
+00:16:59,778 --> 00:17:02,400
+[SPEAKER_06]: No, no, no, impresión.
+
+155
+00:17:02,700 --> 00:17:03,881
+[SPEAKER_06]: Impresión diagnóstica.
+
+156
+00:17:04,181 --> 00:17:15,568
+[SPEAKER_06]: Impresión diagnóstica como momento o momento psicótico que los médicos hayan dicho impresiona.
+
+157
+00:17:16,808 --> 00:17:24,093
+[Laura Soledad Bermolen]: No, nosotros en todo momento, en las evaluaciones, incluso en las últimas evaluaciones, perdón que acá voy a referir lo último...
+
+158
+00:17:24,998 --> 00:17:49,285
+[Laura Soledad Bermolen]: que vio los médicos tratantes, acá es muy importante repetir que los médicos tratantes tienen como un corte más longitudinal que nosotros no tenemos, para nosotros es muy enriquecedor, nosotros tenemos más un corte transversal, entonces acá lo que se ve que está en seguimiento psiquiátrico y psicológico, donde está en una sala de cuidados por varios hechos que ha presentado autolíticos, por lo que dice ahí, intentos autolíticos,
+
+159
+00:17:51,286 --> 00:18:02,512
+[Laura Soledad Bermolen]: Y la última evaluación que tuvimos es donde habla de una persona que se presentaba vigil, orientada, todo lo que nosotros no pudimos recabar por la falta de colaboración, ¿no?
+
+160
+00:18:03,513 --> 00:18:08,796
+[Laura Soledad Bermolen]: Con conciencia de situación, atención, funciones benéficas conservadas, eutímica.
+
+161
+00:18:08,916 --> 00:18:13,819
+[Laura Soledad Bermolen]: Eso significa que la efectividad está conservada, si no tiene trastornos en la efectividad.
+
+162
+00:18:14,839 --> 00:18:40,801
+[Laura Soledad Bermolen]: Hipogulia significa que tiene una baja voluntad, muy probablemente tenga que ver con esta situación que está en tratamiento, curso de pensamiento y lenguaje enlentecido, no se observa conductas disruptivas, eso significa no se observa conductas que puedan ser autolesivas, que acá se fue viendo que ha presentado, por eso está en tratamiento psiquiátrico y psicológico.
+
+163
+00:18:42,582 --> 00:18:57,129
+[Laura Soledad Bermolen]: Se sugiere empezar a sociabilizar con el resto de la población, esto lo va a decir mejor los médicos tratantes, pero tiene que ver esto con la metodología también que utiliza en cada sala de internación, donde la sociabilización es parte del tratamiento.
+
+164
+00:18:59,391 --> 00:19:02,414
+[Laura Soledad Bermolen]: Y sugiere dos evaluaciones para mejorar su estado de ánimo.
+
+165
+00:19:02,515 --> 00:19:04,357
+[Laura Soledad Bermolen]: Continúa con seguimiento por salud mental.
+
+166
+00:19:04,377 --> 00:19:08,502
+[Laura Soledad Bermolen]: Está medicado con un antipsicótico que te apina 25 miligramos.
+
+167
+00:19:08,522 --> 00:19:14,209
+[Laura Soledad Bermolen]: El antipsicótico no significa que es para psicosis solamente, sino también se usa para cuadros impulsivos.
+
+168
+00:19:14,229 --> 00:19:16,852
+[Laura Soledad Bermolen]: La que te apina se puede usar para diferentes patologías, ¿no?
+
+169
+00:19:17,232 --> 00:19:20,013
+[SPEAKER_06]: ¿Eso qué depende de la graduación?
+
+170
+00:19:20,033 --> 00:19:26,174
+[Laura Soledad Bermolen]: No, no solo de la graduación, porque los antipsicóticos nosotros los utilizamos en diferentes patologías.
+
+171
+00:19:26,194 --> 00:19:33,315
+[Laura Soledad Bermolen]: Se usa, por ejemplo, en casos de mucha impulsividad, en casos de trastornos del sueño también, ¿sí?
+
+172
+00:19:33,495 --> 00:19:34,316
+[Laura Soledad Bermolen]: Entonces eso se va.
+
+173
+00:19:35,216 --> 00:19:35,536
+[Carlos Francisco González Moreno]: No, no.
+
+174
+00:19:36,376 --> 00:19:39,457
+[Laura Soledad Bermolen]: Insomnio, trastornos del sueño, insomnio, ¿sí?
+
+175
+00:19:39,937 --> 00:19:41,237
+[Laura Soledad Bermolen]: Acá los doctores me quieren también.
+
+176
+00:19:41,897 --> 00:19:44,538
+[Walter Omar Inderkummer]: Sí, yo quería agregar que de la...
+
+177
+00:19:46,193 --> 00:19:53,397
+[Walter Omar Inderkummer]: que la evolución de la que está hablando la doctora data de la fecha del 21 del 2, muy próxima a la evaluación que nosotros hacemos.
+
+178
+00:19:54,257 --> 00:19:55,958
+[Walter Omar Inderkummer]: Hay una diferencia creo de tres días.
+
+179
+00:19:55,978 --> 00:20:08,145
+[Walter Omar Inderkummer]: Y con respecto al fármaco que está describiendo ahora la doctora, la ketiapina, es una dosis muy pequeña que casualmente no tiene ese efecto en la dosis que se le está prescribiendo, es decir, antipsicótica.
+
+180
+00:20:11,420 --> 00:20:28,213
+[Walter Omar Inderkummer]: en la historia clínica que se nos aporta está dosificada en tres tomas 25 miligramos a la mañana 25 miligramos al mediodía y 50 miligramos a la noche esto tiene más bien un plan como mantenerla
+
+181
+00:20:29,705 --> 00:20:37,038
+[Walter Omar Inderkummer]: sedada o tranquila y no tratar ningún cuadro de índole psicótico por decirlo ¿sí?
+
+182
+00:20:37,819 --> 00:20:42,127
+[Walter Omar Inderkummer]: a su vez tiene un ansiolítico un árabe ansiolítico que es de
+
+183
+00:20:42,743 --> 00:20:59,538
+[Walter Omar Inderkummer]: en dosis de 2,5 miligramos en dos tomas, es decir, 5 miligramos para una dosis máxima de 15 miligramos día, es decir, está tomando un precio de la dosis permitida para un adulto.
+
+184
+00:20:59,558 --> 00:21:09,407
+[Oscar Adelqui]: Quería sumar que en la historia clínica señalaba... Perdón, me parece que va a necesitar el micrófono.
+
+185
+00:21:12,182 --> 00:21:24,149
+[Oscar Adelqui]: No, sumar a lo que comentaban los doctores y la doctora, que la historia clínica en varias oportunidades señala que no presenta riesgo cierto a inminente para sí o para tercero.
+
+186
+00:21:24,389 --> 00:21:26,450
+[Oscar Adelqui]: Es un dato para sumar.
+
+187
+00:21:26,470 --> 00:21:32,934
+[Esther Liz Valero Pochka]: Yo, perdón, quería volver un momento atrás a la pregunta sobre las técnicas proyectivas.
+
+188
+00:21:33,154 --> 00:21:35,416
+[SPEAKER_06]: No sé si... Vamos a volver después.
+
+189
+00:21:35,436 --> 00:21:35,656
+[SPEAKER_06]: Perfecto.
+
+190
+00:21:35,676 --> 00:21:40,639
+[SPEAKER_06]: Doctora, gracias porque ahora estamos hablando de otra cosa.
+
+191
+00:21:40,659 --> 00:21:40,699
+[SPEAKER_06]: Sí.
+
+192
+00:21:41,875 --> 00:22:05,344
+[Paula Noemí Fiqueprón]: Para que quede claro en relación a los psicofármacos específicamente, en este caso a los indicados como es la quetiapina y el lorazepam, en psiquiatría que la quetiapina sea un fármaco antipsicótico no significa que sea administrado solamente a un sujeto que padece psicosis.
+
+193
+00:22:05,564 --> 00:22:07,105
+[Paula Noemí Fiqueprón]: Eso tiene que quedar en claro.
+
+194
+00:22:07,665 --> 00:22:07,745
+[Paula Noemí Fiqueprón]: Sí.
+
+195
+00:22:08,285 --> 00:22:17,713
+[Paula Noemí Fiqueprón]: La quetiapina también se utiliza, como dijeron los doctores, se utiliza también como un estabilizante del ánimo.
+
+196
+00:22:18,294 --> 00:22:30,164
+[Paula Noemí Fiqueprón]: Entonces, estamos teniendo un efecto de estabilizante del ánimo, un efecto para facilitar el sueño hipnótico y para que ella esté más tranquila.
+
+197
+00:22:30,184 --> 00:22:34,848
+[Paula Noemí Fiqueprón]: Y el lorazepam es un ansiolítico tipo benzodiazepina,
+
+198
+00:22:40,829 --> 00:22:47,011
+[Carlos Francisco González Moreno]: que de alguna manera lo que hace es una sinergia de acción con la quetiapina.
+
+199
+00:22:47,031 --> 00:22:47,091
+[Carlos Francisco González Moreno]: ¿Sí?
+
+200
+00:22:47,111 --> 00:22:47,771
+[Carlos Francisco González Moreno]: ¿Quería agregar algo más?
+
+201
+00:22:47,791 --> 00:22:53,072
+[Carlos Francisco González Moreno]: Sí, que la quetiapina, por otro lado, tiene algunos efectos colaterales.
+
+202
+00:22:53,092 --> 00:22:59,114
+[Carlos Francisco González Moreno]: Lo que nosotros observamos en ese momento son dos cosas.
+
+203
+00:22:59,434 --> 00:23:04,395
+[Carlos Francisco González Moreno]: Primero, que deriva que le costaba de alguna manera...
+
+204
+00:23:06,190 --> 00:23:10,893
+[Carlos Francisco González Moreno]: terminar las frases, por un lado y por el otro lado tenía la boca muy seca.
+
+205
+00:23:11,833 --> 00:23:23,819
+[Carlos Francisco González Moreno]: Entonces así que hicimos traer un vaso de agua porque era muy difícil, se le hacía muy difícil, se veía, yo la tenía al lado, se le veía la mucosa totalmente seca.
+
+206
+00:23:24,920 --> 00:23:34,265
+[Carlos Francisco González Moreno]: Y eso es muy fácil de atribuir a un efecto colateral, que además se suma y complica mucho.
+
+207
+00:23:35,127 --> 00:23:36,388
+[SPEAKER_06]: ¿Y qué me dijo de las respuestas?
+
+208
+00:23:36,488 --> 00:23:39,949
+[SPEAKER_06]: Perdón, porque empezó con algo de las respuestas y después fue a la boca.
+
+209
+00:23:39,969 --> 00:23:41,630
+[Carlos Francisco González Moreno]: No, que costaba.
+
+210
+00:23:41,690 --> 00:23:47,113
+[Carlos Francisco González Moreno]: Incluso yo le pregunté si te cuesta pensar y me dice sí.
+
+211
+00:23:49,174 --> 00:23:55,177
+[Carlos Francisco González Moreno]: Eso, como que también esto es un efecto colateral de la medicación, ¿no?
+
+212
+00:23:55,217 --> 00:24:01,340
+[Carlos Francisco González Moreno]: La medicación también tiene un efecto sobre el pensamiento, del lentecimiento y demás, ¿no?
+
+213
+00:24:02,877 --> 00:24:10,360
+[Carlos Francisco González Moreno]: ¿Y usted cree que estaba enlendecida por la quetiapina?
+
+214
+00:24:10,380 --> 00:24:12,201
+[Carlos Francisco González Moreno]: Puede ser, puede ser.
+
+215
+00:24:12,261 --> 00:24:19,744
+[Carlos Francisco González Moreno]: O sea, la quetiapina puede provocar eso, sobre todo en pacientes que no son pacientes psicóticos, digamos.
+
+216
+00:24:19,764 --> 00:24:32,629
+[Carlos Francisco González Moreno]: Pacientes psicóticos obviamente son dosis mayores y lo que se busca es otra cosa, justamente frenar la ideación delirante, frenar alucinaciones y demás.
+
+217
+00:24:33,216 --> 00:24:37,100
+[Carlos Francisco González Moreno]: Nada de esto se pudo evidenciar.
+
+218
+00:24:37,440 --> 00:24:38,060
+[SPEAKER_06]: En Brenda.
+
+219
+00:24:38,921 --> 00:24:39,782
+[Carlos Francisco González Moreno]: En Brenda, sí.
+
+220
+00:24:39,802 --> 00:24:45,507
+[SPEAKER_06]: Es decir, que Brenda no tenía ni alucinaciones, ni, me dijo recién,
+
+221
+00:24:47,852 --> 00:24:48,972
+[Carlos Francisco González Moreno]: Ideación delirante.
+
+222
+00:24:49,953 --> 00:24:58,474
+[Carlos Francisco González Moreno]: Ninguna de esas dos cosas, que son los dos síntomas cardinales, no los únicos, pero son los dos signos cardinales de la psicosis.
+
+223
+00:25:00,454 --> 00:25:07,356
+[Carlos Francisco González Moreno]: Y por lo que se vio en la historia clínica y en las evoluciones, tampoco aparece en ningún momento escrito esto.
+
+224
+00:25:07,376 --> 00:25:14,737
+[SPEAKER_06]: Perdón, además de las historias clínicas, esto quiero saberlo a todos, ¿tuvieron a la vista...
+
+225
+00:25:16,072 --> 00:25:33,436
+[SPEAKER_06]: el informe pericial practicado por la División Inteligencia Criminal respecto al artículo 34, propiamente realizado por Brenda de Inteligencia Criminal, el perfil criminal.
+
+226
+00:25:36,096 --> 00:25:40,777
+[Laura Soledad Bermolen]: No, nosotros lo que nos incorporaron fueron las historias clínicas y nada más.
+
+227
+00:25:41,418 --> 00:25:43,518
+[Laura Soledad Bermolen]: No teníamos incorporado otro informe.
+
+228
+00:25:45,731 --> 00:25:50,334
+[SPEAKER_06]: ¿Ustedes?
+
+229
+00:25:50,374 --> 00:25:50,854
+[SPEAKER_06]: Ninguno.
+
+230
+00:25:52,496 --> 00:25:53,656
+[Paula Noemí Fiqueprón]: Lo mismo que la doctora.
+
+231
+00:25:53,736 --> 00:26:01,641
+[Paula Noemí Fiqueprón]: Lo que estaba era la historia clínica, las evoluciones de las entrevistas y no estaba ese perfil.
+
+232
+00:26:03,102 --> 00:26:07,065
+[Esther Liz Valero Pochka]: La evaluación del 34 entiendo que no, que no la teníamos incorporada.
+
+233
+00:26:07,085 --> 00:26:12,909
+[SPEAKER_06]: Eso se lo mandaron del tribunal.
+
+234
+00:26:12,929 --> 00:26:13,089
+[SPEAKER_06]: Sí, sí.
+
+235
+00:26:14,535 --> 00:26:23,786
+[Laura Soledad Bermolen]: Sí, nos envían a través del tribunal Lexien, que es lo que nosotros tenemos en el cuerpo médico forense, todos los que nos van incorporando, y ahí está incorporada la historia clínica.
+
+236
+00:26:24,687 --> 00:26:28,672
+[SPEAKER_06]: Doctora, o doctores, ¿cuánto duró la entrevista clínica?
+
+237
+00:26:29,247 --> 00:26:36,691
+[Laura Soledad Bermolen]: Las entrevistas nosotros no las contabilizamos, es lo necesario para terminar de realizar todo el enfoque que necesitamos.
+
+238
+00:26:36,851 --> 00:26:42,454
+[Laura Soledad Bermolen]: No tomamos una medida de cuánto se necesita, sino lo que necesitamos nosotros para terminarla.
+
+239
+00:26:42,474 --> 00:26:48,858
+[Walter Omar Inderkummer]: ¿Dónde se llevó a cabo?
+
+240
+00:26:48,878 --> 00:26:49,498
+[Oscar Adelqui]: Perdón, yo sí tomé el tiempo.
+
+241
+00:26:50,350 --> 00:26:59,118
+[Walter Omar Inderkummer]: Y la primera estuvo más o menos entre una hora diez y una hora quince, así que fueron más o menos dos horas y media.
+
+242
+00:26:59,158 --> 00:26:59,779
+[SPEAKER_06]: ¿En dónde fue?
+
+243
+00:26:59,939 --> 00:27:03,242
+[Laura Soledad Bermolen]: En el cuerpo médico forense, en el piso once de psicología.
+
+244
+00:27:03,262 --> 00:27:08,247
+[SPEAKER_06]: ¿Y participaron de forenses cuántos?
+
+245
+00:27:08,327 --> 00:27:09,668
+[SPEAKER_06]: ¿Usted que es la psiquiatra?
+
+246
+00:27:09,768 --> 00:27:13,512
+[Laura Soledad Bermolen]: Y el psicólogo que está con un parte de enfermo, que es el licenciado Carini.
+
+247
+00:27:14,286 --> 00:27:29,935
+[Walter Omar Inderkummer]: Hubo diferentes profesionales porque en la primera evaluación estuvimos la doctora Bermolén, el licenciado del DO, el licenciado Carini, que está de licencia, y yo, si mal no recuerdo.
+
+248
+00:27:31,016 --> 00:27:39,000
+[Walter Omar Inderkummer]: Y después... Ah, y el psicólogo que estaba por la defensa particular.
+
+249
+00:27:39,020 --> 00:27:39,241
+[Laura Soledad Bermolen]: Lafi, ¿no?
+
+250
+00:27:39,261 --> 00:27:42,242
+[Laura Soledad Bermolen]: Licenciado Lafi.
+
+251
+00:27:42,362 --> 00:27:43,023
+[Laura Soledad Bermolen]: Sí.
+
+252
+00:27:44,653 --> 00:27:56,048
+[Walter Omar Inderkummer]: Y en la segunda evaluación sí estuvimos los presentes, el licenciado Carini y la licenciada Melina Siderakis.
+
+253
+00:27:57,988 --> 00:28:02,712
+[SPEAKER_06]: ¿Quién eligió, porque tienen la pericia que hicieron a la vista todos?
+
+254
+00:28:03,272 --> 00:28:03,632
+[SPEAKER_06]: Sí.
+
+255
+00:28:04,633 --> 00:28:13,600
+[SPEAKER_06]: Bueno, ¿quién eligió de ustedes los partes médicos de la historia clínica que anexaron a la misma en fotocopia?
+
+256
+00:28:13,720 --> 00:28:14,361
+[SPEAKER_06]: ¿Quién los eligió?
+
+257
+00:28:14,401 --> 00:28:26,190
+[Laura Soledad Bermolen]: Los informes del cuerpo médico forense los hacemos los profesionales del cuerpo médico forense y como dice acá, los antecedentes de interés que son extraídos son tomados no en la totalidad,
+
+258
+00:28:27,090 --> 00:28:32,335
+[Laura Soledad Bermolen]: sino algunos generalmente entre el principio y los últimos.
+
+259
+00:28:33,075 --> 00:28:42,964
+[Laura Soledad Bermolen]: Los que lo vamos tomando son, como la pregunta es en relación al estado actual, se toman más los últimos informes que tuvieron los profesionales.
+
+260
+00:28:43,184 --> 00:28:47,087
+[SPEAKER_06]: ¿Quiere decir que entre las personas que los eligieron fue usted doctora?
+
+261
+00:28:47,746 --> 00:29:07,781
+[Laura Soledad Bermolen]: Generalmente nosotros cuando hacemos los informes, más allá de que el informe lo hacemos el licenciado Carini y quien le habla, doctora Barmolén, el informe una vez que se termina lo vemos todos los profesionales y si se agrega o hay que hacer algún agregado o no, lo vamos viendo entre todos en realidad, ¿se entiende?
+
+262
+00:29:08,142 --> 00:29:10,944
+[Laura Soledad Bermolen]: Lo confeccionamos nosotros, pero lo vamos viendo entre todos.
+
+263
+00:29:11,304 --> 00:29:12,125
+[SPEAKER_06]: Se entiende.
+
+264
+00:29:12,185 --> 00:29:16,628
+[SPEAKER_06]: ¿Puede decir en base a qué eligió los informes que consignó
+
+265
+00:29:17,258 --> 00:29:24,319
+[SPEAKER_06]: cuya fotocopia, porque es parte de la historia clínica, entiendo que se fotocopió y se agregó por partes.
+
+266
+00:29:25,020 --> 00:29:30,601
+[Laura Soledad Bermolen]: Claro, como le expliqué recién, se va agregando, quizás es un recorte, no se va a tomar toda la historia clínica.
+
+267
+00:29:30,681 --> 00:29:39,622
+[Laura Soledad Bermolen]: Generalmente nosotros hacemos eso, los recortes que se utilizan son desde el principio hasta los últimos, que son los que va viendo el estado actual del aperitado.
+
+268
+00:29:39,662 --> 00:29:41,923
+[SPEAKER_06]: ¿Qué hicieron énfasis para elegirlo?
+
+269
+00:29:42,273 --> 00:29:43,853
+[Laura Soledad Bermolen]: No, no, no, los últimos informes.
+
+270
+00:29:43,873 --> 00:29:45,314
+[SPEAKER_06]: Ah, son los últimos.
+
+271
+00:29:45,334 --> 00:29:47,374
+[Laura Soledad Bermolen]: Son los últimos y son algunos de los primeros.
+
+272
+00:29:49,034 --> 00:29:55,536
+[Laura Soledad Bermolen]: Como para ver también la longitudinal del estado, claro, el estado de salud mental como fue a medida que pasó el tiempo.
+
+273
+00:29:55,576 --> 00:30:06,198
+[Walter Omar Inderkummer]: En base también a la relevancia que tienen y que puedan dar cuenta de lo que estamos después describiendo en el estado actual para poder después confirmar lo que se consignan las conclusiones, ¿no?
+
+274
+00:30:07,495 --> 00:30:25,295
+[Esther Liz Valero Pochka]: Quisiera agregar en ese sentido que son bastante consistentes en general la historia clínica, lo que está referido en la historia clínica con lo que nosotros luego pudimos observar es bastante consistente, con lo cual esos que están allí, si bien no son la integridad de la historia clínica, son bastante significativos.
+
+275
+00:30:26,684 --> 00:30:30,565
+[SPEAKER_06]: ¿A qué se refiere, licenciada?
+
+276
+00:30:30,625 --> 00:30:32,625
+[SPEAKER_06]: Explíqueme, por favor, qué quiere decir consistente y significativo.
+
+277
+00:30:32,645 --> 00:30:53,530
+[Esther Liz Valero Pochka]: Quiere decir que lo que refiere en general la historia clínica se comparece bastante con lo que nosotros luego pudimos... Las características de la evaluación, lo que nosotros recabamos es similar, en muchos casos idéntico, a muchas cosas que aparecen previamente en la historia clínica, si bien siempre la evaluación nuestra es en el aquí y ahora.
+
+278
+00:30:54,137 --> 00:30:59,679
+[SPEAKER_06]: Dígame qué características, porque me está diciendo que coinciden.
+
+279
+00:31:00,039 --> 00:31:01,339
+[SPEAKER_06]: ¿Qué características?
+
+280
+00:31:01,359 --> 00:31:07,862
+[SPEAKER_06]: Y quien no consensúe con la licenciada, por favor, puede hacer uso de la palabra y decirlo después.
+
+281
+00:31:11,152 --> 00:31:36,957
+[Esther Liz Valero Pochka]: vimos una persona que estaba vigil, que estaba lúcida, que estaba orientada temporospacialmente, sin embargo encontramos mucha reticencia, daba respuestas evasivas, había patrones bastante erráticos de respuestas, estaba muy restringida su capacidad, no tenía mucha colaboración, se mostraba muy poco colaborativa con respecto a las respuestas o a las preguntas que le hacíamos.
+
+282
+00:31:39,908 --> 00:31:46,532
+[Esther Liz Valero Pochka]: En términos generales, eso es lo que aparecía, lo que nosotros pudimos recabar.
+
+283
+00:31:46,652 --> 00:32:01,980
+[Esther Liz Valero Pochka]: Y es por eso también, por eso quería volver a esa pregunta, que debido a la falta de colaboración que había, que era bastante evidente, se vuelve impracticable la toma de técnicas con un perfil de personalidad o de una persona que está con esa actitud.
+
+284
+00:32:02,480 --> 00:32:24,585
+[Esther Liz Valero Pochka]: dado que lo que uno requiere, como decía la doctora Bermolén, para poder tomar técnicas psicométricas o proyectivas, hay una condición previa a la toma de técnicas que es la colaboración y la capacidad de la otra persona de brindar respuestas adecuadas y consistentes, sólidas y sobre todo desde la veracidad de su realidad psíquica.
+
+285
+00:32:25,085 --> 00:32:30,546
+[Esther Liz Valero Pochka]: Entonces si esa condición previa no está dada, es muy dificultoso y además
+
+286
+00:32:31,470 --> 00:32:38,172
+[Esther Liz Valero Pochka]: La toma de técnicas se vuelve poco fiable aún de hacerlas, motivo por el cual en general en este caso no se tomaron.
+
+287
+00:32:38,513 --> 00:32:41,313
+[SPEAKER_06]: ¿Están todos de acuerdo con eso?
+
+288
+00:32:41,354 --> 00:32:48,536
+[SPEAKER_06]: Yo además quiero agregar que estoy con los peritos de otras partes y ya les voy a decir.
+
+289
+00:32:49,512 --> 00:33:02,093
+[Paula Noemí Fiqueprón]: Sí, yo lo que quería agregar es en relación a la pregunta que usted hizo en relación a si tuvimos a la vista los fragmentos que la doctora Vermolén puso en el informe,
+
+290
+00:33:02,741 --> 00:33:14,250
+[Paula Noemí Fiqueprón]: Quiero decir que en el transcurso de la pericia que se realizó en Cuerpo Médico Forense estaba a la vista de todos la historia clínica, o sea que pudimos cotejarla.
+
+291
+00:33:16,052 --> 00:33:28,922
+[Paula Noemí Fiqueprón]: Como dijo el doctor, son fragmentos que hacen una idea de cómo estaba ella a lo largo del tiempo, haciendo hincapié en las últimas entrevistas.
+
+292
+00:33:29,542 --> 00:33:55,623
+[Paula Noemí Fiqueprón]: Y algo que es muy importante desde el punto de vista psicopatológico, ¿sí?, es que una cosa es una entrevista que se realiza en un ámbito asistencial, como es los que nosotros tuvimos a la hora de poner estos fragmentos, tanto psicológico como psiquiátrico, y otra cosa es una entrevista pericial, ¿sí?,
+
+293
+00:33:56,514 --> 00:34:22,362
+[Paula Noemí Fiqueprón]: en una entrevista donde se hace hincapié en un tratamiento, se van a tratar y la actitud de cualquier sujeto va a ser distinta a una evaluación pericial, en donde ella, más allá de que se le pregunta si brinda consentimiento, no es lo mismo el ámbito asistencial que el ámbito pericial.
+
+294
+00:34:23,522 --> 00:34:23,862
+[SPEAKER_06]: Claro.
+
+295
+00:34:28,146 --> 00:34:31,287
+[SPEAKER_06]: Algo para decir, doctor Intercuman.
+
+296
+00:34:31,347 --> 00:34:46,353
+[Walter Omar Inderkummer]: No, no, yo quería agregar lo que venía diciendo la licenciada respecto a la congruencia entre lo que se venía, lo que se evidenciaba en las entrevistas consignadas por los profesionales tratantes y lo que veníamos viendo nosotros.
+
+297
+00:34:46,988 --> 00:35:12,793
+[Walter Omar Inderkummer]: y la imposibilidad de practicar la toma de técnicas dada la falta de colaboración y la actitud desplegada durante la entrevista, que no es solamente para la toma de técnicas, es para poder llevar a cabo incluso la entrevista misma, como dijo al principio la doctora Vermollen, que fue lo que nos llevó a nosotros plantearnos la necesidad de solicitar una nueva intervención, arribar a la conclusión.
+
+298
+00:35:15,306 --> 00:35:42,066
+[Walter Omar Inderkummer]: nosotros nos manejamos mucho con la palabra, con los gestos si la persona no habla no colabora, ofrece respuestas erráticas o respuestas que no permiten reconstruir su historia nosotros no podemos rellenar y aportar información que nos parece necesitamos de la otra parte justamente de que colabore de que esa respuesta sea fiable si eso no lo tenemos, no lo podemos inventar
+
+299
+00:35:49,293 --> 00:36:01,655
+[Oscar Adelqui]: Quería agregar que en ambas entrevistas, si bien había una no colaboración en general, pero colaboraba menos cuando se le hacían preguntas en relación a los hechos.
+
+300
+00:36:01,675 --> 00:36:10,777
+[Oscar Adelqui]: Y yo creo que era eso de manera intencionada, de no querer hablar o no querer responder preguntas que tuvieran que ver con los hechos.
+
+301
+00:36:13,823 --> 00:36:18,708
+[Walter Omar Inderkummer]: ¿Ustedes están de acuerdo con lo que dicen los licenciados?
+
+302
+00:36:18,748 --> 00:36:32,803
+[Walter Omar Inderkummer]: Sí, de hecho, desplegaba una conducta ciertamente errática y que se incrementaba cuando se hablaba o se trataba de indagar respecto a los hechos, pero cuando se le hacía
+
+303
+00:36:33,456 --> 00:36:41,403
+[Walter Omar Inderkummer]: alguna pregunta de particular interés, inmediatamente fijaba la vista y miraba al interlocutor.
+
+304
+00:36:41,423 --> 00:36:55,235
+[Oscar Adelqui]: Yo le preguntaba sobre sus estudios y contó que fue hasta cuarto año, que interrumpió, que vivía en San Miguel, que trabajó en un kiosco.
+
+305
+00:36:55,475 --> 00:37:00,359
+[Oscar Adelqui]: Es decir, cuando habían preguntas más personales tenía más disposición a responder y respondía correctamente.
+
+306
+00:37:01,080 --> 00:37:24,493
+[Oscar Adelqui]: Bien, digamos, por ahí cuando se le preguntaba algo más vinculado al juicio o a los hechos, ahí, como dice el doctor, permanecía en silencio o decía palabras que no se comprendían, pero cuando había preguntas sobre otras cosas, había mayor disposición, pero bueno, yo creo que había una comprensión
+
+307
+00:37:25,351 --> 00:37:33,238
+[Oscar Adelqui]: digamos, de la entrevista, había una comprensión de para qué era la entrevista, había una comprensión de lo que estaba pasando.
+
+308
+00:37:33,779 --> 00:37:46,230
+[Oscar Adelqui]: Eso sí, incluso la última entrevista sí habló un poco más sobre los hechos, pero también en algún momento ella dijo, no voy a responder preguntas de juicio,
+
+309
+00:37:47,350 --> 00:37:55,095
+[Oscar Adelqui]: Y también en un momento dijo, me tomo mi tiempo para responder, cuando demoraba a veces en responder.
+
+310
+00:37:55,135 --> 00:38:02,459
+[Oscar Adelqui]: Es decir, era intencionado, había una voluntad para responder algunas preguntas, no responder otras.
+
+311
+00:38:02,499 --> 00:38:13,366
+[SPEAKER_06]: Quisiera saber si los médicos de la defensa y los forenses están de acuerdo con esto, por favor.
+
+312
+00:38:16,033 --> 00:38:16,753
+[SPEAKER_06]: ¿Ustedes?
+
+313
+00:38:16,773 --> 00:38:18,534
+[SPEAKER_06]: Perdón, ¿por quién viene?
+
+314
+00:38:18,554 --> 00:38:26,299
+[SPEAKER_06]: Ah, por la querella, claro, sí, también, los quiero escuchar a los tres.
+
+315
+00:38:26,319 --> 00:38:28,140
+[Paula Noemí Fiqueprón]: Perdónenme, doctora.
+
+316
+00:38:28,160 --> 00:38:32,983
+[Paula Noemí Fiqueprón]: Sí, yo soy por parte de la defensa, la licenciada Melina Siderakis está de licencia.
+
+317
+00:38:36,505 --> 00:38:42,488
+[Paula Noemí Fiqueprón]: Yo estoy de acuerdo en lo que dice el licenciado, de hecho firmamos en conformidad con
+
+318
+00:38:43,533 --> 00:39:01,346
+[Paula Noemí Fiqueprón]: Lo que sí voy a agregar es lo siguiente, que en toda la entrevista la actitud de la señorita Brenda fue bastante errática, no solamente cuando se refería a los hechos.
+
+319
+00:39:02,067 --> 00:39:03,167
+[Paula Noemí Fiqueprón]: Con esto quiero decir...
+
+320
+00:39:04,325 --> 00:39:26,878
+[Paula Noemí Fiqueprón]: que desde la presentación, su actitud, su mirada, el lenguaje y los datos aportados, muchas veces no era solo una reticencia, es decir, no decir algo relacionado al hecho, sino simplemente decir cosas que no tenían una coherencia.
+
+321
+00:39:27,721 --> 00:39:34,810
+[Paula Noemí Fiqueprón]: pero que no era relacionado a algo psicótico o algo psicopatológico.
+
+322
+00:39:35,330 --> 00:39:36,432
+[Paula Noemí Fiqueprón]: No sé si me explico.
+
+323
+00:39:37,285 --> 00:39:40,067
+[SPEAKER_06]: Se explica, pero quisiera saber a qué lo atribuye usted.
+
+324
+00:39:40,087 --> 00:40:00,799
+[Paula Noemí Fiqueprón]: Yo lo atribuyo a que de alguna manera buscaba generar un impacto en los entrevistadores y una evasiva a responder ciertas preguntas, no solo relacionadas al hecho, sino también en relación a algo de su historia vital,
+
+325
+00:40:01,439 --> 00:40:09,905
+[Paula Noemí Fiqueprón]: Utilizaba también algunas palabras que no llegaban a tener un sentido completo, que después ella por momentos se sonreía.
+
+326
+00:40:10,265 --> 00:40:11,886
+[Paula Noemí Fiqueprón]: La actitud de ella era muy pueril.
+
+327
+00:40:12,827 --> 00:40:30,079
+[Paula Noemí Fiqueprón]: Con esto quiero decir que si bien comprendía en un punto el hecho de que estaba siendo entrevistada, por momentos se sonreía, la actitud corporal era como que se la adiaba o miraba de una forma...
+
+328
+00:40:31,855 --> 00:40:42,307
+[Paula Noemí Fiqueprón]: como algo bastante disruptivo en relación a dónde estaba y el motivo por el cual estaba siendo entrevistada.
+
+329
+00:40:42,787 --> 00:40:51,617
+[SPEAKER_06]: Entiendo por qué es la misma actitud que mantuvo de las jornadas en el juicio, un movimiento de...
+
+330
+00:40:53,035 --> 00:40:59,157
+[SPEAKER_06]: Manos, sonrisas inmotivadas, mirada para arriba o para los costados.
+
+331
+00:40:59,378 --> 00:40:59,958
+[SPEAKER_06]: Fue lo mismo.
+
+332
+00:40:59,998 --> 00:41:00,998
+[SPEAKER_06]: ¿Me refiero a eso?
+
+333
+00:41:01,598 --> 00:41:02,379
+[Paula Noemí Fiqueprón]: Me refiero a eso.
+
+334
+00:41:02,439 --> 00:41:17,925
+[Paula Noemí Fiqueprón]: Por eso digo que en la entrevista, cuando nosotros, los profesionales de la salud mental, evaluamos la actitud corporal, lo que se llama el lenguaje, el paralenguaje, la forma en que ella
+
+335
+00:41:18,670 --> 00:41:28,864
+[Paula Noemí Fiqueprón]: si hace contacto visual, si no hace contacto visual, la forma en que está sentada, y todo eso se vio desde el momento que se inició hasta que finalizó.
+
+336
+00:41:28,884 --> 00:41:34,512
+[SPEAKER_06]: Vamos a dejar de continuar a los otros profesionales.
+
+337
+00:41:37,578 --> 00:41:58,049
+[Laura Soledad Bermolen]: Totalmente de acuerdo con lo que dice la doctora, la presentación era todo el tiempo tener un dominio de la entrevista, una mirada a un interlocutor, una mirada aislada, unas risas inmotivadas, como síntomas aislados, todos síntomas aislados que no configuraban ningún cuadro psicopatológico como lo fuimos diciendo.
+
+338
+00:42:00,490 --> 00:42:07,601
+[SPEAKER_11]: Una aclaración para no... Cuando usted dice... Porque no me da la idea de ambos relatos de sensación de dominio de la entrevista.
+
+339
+00:42:08,162 --> 00:42:13,069
+[SPEAKER_11]: Cuando usted dice que intentaba tener un dominio de la entrevista, ¿qué quiere decir?
+
+340
+00:42:13,189 --> 00:42:13,390
+[SPEAKER_11]: Porque...
+
+341
+00:42:15,788 --> 00:42:25,253
+[Laura Soledad Bermolen]: Claro, que las respuestas las daba cuando ella manejaba la entrevista, es lo que quiero decir, no cuando uno hace una entrevista semidirigida, se llama.
+
+342
+00:42:25,653 --> 00:42:31,517
+[Laura Soledad Bermolen]: O sea, hacemos una pregunta y la respuesta la hace la persona que está en el momento de la entrevista.
+
+343
+00:42:31,917 --> 00:42:41,162
+[Laura Soledad Bermolen]: Eso no pasaba porque el manejo era en relación a que había una latencia, respondía por momentos, hace otras respuestas, otras para respuestas.
+
+344
+00:42:41,322 --> 00:42:43,443
+[Laura Soledad Bermolen]: Eso es lo que queremos decir.
+
+345
+00:42:46,170 --> 00:42:58,359
+[Carlos Francisco González Moreno]: Sí, esto fue así, además fue muy ostensible, esta forma de aparentemente manejar la entrevista.
+
+346
+00:42:59,820 --> 00:43:12,570
+[Carlos Francisco González Moreno]: Hay un punto, en el cual fue un punto disruptivo, que ella dice, yo vivo en San Miguel, entonces yo soy de San Miguel también.
+
+347
+00:43:12,610 --> 00:43:15,212
+[Carlos Francisco González Moreno]: Entonces le dije, yo también soy de San Miguel.
+
+348
+00:43:15,833 --> 00:43:23,054
+[Carlos Francisco González Moreno]: En ese momento, yo no sé si... Pero algo como de ese personaje cambió.
+
+349
+00:43:23,074 --> 00:43:24,675
+[Carlos Francisco González Moreno]: Yo ya no esperaba esto.
+
+350
+00:43:24,975 --> 00:43:28,015
+[Carlos Francisco González Moreno]: Y no esperaba de un perito esta respuesta tampoco.
+
+351
+00:43:30,035 --> 00:43:36,897
+[Carlos Francisco González Moreno]: Ahí, por un momento, segundos, me preguntó... Ah, pero San Miguel y dónde, qué sé yo.
+
+352
+00:43:37,157 --> 00:43:44,118
+[Carlos Francisco González Moreno]: Ahí, en ese segundo, inmediatamente se cambia y vuelve a la tesitura de...
+
+353
+00:43:44,703 --> 00:43:54,810
+[Carlos Francisco González Moreno]: Las respuestas erráticas, la latencia, las risas inmotivadas, terminar las frases.
+
+354
+00:43:54,990 --> 00:44:06,497
+[Carlos Francisco González Moreno]: Generalmente terminaba las frases con términos y formas que no eran adecuadas a cómo las había empezado.
+
+355
+00:44:06,877 --> 00:44:07,538
+[Carlos Francisco González Moreno]: Por ejemplo...
+
+356
+00:44:08,840 --> 00:44:33,911
+[Carlos Francisco González Moreno]: No recuerdo alguna, pero por ejemplo, con esta cuestión de San Miguel, que ella vivía en San Miguel o que ella era oriunda de San Miguel, y yo le pregunto en qué barrio de San Miguel y ella me contestó algo que no era adecuado, no recuerdo qué, pero me contestó por un barrio que no era un barrio de San Miguel ni nada.
+
+357
+00:44:35,873 --> 00:44:50,172
+[Carlos Francisco González Moreno]: La impresión muchas veces era que había como una cierta intención, pero...
+
+358
+00:44:54,181 --> 00:45:11,396
+[Carlos Francisco González Moreno]: de por ahí actuar no como alguien psicótico, sino como la idea popular que se tiene de la psicosis, lo cual es muy diferente, digamos.
+
+359
+00:45:12,838 --> 00:45:14,960
+[Carlos Francisco González Moreno]: ¿Usted quiere decir hacerse el psicótico?
+
+360
+00:45:15,656 --> 00:45:17,557
+[Carlos Francisco González Moreno]: Podría ser, sí, podría ser.
+
+361
+00:45:17,717 --> 00:45:35,084
+[Carlos Francisco González Moreno]: Me pareció que en algunos momentos decía palabras que en general no correspondían al momento, no había una correlación.
+
+362
+00:45:35,885 --> 00:45:40,347
+[SPEAKER_06]: Y le pregunto, ¿cómo hace un médico psiquiatra, como todos ustedes los que trabajan en la salud,
+
+363
+00:45:41,262 --> 00:45:45,564
+[SPEAKER_06]: para determinar que alguien no es psicótico por más que sea el psicótico.
+
+364
+00:45:45,844 --> 00:45:46,845
+[SPEAKER_06]: ¿Está entendido?
+
+365
+00:45:47,705 --> 00:45:48,866
+[Carlos Francisco González Moreno]: Exactamente, sí, claro.
+
+366
+00:45:51,047 --> 00:46:03,933
+[Carlos Francisco González Moreno]: Lo que pasa es que hay determinados parámetros, hay determinados cuadros en los cuales los pacientes que
+
+367
+00:46:05,246 --> 00:46:19,470
+[Carlos Francisco González Moreno]: que presentan una psicosis, se dan y bueno, esto no encajaba, toda esta situación no encajaba en ninguno de esos cuadros, digamos, ¿no?
+
+368
+00:46:20,676 --> 00:46:21,577
+[SPEAKER_06]: ¿Quiere extenderse?
+
+369
+00:46:21,597 --> 00:46:23,098
+[Walter Omar Inderkummer]: Sí, yo me quiero extender sobre el tema.
+
+370
+00:46:24,639 --> 00:46:30,262
+[Walter Omar Inderkummer]: Hay un autor bastante conocido en la psiquiatría forense que es el doctor Sassali que habla al respecto.
+
+371
+00:46:32,483 --> 00:46:43,750
+[Walter Omar Inderkummer]: Generalmente la persona que pretende mostrarse como psicótico, no siendo psicótico, lo hace desde su imaginario y desde cómo cree que se comportaría una persona psicótica.
+
+372
+00:46:43,790 --> 00:46:48,573
+[Walter Omar Inderkummer]: Entonces tiende a exagerar o a sobredimensionar los síntomas, ¿no?
+
+373
+00:46:49,133 --> 00:46:56,287
+[Walter Omar Inderkummer]: a permanecer mucho tiempo mirando a un lado como si estuviese viendo cosas o escuchando cosas.
+
+374
+00:46:56,852 --> 00:47:12,037
+[Walter Omar Inderkummer]: cuando en la práctica clínica y en la práctica forense eso no es así, en realidad la persona que padece estos cuadros no reconoce estos fenómenos como extraños porque forman parte de su realidad interna y su realidad psíquica.
+
+375
+00:47:12,738 --> 00:47:24,222
+[Walter Omar Inderkummer]: Entonces cuando algo le llama la atención los internaliza y si algo le dice que eso estuviese valorativamente mal, trata de ocultarlos.
+
+376
+00:47:25,763 --> 00:47:41,601
+[Walter Omar Inderkummer]: no de exhibirlos entonces reitero la persona que intenta mostrar o escenificar estos cuadros lo hace desde el imaginario, desde el inventario popular desde lo que se cree, desde lo que se ve
+
+377
+00:47:42,811 --> 00:48:09,844
+[Walter Omar Inderkummer]: en las películas y desde lo que puede llegar a construir no desde lo que realmente es Zazali dice en su tratado que hasta el más principiante de los estudiantes de psiquiatría podría darse cuenta de una persona que está fingiendo una psicosis porque en una mente sana las alteraciones cognitivas y mentales
+
+378
+00:48:12,245 --> 00:48:29,950
+[Walter Omar Inderkummer]: permiten dar cuenta de que la persona está simulando ese cuadro, porque las personas solamente fingen dos o tres síntomas cuando el cuadro abarca todas las X, todas las funciones, o por lo menos la mayoría de ellas.
+
+379
+00:48:29,970 --> 00:48:30,330
+[Walter Omar Inderkummer]: Lo veo sintiendo.
+
+380
+00:48:30,350 --> 00:48:34,512
+[SPEAKER_06]: Un ejemplo que a mí me llamó la atención...
+
+381
+00:48:41,720 --> 00:48:51,783
+[Oscar Adelqui]: Un ejemplo, doctora, en relación a lo que usted pregunta y que a mí me llamó la atención, durante la entrevista ella inventaba muchas palabras, lo que se llama neologismo.
+
+382
+00:48:52,423 --> 00:49:00,165
+[Oscar Adelqui]: Y la historia clínica decía, en varias entrevistas, no uso de neologismo, no sintomatología psicótica.
+
+383
+00:49:00,625 --> 00:49:07,287
+[Oscar Adelqui]: Esta discrepancia entre la historia clínica y lo que uno observaba también es un indicador que a mí me llamó la atención.
+
+384
+00:49:08,187 --> 00:49:34,805
+[Oscar Adelqui]: porque los profesionales que la ven regularmente en el servicio penitenciario, escriben que no había neologismo, no había sintomatología psicótica, y bueno, entonces cuando aparecen tantos en tan poco tiempo, llama la atención también, es un indicador de que puede estar haciendo un uso excesivo de eso, digamos.
+
+385
+00:49:35,844 --> 00:49:39,508
+[Esther Liz Valero Pochka]: Perdón, yo quería agregar una cuestión relativa a esto.
+
+386
+00:49:39,609 --> 00:49:55,567
+[Esther Liz Valero Pochka]: Primero recalcar lo que decía la doctora Romolén en términos de que justamente los patrones erráticos que veíamos son un gran indicador de que no configuran un cuadro, un cuadro psicopatológico clásico que se pueda diagnosticar, justamente porque eran erráticos.
+
+387
+00:49:56,000 --> 00:49:58,305
+[Esther Liz Valero Pochka]: Vinculado a eso, la latencia de la respuesta.
+
+388
+00:49:59,167 --> 00:50:01,652
+[Esther Liz Valero Pochka]: La latencia de la respuesta era completamente selectiva.
+
+389
+00:50:01,993 --> 00:50:06,783
+[Esther Liz Valero Pochka]: En algunas ocasiones la respuesta era pregunta-respuesta al modo de una conversación.
+
+390
+00:50:07,317 --> 00:50:11,238
+[Esther Liz Valero Pochka]: de tinte cotidiano, normal si se quiere, y en otros momentos la latencia era excesiva.
+
+391
+00:50:11,258 --> 00:50:31,043
+[Esther Liz Valero Pochka]: Y volviendo un segundito a lo que comentaba el licenciado relativo a los neologismos, si bien aparece la evaluación, que nosotros hicimos palabras significantes, no de uso común, eso no es un neologismo típico al modo psicótico.
+
+392
+00:50:31,574 --> 00:50:38,659
+[Esther Liz Valero Pochka]: digamos, si mal no recuerdo me recordarán ustedes, pero uno de los que ella menciona es alguien le pregunta ¿tenés sueño?
+
+393
+00:50:38,739 --> 00:51:00,695
+[Esther Liz Valero Pochka]: y ella dice estoy somnolífera cuando uno dice somnolífera, si yo digo la palabra somnolífera, si bien no es un significante de nuestra lengua, todos entendemos a qué estamos haciendo referencia y eso es lo que no sucede en los neologismos reales de la psicosis donde son un constructo un vocablo que tiene sentido al interior del delirio, que no son comprensibles para la
+
+394
+00:51:03,458 --> 00:51:12,547
+[Esther Liz Valero Pochka]: Eso es algo significativo en términos de que si bien aparece, lo que aparecería si efectivamente hubiera un cuadro psicótico.
+
+395
+00:51:13,147 --> 00:51:22,296
+[Carlos Francisco González Moreno]: Sí, en el caso de los neologismos, de este en particular y de otros también, es que en realidad eran palabras maldichas.
+
+396
+00:51:23,575 --> 00:51:25,277
+[Carlos Francisco González Moreno]: Y el neologismo no es eso.
+
+397
+00:51:26,578 --> 00:51:51,678
+[Carlos Francisco González Moreno]: El neologismo en el caso de los psicóticos es una frase que, a diferencia de las palabras de uso común y aceptado, son palabras que tienen un significado y estas palabras remiten a una significación.
+
+398
+00:51:51,778 --> 00:51:52,599
+[Carlos Francisco González Moreno]: En el caso de
+
+399
+00:51:54,240 --> 00:52:11,238
+[Carlos Francisco González Moreno]: los neologismos en el caso de la psicosis en general son palabras absolutamente nuevas inventadas o palabras no usadas en el sentido que se le da en el habla de uso común
+
+400
+00:52:12,209 --> 00:52:18,412
+[Carlos Francisco González Moreno]: pero que son palabras que uno se da cuenta que se explican por sí misma.
+
+401
+00:52:18,712 --> 00:52:26,976
+[Carlos Francisco González Moreno]: O sea, todos tuvimos que aprender algún momento a relacionar la mesa con estos muebles, digamos.
+
+402
+00:52:28,197 --> 00:52:39,843
+[Carlos Francisco González Moreno]: O sea que si alguien que no sabe qué es una mesa, lo más probable es que, por más que yo diga mesa, no va a saber que se trata de una mesa si no lo aprendió antes.
+
+403
+00:52:41,251 --> 00:52:51,679
+[Carlos Francisco González Moreno]: En estos casos son palabras que valen por sí mismas y que debieran entenderse como si fuera un lenguaje primordial.
+
+404
+00:52:51,699 --> 00:52:58,565
+[Carlos Francisco González Moreno]: Es decir, muchos psicóticos además trabajan esto, el lenguaje primordial.
+
+405
+00:52:59,846 --> 00:53:09,333
+[Carlos Francisco González Moreno]: Y en este caso eran palabras maldichas, no tenían una impronta de neologismo psicótico.
+
+406
+00:53:17,919 --> 00:53:26,929
+[Paula Noemí Fiqueprón]: Yo lo que quiero dejar en claro, desde la psicopatología, específicamente desde la fenomenología,
+
+407
+00:53:31,093 --> 00:53:35,977
+[Paula Noemí Fiqueprón]: Hay autores donde dicen que la prueba de realidad está alterada.
+
+408
+00:53:36,598 --> 00:53:39,300
+[Paula Noemí Fiqueprón]: ¿Qué significa una prueba de realidad alterada?
+
+409
+00:53:40,201 --> 00:53:45,245
+[Paula Noemí Fiqueprón]: Cuando no se puede hacer una diferencia del mundo externo al mundo interno.
+
+410
+00:53:45,605 --> 00:53:48,087
+[Paula Noemí Fiqueprón]: Eso se llama una alteración en el juicio.
+
+411
+00:53:48,748 --> 00:53:50,890
+[Paula Noemí Fiqueprón]: Una prueba de realidad alterada.
+
+412
+00:53:52,491 --> 00:53:55,914
+[Paula Noemí Fiqueprón]: Una persona que es psicótica, ¿sí?,
+
+413
+00:53:57,438 --> 00:54:03,860
+[Paula Noemí Fiqueprón]: o que está inmersa en un mundo delirante, se genera un neomundo.
+
+414
+00:54:04,540 --> 00:54:18,504
+[Paula Noemí Fiqueprón]: Justamente el mundo que nosotros percibimos como normal deja de serlo para ese sujeto psicótico y aparece toda una serie de fenómenos y de realidades distintas.
+
+415
+00:54:19,924 --> 00:54:35,011
+[Paula Noemí Fiqueprón]: No es que inventa una palabra, es que crea en base al delirio y en base a la vivencia y a la desestructuración de su mundo psíquico, eso es lo que se dice el neologismo.
+
+416
+00:54:35,031 --> 00:54:37,532
+[SPEAKER_06]: Esos son los que son psicóticos.
+
+417
+00:54:37,812 --> 00:54:38,592
+[Paula Noemí Fiqueprón]: En la psicosis.
+
+418
+00:54:38,612 --> 00:54:40,673
+[SPEAKER_06]: ¿Y lo que se hace en lo psicótico?
+
+419
+00:54:42,392 --> 00:54:47,274
+[Paula Noemí Fiqueprón]: la persona que se hace psicótica no es que hay un neologismo ¿sí?
+
+420
+00:54:47,834 --> 00:55:09,545
+[Paula Noemí Fiqueprón]: porque justamente es lo que yo le estoy diciendo es desde un mundo nuevo desde un mundo de un delirio y una conformación nueva de la psiquis ahí aparece el neologismo como dijo el doctor tratando de dar respuesta a una de una realidad en el caso donde no hay una psicosis no es un neologismo ¿sí?
+
+421
+00:55:12,443 --> 00:55:26,171
+[Walter Omar Inderkummer]: agrego a lo que dice la doctora, en este caso eran palabras, y adhiero a lo que dice el doctor, eran palabras mal usadas, a diferencia de lo que claramente explicó la doctora Figueroa.
+
+422
+00:55:26,191 --> 00:55:28,112
+[Walter Omar Inderkummer]: Bueno, casi antes de llegar a las conclusiones, tienen todos el informe ahí,
+
+423
+00:55:43,415 --> 00:56:02,910
+[SPEAKER_06]: si alguno lo quiere leer desde en la exploración semiológica consideraciones médicos a partir de consideraciones psicomédicas legales bueno si es un rengonante está bien
+
+424
+00:56:04,912 --> 00:56:30,653
+[Esther Liz Valero Pochka]: No, vamos a estado psíquico actual Ah, estado psíquico actual Su nivel de conciencia es vigil Se presenta a la entrevista correctamente vestida y aseada Con latencia de respuesta selectiva Existe noción situacional Su actitud presentó marcada falta de colaboración Baja disposición y falta de apertura al diálogo Con tendencia a ofrecer patrones erráticos de respuestas Que no configuran síntomas típicos de trastornos mentales definidos
+
+425
+00:56:32,007 --> 00:56:34,649
+[SPEAKER_06]: ¿En esto están todos de acuerdo en lo que firmaron?
+
+426
+00:56:34,669 --> 00:56:35,689
+[SPEAKER_06]: Sí.
+
+427
+00:56:36,290 --> 00:56:36,950
+[SPEAKER_06]: Perfecto.
+
+428
+00:56:37,491 --> 00:56:38,231
+[SPEAKER_06]: Pregunta.
+
+429
+00:56:39,112 --> 00:56:44,737
+[SPEAKER_06]: Latencia de respuestas selectivas, ¿qué es lo que le tarda en reaccionar para contestar?
+
+430
+00:56:44,837 --> 00:56:45,317
+[SPEAKER_06]: Ya lo vimos.
+
+431
+00:56:45,757 --> 00:56:47,439
+[SPEAKER_06]: Peri, por favor, que termine la pregunta.
+
+432
+00:56:47,459 --> 00:56:47,479
+[SPEAKER_06]: Y...
+
+433
+00:56:53,923 --> 00:56:56,244
+[SPEAKER_06]: patrones erráticos de respuestas.
+
+434
+00:56:56,264 --> 00:56:58,885
+[SPEAKER_06]: Es decir, esto fue también algo que se habló.
+
+435
+00:56:59,285 --> 00:57:15,492
+[SPEAKER_06]: ¿Esto hace a la conclusión a la que luego llegan respecto a la escenificación o a la actuación de Brenda?
+
+436
+00:57:15,512 --> 00:57:17,793
+[SPEAKER_06]: ¿Esto hace a la actuación de ella?
+
+437
+00:57:18,273 --> 00:57:18,693
+[SPEAKER_06]: Sí, claro.
+
+438
+00:57:28,761 --> 00:57:28,881
+[SPEAKER_06]: ¿Sí?
+
+439
+00:57:28,901 --> 00:57:30,442
+[SPEAKER_06]: ¿Están todos de acuerdo?
+
+440
+00:57:30,462 --> 00:57:30,602
+[SPEAKER_06]: Sí, sí.
+
+441
+00:57:30,642 --> 00:57:33,183
+[SPEAKER_06]: Perfecto.
+
+442
+00:57:33,203 --> 00:57:36,505
+[Esther Liz Valero Pochka]: Consideraciones psicomédico-legales, entonces.
+
+443
+00:57:36,525 --> 00:57:43,468
+[Esther Liz Valero Pochka]: Sí, el renglón anterior decía no brinda datos precisos ni fehacientes acerca de su historia vital, lo cual no permite reconstruir su biografía.
+
+444
+00:57:45,409 --> 00:57:46,870
+[Esther Liz Valero Pochka]: Ay, perdón, ¿puedo hacer un pequeño...?
+
+445
+00:57:46,890 --> 00:57:51,232
+[SPEAKER_06]: No, doctora, le voy a pedir que lea todo y después todos hacen las aclaraciones que quieran.
+
+446
+00:57:51,666 --> 00:57:56,622
+[Esther Liz Valero Pochka]: Consideraciones psicomédicas legales en base a la entrevista realizada en el día de la fecha
+
+447
+00:57:57,614 --> 00:58:07,923
+[Esther Liz Valero Pochka]: Y en la evaluación de las constancias sobrantes surge que la peritada no presenta sintomatología compatible con un trastorno mental que condicione la autonomía psíquica para estar en juicio.
+
+448
+00:58:08,344 --> 00:58:22,036
+[Esther Liz Valero Pochka]: En la exploración semiológica su actitud presentó marcada falta de colaboración, baja disposición, falta de apertura al diálogo, con tendencia a ofrecer patrones erráticos de respuestas, propensión a conductas de actuación que no configuran un asigno sintomatológico.
+
+449
+00:58:22,724 --> 00:58:26,646
+[Esther Liz Valero Pochka]: típica que remita a una patología psíquica y otro trastorno mental definidos.
+
+450
+00:58:26,666 --> 00:58:33,090
+[Esther Liz Valero Pochka]: Es esperable que ante situaciones de compromiso pueda presentar dicha tendencia y propensión.
+
+451
+00:58:34,211 --> 00:58:37,973
+[SPEAKER_06]: Si quieren expedirse al respecto, todos de acuerdo con esa conciliación.
+
+452
+00:58:38,493 --> 00:58:43,116
+[SPEAKER_06]: ¿Quieren agregar algo?
+
+453
+00:58:43,356 --> 00:58:46,138
+[Paula Noemí Fiqueprón]: Lo que quiero remarcar es que
+
+454
+00:58:47,951 --> 00:59:03,015
+[Paula Noemí Fiqueprón]: firmamos todos en conformidad que lo que leyó recién la licenciada va en consonancia y en línea a lo que tratamos de explicar y que se entienda de la manera más clara posible.
+
+455
+00:59:06,396 --> 00:59:15,878
+[Paula Noemí Fiqueprón]: Y me parece que es eso justamente a lo que se trata de llegar en las conclusiones para explicar para que sea lo más claro posible.
+
+456
+00:59:17,830 --> 00:59:40,911
+[SPEAKER_06]: Quiere decir que si Brenda es capaz para estar o tiene autonomía psíquica, como ustedes dicen, suficiente para afrontar el proceso penal, cuando tiene esas conductas escenográficas de miradas, de movimientos de brazos, de sonrisas inmotivadas, no hay que prestarle la atención cómo se hace.
+
+457
+00:59:42,265 --> 00:59:52,574
+[SPEAKER_06]: Porque al tribunal, yo no la miro, la tengo siempre atrás, pero al tribunal se le hace complicado a veces.
+
+458
+00:59:53,936 --> 00:59:55,737
+[SPEAKER_06]: ¿Cómo se trata eso en juicio?
+
+459
+00:59:58,540 --> 00:59:59,781
+[SPEAKER_06]: No sé si alguno se anima.
+
+460
+01:00:00,914 --> 01:00:17,111
+[Paula Noemí Fiqueprón]: Es complejo porque justamente nosotros lo hablamos desde la argumentación médica, bueno y psicológica, yo hablo como médica, psiquiatra, y quiero remarcar que la medicina no es una ciencia exacta.
+
+461
+01:00:17,952 --> 01:00:18,692
+[Paula Noemí Fiqueprón]: ¿Qué quiere decir?
+
+462
+01:00:18,833 --> 01:00:24,476
+[Paula Noemí Fiqueprón]: Más aún la psiquiatría, que estamos hablando ante sujetos, ante situaciones, ante historias de vida.
+
+463
+01:00:26,437 --> 01:00:46,348
+[Paula Noemí Fiqueprón]: Y hay algo que vuelvo a decir, que para mí es muy importante, que en las entrevistas que ella tiene, en la historia clínica, donde son en el marco de una atención, donde habla con su psicólogo, su psiquiatra, no se vio tanto esto,
+
+464
+01:00:48,045 --> 01:00:49,751
+[Paula Noemí Fiqueprón]: que sea tan disruptiva.
+
+465
+01:00:50,132 --> 01:00:52,942
+[Paula Noemí Fiqueprón]: De hecho, en las evoluciones no figura eso.
+
+466
+01:00:54,570 --> 01:00:58,993
+[Paula Noemí Fiqueprón]: Por eso quiero decir que no hay una fórmula exacta.
+
+467
+01:00:59,453 --> 01:01:06,457
+[Paula Noemí Fiqueprón]: Nosotros podemos decir lo que evaluamos y que de hecho firmamos en conformidad a la hora de la evaluación pericial.
+
+468
+01:01:07,077 --> 01:01:17,603
+[Paula Noemí Fiqueprón]: Y en una evaluación pericial hay que tener en cuenta que ella llega esposada, hay personal policial, éramos alrededor, no sé, nueve peritos.
+
+469
+01:01:17,623 --> 01:01:23,206
+[Paula Noemí Fiqueprón]: Entonces hay que tener en cuenta eso.
+
+470
+01:01:24,307 --> 01:01:38,370
+[Paula Noemí Fiqueprón]: Por eso es que surgen esas disonancias, porque uno ve la historia clínica y despliega cierta cuestión de su historia vital, y en la pericia vemos otra cosa, esto de la gesticulación, de la mirada evasiva, de la latencia en las preguntas.
+
+471
+01:01:38,850 --> 01:01:51,153
+[Paula Noemí Fiqueprón]: Ahora, si usted me pregunta cómo se puede llegar a manejar eso en un juicio, desde mi punto de vista, y en esto voy a ser yo, por supuesto, la que responda,
+
+472
+01:01:51,873 --> 01:01:56,857
+[Paula Noemí Fiqueprón]: Desde mi punto de vista, no hay una respuesta acabada que yo les pueda dar, ¿sí?
+
+473
+01:01:57,417 --> 01:01:59,539
+[Paula Noemí Fiqueprón]: Por todo esto que venimos hablando.
+
+474
+01:02:00,359 --> 01:02:11,147
+[Esther Liz Valero Pochka]: No sé si los colegas tienen... Perdón, esto que dice la doctora Fikepron era lo que yo quería señalar en términos de que aquí nosotros señalamos que, por ejemplo, que no se puede...
+
+475
+01:02:13,280 --> 01:02:21,169
+[Esther Liz Valero Pochka]: Si uno va a la historia clínica, en un montón de ocasiones está especificado que se trabaja sobre su historia biográfica de manera detallada.
+
+476
+01:02:21,670 --> 01:02:24,333
+[Esther Liz Valero Pochka]: Esto que refiere la doctora Fikepron, que en la...
+
+477
+01:02:25,580 --> 01:02:45,552
+[Esther Liz Valero Pochka]: en el ámbito asistencial ella da un tipo de respuesta, si en el ámbito pericial da otro, también es un gran, un importante indicador de que esta conducta es voluntaria, digamos, ella está en alguna manera eligiendo en algunas ocasiones desplegar esta conducta que usted señala, es lo que me parece que viene en línea con lo que señala la doctora.
+
+478
+01:02:45,572 --> 01:02:50,555
+[SPEAKER_06]: Quiere decir que ella elige hacer eso en el juicio para, de alguna forma, que
+
+479
+01:02:51,457 --> 01:03:12,802
+[Walter Omar Inderkummer]: Sí, justamente, perdón, es una actitud manipulatoria que está consignada en la historia clínica y que además, justamente nosotros por eso ponemos y firmamos en conformidad que dice, es esperable que un compromiso, como es un juicio, pueda presentar dicha tendencia por pensión a desplegar las conductas que viene desplegando.
+
+480
+01:03:13,182 --> 01:03:19,363
+[Walter Omar Inderkummer]: Mirar por arriba, mover las manos y una colaboración, pese a que diga que voluntariamente está, digamos, ¿no?
+
+481
+01:03:19,858 --> 01:03:27,340
+[Walter Omar Inderkummer]: la contradicción entre el estilo paraverbal, que fue presentado no solamente en una, sino en dos situaciones periciales.
+
+482
+01:03:28,440 --> 01:03:37,622
+[Walter Omar Inderkummer]: Pero bueno, no podemos, por lo menos nosotros desde las ciencias forenses, obligarla a que hable pese a haber dudado con su mundo.
+
+483
+01:03:39,002 --> 01:03:40,823
+[SPEAKER_06]: Me refiero a eso.
+
+484
+01:03:40,843 --> 01:03:46,824
+[Carlos Francisco González Moreno]: Sí, de cualquier manera me parece que hay algo que siempre tenemos que tener en cuenta,
+
+485
+01:03:47,705 --> 01:03:52,388
+[Carlos Francisco González Moreno]: que es lo prospectivo, es la personalidad premórbida.
+
+486
+01:03:52,848 --> 01:04:15,361
+[Carlos Francisco González Moreno]: En general, como dijo acá la doctora, esto no es una ciencia exacta, pero por regla general, cuando uno trabaja sobre la biografía de los pacientes, particularmente de los pacientes psicóticos, se empiezan a encontrar cuestiones
+
+487
+01:04:15,581 --> 01:04:40,173
+[Carlos Francisco González Moreno]: determinadas cuestiones de la personalidad antes de que aparezca un primer brote, así se llama en el caso de los psicóticos, se pueden ver y se pueden rastrear una serie de circunstancias, aislamiento, retracción y demás, y otras cosas que acá están ausentes.
+
+488
+01:04:40,333 --> 01:04:41,013
+[Carlos Francisco González Moreno]: Y por otro lado,
+
+489
+01:04:43,682 --> 01:05:08,587
+[Carlos Francisco González Moreno]: quería pensar y ver además que hay una actuación pública de Brenda hay cuestiones hay como reportajes que se le hicieron en diversos canales de televisión y demás que se encuentran en Youtube se pueden ver en Youtube y ahí uno puede ver
+
+490
+01:05:11,928 --> 01:05:30,133
+[Carlos Francisco González Moreno]: Uno puede ver perfectamente bien el discurso de la paciente, si es una paciente, uno puede ver la intencionalidad de su pensamiento y demás sin ningún tipo de...
+
+491
+01:05:31,065 --> 01:05:32,946
+[SPEAKER_06]: De interferencia ni de latencia.
+
+492
+01:05:33,006 --> 01:05:38,228
+[Carlos Francisco González Moreno]: Totalmente, ni de latencia y además libremente, digamos.
+
+493
+01:05:38,628 --> 01:05:48,492
+[Carlos Francisco González Moreno]: Así que bueno, esto es lo que nosotros podemos ver de la personalidad premórbida de esta persona.
+
+494
+01:05:48,612 --> 01:05:56,755
+[SPEAKER_06]: Gracias porque eso no lo había pensado.
+
+495
+01:05:56,775 --> 01:05:57,215
+[SPEAKER_06]: La fiscalía nada más.
+
+496
+01:06:01,071 --> 01:06:15,577
+[SPEAKER_11]: No, una aclaración que también me despertó, digamos, la inquietud en otros testimonios vinculados con esto.
+
+497
+01:06:16,638 --> 01:06:25,902
+[SPEAKER_11]: Ustedes manifestaron que Brenda Uriarte tuvo esas actitudes ante nueve peritos, personal policial que llegó esposada.
+
+498
+01:06:27,019 --> 01:06:36,426
+[SPEAKER_11]: Luego, como le dijo la doctora, también estas situaciones fueron llevadas adelante en el juicio, más allá de la valoración que se haga oportunamente o no.
+
+499
+01:06:37,187 --> 01:06:46,434
+[SPEAKER_11]: La pregunta es, ¿derriba todas estas barreras inhibitorias esperables en estas circunstancias?
+
+500
+01:06:47,941 --> 01:07:04,566
+[SPEAKER_11]: no habla de alguna patología, de alguna situación, porque como por ahí ustedes lo ven seguido, para nosotros ya son situaciones excepcionales, más allá de estar años sentados acá con todo tipo de imputados.
+
+501
+01:07:04,587 --> 01:07:15,350
+[SPEAKER_11]: Entonces, mi pregunta es, ¿este tipo de conductas que ustedes califican como imputados,
+
+502
+01:07:16,891 --> 01:07:44,787
+[SPEAKER_11]: de alguna manera las puede llevar adelante cualquier persona en condiciones normales en estos contextos de tanta presión o no o esto también habla de alguna situación o de alguna patología o no sé cómo llamarlo les pregunto esto yo acá después nosotros no pusimos perdón perdón perdón
+
+503
+01:07:48,917 --> 01:08:05,227
+[Oscar Adelqui]: Agregar a la pregunta de la doctora es que, por ejemplo, el manual de diagnóstico DSM-IV señala que para la simulación es necesaria una motivación externa.
+
+504
+01:08:05,247 --> 01:08:09,529
+[Oscar Adelqui]: Y una de las motivaciones externas es enfrentar un juicio.
+
+505
+01:08:09,549 --> 01:08:13,272
+[Oscar Adelqui]: Lo pone como condición el manual de diagnóstico DSM-IV.
+
+506
+01:08:15,779 --> 01:08:16,439
+[SPEAKER_11]: ¿Enfrentar un juicio?
+
+507
+01:08:16,459 --> 01:08:36,217
+[Oscar Adelqui]: Claro, que una de las motivaciones, digamos, para uno poder hablar de simulación o uno poder decir tendencia a la actuación, uno de los indicadores, el primero, es enfrentar, dice, una situación externa, como por ejemplo enfrentar un juicio.
+
+508
+01:08:38,623 --> 01:08:46,247
+[Oscar Adelqui]: que esa motivación, digamos, si no está esa motivación externa, no hay simulación, ¿se entiende?
+
+509
+01:08:47,948 --> 01:09:06,197
+[Oscar Adelqui]: Eso lo dice el manual de diagnóstico de SM4, que es un manual que acá seguramente todos conocen, su manual de diagnóstico muy utilizado en salud mental, que es la diferencia con el trastorno facticio, que es un trastorno donde una persona puede...
+
+510
+01:09:08,529 --> 01:09:10,733
+[Oscar Adelqui]: simular, pero no hay motivación externa.
+
+511
+01:09:10,994 --> 01:09:15,101
+[Oscar Adelqui]: En este caso hay una motivación externa, en todo caso uno puede pensar para esas conductas.
+
+512
+01:09:26,607 --> 01:09:39,419
+[Laura Soledad Bermolen]: Nosotros en todo momento hablamos sobre una persona que presentaba diferentes síntomas, que pudimos decir erráticos, falta de colaboración, manipulación, se dijo también.
+
+513
+01:09:40,100 --> 01:09:48,408
+[Laura Soledad Bermolen]: En las entrevistas se vio también conductas autolesivas, conductas de llamadas de atención también se pudo observar en las historias clínicas.
+
+514
+01:09:49,129 --> 01:09:50,049
+[Laura Soledad Bermolen]: Todo lo que nosotros...
+
+515
+01:09:50,930 --> 01:10:04,680
+[Laura Soledad Bermolen]: ...diciendo, más todo lo que dicen los profesionales que la van entrevistando todos los días, habla sobre un trastorno de personalidad, podríamos decir, que no lo dijimos en ningún momento, eso creo que la doctora es lo que está preguntando.
+
+516
+01:10:05,321 --> 01:10:13,126
+[Laura Soledad Bermolen]: El trastorno de personalidad es justamente lo que habla sobre la mala relación interpersonal entre el resto...
+
+517
+01:10:14,287 --> 01:10:35,217
+[Laura Soledad Bermolen]: con mucha alteración a nivel afectivo, donde se presentan cuadros de impulsividad también, y todo lo que fuimos refiriendo, manipulación, poca empatía en el otro, como varias situaciones a nivel social que llevan a tener todo lo que estuvimos hablando.
+
+518
+01:10:35,617 --> 01:10:40,119
+[Laura Soledad Bermolen]: El tratamiento es psicofarmacológico, como está medicada ella, hay tratamiento psicológico.
+
+519
+01:10:41,940 --> 01:10:51,625
+[Laura Soledad Bermolen]: No hay un tratamiento específico, digamos, esa medida que se va viendo la conducta que van teniendo las personas que padecen este trastorno.
+
+520
+01:10:52,365 --> 01:10:55,767
+[Laura Soledad Bermolen]: Pero no tiene fallas en las funciones psíquicas, ¿entiendes?
+
+521
+01:10:56,347 --> 01:11:05,250
+[Laura Soledad Bermolen]: No es lo mismo de hablar una psicosis, no es lo mismo de hablar un cuadro grave, como fuimos hablando a medida que se nos fue preguntando.
+
+522
+01:11:05,731 --> 01:11:08,232
+[Laura Soledad Bermolen]: Los trastornos de personalidad sí requieren un tratamiento.
+
+523
+01:11:09,192 --> 01:11:12,253
+[Laura Soledad Bermolen]: pero eso no significa que no entiendan y no comprendan lo que están haciendo.
+
+524
+01:11:13,473 --> 01:11:24,715
+[Laura Soledad Bermolen]: Esa es la diferencia con la psicosis, donde sí hay una alteración en el juicio, donde sí no presenta autonomía como para poder entenderse, hacer entender, explicar.
+
+525
+01:11:25,655 --> 01:11:38,338
+[Laura Soledad Bermolen]: Los trastornos de personalidad hablan más de un factor a nivel interpersonal, social, afectivo, impulsividades.
+
+526
+01:11:39,783 --> 01:11:41,353
+[Laura Soledad Bermolen]: Baja tolerancia a la frustración.
+
+527
+01:11:45,063 --> 01:11:53,785
+[Paula Noemí Fiqueprón]: Yo lo que quiero agregar es que hacer un diagnóstico de un trastorno de personalidad lleva tiempo.
+
+528
+01:11:55,025 --> 01:12:02,547
+[Paula Noemí Fiqueprón]: Es complejo hacer un diagnóstico de un trastorno de personalidad en una entrevista pericial.
+
+529
+01:12:03,667 --> 01:12:09,188
+[Paula Noemí Fiqueprón]: De todas maneras, cuando uno tiene una experiencia ya tanto en la clínica
+
+530
+01:12:09,908 --> 01:12:22,407
+[Paula Noemí Fiqueprón]: como en la actividad pericial, se pueden ver que hay rasgos y características que nos orientan a que puede existir ese tipo de trastorno.
+
+531
+01:12:24,988 --> 01:12:44,374
+[Paula Noemí Fiqueprón]: Los trastornos de personalidad son patologías que si bien no es una alteración del psiquismo como total, como es la psicosis, muchas veces son patologías que pueden generar alteraciones en diferentes ámbitos de la vida.
+
+532
+01:12:45,896 --> 01:12:59,556
+[Paula Noemí Fiqueprón]: Cuando uno habla de trastorno de personalidad o la personalidad sin llegar a ser un trastorno, pues cuando uno habla de trastorno, según el DSM-5, que es la última versión, DSM-5 es el manual de diagnóstico
+
+533
+01:13:01,917 --> 01:13:18,810
+[Paula Noemí Fiqueprón]: de la Asociación Americana de Psiquiatría, estamos en el número 5 actualmente, es un manual donde uno de esa forma se puede unificar ciertos criterios y diagnósticos a lo largo de lo que es la comunidad científica.
+
+534
+01:13:20,118 --> 01:13:24,342
+[Paula Noemí Fiqueprón]: Con esto quiero decir que un trastorno de personalidad es una forma de ser en el mundo.
+
+535
+01:13:24,642 --> 01:13:32,749
+[Paula Noemí Fiqueprón]: La personalidad es la manera en que nosotros nos mostramos ante los otros, en las formas, en las diferentes áreas.
+
+536
+01:13:32,769 --> 01:13:45,180
+[Paula Noemí Fiqueprón]: Y cuando existen, hay tratamientos, principalmente son tratamientos psicoterapéuticos.
+
+537
+01:13:46,394 --> 01:14:00,068
+[Paula Noemí Fiqueprón]: Lo que justamente no hemos podido hacer, porque volvemos de nuevo a la actitud de la entrevistada y peritada, es hacer una buena historia vital.
+
+538
+01:14:00,649 --> 01:14:07,296
+[Paula Noemí Fiqueprón]: Porque muchos trastornos de personalidad se relacionan con una historia vital bastante compleja.
+
+539
+01:14:08,457 --> 01:14:20,943
+[Paula Noemí Fiqueprón]: Lo que sí la defensa ha entrevistado, y también hay informes de la parte de un asistente social, donde se menciona la historia vital de Brenda.
+
+540
+01:14:23,961 --> 01:14:44,675
+[Paula Noemí Fiqueprón]: y ahí surgen diferentes cuestiones en relación a antecedentes de violencia antecedentes de abuso, antecedentes del fallecimiento de un hijo que eso también puede llegar a generarnos un marco contextual para hablar de un trastorno de personalidad
+
+541
+01:14:46,963 --> 01:14:48,466
+[Paula Noemí Fiqueprón]: Eso también es importante.
+
+542
+01:14:48,866 --> 01:15:02,066
+[Paula Noemí Fiqueprón]: Pero si nos basamos específicamente en este caso, en el informe donde yo, en la entrevista donde yo participé, fue imposible recabar esa información, que hubiese sido de extrema riqueza.
+
+543
+01:15:04,045 --> 01:15:10,830
+[Paula Noemí Fiqueprón]: porque nos da todo un setting para tener en cuenta esa historia vital.
+
+544
+01:15:11,410 --> 01:15:20,757
+[Paula Noemí Fiqueprón]: Lo que pasa es que no hemos podido, no por imposibilidad nuestra, sino porque no había esa colaboración, no se generaba eso.
+
+545
+01:15:21,478 --> 01:15:24,140
+[Paula Noemí Fiqueprón]: Para la entrevista tiene que haber un vínculo,
+
+546
+01:15:24,880 --> 01:15:33,464
+[Paula Noemí Fiqueprón]: En una entrevista, nosotros utilizamos el lenguaje, ya como dije anteriormente, el lenguaje verbal y paraverbal, lo gestual.
+
+547
+01:15:33,764 --> 01:15:43,308
+[Paula Noemí Fiqueprón]: Entonces, si no hay respuesta, no hay esa colaboración y hay esa reticencia, no se puede llegar a hacer una historización.
+
+548
+01:15:44,367 --> 01:16:01,535
+[Esther Liz Valero Pochka]: Yo quiero señalar, recalcar un aspecto, que haya rasgos manipulatorios, o reticencia, o cuestiones de falta de colaboración, que también se pueden encontrar dentro de un trastorno, que existan esos rasgos, de ninguna manera per se configura un trastorno.
+
+549
+01:16:02,595 --> 01:16:08,917
+[Esther Liz Valero Pochka]: No pudimos o no tenemos información como para decir que ella tenga de ninguna manera un trastorno de personalidad.
+
+550
+01:16:09,337 --> 01:16:13,858
+[Esther Liz Valero Pochka]: Que hay algunos aspectos como rasgos de conductas manipulatorias, etc.
+
+551
+01:16:14,318 --> 01:16:28,041
+[Esther Liz Valero Pochka]: Sí, estos rasgos también se encuentran en un montón de otras personas que viven de alguna manera cotidiano y se vinculan de maneras sanas con el resto de la sociedad y eso también en muchas ocasiones.
+
+552
+01:16:28,861 --> 01:16:54,776
+[Walter Omar Inderkummer]: estos rasgos, de ninguna manera que aparezcan estos rasgos que existen de un trastorno yo quiero agregar que primero la personalidad es una forma de ser y de presentarnos en el mundo, no el trastorno porque todos tenemos una forma de ser y de estar en el mundo y de presentarnos ante él porque la etimología de personalidad es esa, es la máscara
+
+553
+01:16:57,819 --> 01:17:17,418
+[Walter Omar Inderkummer]: Después, el trastorno de personalidad per se, por definición, es un patrón rígido estable que se mantiene en el tiempo de disfunción y que genera sufrimiento tanto para la persona como para su entorno y que le imposibilita llevar a cabo su vida.
+
+554
+01:17:17,898 --> 01:17:33,304
+[Walter Omar Inderkummer]: o por lo menos que le genera grandes dificultades ya sea en el área social, laboral y familiar y eso nosotros por lo menos no lo hemos podido recabar si lo que vemos es una reiterancia a veces de conductas
+
+555
+01:17:34,516 --> 01:17:51,342
+[Walter Omar Inderkummer]: o de tendencia a pasaje de conductas disruptivas cuando tiene cierto compromiso o está sometida a estrés, que tiende a pasar a la significación, conductas disruptivas o al corte, que habla más de un rasgo que de un trastorno en sí.
+
+556
+01:17:53,112 --> 01:17:53,732
+[Walter Omar Inderkummer]: ¿Me explico?
+
+557
+01:17:54,092 --> 01:18:10,936
+[Walter Omar Inderkummer]: Porque para eso tendría, para hablar de un trastorno, la conducta tendría que estar presente todo el tiempo, tendría que haber desregulaciones en otro momento, por ejemplo, por estresores menores, que no lo hemos visto, porque no lo hemos visto porque no consta en la historia clínica, por ejemplo.
+
+558
+01:18:11,356 --> 01:18:18,698
+[Walter Omar Inderkummer]: No vemos que en la historia clínica se reporte, por ejemplo, que en ese caso es la paciente, porque para los
+
+559
+01:18:19,719 --> 01:18:34,201
+[Walter Omar Inderkummer]: para el personal que la asiste es paciente, para nosotros es un aperitado, o en el caso de la defensa se pone, por ejemplo, asistida, haga, por ejemplo, un pasaje al acto porque de pronto no le gustó la comida que le sirvieron.
+
+560
+01:18:35,075 --> 01:18:35,455
+[Walter Omar Inderkummer]: ¿Me explico?
+
+561
+01:18:35,876 --> 01:18:44,164
+[Walter Omar Inderkummer]: La significación, la tendencia de pasaje al acto es en el juicio, porque tiene que ir a declarar, porque está estresada por la situación procesal.
+
+562
+01:18:45,285 --> 01:18:51,291
+[Walter Omar Inderkummer]: Me explico que es ante situaciones muy particulares y que están vinculadas ante situaciones específicas.
+
+563
+01:18:51,772 --> 01:18:53,113
+[Walter Omar Inderkummer]: No en todo momento.
+
+564
+01:18:53,494 --> 01:18:57,438
+[Walter Omar Inderkummer]: El trastorno de personalidad disfunciona en su vida.
+
+565
+01:18:57,458 --> 01:18:57,498
+[Walter Omar Inderkummer]: ¿Sí?
+
+566
+01:18:59,400 --> 01:19:18,308
+[Oscar Adelqui]: Es eso lo que quiero sumar, que también de acuerdo a nuestra Ley Nacional de Salud Mental, un diagnóstico en sí mismo no determina el comportamiento de las personas, no determina la comprensión y no determina la responsabilidad.
+
+567
+01:19:18,948 --> 01:19:27,152
+[Oscar Adelqui]: Esto es importante tener en cuenta cuando hablamos de salud mental, que un diagnóstico en sí mismo no determina comportamientos,
+
+568
+01:19:27,940 --> 01:19:34,502
+[Oscar Adelqui]: no determina comprensión de la realidad y no determina la responsabilidad de sus actos.
+
+569
+01:19:35,282 --> 01:19:48,227
+[Oscar Adelqui]: Es por eso que cuando hay un hecho donde se sospecha, bueno, existe el artículo 34 del Código Penal, donde se tiene que evaluar al momento del acto si la persona... Pero el diagnóstico no determina.
+
+570
+01:19:48,267 --> 01:19:51,648
+[Oscar Adelqui]: Uno puede tener, como decía acá el doctor...
+
+571
+01:19:52,071 --> 01:20:05,816
+[Oscar Adelqui]: puede estar diagnosticado, pero ese diagnóstico no quita que uno sea responsable de sus actos, no quita que uno pueda comprender de lo que se lo acuse, o no quita que uno pueda ejercer su defensa.
+
+572
+01:20:05,836 --> 01:20:10,598
+[Oscar Adelqui]: El diagnóstico es importante, sin duda, pero no es determinante en sí mismo.
+
+573
+01:20:11,078 --> 01:20:15,340
+[Oscar Adelqui]: Después uno tiene que evaluar en ese momento, ¿no?
+
+574
+01:20:16,104 --> 01:20:28,948
+[Oscar Adelqui]: Esto es importante siempre tenerlo en cuenta cuando uno habla de salud mental para tampoco que la ley plantea no estigmatizar, que no sea usado como un déficit.
+
+575
+01:20:30,048 --> 01:20:32,169
+[Oscar Adelqui]: No es un déficit un diagnóstico en sí mismo.
+
+576
+01:20:32,729 --> 01:20:35,590
+[Oscar Adelqui]: Puede limitar algunas cosas, sí.
+
+577
+01:20:36,290 --> 01:20:42,852
+[Walter Omar Inderkummer]: En eso quiero agregar que un gran psiquiatra forense, que es un manual en el que
+
+578
+01:20:43,586 --> 01:21:11,386
+[Walter Omar Inderkummer]: nos basamos muchos, Vicente Cabello, en una de sus tres premisas respecto a la imputabilidad, por ejemplo, habla de rechazo de todo razonamiento apriorístico deductivo, en el que dice que justamente lo que está remarcando el licenciado del DO, que las personas pueden tener un diagnóstico, que pese al diagnóstico que tengan, independientemente de cuál sea, eso no significa que la persona no tenga la capacidad de comprender
+
+579
+01:21:12,414 --> 01:21:16,581
+[Walter Omar Inderkummer]: lo que está haciendo, lo que está diciendo, cómo está actuando, ni dirigir sus acciones.
+
+580
+01:21:17,283 --> 01:21:19,527
+[Walter Omar Inderkummer]: Independientemente de lo que se le haya diagnosticado.
+
+581
+01:21:21,923 --> 01:21:50,188
+[Esther Liz Valero Pochka]: Yo quería remarcar una cuestión, esta realidad de que los trastornos de personalidad incluyen patrones rígidos, y esto que señalábamos hace un momento, es bastante evidente como hay una cuestión volitiva de la voluntad en la cual ella despliega determinadas conductas en algunos momentos y no en otros, esto que refiere el doctor de que en general tienen una fundamentación instrumental, es decir, van a buscar algún objetivo.
+
+582
+01:21:50,888 --> 01:21:56,991
+[Esther Liz Valero Pochka]: Esto no se vería en un trastorno de personalidad porque justamente no habría esta capacidad de entrar y salir del trastorno.
+
+583
+01:21:58,931 --> 01:21:59,131
+[Carlos Francisco González Moreno]: Sí.
+
+584
+01:22:00,092 --> 01:22:01,612
+[SPEAKER_11]: Aclaración.
+
+585
+01:22:01,632 --> 01:22:07,675
+[SPEAKER_11]: Advierto que el licenciado Valero, entre su postura y la postura de la licenciada que representa la defensa...
+
+586
+01:22:09,017 --> 01:22:14,504
+[SPEAKER_11]: tiene que se evidencia un trastorno de personalidad y otros rasgos de personalidad.
+
+587
+01:22:15,205 --> 01:22:25,799
+[SPEAKER_11]: Pero esto en cuanto a las conclusiones que manifestó el doctor, disculpe que no puedo recordar los nombres, con respecto a la responsabilidad, ¿varía en algo o no?
+
+588
+01:22:26,660 --> 01:22:31,363
+[SPEAKER_11]: No, o sea, más allá del diagnóstico de trastorno a personalidad o rasgos presuntivos.
+
+589
+01:22:31,383 --> 01:22:33,965
+[Laura Soledad Bermolen]: Nosotros estamos haciendo, claro.
+
+590
+01:22:35,786 --> 01:22:37,187
+[Laura Soledad Bermolen]: Son presunciones.
+
+591
+01:22:37,207 --> 01:22:41,329
+[Laura Soledad Bermolen]: Y más nosotros tenemos un corte transversal, no longitudinal.
+
+592
+01:22:41,349 --> 01:22:49,755
+[Laura Soledad Bermolen]: Lo que estamos de acuerdo es, todos dijimos más o menos lo mismo, no hubo diferencia.
+
+593
+01:22:51,107 --> 01:23:09,083
+[Carlos Francisco González Moreno]: Sí, bueno, de lo que se trataría, a ver, un trastorno de la personalidad es algo que requiere un tratamiento largo, poder arribar a un diagnóstico lleva bastante tiempo, es decir, es algo que excede,
+
+594
+01:23:09,717 --> 01:23:38,930
+[Carlos Francisco González Moreno]: totalmente los límites de una pericia absolutamente y por otro lado los trastornos de personalidad por regla general no implican ningún problema de tipo cognitivo que impide a la persona que los padece comprender la situación en la que vive en absoluto
+
+595
+01:23:39,230 --> 01:23:42,754
+[SPEAKER_06]: Perdón, ¿me permite una última pregunta al doctor Moreno, por favor?
+
+596
+01:23:45,156 --> 01:23:46,037
+[SPEAKER_06]: Ay, discúlpeme.
+
+597
+01:23:46,197 --> 01:23:53,564
+[SPEAKER_11]: Espéreme, si siempre y cuando hayan terminado todos de responder mi pregunta, entonces podemos pasar a otro punto.
+
+598
+01:23:53,605 --> 01:23:54,165
+[SPEAKER_11]: Adelante, doctora.
+
+599
+01:23:54,445 --> 01:23:57,048
+[SPEAKER_06]: Es otro punto, hizo referencia.
+
+600
+01:23:57,709 --> 01:24:00,932
+[SPEAKER_06]: Perdón, ¿cuál es la entrevista televisiva que usted vio?
+
+601
+01:24:02,757 --> 01:24:07,301
+[Carlos Francisco González Moreno]: Una entrevista, la verdad que no me acuerdo muy bien, pero era una entrevista de Canal 11.
+
+602
+01:24:07,402 --> 01:24:08,683
+[Carlos Francisco González Moreno]: Fueron varias entrevistas.
+
+603
+01:24:09,384 --> 01:24:10,625
+[Carlos Francisco González Moreno]: Una en Canal 11.
+
+604
+01:24:11,225 --> 01:24:15,550
+[SPEAKER_06]: La de Canal 11, o Telefe, como se le... Fue el día siguiente al hecho.
+
+605
+01:24:16,130 --> 01:24:19,333
+[Carlos Francisco González Moreno]: No sé si el día siguiente o el día anterior, no me acuerdo.
+
+606
+01:24:19,393 --> 01:24:21,055
+[Carlos Francisco González Moreno]: Me parece que fue anterior a los hechos.
+
+607
+01:24:21,696 --> 01:24:24,218
+[SPEAKER_06]: No, la de Telefe fue posterior.
+
+608
+01:24:25,519 --> 01:24:26,741
+[SPEAKER_06]: Pero usted vio la de Telefe...
+
+609
+01:24:28,157 --> 01:24:28,817
+[Carlos Francisco González Moreno]: Sí, sí, sí.
+
+610
+01:24:29,037 --> 01:24:37,724
+[SPEAKER_06]: ¿Escuchó en algún momento o vio en algún momento latencia por parte de Brenda?
+
+611
+01:24:37,744 --> 01:24:41,807
+[SPEAKER_06]: No, no.
+
+612
+01:24:42,467 --> 01:24:46,830
+[SPEAKER_06]: Y fue al día posterior al hecho, según mi entender.
+
+613
+01:24:46,870 --> 01:24:54,576
+[Carlos Francisco González Moreno]: Sí, pero hubo otros antes, no sé si vos en el que... En Crónica, ese fue antes.
+
+614
+01:24:56,878 --> 01:25:00,360
+[SPEAKER_06]: ¿el de Telefe lo vio alguien?
+
+615
+01:25:00,400 --> 01:25:21,192
+[Carlos Francisco González Moreno]: sí, yo lo vi el de Telefe también pero la impronta la forma en que ella se dirige y las cosas que decían eran más o menos parecidas tanto en el de Crónica como en el otro incluso duró un montón de tiempo ¿y era parecido a lo que ustedes vivieron en la entrevista con ella?
+
+616
+01:25:21,392 --> 01:25:24,494
+[SPEAKER_06]: para nada no tengo más preguntas
+
+617
+01:25:26,325 --> 01:25:27,966
+[SPEAKER_11]: ¿La querés ya, doctor?
+
+618
+01:25:29,427 --> 01:25:34,390
+[SPEAKER_08]: Bueno, luego doy extenso interrogatorio de mi colega, la señora fiscal.
+
+619
+01:25:34,830 --> 01:25:36,031
+[SPEAKER_08]: Poco queda para agregar.
+
+620
+01:25:36,211 --> 01:25:37,312
+[SPEAKER_08]: Dos preguntas nada más.
+
+621
+01:25:38,572 --> 01:25:46,597
+[SPEAKER_08]: La primera de todas es la actitud de cualquier persona que esté imputada en una causa y está sujeta a una pericia psiquiátrica.
+
+622
+01:25:47,738 --> 01:25:53,301
+[SPEAKER_08]: Naturalmente, no sé si la palabra es hostil, pero generalmente suele ser retraída.
+
+623
+01:25:53,462 --> 01:25:53,822
+[SPEAKER_08]: ¿Es así?
+
+624
+01:25:56,468 --> 01:26:15,308
+[Esther Liz Valero Pochka]: No, en general hay diversas reacciones, en muchas ocasiones la cooperación es completa, en muchas ocasiones la persona está ansiosa, pero en este caso en particular no era una colaboración ansiosa siquiera, era evidentemente reticente y evasiva.
+
+625
+01:26:16,775 --> 01:26:19,017
+[SPEAKER_08]: Te digo, la pregunta que le hago es la siguiente.
+
+626
+01:26:19,037 --> 01:26:24,741
+[SPEAKER_08]: Usted dice que hay una cantidad de entrevistas que son colaborativas, en fin.
+
+627
+01:26:25,281 --> 01:26:33,687
+[SPEAKER_08]: Pero digamos, me imagino que debe haber unas cuantas que también hay un grado de reticencia, porque la persona no va a ser tratada por ustedes, sino peritada por ustedes.
+
+628
+01:26:33,707 --> 01:26:34,447
+[SPEAKER_08]: Sí, sí, hay una variedad de respuestas.
+
+629
+01:26:34,467 --> 01:26:37,910
+[Esther Liz Valero Pochka]: Muchas veces también puede pasar.
+
+630
+01:26:38,790 --> 01:26:43,694
+[SPEAKER_08]: Bien, la segunda pregunta que le hago es, en el caso de que
+
+631
+01:26:44,600 --> 01:26:50,664
+[SPEAKER_08]: ustedes tengan una persona que esté imputada en una causa y permanezca cerrada absolutamente a la entrevista.
+
+632
+01:26:50,684 --> 01:26:56,127
+[SPEAKER_08]: O sea, que directamente se niega a contestar cualquier pregunta de ustedes.
+
+633
+01:26:57,188 --> 01:27:04,032
+[SPEAKER_08]: En el caso concreto de que le pidan si esa persona es imputable o no imputable dentro de una causa para continuar el proceso, ¿ustedes qué hacen?
+
+634
+01:27:04,052 --> 01:27:11,377
+[Laura Soledad Bermolen]: No entiendo la pregunta.
+
+635
+01:27:12,271 --> 01:27:23,781
+[SPEAKER_08]: Pásen, se sienta el fulano que es motivo de pericia, ustedes tienen que diagnosticar a esa persona por el 34 porque se lo pide el juez y el tipo no les habla.
+
+636
+01:27:24,962 --> 01:27:25,302
+[SPEAKER_08]: ¿Qué hacen?
+
+637
+01:27:25,758 --> 01:27:33,725
+[Laura Soledad Bermolen]: Las entrevistas generalmente son semidirigidas, se le va preguntando y se va llevando a diferentes áreas como para que terminen preguntando.
+
+638
+01:27:34,446 --> 01:27:37,609
+[Laura Soledad Bermolen]: Depende de la persona si quiere hacer la entrevista o no.
+
+639
+01:27:37,669 --> 01:27:41,112
+[Laura Soledad Bermolen]: Por eso primero necesitamos la aceptación de la pericia.
+
+640
+01:27:41,852 --> 01:27:49,979
+[Laura Soledad Bermolen]: Es un comunicado que se hace previo, que es una aceptación de parte de la persona porque voluntariamente tiene que aceptar, sino nosotros no podemos seguir contigo.
+
+641
+01:27:49,999 --> 01:27:50,360
+[SPEAKER_08]: Correcto.
+
+642
+01:27:50,400 --> 01:27:52,842
+[SPEAKER_08]: Entonces la persona no acepta.
+
+643
+01:27:53,002 --> 01:27:54,942
+[SPEAKER_08]: No quiere entrevistarse con ustedes.
+
+644
+01:27:54,962 --> 01:27:57,963
+[Laura Soledad Bermolen]: Es un consentimiento como todo acto médico, sí, no consiente.
+
+645
+01:27:58,423 --> 01:28:09,465
+[Laura Soledad Bermolen]: Se pone en el informe que se niega a hacer la evaluación pericial y generalmente firma, porque es como todo consentimiento tiene que firmar que se niega a la evaluación.
+
+646
+01:28:10,105 --> 01:28:17,307
+[Laura Soledad Bermolen]: Generalmente lo que hacemos es pedir el expediente para ver también las evaluaciones médicas para poder entender un poco de qué se trata y
+
+647
+01:28:18,147 --> 01:28:38,315
+[Laura Soledad Bermolen]: Y se vuelve a pedir, lo que me ha pasado hace más de 12 años que trabajo en la justicia como perito, se vuelve a pedir una nueva evaluación en el caso de que esta persona puede pasar partes externas que puede ser falta de sueño o no tener ganas de... Y se puede hacer una re-evaluación.
+
+648
+01:28:39,275 --> 01:28:41,116
+[Laura Soledad Bermolen]: En la re-evaluación se vuelve a pedir...
+
+649
+01:28:43,178 --> 01:28:49,823
+[Laura Soledad Bermolen]: Y si vuelve a pasar lo mismo, no me pasó en 12 años nunca, pero bueno, firma que se niega la evaluación.
+
+650
+01:28:49,843 --> 01:28:57,149
+[Laura Soledad Bermolen]: Necesitamos que la otra persona voluntariamente quiera hacer esa entrevista, porque si no, nosotros para la psiquiatría necesitamos las respuestas.
+
+651
+01:28:57,729 --> 01:29:01,792
+[Laura Soledad Bermolen]: No podemos hacer una radiografía o un electrocardiograma y poder diagnosticar.
+
+652
+01:29:01,853 --> 01:29:03,534
+[Laura Soledad Bermolen]: Necesitamos que la otra persona colabore.
+
+653
+01:29:03,554 --> 01:29:06,116
+[SPEAKER_08]: Eso lo tengo claro.
+
+654
+01:29:06,216 --> 01:29:10,019
+[SPEAKER_08]: Lo que quiero saber es que en el caso de que no haya evaluación y el proceso continúe,
+
+655
+01:29:11,302 --> 01:29:25,200
+[SPEAKER_08]: Con respecto a esa persona, en el caso de que no haya absolutamente ningún consentimiento y se niegue a todo lo que es pericia, de alguna manera el juez tiene que evaluar la conducta de esa persona conforme a lo que a él le parezca, no lo que ustedes informen, porque no hay informe.
+
+656
+01:29:25,320 --> 01:29:25,581
+[SPEAKER_08]: ¿Es así?
+
+657
+01:29:28,839 --> 01:29:31,182
+[Walter Omar Inderkummer]: No, no estoy comprendiendo la pregunta.
+
+658
+01:29:33,225 --> 01:29:41,014
+[Walter Omar Inderkummer]: En base a nuestros actos, nosotros, cuando comienza el acto pericial, dependiendo quién dirija, nosotros les explicamos en qué consiste la pericia.
+
+659
+01:29:41,114 --> 01:29:42,256
+[Walter Omar Inderkummer]: Eso lo tengo claro, doctor.
+
+660
+01:29:42,396 --> 01:29:44,018
+[Walter Omar Inderkummer]: Está bien, si la persona...
+
+661
+01:29:45,667 --> 01:29:48,548
+[Walter Omar Inderkummer]: Se informa que no, no se hace la pericia y se reprograma.
+
+662
+01:29:49,028 --> 01:29:55,250
+[Walter Omar Inderkummer]: Después lo que resuelva el juez... Es un problema del juez.
+
+663
+01:29:55,310 --> 01:30:07,213
+[Oscar Adelqui]: Cuando uno lee sobre simulación, busca bibliografía sobre simulación, uno de los motivos, bueno, esto que hablaba recién, la causa externa, una motivación externa.
+
+664
+01:30:07,233 --> 01:30:12,895
+[Oscar Adelqui]: Otro indicador que señalan sobre simulación es no colaborar.
+
+665
+01:30:13,904 --> 01:30:42,560
+[Oscar Adelqui]: es un indicador, cuando uno lectura sobre simulación, hay indicadores que recomiendan, uno es la no colaboración, la no colaboración es que el perito tiene que tener en cuenta para una evaluación, también la discrepancia que puede haber entre la historia clínica, en caso que uno posee una historia clínica y en la historia clínica observa que la persona habla, colabora y después no quiere colaborar,
+
+666
+01:30:43,885 --> 01:30:47,007
+[Oscar Adelqui]: también se toma como un indicador para la simulación.
+
+667
+01:30:47,308 --> 01:31:09,845
+[Oscar Adelqui]: Es decir, la simulación tiene una serie de indicadores que el perito los tiene en cuenta, y bueno, puede ser también que una persona no hable porque tenga un trastorno extremo, digamos que ahí pasa, es la catatoninía, o depresiones muy profundas donde la persona... Pero bueno, ahí se corresponde con...
+
+668
+01:31:10,612 --> 01:31:25,402
+[Oscar Adelqui]: con el tratamiento que tenga, digamos, se entiende, se buscan otros elementos para ubicar si esa no colaboración tiene que ver con un trastorno o tiene que ver con una estrategia, porque no hablar también puede ser parte de una estrategia.
+
+669
+01:31:25,463 --> 01:31:31,367
+[SPEAKER_08]: No sé si iba por ahí su pregunta, pero... Esa es la respuesta que yo estaba buscando.
+
+670
+01:31:32,147 --> 01:31:32,447
+[SPEAKER_08]: Gracias.
+
+671
+01:31:32,467 --> 01:31:38,792
+[SPEAKER_11]: Doctor, ¿alguna otra pregunta?
+
+672
+01:31:41,839 --> 01:31:42,619
+[SPEAKER_11]: Bueno, las defensas, ¿alguna pregunta?
+
+673
+01:31:42,639 --> 01:31:44,820
+[SPEAKER_11]: Doctor.
+
+674
+01:31:44,840 --> 01:31:46,680
+[SPEAKER_10]: Gracias, señora Presidenta.
+
+675
+01:31:47,221 --> 01:31:58,545
+[SPEAKER_10]: Voy a tratar de volver a, es muy difícil volver para atrás con tantas personas declarando al mismo tiempo, pero yo voy a hacer preguntas puntuales a personas puntuales.
+
+676
+01:32:01,206 --> 01:32:04,507
+[SPEAKER_10]: Y la primera entonces es para el licenciado del DOH.
+
+677
+01:32:06,509 --> 01:32:13,494
+[SPEAKER_10]: que acaba de decir esto usted de la discrepancia con la historia clínica con relación a la colaboración.
+
+678
+01:32:16,317 --> 01:32:25,263
+[Oscar Adelqui]: Cuando uno estudia lo que se recomienda... Ah, ¿qué discrepancia observé yo entre la entrevista y la historia clínica?
+
+679
+01:32:26,124 --> 01:32:32,529
+[SPEAKER_10]: La pregunta concreta es si esto se verificó en la historia clínica respecto a la entrevista al momento.
+
+680
+01:32:32,549 --> 01:32:34,471
+[Oscar Adelqui]: Claro, sí, sí, estuvimos señalando varios puntos.
+
+681
+01:32:35,406 --> 01:32:47,356
+[Oscar Adelqui]: donde, por ejemplo, el uso excesivo de palabras inventadas y en la historia clínica se señalaba... No, no, licenciado, no.
+
+682
+01:32:47,436 --> 01:32:51,980
+[SPEAKER_10]: Yo hago una pregunta concreta y espero una respuesta concreta.
+
+683
+01:32:52,460 --> 01:32:54,842
+[SPEAKER_10]: La cuestión concreta de la falta de colaboración.
+
+684
+01:32:56,063 --> 01:33:02,489
+[SPEAKER_10]: Usted dice que hubo una discrepancia en la entrevista que hicieron al momento del peritaje con lo que surgía de la historia clínica.
+
+685
+01:33:02,989 --> 01:33:03,990
+[SPEAKER_10]: Eso es lo que estoy preguntando.
+
+686
+01:33:07,845 --> 01:33:19,972
+[Oscar Adelqui]: Claro que había alguna discrepancia, como le decía recién, durante la entrevista, la utilización de palabras inventadas como neologismo.
+
+687
+01:33:20,472 --> 01:33:27,176
+[SPEAKER_11]: Doctor, la pregunta del señor Defensor es muy clara.
+
+688
+01:33:27,376 --> 01:33:30,338
+[SPEAKER_11]: Si esta actitud de falta de colaboración
+
+689
+01:33:31,522 --> 01:33:35,885
+[SPEAKER_11]: que ustedes advirtieron en la entrevista, ustedes la vieron reflejada en la historia clínica.
+
+690
+01:33:36,526 --> 01:33:40,508
+[SPEAKER_11]: No lo de inventar de palabras, es simplemente el tema de la colaboración.
+
+691
+01:33:40,528 --> 01:33:50,835
+[Oscar Adelqui]: Ah, creo que recuerdo que en una sola anotación de un profesional dice que era poco colaboradora.
+
+692
+01:33:51,115 --> 01:33:53,317
+[Oscar Adelqui]: En una anotación, sí.
+
+693
+01:33:54,117 --> 01:33:54,698
+[Oscar Adelqui]: Recuerdo, sí.
+
+694
+01:33:54,918 --> 01:33:57,960
+[Oscar Adelqui]: Recuerdo en una.
+
+695
+01:33:58,000 --> 01:33:59,281
+[SPEAKER_10]: ¿La totalidad de la historia clínica?
+
+696
+01:34:00,502 --> 01:34:06,565
+[Oscar Adelqui]: Me detuve fundamentalmente en los últimos seis meses, que me parecían lo más importante.
+
+697
+01:34:06,585 --> 01:34:15,330
+[Oscar Adelqui]: Leí, sí, los últimos... Miré la historia clínica completa, pero me detuve más en los últimos seis meses.
+
+698
+01:34:15,490 --> 01:34:18,152
+[SPEAKER_10]: Pero entonces leyó la totalidad, sí, la respuesta es sí.
+
+699
+01:34:20,073 --> 01:34:20,293
+[Oscar Adelqui]: A ver...
+
+700
+01:34:21,175 --> 01:34:27,558
+[Oscar Adelqui]: Sí, completa no tuve todo el tiempo suficiente para leerla completa.
+
+701
+01:34:27,878 --> 01:34:30,059
+[Oscar Adelqui]: Gracias, licenciado.
+
+702
+01:34:30,679 --> 01:34:35,361
+[SPEAKER_10]: A propósito de esto de la historia clínica, la pregunta es para la licenciada Valero.
+
+703
+01:34:37,482 --> 01:34:46,847
+[SPEAKER_10]: Porque usted hizo referencias a cuestiones de la historia vital y algún... Déjame si yo no entendí mal o ya a esta altura estoy confundido, que es lo más probable.
+
+704
+01:34:47,787 --> 01:34:49,448
+[SPEAKER_10]: ¿Usted hizo alguna referencia a la cuestión de
+
+705
+01:34:51,120 --> 01:35:00,369
+[SPEAKER_10]: De la historia vital y las dificultades para llegar a eso en la entrevista, ¿no?
+
+706
+01:35:02,471 --> 01:35:05,354
+[SPEAKER_10]: Lo mismo, ¿usted leyó la totalidad de la historia clínica?
+
+707
+01:35:06,810 --> 01:35:10,273
+[Esther Liz Valero Pochka]: Sí, entiendo que tengo la totalidad de la historia clínica.
+
+708
+01:35:11,874 --> 01:35:29,908
+[Esther Liz Valero Pochka]: Esa particularmente, esa referencia que yo hice, si mal no recuerdo, mi memoria no me falla, es una entrada de diciembre del 2022, lo traigo a colación porque dice que se reconstruyó la historia vital de manera detallada.
+
+709
+01:35:31,329 --> 01:35:34,972
+[Esther Liz Valero Pochka]: No lo estoy citando textual porque no tengo esa capacidad de memoria gráfica,
+
+710
+01:35:35,392 --> 01:35:38,654
+[Esther Liz Valero Pochka]: Pero decía, se reconstruyó su historia vital de manera detallada.
+
+711
+01:35:39,055 --> 01:35:51,904
+[Esther Liz Valero Pochka]: Eso es a título de ejemplo de que en las historias clínicas, en la totalidad de la historia clínica en distintos momentos, refiere que ya ha podido reconstruir partes de su historia vital.
+
+712
+01:35:52,724 --> 01:36:00,790
+[Esther Liz Valero Pochka]: Con lo cual eso es algo que es factible de hacer en algún contexto específico y nosotros no hemos podido hacerlo en la entrevista en la que yo participé.
+
+713
+01:36:01,382 --> 01:36:04,743
+[SPEAKER_10]: ¿Cuándo dice que entiende que leyó la totalidad de la historia clínica?
+
+714
+01:36:04,803 --> 01:36:06,084
+[SPEAKER_10]: ¿Qué nos quiere decir, licenciada?
+
+715
+01:36:06,904 --> 01:36:13,546
+[Esther Liz Valero Pochka]: Bueno, la historia clínica la tengo y, claro, sí, la he leído en su totalidad.
+
+716
+01:36:13,726 --> 01:36:16,387
+[Esther Liz Valero Pochka]: No digo que no puedo recordar todo.
+
+717
+01:36:17,767 --> 01:36:28,031
+[SPEAKER_10]: Y estas cuestiones fundamentales de conocer de la historia vital de la persona peritada, ¿no surgían de esta propia historia clínica?
+
+718
+01:36:30,669 --> 01:36:36,853
+[Esther Liz Valero Pochka]: A ver, si le entiendo la pregunta, si usted me está preguntando si con la historia clínica nosotros podemos reconstruir la historia vital.
+
+719
+01:36:38,313 --> 01:36:38,593
+[SPEAKER_10]: Claro.
+
+720
+01:36:39,014 --> 01:36:39,174
+[Esther Liz Valero Pochka]: No.
+
+721
+01:36:40,635 --> 01:36:47,138
+[Esther Liz Valero Pochka]: En la historia clínica no constan datos específicos de la historia vital, eso es propio de la vida de la persona.
+
+722
+01:36:47,198 --> 01:36:54,322
+[Esther Liz Valero Pochka]: Lo que dice es, digamos, lo que se consigna es, se ha trabajado datos de su biografía o datos de su situación vital.
+
+723
+01:36:56,964 --> 01:36:58,945
+[Esther Liz Valero Pochka]: En sesión, pero no sabemos exactamente qué.
+
+724
+01:37:01,492 --> 01:37:03,574
+[SPEAKER_10]: Entonces, a ver si me queda clara la respuesta.
+
+725
+01:37:03,654 --> 01:37:10,260
+[SPEAKER_10]: De la lectura de esa historia clínica, no surgen estos datos de la historia vital de la persona que fue peritada.
+
+726
+01:37:11,681 --> 01:37:14,123
+[Esther Liz Valero Pochka]: No es posible reconstruir la historia vital completa.
+
+727
+01:37:25,113 --> 01:37:26,555
+[SPEAKER_10]: La otra pregunta es para la doctora.
+
+728
+01:37:32,395 --> 01:37:33,256
+[SPEAKER_10]: Digo bien, doctor.
+
+729
+01:37:34,256 --> 01:37:39,661
+[SPEAKER_10]: Eh...
+
+730
+01:37:40,977 --> 01:37:48,059
+[SPEAKER_10]: Si yo no entendí mal, usted nos dijo que el informe se confecciona en el cuerpo médico.
+
+731
+01:37:48,959 --> 01:37:51,439
+[SPEAKER_10]: ¿Esto quiere decir que se escribe, se imprime?
+
+732
+01:37:51,640 --> 01:38:01,482
+[Laura Soledad Bermolen]: Se confecciona en el cuerpo médico, lo que quiero decir es que se realiza la confección de todo, lo que es antecedentes médico-legales, que fueron informados, la evaluación,
+
+733
+01:38:02,462 --> 01:38:14,349
+[Laura Soledad Bermolen]: Y las conclusiones, después nosotros hacemos, previo a eso, hacemos una junta de debate, después volvemos a ver el informe y ahí es donde firman los peritos que participaron.
+
+734
+01:38:19,111 --> 01:38:31,158
+[SPEAKER_10]: Usted ve del informe, doctora, que, bueno, como ya han dicho, ustedes extraen e imprimen
+
+735
+01:38:32,125 --> 01:38:38,987
+[SPEAKER_10]: distintas constancias de la historia clínica de nuestra defendida, ¿no es así?
+
+736
+01:38:39,007 --> 01:38:40,388
+[Laura Soledad Bermolen]: Así es.
+
+737
+01:38:40,448 --> 01:38:48,011
+[SPEAKER_10]: Y la primera constancia que ustedes dejan, valga la redundancia, constancia en este informe, es del catorce del diez del veinte.
+
+738
+01:38:49,311 --> 01:38:49,551
+[SPEAKER_04]: Sí.
+
+739
+01:38:50,772 --> 01:38:58,454
+[SPEAKER_10]: Y la siguiente es del veintiuno del ocho del veinte veinticuatro.
+
+740
+01:38:58,494 --> 01:39:00,695
+[Laura Soledad Bermolen]: Sí, así es, sí.
+
+741
+01:39:01,501 --> 01:39:04,804
+[SPEAKER_10]: aproximadamente dos años, ¿no?
+
+742
+01:39:05,525 --> 01:39:06,486
+[SPEAKER_10]: Un año y diez meses.
+
+743
+01:39:07,847 --> 01:39:21,601
+[Laura Soledad Bermolen]: Durante ese periodo de tiempo no hubo nada de la historia clínica de la persona peritar que... Claro, lo que pasa es que nosotros tomamos fragmentos, nosotros igual la pericia la hacemos al momento de la entrevista, como dije antes.
+
+744
+01:39:22,122 --> 01:39:25,165
+[Laura Soledad Bermolen]: Nosotros lo que hacemos es tomar fragmentos de lo primero que vemos...
+
+745
+01:39:25,685 --> 01:39:40,045
+[Laura Soledad Bermolen]: Que tenga una evaluación bastante contundente donde se hable un poco más de la persona que vamos a peritar y los últimos meses se informaron diferentes evaluaciones también psicológicas y psiquiátricas.
+
+746
+01:39:40,626 --> 01:39:42,449
+[Laura Soledad Bermolen]: No se toma toda la historia clínica.
+
+747
+01:39:44,043 --> 01:40:01,194
+[Laura Soledad Bermolen]: porque para nosotros no necesitamos tener toda la historia clínica puesta en el informe, necesitamos tener lo último que vamos a nosotros a hacer la evaluación y ver del fragmento cómo fueron las evaluaciones psiquiátricas y psicológicas.
+
+748
+01:40:01,294 --> 01:40:06,578
+[Laura Soledad Bermolen]: Y así de esa manera podemos construir el estado mental de la persona que vamos a evaluar.
+
+749
+01:40:06,738 --> 01:40:09,460
+[Laura Soledad Bermolen]: Esto es previo y después posterior también, se vuelve a analizar.
+
+750
+01:40:09,480 --> 01:40:12,662
+[SPEAKER_10]: Bueno, entonces ahí va mi pregunta, doctora.
+
+751
+01:40:13,473 --> 01:40:20,937
+[SPEAKER_10]: Durante estos meses, en esa historia clínica, ¿no hubo nada relevante a los fires de superitaje?
+
+752
+01:40:21,738 --> 01:40:28,402
+[Laura Soledad Bermolen]: Por lo menos en el momento de la evaluación que estuvimos viendo, no había nada relevante que tuviéramos que ponerlo en el informe.
+
+753
+01:40:30,663 --> 01:40:30,743
+[Laura Soledad Bermolen]: No.
+
+754
+01:40:34,982 --> 01:40:38,123
+[Laura Soledad Bermolen]: No nos pareció relevante al momento del... No les pareció relevante.
+
+755
+01:40:38,203 --> 01:40:38,503
+[Laura Soledad Bermolen]: Claro.
+
+756
+01:40:38,784 --> 01:40:45,026
+[Laura Soledad Bermolen]: Ese año y diez meses a ustedes no les pareció... No había nada que nosotros no... Bien.
+
+757
+01:40:45,046 --> 01:40:47,027
+[Laura Soledad Bermolen]: Necesitaríamos como analizarlo, digamos.
+
+758
+01:40:48,327 --> 01:40:48,648
+[SPEAKER_10]: Bien.
+
+759
+01:40:56,411 --> 01:40:59,432
+[SPEAKER_10]: Doctora, la cuestión que tiene que ver con el...
+
+760
+01:41:01,763 --> 01:41:21,573
+[SPEAKER_10]: la indicación de la medicación que le fue suministrada a... No, no, más allá del informe, a la paciente, vamos a decir, la paciente en el complejo penitenciario donde estuvo y ahora donde está alojada a lo largo de todo su tratamiento psiquiátrico.
+
+761
+01:41:22,554 --> 01:41:25,476
+[SPEAKER_10]: ¿Hubo alguna cuestión que a usted le llamara la atención?
+
+762
+01:41:25,496 --> 01:41:30,098
+[Laura Soledad Bermolen]: ¿De la medicación que se le quedó dando?
+
+763
+01:41:30,118 --> 01:41:30,218
+[SPEAKER_10]: Sí, sí.
+
+764
+01:41:32,288 --> 01:41:36,490
+[Laura Soledad Bermolen]: La medicación fue cambiando a medida que pasó los años y los meses.
+
+765
+01:41:36,510 --> 01:41:46,135
+[Laura Soledad Bermolen]: En realidad, lo que se fue viendo es que se mantenían los antipsicóticos y las benzodiazepinas.
+
+766
+01:41:46,535 --> 01:41:51,617
+[Laura Soledad Bermolen]: Las medicaciones psiquiátricas se van cambiando también dependiendo de cómo va evolucionando.
+
+767
+01:41:55,379 --> 01:42:04,504
+[Laura Soledad Bermolen]: Yo las últimas evaluaciones que veo son que te apinas, se le dio un estabilizador de ánimo que en la última no estaba por lo menos... No, pero, perdón, no, no, no.
+
+768
+01:42:04,564 --> 01:42:07,286
+[SPEAKER_10]: Algo que le llamara la atención, no de lo que surja del informe.
+
+769
+01:42:07,566 --> 01:42:08,006
+[Laura Soledad Bermolen]: No, no, no.
+
+770
+01:42:09,587 --> 01:42:13,649
+[SPEAKER_10]: ¿Le llamó la atención ninguna variación del tipo de medicación?
+
+771
+01:42:14,110 --> 01:42:14,170
+[Laura Soledad Bermolen]: No.
+
+772
+01:42:14,190 --> 01:42:20,753
+[SPEAKER_10]: ¿De que en algún momento le den el medicamento A para a los pocos días darle el B y dejar de darle el A?
+
+773
+01:42:21,454 --> 01:42:21,574
+[SPEAKER_10]: No.
+
+774
+01:42:22,234 --> 01:42:23,535
+[SPEAKER_10]: ¿A usted eso no le llamó la atención?
+
+775
+01:42:23,555 --> 01:42:23,595
+[SPEAKER_10]: No.
+
+776
+01:42:44,759 --> 01:42:55,742
+[SPEAKER_10]: Doctor González Moreno, creo que usted fue el primero, pero por ahí ya estoy confundido.
+
+777
+01:42:55,802 --> 01:42:57,642
+[SPEAKER_10]: Pero bueno, de todas formas la pregunta es para usted.
+
+778
+01:43:00,343 --> 01:43:04,904
+[SPEAKER_10]: Por esta cuestión de si aparecía algún rasgo psicótico de la persona que fue peritada.
+
+779
+01:43:06,264 --> 01:43:13,766
+[SPEAKER_10]: La pregunta concreta es si el objeto del examen era determinar si era psicótica.
+
+780
+01:43:16,345 --> 01:43:45,138
+[Carlos Francisco González Moreno]: No necesariamente, porque puede haber un diagnóstico, puede haber distintos momentos dentro de un cuadro psicótico, puede haber muchas variaciones a lo largo de la vida de una persona, así que no, lo que se trataba era de poder afirmar y ver si en ese momento la persona tenía su...
+
+781
+01:43:46,307 --> 01:43:58,536
+[Carlos Francisco González Moreno]: capacidad de comprensión de la circunstancia en la que estaba y de la instancia legal por la que estaba transitando, básicamente eso.
+
+782
+01:43:58,816 --> 01:44:03,259
+[SPEAKER_10]: Entonces, eso era más allá de que se pudiera determinar que fuera o no psicótica.
+
+783
+01:44:04,800 --> 01:44:13,747
+[Carlos Francisco González Moreno]: A ver, el problema con que fuera psicótica, te diría que fuera psicótica y que estuviera en un momento de productividad psicótica.
+
+784
+01:44:13,827 --> 01:44:14,047
+[Carlos Francisco González Moreno]: Ajá.
+
+785
+01:44:16,493 --> 01:44:18,275
+[SPEAKER_10]: ¿Usted también vio la historia clínica?
+
+786
+01:44:18,295 --> 01:44:19,195
+[SPEAKER_10]: ¿La vio en su totalidad?
+
+787
+01:44:19,536 --> 01:44:26,061
+[Carlos Francisco González Moreno]: Sí, la vi en su totalidad, pero yo no estuve en la primera entrevista, la de octubre, yo no estuve.
+
+788
+01:44:26,081 --> 01:44:37,871
+[Carlos Francisco González Moreno]: Estuve en la segunda y vi la historia en la totalidad, pero la pude repasar un poquito antes, cuando llega la historia clínica, un poquito antes de que llegue Brenda.
+
+789
+01:44:38,531 --> 01:44:42,374
+[Carlos Francisco González Moreno]: Así que fue vista, pero no exhaustivamente.
+
+790
+01:44:42,494 --> 01:44:43,495
+[SPEAKER_10]: No exhaustivamente.
+
+791
+01:44:43,595 --> 01:44:45,617
+[SPEAKER_10]: La visita completa...
+
+792
+01:44:46,267 --> 01:44:50,970
+[Carlos Francisco González Moreno]: Pero lo que se puede ver en, no sé, 40 minutos, una cosa por el estilo.
+
+793
+01:44:52,050 --> 01:44:53,631
+[SPEAKER_10]: ¿Usted tiene dimensión del tamaño?
+
+794
+01:44:53,791 --> 01:44:57,173
+[SPEAKER_10]: Sí, la tuve en las manos, sí.
+
+795
+01:44:57,313 --> 01:44:58,934
+[SPEAKER_10]: ¿Y nos lo puede representar?
+
+796
+01:44:59,675 --> 01:44:59,875
+[SPEAKER_10]: ¿Cómo?
+
+797
+01:45:00,255 --> 01:45:01,596
+[SPEAKER_10]: ¿Nos puede decir qué tan grande es?
+
+798
+01:45:01,656 --> 01:45:02,797
+[SPEAKER_10]: ¿Cuántas páginas tiene?
+
+799
+01:45:02,857 --> 01:45:03,957
+[SPEAKER_10]: ¿Qué tan extensa?
+
+800
+01:45:03,977 --> 01:45:12,282
+[Carlos Francisco González Moreno]: Y tendrá, no sé, pero me parece que más de 300 páginas, 400 páginas seguro.
+
+801
+01:45:12,362 --> 01:45:12,482
+[Carlos Francisco González Moreno]: Bien.
+
+802
+01:45:14,170 --> 01:45:15,571
+[Carlos Francisco González Moreno]: Era bastante voluminosa.
+
+803
+01:45:15,591 --> 01:45:16,231
+[SPEAKER_10]: Perfecto.
+
+804
+01:45:16,671 --> 01:45:22,014
+[SPEAKER_10]: Doctor, y creo que es la última pregunta, no sé si mi colega Gabriel Lanaro tiene alguna.
+
+805
+01:45:25,517 --> 01:45:33,541
+[SPEAKER_10]: Esta cuestión que usted dijo que había visto algún video, no me quedó claro al final cuántos videos vio en YouTube.
+
+806
+01:45:33,981 --> 01:45:34,161
+[SPEAKER_10]: Dos.
+
+807
+01:45:35,102 --> 01:45:42,946
+[SPEAKER_10]: Uno de Crónica TV y otro de... ¿Usted sabe si al momento de esos videos...
+
+808
+01:45:44,993 --> 01:45:51,255
+[SPEAKER_10]: ¿La señorita Uliarte estaba recibiendo algún tipo de medicación, ingería algún tipo de medicación?
+
+809
+01:45:52,235 --> 01:45:54,635
+[Carlos Francisco González Moreno]: No, eso en ese momento desconozco.
+
+810
+01:45:54,895 --> 01:45:55,195
+[SPEAKER_10]: Bien.
+
+811
+01:45:56,196 --> 01:46:04,138
+[SPEAKER_10]: Y esta cuestión de los videos, ¿usted nos puede precisar en qué momento lo vio?
+
+812
+01:46:04,498 --> 01:46:05,738
+[SPEAKER_10]: ¿Cuándo vio esto en YouTube?
+
+813
+01:46:08,620 --> 01:46:15,383
+[Carlos Francisco González Moreno]: En el momento en que soy convocado para esta tarea, en ese momento, poco antes.
+
+814
+01:46:17,884 --> 01:46:32,150
+[SPEAKER_10]: Esto de haber tomado conocimiento usted de información, esto se lo pregunto porque yo lo ignoro, de haber tomado conocimiento de información con relación a la persona peritar, fuera de...
+
+815
+01:46:34,718 --> 01:46:43,321
+[SPEAKER_10]: la historia clínica, los distintos informes que le fue aportado al tribunal, ¿usted no consideró que era una manera en su función de perito?
+
+816
+01:46:44,762 --> 01:46:46,963
+[SPEAKER_10]: No, al contrario.
+
+817
+01:46:47,843 --> 01:46:56,747
+[Carlos Francisco González Moreno]: Esto me provee de una información, de algo que nosotros llamamos la personalidad premórbida, es decir, justamente.
+
+818
+01:46:58,429 --> 01:47:12,955
+[Carlos Francisco González Moreno]: nos aporta algo del funcionamiento cognitivo de esta persona poco tiempo antes, y bueno, en el otro caso después, poco tiempo antes de los hechos que se le imputan.
+
+819
+01:47:12,975 --> 01:47:19,258
+[Carlos Francisco González Moreno]: O sea que esto aporta un material importante también.
+
+820
+01:47:19,438 --> 01:47:20,438
+[SPEAKER_10]: Un material importante.
+
+821
+01:47:20,678 --> 01:47:27,141
+[SPEAKER_10]: ¿Usted, esto se lo hizo saber a sus colegas, de la importancia que sería para todos ver ese material de YouTube?
+
+822
+01:47:28,342 --> 01:47:29,082
+[SPEAKER_10]: ¿Y qué le dijeron?
+
+823
+01:47:29,122 --> 01:47:29,623
+[SPEAKER_10]: ¿Lo vieron?
+
+824
+01:47:29,683 --> 01:47:30,223
+[SPEAKER_10]: ¿No lo vieron?
+
+825
+01:47:30,704 --> 01:47:31,084
+[Carlos Francisco González Moreno]: Sí, sí.
+
+826
+01:47:31,724 --> 01:47:32,365
+[SPEAKER_10]: ¿Lo vieron todos?
+
+827
+01:47:32,405 --> 01:47:34,206
+[SPEAKER_10]: Con el licenciado del 2, sí.
+
+828
+01:47:34,587 --> 01:47:37,068
+[SPEAKER_10]: No, no, me refiero al resto, todos los del colegio pericial.
+
+829
+01:47:37,369 --> 01:47:43,113
+[Carlos Francisco González Moreno]: No, el resto es... Nosotros somos de la querella y esto lo vimos nosotros.
+
+830
+01:47:43,814 --> 01:47:50,719
+[Carlos Francisco González Moreno]: Lo mencioné en un momento a los demás, pero no más allá de eso.
+
+831
+01:47:50,759 --> 01:47:52,280
+[Carlos Francisco González Moreno]: Somos instantes diferentes.
+
+832
+01:47:53,561 --> 01:47:53,821
+[SPEAKER_10]: Bien.
+
+833
+01:47:54,322 --> 01:47:54,582
+[SPEAKER_10]: Bien.
+
+834
+01:47:57,670 --> 01:48:09,078
+[SPEAKER_10]: Y entonces, si esto es así, doctor, ¿por qué motivo usted no dejó constancia en el informe de que tomó conocimiento, valga la redundancia, de información a través de YouTube y esos videos?
+
+835
+01:48:13,641 --> 01:48:22,888
+[Carlos Francisco González Moreno]: No me pareció en ese momento, me pareció una cosa más como para aportar, pero no como para que vaya directamente al informe.
+
+836
+01:48:23,899 --> 01:48:25,600
+[SPEAKER_10]: ¿No le pareció relevante ponerlo en el informe?
+
+837
+01:48:25,620 --> 01:48:39,829
+[Carlos Francisco González Moreno]: No, en ese momento me pareció como dentro de un montón de cosas, de circunstancias y de elementos, pero no me pareció algo primordial, digamos, como para que figure.
+
+838
+01:48:40,229 --> 01:48:48,614
+[SPEAKER_10]: Doctor, ¿usted tomó conocimiento de algún otro elemento más, fuera del que le fue proporcionado por el tribunal para confeccionar este peritaje?
+
+839
+01:48:48,954 --> 01:48:49,055
+[Carlos Francisco González Moreno]: No.
+
+840
+01:48:49,615 --> 01:48:49,675
+[SPEAKER_10]: ¿No?
+
+841
+01:48:52,247 --> 01:49:10,166
+[SPEAKER_07]: reviso unos papeles señora presidenta en principio no tengo más preguntas gracias muy bien doctor el resto de las defensas alguna pregunta hola sí buenos días una pregunta si bien en el informe
+
+842
+01:49:12,400 --> 01:49:22,204
+[SPEAKER_07]: creo recordar que aparece una constancia como que Uliarte habría manifestado que no tiene pareja o algo así se comentó o se explicitó en el informe.
+
+843
+01:49:22,645 --> 01:49:40,132
+[SPEAKER_07]: Quería preguntarles si recuerdan algún comentario o más allá de la reticencia de ella, si ella hizo alguna manifestación y si bien ustedes recalcaron que no pudieron reconstruir su historia vital con relación a alguna pareja anterior, no me refiero
+
+844
+01:49:41,076 --> 01:49:50,547
+[SPEAKER_07]: ni nada por el estilo, ni tampoco se hizo o no algo junto con su pareja, sino una cuestión relevante en cuanto a la relación de pareja anterior con alguna persona.
+
+845
+01:49:52,069 --> 01:49:53,130
+[SPEAKER_07]: Si surgió algo de esto.
+
+846
+01:49:53,551 --> 01:49:54,071
+[Laura Soledad Bermolen]: No surgió.
+
+847
+01:49:54,832 --> 01:49:55,052
+[SPEAKER_07]: Nada.
+
+848
+01:49:57,035 --> 01:49:57,075
+[SPEAKER_07]: No.
+
+849
+01:49:57,115 --> 01:49:57,976
+[SPEAKER_07]: Bien, gracias.
+
+850
+01:50:05,193 --> 01:50:06,634
+[SPEAKER_06]: Gracias, señora Presidenta.
+
+851
+01:50:06,754 --> 01:50:16,458
+[SPEAKER_06]: La historia clínica, precisamente a la que se refería el doctor Chítaro cuando le preguntaron, ¿no hubo ninguna constancia de autolesión de la interna?
+
+852
+01:50:17,779 --> 01:50:18,559
+[SPEAKER_06]: ¿Alguno la vio?
+
+853
+01:50:19,239 --> 01:50:19,319
+[Walter Omar Inderkummer]: Sí.
+
+854
+01:50:19,399 --> 01:50:22,141
+[SPEAKER_06]: Sí, sí, lo dijimos también.
+
+855
+01:50:22,181 --> 01:50:26,683
+[SPEAKER_06]: Claro, pero ¿qué tipo de lesión era?
+
+856
+01:50:27,336 --> 01:50:33,778
+[Walter Omar Inderkummer]: Eran lesiones autoinfligidas superficiales con un elemento de plástico decimal.
+
+857
+01:50:33,838 --> 01:50:38,019
+[SPEAKER_06]: ¿Y ustedes saben para qué esa lesión tendía a qué?
+
+858
+01:50:38,459 --> 01:50:39,959
+[SPEAKER_06]: ¿A autolesionarse?
+
+859
+01:50:39,979 --> 01:50:42,320
+[SPEAKER_06]: ¿A provocar otra finalidad?
+
+860
+01:50:43,260 --> 01:50:49,962
+[Walter Omar Inderkummer]: Creo que había sido en el marco de que ella había sido convocada, no sé si a declarar o algo por ahí.
+
+861
+01:50:53,110 --> 01:51:18,658
+[SPEAKER_06]: en un momento también así de no, no, no ella se auto infligió una lesión me parece que en esta parte en la parte anterior del antebrazo saben a qué tendía para saber si lo advirtieron o no
+
+862
+01:51:20,023 --> 01:51:24,006
+[Laura Soledad Bermolen]: Nosotros tenemos acá que fue evaluado por Prisma, ¿se escucha?
+
+863
+01:51:24,066 --> 01:51:38,817
+[Laura Soledad Bermolen]: El 24 de junio del 2024, no reuniendo criterios de admisión al programa, en julio del 2024 nuevamente fue evaluado por el dispositivo Prisma por haberse autogredido sin ideación suicida de la evaluación obtenida no presenta criterios de inclusión.
+
+864
+01:51:38,837 --> 01:51:49,385
+[SPEAKER_06]: Pero en lo que hace a la historia vital sobre la que les preguntó el defensor, ¿ustedes supieron en algún momento
+
+865
+01:51:50,138 --> 01:51:53,040
+[SPEAKER_06]: ¿De algún embarazo perdido?
+
+866
+01:51:53,100 --> 01:51:54,220
+[SPEAKER_06]: ¿De algún hijo muerto?
+
+867
+01:51:54,881 --> 01:51:56,162
+[Laura Soledad Bermolen]: No lo refirió en la entrevista.
+
+868
+01:51:57,843 --> 01:52:11,531
+[Laura Soledad Bermolen]: Nosotros lo único que pudimos, que acá está en el informe, recabar dentro de lo que se les fue preguntando, es que... Refirió que tenía padres fallecidos y que no tenía hijos, que no se encontraba emparejado.
+
+869
+01:52:12,271 --> 01:52:16,374
+[Laura Soledad Bermolen]: Y que había realizado estudios primarios y secundarios completos sin repitencia.
+
+870
+01:52:16,454 --> 01:52:16,794
+[SPEAKER_04]: Ah.
+
+871
+01:52:17,174 --> 01:52:23,098
+[Laura Soledad Bermolen]: Y después no tenemos la edad, la fecha de nacimiento, dónde nació, que ya lo había dicho el doctor.
+
+872
+01:52:23,118 --> 01:52:27,561
+[Laura Soledad Bermolen]: Y no mucho más dentro de su biografía y su historia vital.
+
+873
+01:52:27,821 --> 01:52:28,982
+[Laura Soledad Bermolen]: No mucho más que eso.
+
+874
+01:52:30,042 --> 01:52:34,205
+[Walter Omar Inderkummer]: En la historia clínica sí consta que habla sobre un hijo perdido.
+
+875
+01:52:35,826 --> 01:52:36,506
+[SPEAKER_06]: ¿Lo leyeron?
+
+876
+01:52:37,107 --> 01:52:37,947
+[Walter Omar Inderkummer]: Sí, yo lo leí.
+
+877
+01:52:38,548 --> 01:52:40,529
+[SPEAKER_06]: ¿Y eso no es parte de una historia vital?
+
+878
+01:52:41,590 --> 01:52:42,891
+[Walter Omar Inderkummer]: Se le volvió a preguntar.
+
+879
+01:52:42,931 --> 01:52:45,152
+[Walter Omar Inderkummer]: Se le volvió a preguntar, sí.
+
+880
+01:52:45,212 --> 01:52:45,832
+[SPEAKER_06]: Yo me refiero...
+
+881
+01:52:46,915 --> 01:52:48,196
+[SPEAKER_06]: Les hizo el doctor Chítaro.
+
+882
+01:52:48,636 --> 01:52:51,277
+[SPEAKER_06]: ¿Esto no lo consideran parte de la historia vital, usted?
+
+883
+01:52:52,658 --> 01:52:54,559
+[Walter Omar Inderkummer]: Sí, pero estamos hablando de lo referido.
+
+884
+01:52:56,460 --> 01:53:02,863
+[SPEAKER_06]: Bueno, claro, pero él les hizo adicción también a si habían leído la historia clínica.
+
+885
+01:53:08,706 --> 01:53:14,529
+[Carlos Francisco González Moreno]: Bueno, esto yo estoy hablando, pero yo no estaba en la primera entrevista, pero se le preguntó...
+
+886
+01:53:15,696 --> 01:53:21,361
+[Carlos Francisco González Moreno]: En la segunda se le preguntó por esto y dijo que no, directamente ella dijo que no con respecto de esto.
+
+887
+01:53:21,381 --> 01:53:37,855
+[SPEAKER_06]: Y advierto que todas las respuestas que les dio, porque no se corresponden con la verdadera historia vital de ella, pero en la historia clínica quiero saber si consta, si alguno leyó, lo de la pérdida de un hijo.
+
+888
+01:53:39,477 --> 01:53:40,618
+[Walter Omar Inderkummer]: Sí, lo leímos y consta.
+
+889
+01:53:41,247 --> 01:54:04,859
+[Paula Noemí Fiqueprón]: Está en el informe, en el apartado de antecedentes de interés psíquico-médico-legales, hay un fragmento con fecha 14 del 10 del 2022, es un informe de salud mental, en donde dice que se encuentra globalmente orientada, tranquila, voy a hacer hincapié específicamente en lo que usted pregunta,
+
+890
+01:54:07,661 --> 01:54:24,037
+[Paula Noemí Fiqueprón]: ahí sí donde dice que hay latencia también en las respuestas que son acotadas y hace referencia a sentirse muy triste extrañar a su padre
+
+891
+01:54:24,798 --> 01:54:52,775
+[Paula Noemí Fiqueprón]: y desea verlo pero su actitud es indiferente y ahí menciona que no refiere a antecedentes de tratamiento psiquiátrico con anterioridad aunque sí psicológico y que esto fue cuando falleció su hijo como antecedente refiere a haber tenido episodios depresivos y momentos de mayor energía manifestando tener una personalidad muy cambiante
+
+892
+01:54:54,692 --> 01:55:00,862
+[Paula Noemí Fiqueprón]: Bueno, esto digo en relación al fragmento de la historia clínica del complejo penitenciario.
+
+893
+01:55:01,243 --> 01:55:05,550
+[SPEAKER_06]: Pregunto, doctora, ¿esto hace a la historia vital de la interna?
+
+894
+01:55:06,616 --> 01:55:18,545
+[Paula Noemí Fiqueprón]: hacia la historia vital de la interna, sí se toma como referencia las constancias de la historia clínica del complejo penitenciario.
+
+895
+01:55:19,025 --> 01:55:28,192
+[SPEAKER_06]: La riqueza de construir una historia vital... Perdón, pero esto era por el sentido de la pregunta que les hizo el doctor Chita.
+
+896
+01:55:28,212 --> 01:55:29,153
+[Paula Noemí Fiqueprón]: Sí, sí, claro.
+
+897
+01:55:29,994 --> 01:55:38,153
+[Paula Noemí Fiqueprón]: Hace referencia a la historia vital, de todas formas, la riqueza de poder tener...
+
+898
+01:55:39,065 --> 01:55:49,327
+[Paula Noemí Fiqueprón]: los datos con mayor, más legítimos y poder hacernos una idea, es más, al momento de la entrevista.
+
+899
+01:55:49,827 --> 01:56:05,630
+[Paula Noemí Fiqueprón]: Esto fue, como figura acá, el día 14 del 10 del 2022, en la historia clínica, y sí, nos da una idea de su historia vital, nos da una idea de un hijo muerto, nos da la idea de cierta actitud depresiva, ¿sí?,
+
+900
+01:56:07,349 --> 01:56:10,331
+[Paula Noemí Fiqueprón]: que uno puede ir armando algo en base a eso.
+
+901
+01:56:10,471 --> 01:56:14,954
+[Paula Noemí Fiqueprón]: De todas maneras, vuelvo a decir, es en base a actuaciones.
+
+902
+01:56:17,096 --> 01:56:20,858
+[SPEAKER_06]: Perfecto, para mí es todo.
+
+903
+01:56:22,439 --> 01:56:26,742
+[SPEAKER_11]: Una pregunta, ¿quiénes participaron del primer informe?
+
+904
+01:56:28,403 --> 01:56:33,407
+[SPEAKER_11]: Bien, yo les pregunto, porque este informe fue realizado el 16 de diciembre de 2024,
+
+905
+01:56:36,388 --> 01:56:59,193
+[SPEAKER_11]: arroja como conclusión que en base a la evaluación psiquiátrica psicológica de la señora Brenda Uriarte, puede informarse que el material pericia recabado resulta insuficiente para brindar de manera científica las respuestas a los puntos de pericia solicitados.
+
+906
+01:57:00,970 --> 01:57:23,045
+[SPEAKER_11]: Les pregunto concretamente qué es lo que cambió entre una entrevista y otra para que ustedes en esta segunda entrevista efectuada el 25 de febrero hayan podido arribar a una conclusión en cuanto a la información con la que contaron o la actitud de la entrevistada, qué es lo que se modificó.
+
+907
+01:57:23,810 --> 01:57:31,615
+[Laura Soledad Bermolen]: Primero, la primera impresión que tuvimos es la reticencia donde casi no respondía absolutamente nada.
+
+908
+01:57:31,855 --> 01:57:44,503
+[Laura Soledad Bermolen]: En la segunda entrevista se pudo responder y se pudo ver una segunda entrevista que también nos dio el tiempo para ver cómo estaba ella en relación también a los diferentes informes que tuvimos a la vista.
+
+909
+01:57:44,523 --> 01:57:52,088
+[Laura Soledad Bermolen]: Entonces también fue más enriquecedor porque también tuvimos informes, como decía antes, más cerca de la fecha que nosotros la vimos.
+
+910
+01:57:52,768 --> 01:58:09,743
+[Laura Soledad Bermolen]: Entonces pudimos tener ese tiempo, como ahí pudieron decir que fue una hora, una hora y diez, entonces se pudo recabar muchos más datos, se pudo hacer un examen mental mucho más completo, más allá de la poca colaboración para nosotros pudimos decir todo lo que dice en el informe.
+
+911
+01:58:09,884 --> 01:58:14,147
+[Laura Soledad Bermolen]: Necesitábamos ese tiempo que en la primera entrevista no lo pudimos hacer.
+
+912
+01:58:14,368 --> 01:58:16,670
+[Laura Soledad Bermolen]: Entonces una segunda entrevista nos llevó también a...
+
+913
+01:58:17,250 --> 01:58:29,574
+[Laura Soledad Bermolen]: a un cambio también de ella, de poder colaborar un poco más, no dio mucho porque siguió sin colaborar, y tener también los antecedentes médicos de las últimas evaluaciones de su equipo tratante que no lo teníamos.
+
+914
+01:58:30,115 --> 01:58:34,256
+[Laura Soledad Bermolen]: Todo eso nos pudo llevar a la conclusión que está en el informe.
+
+915
+01:58:35,777 --> 01:58:42,639
+[Laura Soledad Bermolen]: Y ahí pudieron estar el resto de los profesionales también, que también hicieron una serie de preguntas que también pudieron clarificar un poco más.
+
+916
+01:58:43,759 --> 01:58:45,140
+[Laura Soledad Bermolen]: ¿Alguna pregunta?
+
+917
+01:58:45,758 --> 01:58:49,000
+[Walter Omar Inderkummer]: Sí, yo quiero reforzar un poquito la idea de la doctora Vermollen.
+
+918
+01:58:51,121 --> 01:59:10,453
+[Walter Omar Inderkummer]: Hubo un ligero cambio apenas perceptible en lo que fue la actitud, colaboró un poquito más, tuvimos un poco más de información y sobre todo cuando se habla del despliegue de comportamiento simulatorio, lo que se necesita es tiempo.
+
+919
+01:59:11,132 --> 01:59:15,095
+[Walter Omar Inderkummer]: lo que no tuvimos en la primera entrevista, justamente tiempo.
+
+920
+01:59:16,016 --> 01:59:29,166
+[Walter Omar Inderkummer]: Y estos presuntos síntomas que se pretenden demostrar van perdiendo vigor conforme transcurre la entrevista.
+
+921
+01:59:29,606 --> 01:59:35,111
+[Walter Omar Inderkummer]: Para eso necesitamos mantener una entrevista prolongada en el tiempo posible.
+
+922
+01:59:36,008 --> 01:59:58,320
+[Walter Omar Inderkummer]: se la vuelve a citar para ver si esos síntomas siguen igual, cambian o no, y nosotros podemos encarar la entrevista desde otro punto y poder reformular preguntas, volver a hacerlas, para ver si hay alguna alteración que se mantiene o no de haberla, pero esos signos no estaban.
+
+923
+01:59:58,360 --> 02:00:04,504
+[Walter Omar Inderkummer]: De hecho, recordaba preguntas que se le habían hecho en la primera entrevista
+
+924
+02:00:05,193 --> 02:00:10,654
+[Walter Omar Inderkummer]: cuando va a la segunda evaluación, recuerda qué profesional le hizo qué pregunta.
+
+925
+02:00:11,294 --> 02:00:22,576
+[Walter Omar Inderkummer]: Entonces, si nosotros no hubiésemos contado con esa hora y cuarto extra, no hubiésemos podido responder y ya arribar a las conclusiones que llegamos teniendo un segundo encuentro.
+
+926
+02:00:22,596 --> 02:00:31,877
+[SPEAKER_10]: Gracias, señor presidente.
+
+927
+02:00:33,378 --> 02:00:35,018
+[SPEAKER_10]: La pregunta es para el aperito de la defensa.
+
+928
+02:00:38,191 --> 02:00:41,172
+[SPEAKER_10]: Y volvemos a lo de la historia vital, doctora.
+
+929
+02:00:41,653 --> 02:00:41,853
+[SPEAKER_10]: Sí.
+
+930
+02:00:42,593 --> 02:00:49,757
+[SPEAKER_10]: Y usted nos acaba de decir que en el contexto de la peritación serían más legítimas las respuestas.
+
+931
+02:00:51,318 --> 02:00:53,919
+[SPEAKER_10]: ¿Qué es eso de que sean más legítimas las respuestas?
+
+932
+02:00:53,939 --> 02:01:00,162
+[Paula Noemí Fiqueprón]: Lo que quiero decir es...
+
+933
+02:01:01,375 --> 02:01:23,012
+[Paula Noemí Fiqueprón]: que una cosa es leer una actuación, en este caso una historia clínica, en donde escribe un canal, y otra cosa totalmente distinta es escuchar en primera persona lo que relata un sujeto.
+
+934
+02:01:24,782 --> 02:01:39,039
+[Paula Noemí Fiqueprón]: No es lo mismo leer lo que Brenda le comenta a una psicóloga o a un psiquiatra que escucharlo en el marco de una entrevista pericial directamente.
+
+935
+02:01:40,481 --> 02:01:41,602
+[SPEAKER_10]: De ahí la legitimidad.
+
+936
+02:01:43,010 --> 02:01:54,315
+[Paula Noemí Fiqueprón]: La legitimidad, sí, tal vez la palabra legítimo me refiero a que es más fiable, es la reacción que se genera en una entrevista.
+
+937
+02:01:55,956 --> 02:01:59,538
+[Paula Noemí Fiqueprón]: No es lo mismo estar en una entrevista frente a una persona.
+
+938
+02:02:01,598 --> 02:02:09,002
+[Paula Noemí Fiqueprón]: que leer una historia clínica en donde escribió una impresión otro profesional.
+
+939
+02:02:10,103 --> 02:02:13,725
+[Paula Noemí Fiqueprón]: Eso es en este caso como en cualquier otro caso.
+
+940
+02:02:13,785 --> 02:02:17,327
+[SPEAKER_10]: ¿Fiable para quién?
+
+941
+02:02:17,367 --> 02:02:18,788
+[SPEAKER_10]: ¿Para usted?
+
+942
+02:02:18,868 --> 02:02:30,155
+[Paula Noemí Fiqueprón]: Hablo en mi persona, pero también hablo en relación de lo que puede ser la salud mental, los profesionales de la salud mental y la medicina.
+
+943
+02:02:31,360 --> 02:02:38,605
+[Paula Noemí Fiqueprón]: Uno puede leer un epicrisis que es un resumen de historia clínica que realizó otro profesional y nos va a dar una idea.
+
+944
+02:02:39,206 --> 02:02:41,688
+[Paula Noemí Fiqueprón]: Distinto es tener enfrente al paciente.
+
+945
+02:02:42,208 --> 02:02:45,651
+[Paula Noemí Fiqueprón]: No hablo de este caso, pongo un ejemplo para... Pero hablemos de este caso.
+
+946
+02:02:45,691 --> 02:02:47,732
+[SPEAKER_10]: Bueno, hablemos de este caso.
+
+947
+02:02:47,792 --> 02:03:00,382
+[Paula Noemí Fiqueprón]: Una cosa es yo tener en mi poder un papel en donde me dice una profesional X que la evaluó en un momento...
+
+948
+02:03:01,675 --> 02:03:05,318
+[Paula Noemí Fiqueprón]: y que da datos de la historia vital de Brenda.
+
+949
+02:03:05,878 --> 02:03:12,604
+[Paula Noemí Fiqueprón]: Y otra cosa es tener enfrente a Brenda diciendo qué es lo que sucedió en su vida.
+
+950
+02:03:12,624 --> 02:03:18,008
+[Paula Noemí Fiqueprón]: Que perdió un hijo, que estaba depresiva, que estaba triste.
+
+951
+02:03:18,028 --> 02:03:26,155
+[Paula Noemí Fiqueprón]: El relato en primera persona no es lo mismo que lo que uno puede leer y lo que construyó otra.
+
+952
+02:03:27,316 --> 02:03:29,638
+[Paula Noemí Fiqueprón]: Estamos hablando de otro profesional, por supuesto, ¿no?
+
+953
+02:03:29,658 --> 02:03:30,018
+[SPEAKER_10]: Sí, pero...
+
+954
+02:03:31,528 --> 02:03:40,055
+[SPEAKER_10]: estamos con que la persona que fue peritada era poco colaboradora, colaborativa.
+
+955
+02:03:40,816 --> 02:03:47,642
+[Paula Noemí Fiqueprón]: Claro, cuando hablan de colaboración, eso lo quería decir antes porque me parece algo semiológico fundamental.
+
+956
+02:03:48,362 --> 02:03:49,423
+[Paula Noemí Fiqueprón]: Es la actitud.
+
+957
+02:03:50,784 --> 02:03:56,689
+[Paula Noemí Fiqueprón]: Actitud puede ser colabora, colaboradora activa, puede ser una colaboración pasiva,
+
+958
+02:03:57,804 --> 02:04:02,526
+[Paula Noemí Fiqueprón]: puede ser que directamente sea una reticencia, puede ser que sea un mutismo.
+
+959
+02:04:03,066 --> 02:04:08,069
+[Paula Noemí Fiqueprón]: Es la actitud que tiene la persona ante los profesionales.
+
+960
+02:04:08,629 --> 02:04:08,849
+[Paula Noemí Fiqueprón]: ¿Sí?
+
+961
+02:04:09,189 --> 02:04:09,830
+[SPEAKER_04]: Bien.
+
+962
+02:04:09,890 --> 02:04:13,511
+[Paula Noemí Fiqueprón]: Eso tiene que ser algo claro, porque si no queda como... Claro, eso está muy claro.
+
+963
+02:04:13,551 --> 02:04:21,595
+[Paula Noemí Fiqueprón]: Me parece que es algo claro, porque si no queda como en el plano de colabora, no colabora, bueno, es en relación a la actitud.
+
+964
+02:04:22,515 --> 02:04:22,856
+[SPEAKER_10]: Entonces...
+
+965
+02:04:26,461 --> 02:04:48,960
+[SPEAKER_10]: al momento de obtener datos de esa historia vital, al momento de la pericia en la cual yo participé, claro, para obtener datos con motivo de la pericia, ¿podemos sacar más datos de toda esta historia clínica que lleva ya, no sé, tres años, que de una hora y algo que duró el peritaje?
+
+966
+02:04:50,177 --> 02:05:02,661
+[Paula Noemí Fiqueprón]: podemos sacar más datos, podemos sacar mayor información, porque en definitiva... Doctora, en el caso concreto, con alguien que ustedes definieron como poco colaborativa, como reticente, como... Sí.
+
+967
+02:05:05,602 --> 02:05:06,922
+[Paula Noemí Fiqueprón]: Sí, nos sirve.
+
+968
+02:05:06,962 --> 02:05:10,483
+[Paula Noemí Fiqueprón]: Son actuaciones médicas que nos sirven para elaborar un informe.
+
+969
+02:05:13,064 --> 02:05:14,624
+[Paula Noemí Fiqueprón]: ¿A eso va su pregunta, doctor?
+
+970
+02:05:15,765 --> 02:05:16,105
+[SPEAKER_10]: Doctora,
+
+971
+02:05:16,595 --> 02:05:21,497
+[SPEAKER_10]: Y mi pregunta va a lo que usted dijo, que definió como legitimidad.
+
+972
+02:05:21,557 --> 02:05:23,698
+[SPEAKER_10]: A mí es suficiente la respuesta, señora presidenta.
+
+973
+02:05:23,938 --> 02:05:25,679
+[SPEAKER_11]: Yo lo que quiero decir es que no es lo mismo.
+
+974
+02:05:25,759 --> 02:05:27,479
+[SPEAKER_10]: Señora presidenta, para mí es suficiente.
+
+975
+02:05:28,020 --> 02:05:30,721
+[SPEAKER_11]: Está bien, ya es suficiente para el doctor que se lo pregunta.
+
+976
+02:05:30,941 --> 02:05:31,881
+[SPEAKER_11]: ¿Alguna otra pregunta?
+
+977
+02:05:32,822 --> 02:05:33,202
+[SPEAKER_11]: Muy bien.
+
+978
+02:05:33,822 --> 02:05:34,702
+[SPEAKER_11]: Mis colegas tampoco.
+
+979
+02:05:34,982 --> 02:05:37,884
+[SPEAKER_11]: Bueno, les agradezco mucho su presencia.
+
+980
+02:05:37,904 --> 02:05:39,624
+[SPEAKER_11]: Ha terminado su testimonio.
+
+981
+02:05:39,644 --> 02:05:43,126
+[SPEAKER_11]: Y si necesitan, se las entregamos por secretaría.
+
+982
+02:05:43,306 --> 02:05:44,166
+[SPEAKER_11]: Que les vaya muy bien.
+
+983
+02:05:46,027 --> 02:05:46,347
+[SPEAKER_11]: Gracias.
+
+984
+02:05:54,445 --> 02:06:08,416
+[SPEAKER_11]: bueno les pregunto si mantiene el interés en los dos testigos que no asistieron a la audiencia o no les interesa ya su convocatoria muy bien bueno
+
+985
+02:06:16,607 --> 02:06:21,909
+[SPEAKER_11]: Bueno, si no hay nada más para que les vaya bien.
+
+986
+02:06:26,030 --> 02:06:31,652
+[SPEAKER_11]: Vamos a pasar entonces a un cuarto intermedio hasta el día 11 de junio.
+
+987
+02:06:31,892 --> 02:06:32,872
+[SPEAKER_11]: Que estén todos muy bien.
+
+988
+02:06:34,593 --> 02:06:34,993
+[SPEAKER_04]: Gracias.
